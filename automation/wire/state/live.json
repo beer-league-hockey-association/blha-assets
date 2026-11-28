@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T21:45:42.749175Z",
+  "updated_at": "2026-11-28T22:00:41.309701Z",
   "seen": [
     {
       "key": "88fe26a872eb82e269741c48",
@@ -19272,6 +19272,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T21:45:42.668419Z"
+    },
+    {
+      "key": "9d2fb7cb15a9f30a7704e809",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
+      "fingerprint": "3ccd84a76ab7e2e2",
+      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower body) will remain out of the lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T22:00:37.850234Z"
+    },
+    {
+      "key": "4e2ab4ea78da312da961533a",
+      "url": "https://www.sportsnet.ca/nhl/video/canadiens-slafkovsky-ends-17-game-goal-drought-vs-golden-knights",
+      "fingerprint": "4bc7a3fc44230d57",
+      "title_norm": "canadiens' slafkovsky ends 17-game goal drought vs. golden knights",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-28T22:00:41.266636Z"
     }
   ],
   "known_sources": [
