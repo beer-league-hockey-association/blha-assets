@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T22:15:41.273611Z",
+  "updated_at": "2026-11-28T23:15:36.947973Z",
   "seen": [
-    {
-      "key": "1601bc8c47f29491e7c73e77",
-      "url": "https://www.dailyfaceoff.com/players/news/alex-vlasic/30427",
-      "fingerprint": "21e5ffe968557279",
-      "title_norm": "alex vlasic (chi) — vlasic (illness) is on the ice for warmups and is expected to play thursday in detroit.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T23:15:33.546757Z"
-    },
     {
       "key": "d1dd41990c61bab39141c54d",
       "url": "https://www.nhl.com/news/ahl-notebook-nhl-west-conference-top-new-prospects",
@@ -19272,6 +19262,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-28T22:00:41.266636Z"
+    },
+    {
+      "key": "6a920c31ca5308771f8fed39",
+      "url": "https://www.sportsnet.ca/nhl/article/lightnings-hedman-hagel-out-vs-panthers",
+      "fingerprint": "bc877aac012439cd",
+      "title_norm": "lightning's hedman, hagel out vs. panthers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-28T23:15:36.878097Z"
     }
   ],
   "known_sources": [
