@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T17:45:39.362220Z",
+  "updated_at": "2026-11-28T18:00:39.875944Z",
   "seen": [
-    {
-      "key": "d8f4e9a6a822d7c26d6ba45b",
-      "url": "https://www.sportsnet.ca/nhl/article/former-toronto-metropolitan-university-d-artem-duda-to-make-nhl-debut-with-mammoth",
-      "fingerprint": "63d7dec65a445ba3",
-      "title_norm": "former toronto metropolitan university d artem duda to make nhl debut with mammoth",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T18:00:39.505214Z"
-    },
     {
       "key": "6f9657588f4b3b5ce7c45448",
       "url": "https://www.dailyfaceoff.com/players/news/victor-olofsson/4718",
