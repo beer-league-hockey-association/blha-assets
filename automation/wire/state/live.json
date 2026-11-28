@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T16:00:40.984189Z",
+  "updated_at": "2026-11-28T16:15:35.537998Z",
   "seen": [
-    {
-      "key": "ce715f2633dd0118ce49e1a6",
-      "url": "https://www.dailyfaceoff.com/players/news/brock-faber/30792",
-      "fingerprint": "2e0f95ca5b8837be",
-      "title_norm": "brock faber (min) — faber's (upper-body) return-to-play protocol has been cleared, and should resume skating in the upcoming weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T16:00:45.165865Z"
-    },
-    {
-      "key": "e8a2233e39a4e6b781e9f8e8",
-      "url": "https://audioboom.com/posts/8970857",
-      "fingerprint": "d9698b5a5e46a754",
-      "title_norm": "week 5 mailbag; fowler's rapid rise",
-      "channel": "media",
-      "source_id": "pod_nhl_fantasy_on_ice",
-      "tier": 2,
-      "seen_at": "2026-10-29T16:00:45.631772Z"
-    },
     {
       "key": "ab120386bf54671f19637601",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-october-29-2026",
@@ -19292,6 +19272,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T16:00:40.904454Z"
+    },
+    {
+      "key": "73c4efe2bd148c5bdee3c656",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
+      "fingerprint": "f1ed2b300237155a",
+      "title_norm": "elias pettersson (van) — pettersson (upper-body) has been placed on ir retroactive to nov. 19th.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T16:15:34.691396Z"
+    },
+    {
+      "key": "b9b1033c9abdaeb7a23a2f09",
+      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
+      "fingerprint": "b593b97b2fce4c8c",
+      "title_norm": "owen tippett (phi) — tippett (lower-body) will be a game-time decision vs. the islanders on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T16:15:34.920759Z"
+    },
+    {
+      "key": "b4724ff41477b7471b307592",
+      "url": "https://theahl.com/news/amerks-showing-tenacity-while-developing-identity",
+      "fingerprint": "c8a76a0843e3b735",
+      "title_norm": "amerks showing tenacity while developing identity",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-11-28T16:15:35.204017Z"
+    },
+    {
+      "key": "7f7feb61bbad931a63e9964e",
+      "url": "https://www.dailyfaceoff.com/players/news/garnet-hathaway/2561",
+      "fingerprint": "49b7fc3fc1b71f71",
+      "title_norm": "garnet hathaway (fla) — hathaway (lower-body) is expected to be out vs. tampa bay on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T16:15:35.428591Z"
     }
   ],
   "known_sources": [
