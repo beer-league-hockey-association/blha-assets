@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T19:15:37.353005Z",
+  "updated_at": "2026-11-28T19:30:42.067456Z",
   "seen": [
-    {
-      "key": "0b5fb6ae7867bce55260c07d",
-      "url": "https://www.dailyfaceoff.com/players/news/konsta-helenius/38139",
-      "fingerprint": "8e60df0bc71da986",
-      "title_norm": "konsta helenius (buf) — helenius (upper-body) it out vs. anaheim on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T19:15:37.937339Z"
-    },
-    {
-      "key": "fff1442cb8bae83964933b55",
-      "url": "https://www.dailyfaceoff.com/players/news/sam-carrick/1914",
-      "fingerprint": "a5d67ba275af00b0",
-      "title_norm": "sam carrick (buf) — carrick (mid-body) will return in anaheim on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T19:15:38.447409Z"
-    },
     {
       "key": "d27bf08254cbb26b16c1e419",
       "url": "https://www.sportsnet.ca/nhl/article/penguins-activate-kindel-and-girard-off-injured-reserve",
