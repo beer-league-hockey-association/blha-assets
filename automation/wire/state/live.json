@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T12:30:38.885025Z",
+  "updated_at": "2026-11-28T14:15:40.831478Z",
   "seen": [
-    {
-      "key": "1f570f5af6c0b0672f3a6940",
-      "url": "https://theahl.com/news/crunch-showing-spark-after-uneven-start",
-      "fingerprint": "760899fe586a5e5d",
-      "title_norm": "crunch showing spark after uneven start",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-10-29T14:00:43.644750Z"
-    },
-    {
-      "key": "7c28bcca55315aede479a8e8",
-      "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
-      "fingerprint": "5c534c040d951fee",
-      "title_norm": "victor hedman (tbl) — hedman (lower-body) returned to practice on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T14:15:36.654461Z"
-    },
     {
       "key": "d0039e7d87c3bfb4448b7b7c",
       "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
