@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T17:00:50.123468Z",
+  "updated_at": "2026-11-28T17:15:36.401116Z",
   "seen": [
     {
       "key": "8a39e633d2469123acf7aebc",
@@ -19302,6 +19302,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T17:00:49.986038Z"
+    },
+    {
+      "key": "5c218a3f5d20975b460e2e90",
+      "url": "https://www.dailyfaceoff.com/players/news/philipp-grubauer/2065",
+      "fingerprint": "01cf88752f38b17f",
+      "title_norm": "philipp grubauer (sea) — grubauer (upper-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:15:35.826622Z"
+    },
+    {
+      "key": "c46930db9ad1977161d62a58",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-28-2026",
+      "fingerprint": "6c05ba14ef3576da",
+      "title_norm": "status report: hedman questionable for lightning today",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-28T17:15:36.036909Z"
+    },
+    {
+      "key": "673078650aa144c129549e10",
+      "url": "https://www.dailyfaceoff.com/players/news/martin-pospisil/28414",
+      "fingerprint": "22de882594e523df",
+      "title_norm": "martin pospisil (cgy) — pospisil (concussion) will return in new york on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:15:36.308410Z"
     }
   ],
   "known_sources": [
