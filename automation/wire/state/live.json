@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T23:30:54.525238Z",
+  "updated_at": "2026-11-28T23:45:32.949400Z",
   "seen": [
     {
       "key": "6acbba00828cc2fdb5dec7a9",
@@ -19252,6 +19252,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-28T23:15:36.878097Z"
+    },
+    {
+      "key": "952ee636245453e6131c7e63",
+      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
+      "fingerprint": "6c4770dc1e8b5b1b",
+      "title_norm": "jack roslovic (tor) — roslovic (undisclosed) will return vs. pittsburgh on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T23:45:32.885316Z"
     }
   ],
   "known_sources": [
