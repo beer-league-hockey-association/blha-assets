@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T19:00:42.348786Z",
+  "updated_at": "2026-11-28T19:15:37.353005Z",
   "seen": [
-    {
-      "key": "bdd060d5880ed65bec806e80",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-thomas-chabot-to-return-against-kings-warren-foegele-out",
-      "fingerprint": "b318a1eaeeb47dcd",
-      "title_norm": "senators' thomas chabot to return against kings, warren foegele out",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T19:00:43.715766Z"
-    },
-    {
-      "key": "5d8781ae37ed5e4f0181f6a9",
-      "url": "https://www.dailyfaceoff.com/players/news/kevin-fiala/2455",
-      "fingerprint": "9e8df13f5b0a4e91",
-      "title_norm": "kevin fiala (lak) — fiala (lower-body) returned to practice in a non-contact jersey on thursday but is still considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T19:00:44.002550Z"
-    },
     {
       "key": "0b5fb6ae7867bce55260c07d",
       "url": "https://www.dailyfaceoff.com/players/news/konsta-helenius/38139",
@@ -19282,6 +19262,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T19:00:42.266688Z"
+    },
+    {
+      "key": "08ca7be1c798ecc020171ec8",
+      "url": "https://www.nhl.com/news/matvei-michkov-philadelphia-flyers-back-in-lineup-tonight-against-islanders",
+      "fingerprint": "7afb5705f59fb0fc",
+      "title_norm": "michkov gets 'new start,' back for flyers tonight",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-28T19:15:37.214996Z"
     }
   ],
   "known_sources": [
