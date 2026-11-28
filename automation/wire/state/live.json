@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T19:30:42.067456Z",
+  "updated_at": "2026-11-28T20:00:41.999678Z",
   "seen": [
-    {
-      "key": "d27bf08254cbb26b16c1e419",
-      "url": "https://www.sportsnet.ca/nhl/article/penguins-activate-kindel-and-girard-off-injured-reserve",
-      "fingerprint": "727f3c5f3075f749",
-      "title_norm": "penguins activate kindel and girard off injured reserve",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T20:00:38.210779Z"
-    },
     {
       "key": "4ba01a5f8bcfa681c0b1c0f9",
       "url": "https://www.sportsnet.ca/nhl/article/flames-awaiting-update-on-injured-goaltender-devin-cooley",
