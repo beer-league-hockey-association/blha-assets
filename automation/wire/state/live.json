@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T15:30:44.906861Z",
+  "updated_at": "2026-11-28T15:45:37.255245Z",
   "seen": [
-    {
-      "key": "a2158c40cac08d6cc04cfe32",
-      "url": "https://www.sportsnet.ca/nhl/article/hurricanes-taylor-hall-to-miss-a-few-more-games-due-to-upper-body-injury",
-      "fingerprint": "2e78b82432a34857",
-      "title_norm": "hurricanes' taylor hall to miss a few more games due to upper-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T15:45:35.510882Z"
-    },
-    {
-      "key": "843b561ff1b3ce9247784e77",
-      "url": "https://www.dailyfaceoff.com/players/news/jared-spurgeon/1557",
-      "fingerprint": "fb233a66b242c0e7",
-      "title_norm": "jared spurgeon (min) — spurgeon (undisclosed) is considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T15:45:35.785526Z"
-    },
-    {
-      "key": "1d7730098df6213ff146b14f",
-      "url": "https://www.dailyfaceoff.com/players/news/brad-marchand/124",
-      "fingerprint": "26d7f6183fcab062",
-      "title_norm": "brad marchand (fla) — marchand (leg) has resumed skating and is expected to be out for three more weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T15:45:35.993172Z"
-    },
-    {
-      "key": "1c4cd1195032463d745b77ae",
-      "url": "https://www.dailyfaceoff.com/players/news/aleksander-barkov/2132",
-      "fingerprint": "59922195eeb4b164",
-      "title_norm": "aleksander barkov (fla) — barkov (lower-body) has started skating and is expected to be out for four more weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T15:45:36.011543Z"
-    },
     {
       "key": "ce715f2633dd0118ce49e1a6",
       "url": "https://www.dailyfaceoff.com/players/news/brock-faber/30792",
@@ -19292,6 +19252,36 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-11-28T10:30:32.448242Z"
+    },
+    {
+      "key": "166d8b44a5ab44b145451cc3",
+      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
+      "fingerprint": "7edcfbe863a9249c",
+      "title_norm": "jack roslovic (tor) — roslovic (upper-body) has been activated off ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T15:45:36.576546Z"
+    },
+    {
+      "key": "88c3c2a3c9dcc01953a8be55",
+      "url": "https://www.dailyfaceoff.com/players/news/chris-tanev/1494",
+      "fingerprint": "d1d41582292d8bb3",
+      "title_norm": "chris tanev (tor) — tanev (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T15:45:36.928151Z"
+    },
+    {
+      "key": "8be9fe295771aebe6954aac2",
+      "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-maple-leafs-in-tricky-spot-with-no-3-goalie-akhtyamov",
+      "fingerprint": "79573ae3121f5c4e",
+      "title_norm": "quick shifts: maple leafs in tricky spot with no. 3 goalie akhtyamov",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-28T15:45:37.199457Z"
     }
   ],
   "known_sources": [
