@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T18:15:38.800245Z",
+  "updated_at": "2026-11-28T18:30:46.473651Z",
   "seen": [
-    {
-      "key": "6f9657588f4b3b5ce7c45448",
-      "url": "https://www.dailyfaceoff.com/players/news/victor-olofsson/4718",
-      "fingerprint": "2ba8eccdb3c50537",
-      "title_norm": "victor olofsson (vgk) — olofsson (undisclosed) returned to practice in a non-contact jersey on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T18:15:41.667487Z"
-    },
-    {
-      "key": "67e8238070fc53f3fe9e4019",
-      "url": "https://www.sportsnet.ca/nhl/article/larkin-decides-to-sit-out-until-red-wings-complete-trade",
-      "fingerprint": "0434c88136d95c69",
-      "title_norm": "larkin decides to sit out until red wings complete trade",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T18:15:42.012097Z"
-    },
-    {
-      "key": "830f71551ed8799bf77b1403",
-      "url": "https://www.dailyfaceoff.com/players/news/warren-foegele/3911",
-      "fingerprint": "9e5ed883a94bb66e",
-      "title_norm": "warren foegele (ott) — foegele (undisclosed) is out on thursday and is expected to miss an extended period of time.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T18:30:42.314682Z"
-    },
-    {
-      "key": "bd4d4a2841e2ffbf2f5f01a2",
-      "url": "https://www.dailyfaceoff.com/players/news/thomas-chabot/2492",
-      "fingerprint": "85776275a2a556e3",
-      "title_norm": "thomas chabot (ott) — chabot (upper-body) will return in los angeles on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T18:30:42.662627Z"
-    },
-    {
-      "key": "ecd2b77c9fe532cced281957",
-      "url": "https://theahl.com/news/iowa-inks-kaliyev-to-tryout",
-      "fingerprint": "a51923c006c2f014",
-      "title_norm": "iowa inks kaliyev to tryout",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-10-29T18:30:42.938796Z"
-    },
     {
       "key": "f43042ae7dba5312846e2048",
       "url": "https://www.dailyfaceoff.com/players/news/drew-doughty/744",
@@ -19342,6 +19292,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T18:15:38.663262Z"
+    },
+    {
+      "key": "c3dad39af8c1a079b1d8c78f",
+      "url": "https://www.sportsnet.ca/nhl/article/hockey-is-emotional-flyers-matvei-michkov-addresses-benching",
+      "fingerprint": "4a6ceed980b5ef7d",
+      "title_norm": "'hockey is emotional': flyers' matvei michkov addresses benching",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-28T18:30:46.387736Z"
     }
   ],
   "known_sources": [
