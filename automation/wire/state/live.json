@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T10:30:32.479494Z",
+  "updated_at": "2026-11-28T12:30:38.885025Z",
   "seen": [
-    {
-      "key": "77d962532ce91db15eb2b627",
-      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/big-bob-defender",
-      "fingerprint": "ff8dde277d5c339f",
-      "title_norm": "32 thoughts podcast: in defence of sergei bobrovsky",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T12:30:37.052148Z"
-    },
     {
       "key": "1f570f5af6c0b0672f3a6940",
       "url": "https://theahl.com/news/crunch-showing-spark-after-uneven-start",
