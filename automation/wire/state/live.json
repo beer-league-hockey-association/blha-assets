@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T16:45:32.448471Z",
+  "updated_at": "2026-11-28T17:00:50.123468Z",
   "seen": [
-    {
-      "key": "fa4bc146440c5cfacbd2ab18",
-      "url": "https://www.sportsnet.ca/nhl/article/could-the-edmonton-oilers-be-eyeing-matt-rempe",
-      "fingerprint": "57a061de4c183f85",
-      "title_norm": "could the edmonton oilers be eyeing matt rempe?",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T16:45:36.588814Z"
-    },
-    {
-      "key": "30a2ec4479c85df88aa1e290",
-      "url": "https://www.dailyfaceoff.com/players/news/kyle-capobianco/2921",
-      "fingerprint": "9da83cb10a7e8976",
-      "title_norm": "kyle capobianco (dal) — capobianco (lower-body) is expected to be out for the next four weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T16:45:36.816472Z"
-    },
-    {
-      "key": "231d692cbd0f158a26e1ce7d",
-      "url": "https://www.nhl.com/wild/news/min-dotf-the-bickel-era-begins",
-      "fingerprint": "c303e1d9a271a5bd",
-      "title_norm": "bickel brings minnesota work ethic to iowa bench",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-10-29T17:00:42.618396Z"
-    },
     {
       "key": "8a39e633d2469123acf7aebc",
       "url": "https://www.sportsnet.ca/nhl/article/dylan-larkin-to-stay-out-of-games-until-red-wings-complete-trade",
@@ -19312,6 +19282,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-28T16:45:32.402656Z"
+    },
+    {
+      "key": "9b12a091c5a687d46067cc62",
+      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
+      "fingerprint": "274da3e21c294d75",
+      "title_norm": "david pastrnak (bos) — pastrnak (lower-body) is out vs. vancouver on sunday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:00:49.736253Z"
+    },
+    {
+      "key": "79ce7d4f2b18b6624f3c254e",
+      "url": "https://www.dailyfaceoff.com/players/news/noah-ostlund/36383",
+      "fingerprint": "e8e45b12c3a8608e",
+      "title_norm": "noah ostlund (buf) — ostlund (undisclosed) is expected to miss at least a month.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:00:49.986038Z"
     }
   ],
   "known_sources": [
