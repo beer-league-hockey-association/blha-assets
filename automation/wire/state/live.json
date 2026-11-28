@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T20:00:41.999678Z",
+  "updated_at": "2026-11-28T20:45:37.878436Z",
   "seen": [
     {
       "key": "4ba01a5f8bcfa681c0b1c0f9",
@@ -19242,6 +19242,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-28T19:15:37.214996Z"
+    },
+    {
+      "key": "eddd49964d1cb23d5bb420e8",
+      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
+      "fingerprint": "dc798c66ca0335a2",
+      "title_norm": "ivan demidov (mtl) — demidov (lower body) will not play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T20:45:37.569290Z"
+    },
+    {
+      "key": "261f629e3c52f9cc949d6197",
+      "url": "https://www.dailyfaceoff.com/players/news/mark-stone/1779",
+      "fingerprint": "a274a1574655392a",
+      "title_norm": "mark stone (vgk) — stone (undisclosed) is being evaluated and will not play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T20:45:37.744510Z"
     }
   ],
   "known_sources": [
