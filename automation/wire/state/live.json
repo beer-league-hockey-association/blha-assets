@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T15:45:37.255245Z",
+  "updated_at": "2026-11-28T16:00:40.984189Z",
   "seen": [
     {
       "key": "ce715f2633dd0118ce49e1a6",
@@ -19282,6 +19282,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-28T15:45:37.199457Z"
+    },
+    {
+      "key": "8c21144e9fe8229cfcd5656b",
+      "url": "https://www.dailyfaceoff.com/players/news/nick-blankenburg/36299",
+      "fingerprint": "790e8f0bf2c50fdb",
+      "title_norm": "nick blankenburg (tor) — blankenburg (undisclosed) has been activated off ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T16:00:40.904454Z"
     }
   ],
   "known_sources": [
