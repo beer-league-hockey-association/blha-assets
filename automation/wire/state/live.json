@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T23:15:36.947973Z",
+  "updated_at": "2026-11-28T23:30:54.525238Z",
   "seen": [
-    {
-      "key": "d1dd41990c61bab39141c54d",
-      "url": "https://www.nhl.com/news/ahl-notebook-nhl-west-conference-top-new-prospects",
-      "fingerprint": "116add54884305c3",
-      "title_norm": "ahl notebook: nhl west conference top new prospects",
-      "channel": "prospect-wire",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-29T23:30:34.173064Z"
-    },
-    {
-      "key": "414aee82fc923b92fc6e4552",
-      "url": "https://www.nhl.com/news/nhl-draft-class-podcast-landon-dupont-players-to-watch-2027-draft",
-      "fingerprint": "8f678d7ed2419c9f",
-      "title_norm": "dupont, players to watch list on 'nhl draft class'",
-      "channel": "prospect-wire",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-29T23:30:34.486697Z"
-    },
     {
       "key": "6acbba00828cc2fdb5dec7a9",
       "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
