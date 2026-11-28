@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T16:30:36.874435Z",
+  "updated_at": "2026-11-28T16:45:32.448471Z",
   "seen": [
-    {
-      "key": "bd903c06a100ec718625ea04",
-      "url": "https://www.dailyfaceoff.com/players/news/sam-steel/2663",
-      "fingerprint": "e09f46912fe097d6",
-      "title_norm": "sam steel (dal) — steel (undisclosed) will return vs. montreal on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T16:30:42.992330Z"
-    },
-    {
-      "key": "a61cf51bcf9d8ecd7ae7f40f",
-      "url": "https://www.dailyfaceoff.com/players/news/alex-vlasic/30427",
-      "fingerprint": "74269d2063840c0c",
-      "title_norm": "alex vlasic (chi) — vlasic (illness) is questionable to play in detroit on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T16:30:43.292362Z"
-    },
-    {
-      "key": "fee3e52928e87ea0cf5b7c63",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-picking-out-potential-pumpkins",
-      "fingerprint": "19b7962eb324d927",
-      "title_norm": "nhl power rankings: picking out potential pumpkins",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T16:30:43.676480Z"
-    },
     {
       "key": "fa4bc146440c5cfacbd2ab18",
       "url": "https://www.sportsnet.ca/nhl/article/could-the-edmonton-oilers-be-eyeing-matt-rempe",
@@ -19302,6 +19272,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T16:30:36.789191Z"
+    },
+    {
+      "key": "1c04061cc8f57d60e4b3cb77",
+      "url": "https://www.dailyfaceoff.com/players/news/james-hagens/37375",
+      "fingerprint": "69080538ac9c302c",
+      "title_norm": "james hagens (bos) — hagens (back) has a chance to return on sunday vs. vancouver.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T16:45:31.589988Z"
+    },
+    {
+      "key": "05148a1e998ff12ee1e2799a",
+      "url": "https://www.dkpittsburghsports.com/team/penguins/feed",
+      "fingerprint": "ec2391186ac912b1",
+      "title_norm": "calvert 'did his job' in nhl debut with penguins",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-11-28T16:45:31.840280Z"
+    },
+    {
+      "key": "84a7d520cb6c488ba89c04c4",
+      "url": "https://www.dailyfaceoff.com/players/news/oskar-back/29109",
+      "fingerprint": "3225679d335b7d22",
+      "title_norm": "oskar back (dal) — back (back) will return to the lineup vs. utah on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T16:45:32.148777Z"
+    },
+    {
+      "key": "092ef2ce7ac7f1230e6f9194",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-place-chris-tanev-on-ir-activate-nick-blankenburg",
+      "fingerprint": "9a5488caa7feadd5",
+      "title_norm": "maple leafs place chris tanev on ir, activate nick blankenburg",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-28T16:45:32.402656Z"
     }
   ],
   "known_sources": [
