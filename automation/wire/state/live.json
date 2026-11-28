@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T22:00:41.309701Z",
+  "updated_at": "2026-11-28T22:15:41.273611Z",
   "seen": [
-    {
-      "key": "88fe26a872eb82e269741c48",
-      "url": "https://www.sportsnet.ca/nhl/article/red-wings-suspend-larkin-without-pay-after-forward-says-he-wont-play",
-      "fingerprint": "f7512b84b9bcfc0e",
-      "title_norm": "red wings suspend larkin without pay after forward says he won't play",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T22:00:42.968348Z"
-    },
-    {
-      "key": "a2c09ccd699e043aaa0fd443",
-      "url": "https://www.nhl.com/news/dylan-larkin-will-no-longer-play-for-detroit-red-wings",
-      "fingerprint": "8cf988e988e15333",
-      "title_norm": "larkin suspended by red wings, won't play until traded",
-      "channel": "nhl-transactions",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-29T22:15:35.113244Z"
-    },
     {
       "key": "1601bc8c47f29491e7c73e77",
       "url": "https://www.dailyfaceoff.com/players/news/alex-vlasic/30427",
