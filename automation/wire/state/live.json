@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T17:15:36.401116Z",
+  "updated_at": "2026-11-28T17:30:41.391282Z",
   "seen": [
-    {
-      "key": "8a39e633d2469123acf7aebc",
-      "url": "https://www.sportsnet.ca/nhl/article/dylan-larkin-to-stay-out-of-games-until-red-wings-complete-trade",
-      "fingerprint": "16c099f0f39f9e9a",
-      "title_norm": "dylan larkin to stay out of games until red wings complete trade",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T17:15:42.173962Z"
-    },
-    {
-      "key": "761ece3cbd6de359a7cfe24a",
-      "url": "https://www.nhl.com/news/panthers-aleksander-barkov-could-return-in-four-weeks",
-      "fingerprint": "47ebc7424104ca89",
-      "title_norm": "barkov skates, could return to panthers in 4 weeks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-29T17:30:39.665994Z"
-    },
-    {
-      "key": "cdb90d9cc2d1f281158251d2",
-      "url": "https://www.dailyfaceoff.com/players/news/kevin-fiala/2455",
-      "fingerprint": "4f0860d65f9110f4",
-      "title_norm": "kevin fiala (lak) — fiala (lower-body) returned to practice in a non-contact jersey on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T17:30:39.994994Z"
-    },
     {
       "key": "a8819fdcc5322c2b6b5e6487",
       "url": "https://www.dailyfaceoff.com/players/news/kirill-marchenko/29119",
@@ -19332,6 +19302,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T17:15:36.308410Z"
+    },
+    {
+      "key": "30873e557d40da22e94c2df2",
+      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
+      "fingerprint": "ea1eab0b6669925d",
+      "title_norm": "jack roslovic (tor) — roslovic (undisclosed) will be a game-time decision in pittsburgh on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:30:40.275806Z"
+    },
+    {
+      "key": "76635a3598269cc251aa357e",
+      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
+      "fingerprint": "5c571274df246eda",
+      "title_norm": "quinn hughes (min) — hughes (upper-body) has a chance to return on sunday in chicago.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:30:40.539828Z"
+    },
+    {
+      "key": "32f024c2c6aae638e8cf60da",
+      "url": "https://www.dailyfaceoff.com/players/news/brennan-othmann/30831",
+      "fingerprint": "ba932cdf4368a618",
+      "title_norm": "brennan othmann (cgy) — othmann (undisclosed) is out vs. new york on saturday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:30:40.910203Z"
+    },
+    {
+      "key": "c9f916ddd1ca1bc08c3a62a8",
+      "url": "https://www.dailyfaceoff.com/players/news/olli-maatta/1792",
+      "fingerprint": "fdd5d08521271e22",
+      "title_norm": "olli maatta (min) — maatta (upper-body) will travel on minnesota's upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:30:40.958405Z"
     }
   ],
   "known_sources": [
