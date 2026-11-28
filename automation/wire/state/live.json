@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T17:30:41.391282Z",
+  "updated_at": "2026-11-28T17:45:39.362220Z",
   "seen": [
-    {
-      "key": "a8819fdcc5322c2b6b5e6487",
-      "url": "https://www.dailyfaceoff.com/players/news/kirill-marchenko/29119",
-      "fingerprint": "b20d75ac8e4cd58b",
-      "title_norm": "kirill marchenko (tor) — marchenko (lower-body) has been placed on ir and is still considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T17:45:38.124603Z"
-    },
-    {
-      "key": "6c9d593c2c5d58bdc5599c9b",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-morgan-frost-the-latest-to-say-he-wants-to-stay-in-calgary",
-      "fingerprint": "6ffe1bc682d53c60",
-      "title_norm": "flames' morgan frost the latest to say he wants to stay in calgary",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-29T17:45:38.471880Z"
-    },
     {
       "key": "d8f4e9a6a822d7c26d6ba45b",
       "url": "https://www.sportsnet.ca/nhl/article/former-toronto-metropolitan-university-d-artem-duda-to-make-nhl-debut-with-mammoth",
@@ -19342,6 +19322,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T17:30:40.958405Z"
+    },
+    {
+      "key": "c90dd096fe3479836657a2ce",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
+      "fingerprint": "231b6d8ac566d2f4",
+      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) is questionable to return vs. minnesota on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:45:39.058925Z"
+    },
+    {
+      "key": "a073f0fa978f2a1997ac92a2",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-greenway/4644",
+      "fingerprint": "3450de1147f1714a",
+      "title_norm": "jordan greenway (chi) — greenway (undisclosed) is unsure if he'll be able to return vs. minnesota on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T17:45:39.294833Z"
     }
   ],
   "known_sources": [
