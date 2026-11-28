@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T14:15:40.831478Z",
+  "updated_at": "2026-11-28T14:45:36.651079Z",
   "seen": [
-    {
-      "key": "d0039e7d87c3bfb4448b7b7c",
-      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
-      "fingerprint": "71796b8de62958c4",
-      "title_norm": "brandon hagel (tbl) — hagel (undisclosed) will be a game-time decision vs. winnipeg on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T14:30:38.497804Z"
-    },
-    {
-      "key": "f99dbabe89af608b94cf70a3",
-      "url": "https://www.dailyfaceoff.com/players/news/zemgus-girgensons/1953",
-      "fingerprint": "22330981a669d89e",
-      "title_norm": "zemgus girgensons (tbl) — girgensons (lower-body) will be out vs. winnipeg on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T14:30:38.705108Z"
-    },
     {
       "key": "be67a80bcbb5ac2585d01e5d",
       "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
