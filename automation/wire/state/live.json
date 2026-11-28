@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T18:00:39.875944Z",
+  "updated_at": "2026-11-28T18:15:38.800245Z",
   "seen": [
     {
       "key": "6f9657588f4b3b5ce7c45448",
@@ -19332,6 +19332,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T17:45:39.294833Z"
+    },
+    {
+      "key": "57660c866e3f3ef952fc640e",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-poehling/2792",
+      "fingerprint": "47ec5f278eafdc1a",
+      "title_norm": "ryan poehling (ana) — poehling (mcl sprain) has been activated from ltir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-28T18:15:38.663262Z"
     }
   ],
   "known_sources": [
