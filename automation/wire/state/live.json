@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T02:45:42.959164Z",
+  "updated_at": "2026-11-29T03:00:45.493041Z",
   "seen": [
-    {
-      "key": "2844293dbe8db0a09559f6e7",
-      "url": "https://www.sportsnet.ca/nhl/article/caufield-newhook-each-score-twice-in-canadiens-win-over-stars",
-      "fingerprint": "78791341d74f0cd8",
-      "title_norm": "caufield, newhook each score twice in canadiens' win over stars",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T02:58:58.057943Z"
-    },
     {
       "key": "b3211fe03f6524db07da4b85",
       "url": "https://www.nhl.com/news/new-york-islanders-minnesota-wild-game-recap-october-29-2026",
@@ -19392,6 +19382,86 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T02:45:42.838577Z"
+    },
+    {
+      "key": "d6852586606e6aedff09f38b",
+      "url": "https://www.dailyfaceoff.com/players/news/colton-dach/32903",
+      "fingerprint": "b8ae0e9be5a04cd3",
+      "title_norm": "colton dach (edm) — dach (undisclosed) will be out vs. seattle on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:00:44.130581Z"
+    },
+    {
+      "key": "9d54277dd3a5b2b06ee2bc4d",
+      "url": "https://www.nhl.com/news/nashville-predators-detroit-red-wings-game-recap-november-28-2026",
+      "fingerprint": "adbfb5660a05e619",
+      "title_norm": "forsberg has goal, assist, predators edge red wings",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T03:00:44.425608Z"
+    },
+    {
+      "key": "d36de10b0818a52b8dc400c9",
+      "url": "https://www.nhl.com/news/calgary-flames-new-york-rangers-game-recap-november-28-2026",
+      "fingerprint": "f0f7d71ac3d5edd4",
+      "title_norm": "korpisalo blanks flames in 1st shutout with rangers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T03:00:44.842529Z"
+    },
+    {
+      "key": "367f9ce4fe8a7678ee20c53f",
+      "url": "https://www.nhl.com/news/washington-capitals-st-louis-blues-game-recap-november-28-2026",
+      "fingerprint": "605bd70747f79d3e",
+      "title_norm": "caps score 3 straight in 2nd, surge past blues",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T03:00:45.101097Z"
+    },
+    {
+      "key": "c83c50f6c849ab919f6b5dc4",
+      "url": "https://www.nhl.com/news/winnipeg-jets-new-jersey-devils-game-recap-november-28-2026",
+      "fingerprint": "0a3f3971d27c20e6",
+      "title_norm": "hellebuyck, devils hold off jets in his first game against former team",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T03:00:45.116399Z"
+    },
+    {
+      "key": "b86ea849d923bd732c8b7926",
+      "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-recapping-latest-flyers-michkov-incident",
+      "fingerprint": "3c5570d3b322714e",
+      "title_norm": "saturday headlines: recapping latest flyers, michkov incident",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:00:45.151524Z"
+    },
+    {
+      "key": "19fb94bc788db69977ef2452",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-havent-asked-nylander-for-a-trade-list",
+      "fingerprint": "9a3ab80d22e5bb65",
+      "title_norm": "maple leafs haven't asked nylander for a trade list",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:00:45.158474Z"
+    },
+    {
+      "key": "8c69525e632114a6048883d6",
+      "url": "https://www.sportsnet.ca/nhl/article/which-teams-are-in-on-simon-edvinsson-as-deadline-nears",
+      "fingerprint": "7c891c03aa9a0f9d",
+      "title_norm": "which teams are in on simon edvinsson as deadline nears?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:00:45.166431Z"
     }
   ],
   "known_sources": [
