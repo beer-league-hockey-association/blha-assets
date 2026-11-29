@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T12:15:35.141275Z",
+  "updated_at": "2026-11-29T12:30:36.316090Z",
   "seen": [
-    {
-      "key": "93dae395baf039f1c505fd9c",
-      "url": "https://www.sportsnet.ca/hockey/article/russia-must-be-allowed-to-return-to-international-hockey-court-rules",
-      "fingerprint": "de7b48632b6fa41f",
-      "title_norm": "russia must be allowed to return to international hockey, court rules",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T12:15:37.640340Z"
-    },
     {
       "key": "da48f082564c5a679878afec",
       "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
