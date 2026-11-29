@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T06:15:33.972286Z",
+  "updated_at": "2026-11-29T06:30:41.932405Z",
   "seen": [
-    {
-      "key": "120c6e43dd3d55cbe0990ff5",
-      "url": "https://www.dailyfaceoff.com/players/news/andre-burakovsky/2154",
-      "fingerprint": "747b9e9c289b322b",
-      "title_norm": "andre burakovsky (ott) — burakovsky (lower-body) left thursday's game vs. los angeles and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T06:30:35.551481Z"
-    },
     {
       "key": "d7ddbe454f98ebaf3b816f49",
       "url": "https://www.sportsnet.ca/nhl/article/canucks-takeaways-late-game-collapse-clouds-strong-road-effort",
@@ -19512,6 +19502,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T06:15:33.925775Z"
+    },
+    {
+      "key": "3af065a31aad2581a20f58e3",
+      "url": "https://www.sportsnet.ca/nhl/video/you-see-why-theyre-special-players-hellebuyck-on-playing-former-team",
+      "fingerprint": "422048cdfe9d93c3",
+      "title_norm": "'you see why they're special players': hellebuyck on playing former team",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T06:30:41.855322Z"
     }
   ],
   "known_sources": [
