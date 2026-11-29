@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T04:00:38.592267Z",
+  "updated_at": "2026-11-29T04:15:37.819749Z",
   "seen": [
-    {
-      "key": "bf422399a0fb6b08a8a120a1",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-hodgson-ejected-for-boarding-kings-clarke",
-      "fingerprint": "26394e718c46d4f1",
-      "title_norm": "senators' hodgson ejected for boarding kings' clarke",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T04:00:45.600557Z"
-    },
     {
       "key": "a074228a45175aab4f29916f",
       "url": "https://www.dailyfaceoff.com/players/news/brandt-clarke/30833",
