@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T01:30:35.287053Z",
+  "updated_at": "2026-11-29T01:45:36.414762Z",
   "seen": [
-    {
-      "key": "06d12778ffd893d6dfa31c81",
-      "url": "https://www.sportsnet.ca/nhl/article/lane-hutson-breaks-canadiens-record-for-most-assists-before-age-23",
-      "fingerprint": "7b2afb7a25331c3f",
-      "title_norm": "lane hutson breaks canadiens record for most assists before age 23",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T01:30:37.000108Z"
-    },
     {
       "key": "6828a867cc686357d8739f01",
       "url": "https://www.sportsnet.ca/nhl/article/daws-makes-jets-debut-in-relief-of-skinner",
@@ -19382,6 +19372,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T01:30:35.240225Z"
+    },
+    {
+      "key": "bb573050473282322f468ea5",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-poehling/2792",
+      "fingerprint": "5562c223c4a57706",
+      "title_norm": "ryan poehling (ana) — poehling (mcl sprain) will return to the lineup in los angeles on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T01:45:35.706679Z"
+    },
+    {
+      "key": "1cb7b0c53a81b77fe01174da",
+      "url": "https://www.dailyfaceoff.com/players/news/jakob-chychrun/2643",
+      "fingerprint": "5b1828226a1eb6ea",
+      "title_norm": "jakob chychrun (wsh) — chychrun (upper-body) will not return vs. st. louis on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T01:45:35.946968Z"
+    },
+    {
+      "key": "d0aaf75db4b5ed85fd15ebfc",
+      "url": "https://www.dailyfaceoff.com/players/news/anthony-duclair/2380",
+      "fingerprint": "bef04f74d4693a72",
+      "title_norm": "anthony duclair (nyi) — duclair (lower-body) left saturday's game vs. philadelphia and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T01:45:36.148801Z"
+    },
+    {
+      "key": "12e97765a3c55a27f614c111",
+      "url": "https://www.dailyfaceoff.com/players/news/filip-hallander/29096",
+      "fingerprint": "33716a38a77e8bdb",
+      "title_norm": "filip hallander (edm) — hallander (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T01:45:36.167952Z"
     }
   ],
   "known_sources": [
