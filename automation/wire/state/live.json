@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T19:45:40.859423Z",
+  "updated_at": "2026-11-29T20:00:38.052698Z",
   "seen": [
     {
       "key": "4b078fce432208b56c8edf84",
@@ -19362,6 +19362,16 @@
       "source_id": "thw_prospects",
       "tier": 2,
       "seen_at": "2026-11-29T19:30:39.080641Z"
+    },
+    {
+      "key": "b799ff977629bf1aab36d782",
+      "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
+      "fingerprint": "267d65050b47bb2b",
+      "title_norm": "filip chytil (van) — chytil (upper body) will miss at least the next two games.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T20:00:37.976064Z"
     }
   ],
   "known_sources": [
