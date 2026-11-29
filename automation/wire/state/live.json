@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T16:15:43.445796Z",
+  "updated_at": "2026-11-29T16:30:59.921024Z",
   "seen": [
-    {
-      "key": "b24898f5aee87a921daaa88d",
-      "url": "https://www.dailyfaceoff.com/players/news/joel-eriksson-ek/2494",
-      "fingerprint": "e1abb67123563022",
-      "title_norm": "joel eriksson ek (min) — eriksson ek (undisclosed) is at the doctor on friday, and his status for sunday vs. washington is up in the air.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T16:30:46.131365Z"
-    },
-    {
-      "key": "58a3b930cd02afb433c5bb65",
-      "url": "https://www.nhl.com/news/nhl-edge-stats-jacob-fowler-montreal-canadiens-2026-27",
-      "fingerprint": "c950fa56f3dd727d",
-      "title_norm": "edge stats: fowler's early case for calder trophy",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T16:30:46.393881Z"
-    },
-    {
-      "key": "4a4832da67690ad20115ed64",
-      "url": "https://www.dailyfaceoff.com/players/news/devin-cooley/32944",
-      "fingerprint": "ce936d36f87c8fc3",
-      "title_norm": "devin cooley (cgy) — cooley (lower-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T16:30:46.709102Z"
-    },
     {
       "key": "29d942d425ce6c186bfa5480",
       "url": "https://www.dailyfaceoff.com/players/news/brennan-othmann/30831",
@@ -19442,6 +19412,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-29T16:15:43.360616Z"
+    },
+    {
+      "key": "3bac28f39634b29589920d12",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026",
+      "fingerprint": "9c51d30be20e1730",
+      "title_norm": "status report: hughes expected back on wild road trip",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T16:30:59.842740Z"
+    },
+    {
+      "key": "bf7aae3008dfc303a7067bbc",
+      "url": "https://www.sportsnet.ca/nhl/article/marlies-sign-veteran-c-luke-kunin-to-pto-contract",
+      "fingerprint": "c507dba9f6eecffa",
+      "title_norm": "marlies sign veteran c luke kunin to pto contract",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T16:30:59.880803Z"
     }
   ],
   "known_sources": [
