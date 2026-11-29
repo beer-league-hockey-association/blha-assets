@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T02:00:38.551383Z",
+  "updated_at": "2026-11-29T02:15:43.567128Z",
   "seen": [
-    {
-      "key": "72081dfec84475003e2d47c1",
-      "url": "https://www.nhl.com/news/columbus-blue-jackets-carolina-hurricanes-game-recap-october-29-2026",
-      "fingerprint": "c0927e738da5bbe9",
-      "title_norm": "kochetkov wins ninth straight to open season, hurricanes hold off blue jackets",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T02:00:41.741188Z"
-    },
-    {
-      "key": "a86046317d944ebb2c07a87b",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/46505af7-25cb-41ad-bd2d-18c0e666d7c2",
-      "fingerprint": "44db3dadb94edd8e",
-      "title_norm": "canucks on sportsnet: vancouver vs. san jose",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T02:00:41.996088Z"
-    },
-    {
-      "key": "e677cafb2713a7e7fb2ba813",
-      "url": "https://www.nhl.com/news/winnipeg-jets-tampa-bay-lightning-game-recap-october-29-2026",
-      "fingerprint": "c39e33e6338fa4d9",
-      "title_norm": "holmberg gets career-high 4 points, bolts defeat slumping jets",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T02:15:34.095985Z"
-    },
-    {
-      "key": "6bbf43da8c137d0d25824d6b",
-      "url": "https://www.nhl.com/news/utah-mammoth-pittsburgh-penguins-game-recap-october-29-2026",
-      "fingerprint": "8b3eacafdea184db",
-      "title_norm": "cooley completes hat trick with one second left, mammoth top penguins in ot",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T02:15:34.346928Z"
-    },
-    {
-      "key": "2352f5a3f9649b46a1805e0f",
-      "url": "https://www.sportsnet.ca/nhl/article/holmberg-has-career-high-four-points-as-lightning-beat-jets-to-remain-unbeaten-at-home",
-      "fingerprint": "ee44896579a89cce",
-      "title_norm": "holmberg has career-high four points as lightning beat jets to remain unbeaten at home",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T02:15:35.000060Z"
-    },
     {
       "key": "1be806b5089f695b37ac7457",
       "url": "https://www.nhl.com/news/chicago-blackhawks-detroit-red-wings-game-recap-october-29-2026",
@@ -19422,6 +19372,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T02:00:38.518222Z"
+    },
+    {
+      "key": "88787c2d9c5dee87788e9f23",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-florida-panthers-game-recap-november-28-2026",
+      "fingerprint": "48d2cacb051b24c3",
+      "title_norm": "lightning edge panthers to stop three-game slide",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T02:15:43.499460Z"
     }
   ],
   "known_sources": [
