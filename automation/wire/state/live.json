@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T07:00:35.975314Z",
+  "updated_at": "2026-11-29T09:00:47.436500Z",
   "seen": [
-    {
-      "key": "b966585c99508066ef252c44",
-      "url": "https://www.nhl.com/news/montreal-canadiens-dallas-stars-game-recap-october-29-2026",
-      "fingerprint": "8bb5cba6a177c28e",
-      "title_norm": "caufield, newhook each scores twice, canadiens top stars",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T09:00:44.980416Z"
-    },
     {
       "key": "2d9ac9f8e8f3b5c346cb28a0",
       "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-schaefer-scores-in-ot-to-lift-islanders-past-wild",
@@ -19502,6 +19492,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T06:30:41.855322Z"
+    },
+    {
+      "key": "0875415becc0b9693d122276",
+      "url": "https://www.nhl.com/news/anaheim-ducks-los-angeles-kings-game-recap-november-28-2026",
+      "fingerprint": "3874e6cf6450dd4e",
+      "title_norm": "gauthier ties nhl record for goals in calendar month, ducks fall to kings",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T09:00:47.369793Z"
     }
   ],
   "known_sources": [
