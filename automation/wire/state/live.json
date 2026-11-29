@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T06:00:38.249796Z",
+  "updated_at": "2026-11-29T06:15:33.972286Z",
   "seen": [
-    {
-      "key": "ca72a599f4d52ce650b0a0a6",
-      "url": "https://www.sportsnet.ca/nhl/article/kings-beat-senators-in-ot-after-blowing-a-four-goal-lead-in-third-period",
-      "fingerprint": "aafa58896b46a44f",
-      "title_norm": "kings beat senators in ot after blowing a four-goal lead in third period",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T06:00:38.820731Z"
-    },
     {
       "key": "120c6e43dd3d55cbe0990ff5",
       "url": "https://www.dailyfaceoff.com/players/news/andre-burakovsky/2154",
@@ -19502,6 +19492,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T06:00:38.192926Z"
+    },
+    {
+      "key": "e6ad370eceb22af682780164",
+      "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
+      "fingerprint": "d5a19faa66ac010f",
+      "title_norm": "oilers stun kraken with rally, win on draisaitl ot goal",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T06:15:33.571204Z"
+    },
+    {
+      "key": "a251a5fada58fac501cb6a3b",
+      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-draisaitl-pots-ot-winner-after-bouchards-last-second-tying-goal",
+      "fingerprint": "dd08570247c397ad",
+      "title_norm": "gotta see it: draisaitl pots ot winner after bouchard's last-second tying goal",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T06:15:33.925775Z"
     }
   ],
   "known_sources": [
