@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T00:15:36.761555Z",
+  "updated_at": "2026-11-29T00:30:37.397588Z",
   "seen": [
     {
       "key": "22fb12292db01095453ac665",
@@ -19362,6 +19362,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-29T00:15:36.665650Z"
+    },
+    {
+      "key": "e3faf79414bfa8721e10f4cf",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-josh-morrissey-late-scratch-vs-devils",
+      "fingerprint": "5f59c1bc006bc6fa",
+      "title_norm": "jets' josh morrissey late scratch vs. devils",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:30:37.281549Z"
     }
   ],
   "known_sources": [
