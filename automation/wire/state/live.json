@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T03:15:43.008698Z",
+  "updated_at": "2026-11-29T03:30:35.424369Z",
   "seen": [
     {
       "key": "49158f9ece9bd2df5100209c",
@@ -19502,6 +19502,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T03:15:42.640587Z"
+    },
+    {
+      "key": "3762c80ed622b7ec86a884da",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-cant-hold-late-lead-in-bobrovskys-return-lose-to-penguins-in-ot",
+      "fingerprint": "5ec89bd60920c037",
+      "title_norm": "maple leafs can't hold late lead in bobrovsky's return, lose to penguins in ot",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:30:35.352111Z"
     }
   ],
   "known_sources": [
