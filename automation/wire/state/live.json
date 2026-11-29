@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T20:30:46.506744Z",
+  "updated_at": "2026-11-29T20:45:45.077711Z",
   "seen": [
-    {
-      "key": "1ba5904cdf49c6c989b27ad9",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-filip-chytil-to-miss-game-vs-maple-leafs",
-      "fingerprint": "2cf7129c617a28eb",
-      "title_norm": "canucks' filip chytil to miss game vs. maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T20:30:47.291715Z"
-    },
-    {
-      "key": "1f34edda3db251e25aaf1899",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-starting-anthony-stolarz-vs-canucks",
-      "fingerprint": "d54e4c6c3a2138c3",
-      "title_norm": "maple leafs starting anthony stolarz vs. canucks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T20:30:47.595139Z"
-    },
     {
       "key": "f5f29e7b459db0b8074f88cd",
       "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
