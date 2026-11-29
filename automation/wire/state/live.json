@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T19:15:31.633830Z",
+  "updated_at": "2026-11-29T19:30:39.081622Z",
   "seen": [
-    {
-      "key": "4e53aa13f60e9fcb06db8b50",
-      "url": "https://www.dailyfaceoff.com/players/news/brandt-clarke/30833",
-      "fingerprint": "b9bbba86d06dfb92",
-      "title_norm": "brandt clarke (lak) — clarke (upper-body) is on the ice for practice on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T19:15:35.679644Z"
-    },
-    {
-      "key": "ca538b1cc5ccabf20b3e529c",
-      "url": "https://thehockeywriters.com/every-nhl-team-most-underrated-prospect",
-      "fingerprint": "b0d81aa31afc3b58",
-      "title_norm": "every nhl team's most underrated prospect",
-      "channel": "prospect-wire",
-      "source_id": "thw_prospects",
-      "tier": 2,
-      "seen_at": "2026-10-30T19:15:36.040126Z"
-    },
-    {
-      "key": "30acba55cab95a5b79935170",
-      "url": "https://thehockeywriters.com/5-western-conference-1st-round-picks-who-must-show-they-can-stick-in-the-nhl-in-2026-27",
-      "fingerprint": "038a83ac2c3ca5d7",
-      "title_norm": "5 western conference 1st round picks who must show they can stick in the nhl in 2026-27",
-      "channel": "prospect-wire",
-      "source_id": "thw_prospects",
-      "tier": 2,
-      "seen_at": "2026-10-30T19:15:36.466600Z"
-    },
-    {
-      "key": "ba8294f5916d703cd7ffefe9",
-      "url": "https://thehockeywriters.com/jamie-glance-is-a-sleeper-top-prospect-for-the-2027-nhl-draft",
-      "fingerprint": "2ffa782b8a359184",
-      "title_norm": "jamie glance is a sleeper top prospect for the 2027 nhl draft",
-      "channel": "prospect-wire",
-      "source_id": "thw_prospects",
-      "tier": 2,
-      "seen_at": "2026-10-30T19:15:36.775294Z"
-    },
-    {
-      "key": "7e15fc0f878b8795c2a55308",
-      "url": "https://thehockeywriters.com/every-nhl-teams-top-prospect",
-      "fingerprint": "ccec078ebd56990c",
-      "title_norm": "every nhl team's top prospect – 2026-27 preseason update",
-      "channel": "prospect-wire",
-      "source_id": "thw_prospects",
-      "tier": 2,
-      "seen_at": "2026-10-30T19:15:36.777831Z"
-    },
     {
       "key": "f18874ca32ef2cb0df881b9a",
       "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
@@ -19382,6 +19332,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-29T19:15:31.548778Z"
+    },
+    {
+      "key": "16ad10824b5811a5caef0259",
+      "url": "https://www.sportsnet.ca/wp-content/uploads/2026/09/kaprizov.jpg",
+      "fingerprint": "9a4edac56c29ddf6",
+      "title_norm": "nhl on sportsnet: wild vs. blackhawks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T19:30:38.309149Z"
+    },
+    {
+      "key": "ca538b1cc5ccabf20b3e529c",
+      "url": "https://thehockeywriters.com/every-nhl-team-most-underrated-prospect",
+      "fingerprint": "b0d81aa31afc3b58",
+      "title_norm": "every nhl team's most underrated prospect",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-11-29T19:30:38.611233Z"
+    },
+    {
+      "key": "30acba55cab95a5b79935170",
+      "url": "https://thehockeywriters.com/5-western-conference-1st-round-picks-who-must-show-they-can-stick-in-the-nhl-in-2026-27",
+      "fingerprint": "038a83ac2c3ca5d7",
+      "title_norm": "5 western conference 1st round picks who must show they can stick in the nhl in 2026-27",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-11-29T19:30:38.843087Z"
+    },
+    {
+      "key": "ba8294f5916d703cd7ffefe9",
+      "url": "https://thehockeywriters.com/jamie-glance-is-a-sleeper-top-prospect-for-the-2027-nhl-draft",
+      "fingerprint": "2ffa782b8a359184",
+      "title_norm": "jamie glance is a sleeper top prospect for the 2027 nhl draft",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-11-29T19:30:39.080641Z"
     }
   ],
   "known_sources": [
