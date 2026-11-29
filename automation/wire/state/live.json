@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T15:15:37.569619Z",
+  "updated_at": "2026-11-29T15:45:39.703977Z",
   "seen": [
-    {
-      "key": "b1798cfc70bb73c7a5e4a58e",
-      "url": "https://www.dailyfaceoff.com/players/news/joonas-korpisalo/2556",
-      "fingerprint": "7c48811b69dc4930",
-      "title_norm": "joonas korpisalo (nyr) — korpisalo (lower-body) returned to practice on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T15:30:38.809602Z"
-    },
     {
       "key": "6d688021ee7d9cab6f316862",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-october-30-2026",
@@ -19492,6 +19482,16 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-11-29T15:15:37.486789Z"
+    },
+    {
+      "key": "643a87c7dfe647fc1099b69f",
+      "url": "https://theahl.com/news/marlies-sign-kunin-to-tryout",
+      "fingerprint": "7d42f0cc31e7eb28",
+      "title_norm": "marlies sign kunin to tryout",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-11-29T15:45:39.584930Z"
     }
   ],
   "known_sources": [
