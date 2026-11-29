@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T05:30:34.606184Z",
+  "updated_at": "2026-11-29T05:45:32.312309Z",
   "seen": [
-    {
-      "key": "01c857e231e018bb678dd28c",
-      "url": "https://www.nhl.com/news/buffalo-sabres-anaheim-ducks-game-recap-october-29-2026",
-      "fingerprint": "9cd0e89b6db0e63f",
-      "title_norm": "thompson gets hat trick, sabres outlast ducks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T05:30:36.850057Z"
-    },
-    {
-      "key": "49ba79bbb4c4040374b6a931",
-      "url": "https://www.nhl.com/news/ottawa-senators-los-angeles-kings-game-recap-october-29-2026",
-      "fingerprint": "88aecfb474fe80f7",
-      "title_norm": "kings blow 4-goal lead in 3rd, recover for ot win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T05:30:37.040692Z"
-    },
     {
       "key": "ca72a599f4d52ce650b0a0a6",
       "url": "https://www.sportsnet.ca/nhl/article/kings-beat-senators-in-ot-after-blowing-a-four-goal-lead-in-third-period",
@@ -19492,6 +19472,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T05:30:34.557076Z"
+    },
+    {
+      "key": "83b3d8cf84a6471db535a73e",
+      "url": "https://www.dailyfaceoff.com/players/news/berkly-catton/36542",
+      "fingerprint": "763ebf95862f4c07",
+      "title_norm": "berkly catton (sea) — catton (lower-body) left saturday's game vs. edmonton and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T05:45:32.244902Z"
     }
   ],
   "known_sources": [
