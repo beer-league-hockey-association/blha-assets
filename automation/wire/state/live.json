@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T03:00:45.493041Z",
+  "updated_at": "2026-11-29T03:15:43.008698Z",
   "seen": [
-    {
-      "key": "b3211fe03f6524db07da4b85",
-      "url": "https://www.nhl.com/news/new-york-islanders-minnesota-wild-game-recap-october-29-2026",
-      "fingerprint": "24b608ff1666b995",
-      "title_norm": "schaefer scores 2nd in ot, islanders edge wild",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T03:15:36.330886Z"
-    },
-    {
-      "key": "02ec938aa60a101a1d8fc0b9",
-      "url": "https://www.nhl.com/news/boston-bruins-st-louis-blues-game-recap-october-29-2026",
-      "fingerprint": "4bb8905a1d803896",
-      "title_norm": "thomas, broberg get 3 points each, blues top bruins",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T03:15:36.694173Z"
-    },
     {
       "key": "49158f9ece9bd2df5100209c",
       "url": "https://www.nhl.com/news/washington-capitals-nashville-predators-game-recap-october-29-2026",
@@ -19462,6 +19442,66 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T03:00:45.166431Z"
+    },
+    {
+      "key": "c7045ff34d2e949fe563de26",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-pittsburgh-penguins-game-recap-november-28-2026",
+      "fingerprint": "f32dfd3e2bfc2221",
+      "title_norm": "lapierre wins it in ot, penguins rally past maple leafs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T03:15:42.072156Z"
+    },
+    {
+      "key": "119803062cf257a1c7142e43",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/5ae1bb3a-352d-49d8-9fc5-f8359cf29175",
+      "fingerprint": "59251e1595c72be2",
+      "title_norm": "saturday night hockey on sportsnet: oilers vs. kraken",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:15:42.384689Z"
+    },
+    {
+      "key": "b55c8885fd3f007b3fe5e05c",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-drop-playoff-rematch-to-hurricanes",
+      "fingerprint": "a8d21f3b8eb49065",
+      "title_norm": "senators drop playoff rematch to hurricanes",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:15:42.599850Z"
+    },
+    {
+      "key": "a142a0b150e175bb9d2198bf",
+      "url": "https://www.sportsnet.ca/nhl/article/hellebuyck-stands-tall-against-old-team-devils-edge-jets",
+      "fingerprint": "c9132293d4e80054",
+      "title_norm": "hellebuyck stands tall against old team, devils edge jets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:15:42.613492Z"
+    },
+    {
+      "key": "9ad0d7370a174412cd4fb789",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-special-teams-prove-costly-in-slump-extending-loss",
+      "fingerprint": "1f58835809dfa61a",
+      "title_norm": "canadiens' special teams prove costly in slump-extending loss",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:15:42.626566Z"
+    },
+    {
+      "key": "ce1c57750afca81f9b068d7e",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-shut-out-by-korpisalo-in-loss-to-rangers",
+      "fingerprint": "b694edcaf7d4a2f7",
+      "title_norm": "flames shut out by korpisalo in loss to rangers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T03:15:42.640587Z"
     }
   ],
   "known_sources": [
