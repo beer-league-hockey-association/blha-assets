@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T02:15:43.567128Z",
+  "updated_at": "2026-11-29T02:30:46.190602Z",
   "seen": [
-    {
-      "key": "1be806b5089f695b37ac7457",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-detroit-red-wings-game-recap-october-29-2026",
-      "fingerprint": "8908a0ce14be5b01",
-      "title_norm": "red wings defeat blackhawks after suspending larkin",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T02:30:37.020751Z"
-    },
     {
       "key": "2844293dbe8db0a09559f6e7",
       "url": "https://www.sportsnet.ca/nhl/article/caufield-newhook-each-score-twice-in-canadiens-win-over-stars",
