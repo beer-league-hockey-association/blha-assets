@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T23:15:40.526828Z",
+  "updated_at": "2026-11-29T23:30:45.818795Z",
   "seen": [
     {
       "key": "97c4f51d56d589ff08d61e5b",
@@ -19342,6 +19342,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T22:30:38.464009Z"
+    },
+    {
+      "key": "0d3f5082ea3d4a2419fe3734",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-lindholm/2133",
+      "fingerprint": "b8b05ad073c87e35",
+      "title_norm": "elias lindholm (bos) — lindholm (lower-body) left sunday's game vs. vancouver and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T23:30:45.504309Z"
+    },
+    {
+      "key": "d28662d76ddcca68cd80ea27",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-elias-lindholm-exits-against-canucks-with-upper-body-injury",
+      "fingerprint": "f97fa5573ea98a27",
+      "title_norm": "bruins' elias lindholm exits against canucks with upper-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T23:30:45.728424Z"
     }
   ],
   "known_sources": [
