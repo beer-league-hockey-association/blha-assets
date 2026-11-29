@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T05:00:37.443752Z",
+  "updated_at": "2026-11-29T05:30:34.606184Z",
   "seen": [
     {
       "key": "01c857e231e018bb678dd28c",
@@ -19462,6 +19462,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-29T04:30:43.094830Z"
+    },
+    {
+      "key": "1fd7e40555813c20fad9f095",
+      "url": "https://www.nhl.com/news/ottawa-senators-carolina-hurricanes-game-recap-november-28-2026",
+      "fingerprint": "f8334f5d53b4abe7",
+      "title_norm": "hurricanes top senators, push point streak to 9",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T05:30:33.857652Z"
+    },
+    {
+      "key": "783193823fccbd204a581119",
+      "url": "https://www.nhl.com/news/san-jose-sharks-colorado-avalanche-game-recap-november-28-2026",
+      "fingerprint": "65c1dd7818f0951c",
+      "title_norm": "nelson has hat trick, avalanche stay hot against sharks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T05:30:34.113035Z"
+    },
+    {
+      "key": "1c2ae0fcd1e0b752e125e54a",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-pospisil-brings-familiar-edge-in-return-from-concussion-scare",
+      "fingerprint": "c429407df3c57d80",
+      "title_norm": "flames' pospisil brings familiar edge in return from concussion scare",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T05:30:34.557076Z"
     }
   ],
   "known_sources": [
