@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T04:15:37.819749Z",
+  "updated_at": "2026-11-29T04:30:43.188690Z",
   "seen": [
     {
       "key": "a074228a45175aab4f29916f",
@@ -19492,6 +19492,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-29T04:00:38.515487Z"
+    },
+    {
+      "key": "45eb604d2072fce96d7bb6ab",
+      "url": "https://www.nhl.com/news/utah-mammoth-dallas-stars-game-recap-november-28-2026",
+      "fingerprint": "04a1caebe9b35a86",
+      "title_norm": "heiskanen has career-high 5 points in stars win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T04:30:43.094830Z"
     }
   ],
   "known_sources": [
