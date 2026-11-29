@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T17:00:39.724558Z",
+  "updated_at": "2026-11-29T17:15:39.244804Z",
   "seen": [
-    {
-      "key": "bbb23d2839d4065e55ed5b18",
-      "url": "https://theahl.com/news/ahl-hockey-fights-cancer-campaign",
-      "fingerprint": "db8d7ef7c3dfb6aa",
-      "title_norm": "ahl joins nhl, nhlpa in hockey fights cancer campaign",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-10-30T17:15:37.128346Z"
-    },
     {
       "key": "98a59d8e90a48b45c6f94390",
       "url": "https://www.dailyfaceoff.com/players/news/colton-parayko/2531",
@@ -19432,6 +19422,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T17:00:39.650199Z"
+    },
+    {
+      "key": "e31f7491ebc17d60155a9c42",
+      "url": "https://www.nhl.com/news/rick-bowness-away-from-columbus-blue-jackets-after-setback-in-recovery",
+      "fingerprint": "3a78e3dc42d1073a",
+      "title_norm": "bowness away from blue jackets again after setback",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T17:15:38.826182Z"
+    },
+    {
+      "key": "1b4f040cafcb5a73a3d8b971",
+      "url": "https://www.nhl.com/news/ryan-suter-followed-father-uncle-on-way-to-us-hall-of-fame",
+      "fingerprint": "828b4bb82aedf6f0",
+      "title_norm": "suter followed father, uncle's path to u.s. hall",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T17:15:39.115353Z"
     }
   ],
   "known_sources": [
