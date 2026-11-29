@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T21:45:33.414911Z",
+  "updated_at": "2026-11-29T22:00:43.972907Z",
   "seen": [
-    {
-      "key": "af9e5d87b1af6ff4879be833",
-      "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
-      "fingerprint": "17f005afa0ef596a",
-      "title_norm": "filip chytil (van) — chytil (upper-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T21:45:39.806340Z"
-    },
     {
       "key": "2b24c40158cd548f9b0fd8db",
       "url": "https://www.sportsnet.ca/nhl/article/sources-nikita-kucherov-tells-lightning-he-wont-re-sign-asks-for-trade",
@@ -19322,6 +19312,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T21:00:39.336507Z"
+    },
+    {
+      "key": "0e7fa3592bade561683e432e",
+      "url": "https://www.nhl.com/news/winnipeg-jets-thriving-after-season-turning-comeback-hellebuyck-saga",
+      "fingerprint": "889073fe3d3cc3b4",
+      "title_norm": "jets thriving after epic comeback, hellebuyck saga",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T22:00:43.301651Z"
+    },
+    {
+      "key": "4a61c2cc5d6690db33280073",
+      "url": "https://www.nhl.com/news/topic/short-shifts/dallas-stars-honor-jamie-benn-1000-nhl-points-ceremony",
+      "fingerprint": "4178d55101d46a14",
+      "title_norm": "benn honored by stars for 1,000th nhl point",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T22:00:43.442414Z"
+    },
+    {
+      "key": "1e439a4588f1d0f3a9adb600",
+      "url": "https://www.nhl.com/news/topic/short-shifts/pete-crow-armstrong-gets-blackhawks-jersey",
+      "fingerprint": "60ed611ba3294d46",
+      "title_norm": "cubs' crow-armstrong gets 'mvpete' blackhawks jersey",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T22:00:43.723325Z"
+    },
+    {
+      "key": "28933080d524d80e81dc6380",
+      "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-recap-november-29-2026",
+      "fingerprint": "853fabccd6ff336e",
+      "title_norm": "blackhawks recover in third period, defeat wild for fifth straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T22:00:43.744203Z"
+    },
+    {
+      "key": "0d0de949a68f819f9b285994",
+      "url": "https://www.sportsnet.ca/wp-content/uploads/2026/01/Canucks-vs-Bruins.jpg",
+      "fingerprint": "fcadc5a5ad92763d",
+      "title_norm": "canucks on sportsnet: vancouver vs. boston",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T22:00:43.755598Z"
     }
   ],
   "known_sources": [
