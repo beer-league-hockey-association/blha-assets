@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T14:30:34.137696Z",
+  "updated_at": "2026-11-29T14:45:35.774991Z",
   "seen": [
-    {
-      "key": "961c6badbf8e4e0157e14fa6",
-      "url": "https://www.sportsnet.ca/nhl/article/friday-four-issues-haunting-teams-at-halloween",
-      "fingerprint": "44d25bc2d65229e1",
-      "title_norm": "friday four: issues haunting teams at halloween",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T14:30:43.244963Z"
-    },
     {
       "key": "b1798cfc70bb73c7a5e4a58e",
       "url": "https://www.dailyfaceoff.com/players/news/joonas-korpisalo/2556",
@@ -19482,6 +19472,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T14:15:32.799690Z"
+    },
+    {
+      "key": "b79dd729025e5104e46d017c",
+      "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-time-for-nhl-to-finally-change-playoff-format",
+      "fingerprint": "c9c97c998ea74f2d",
+      "title_norm": "sunday overreactions: time for nhl to finally change playoff format?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T14:45:35.720440Z"
     }
   ],
   "known_sources": [
