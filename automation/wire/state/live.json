@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T20:00:38.052698Z",
+  "updated_at": "2026-11-29T20:15:35.408857Z",
   "seen": [
-    {
-      "key": "4b078fce432208b56c8edf84",
-      "url": "https://www.dailyfaceoff.com/players/news/kevin-fiala/2455",
-      "fingerprint": "b88e5755bfa7c907",
-      "title_norm": "kevin fiala (lak) — fiala (lower-body) was a regular participant in friday's practice.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T20:00:43.084684Z"
-    },
-    {
-      "key": "1b3a95bf60ffabafd6c3888c",
-      "url": "https://www.sportsnet.ca/nhl/article/ducks-assign-nikita-klepov-to-ohls-spirit",
-      "fingerprint": "9ea7161bd0dc5333",
-      "title_norm": "ducks assign nikita klepov to ohl's spirit",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T20:00:43.416773Z"
-    },
     {
       "key": "dcd6cf1ea2a70140be5dada8",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-chris-tanev-says-hes-ready-to-return-against-canucks",
@@ -19372,6 +19352,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-29T20:00:37.976064Z"
+    },
+    {
+      "key": "bb355eda16c3a26c4f35b2ec",
+      "url": "https://www.dailyfaceoff.com/players/news/james-hagens/37375",
+      "fingerprint": "e0bd32cfc8a7984a",
+      "title_norm": "james hagens (bos) — hagens (back) will return to the lineup on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T20:15:35.287347Z"
     }
   ],
   "known_sources": [
