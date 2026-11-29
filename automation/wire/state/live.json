@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T17:15:39.244804Z",
+  "updated_at": "2026-11-29T17:45:36.554474Z",
   "seen": [
     {
       "key": "98a59d8e90a48b45c6f94390",
@@ -19442,6 +19442,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-29T17:15:39.115353Z"
+    },
+    {
+      "key": "9b6aed9021c21a370043ef1c",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
+      "fingerprint": "867d18a804a933ad",
+      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) will not play on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T17:45:36.018405Z"
+    },
+    {
+      "key": "fa129077bcb1b5f538230984",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-greenway/4644",
+      "fingerprint": "bcade50851d908e4",
+      "title_norm": "jordan greenway (chi) — greenway (upper body) will not play on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T17:45:36.468893Z"
     }
   ],
   "known_sources": [
