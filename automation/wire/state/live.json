@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-28T23:45:32.949400Z",
+  "updated_at": "2026-11-29T00:00:50.754430Z",
   "seen": [
-    {
-      "key": "6acbba00828cc2fdb5dec7a9",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
-      "fingerprint": "40cbdfd19cf91868",
-      "title_norm": "mike matheson (mtl) — matheson (lower-body) will not play on thursday and will be evaluated when the team returns to montreal.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-29T23:45:36.247348Z"
-    },
     {
       "key": "22fb12292db01095453ac665",
       "url": "https://www.sportsnet.ca/nhl/article/hellebucks-creator-launches-new-website-after-red-wings-suspend-larkin",
@@ -19262,6 +19252,66 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-28T23:45:32.885316Z"
+    },
+    {
+      "key": "b65166a22fcac6ef720689d6",
+      "url": "https://www.dailyfaceoff.com/players/news/martin-necas/2804",
+      "fingerprint": "2a11ee4beb27448f",
+      "title_norm": "martin necas (col) — necas (lower-body) will not play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:00:49.011997Z"
+    },
+    {
+      "key": "5da8d2af299ab636461718d2",
+      "url": "https://www.dailyfaceoff.com/players/news/matvey-michkov/33997",
+      "fingerprint": "cc0d3ec4df5beac8",
+      "title_norm": "matvei michkov (phi) — michkov (illness) is out vs. new york on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:00:49.232685Z"
+    },
+    {
+      "key": "d2264ef17c2a4be0c47eaf90",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/ecbf9886-ad96-45d0-87fd-b580695ecfc8",
+      "fingerprint": "15ca647e6913d38e",
+      "title_norm": "saturday night hockey on sportsnet: maple leafs vs. penguins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:00:49.565029Z"
+    },
+    {
+      "key": "e485f9f3452c94211653e055",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/a26e8155-b196-4e7e-a5ff-c0800df4f6dd",
+      "fingerprint": "e5d76e1c2857f024",
+      "title_norm": "saturday night hockey on sportsnet: devils, hellebuyck vs. jets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:00:49.877452Z"
+    },
+    {
+      "key": "d3610d46a08bec01d843a18b",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/5dba0901-3957-4e03-bb40-e38d54fb40f9",
+      "fingerprint": "c55bf79206272ba7",
+      "title_norm": "saturday night hockey on sportsnet: senators vs. hurricanes",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:00:50.276560Z"
+    },
+    {
+      "key": "2ee4bf320d98564f8a17486f",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/1c4eb116-dd3e-4549-8b7f-9a38dc307eb6",
+      "fingerprint": "412dc46bdcbd85a9",
+      "title_norm": "saturday night hockey on sportsnet: flames vs. rangers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:00:50.283913Z"
     }
   ],
   "known_sources": [
