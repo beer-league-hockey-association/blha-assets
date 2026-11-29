@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T21:15:34.929340Z",
+  "updated_at": "2026-11-29T21:45:33.414911Z",
   "seen": [
-    {
-      "key": "2112282fb6e91573752eba08",
-      "url": "https://www.sportsnet.ca/nhl/article/report-senators-place-forward-warren-foegele-on-il-with-knee-injury",
-      "fingerprint": "0b2dfb8acd4bc5af",
-      "title_norm": "report: senators place forward warren foegele on il with knee injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T21:30:40.964910Z"
-    },
     {
       "key": "af9e5d87b1af6ff4879be833",
       "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
