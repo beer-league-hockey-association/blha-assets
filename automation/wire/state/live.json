@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T03:30:35.424369Z",
+  "updated_at": "2026-11-29T03:45:41.246969Z",
   "seen": [
-    {
-      "key": "49158f9ece9bd2df5100209c",
-      "url": "https://www.nhl.com/news/washington-capitals-nashville-predators-game-recap-october-29-2026",
-      "fingerprint": "ff6a5f16e94f0e0b",
-      "title_norm": "tuch breaks tie in 3rd, capitals win 3rd straight",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T03:30:36.420429Z"
-    },
-    {
-      "key": "5d3dbc3dc0b067a33a70d45d",
-      "url": "https://www.sportsnet.ca/nhl/article/seider-reacts-to-larkin-leaving-red-wings-turn-the-page",
-      "fingerprint": "a8576c4e8e8a60b8",
-      "title_norm": "seider reacts to larkin leaving red wings: 'turn the page'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T03:45:31.408038Z"
-    },
-    {
-      "key": "eb1009c4b1a987e77c494450",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-andre-burakovsky-exits-vs-kings-with-lower-body-injury",
-      "fingerprint": "06dc1fd6b375cf5f",
-      "title_norm": "senators' andre burakovsky exits vs. kings with lower-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T03:45:31.853944Z"
-    },
     {
       "key": "bf422399a0fb6b08a8a120a1",
       "url": "https://www.sportsnet.ca/nhl/article/senators-hodgson-ejected-for-boarding-kings-clarke",
@@ -19512,6 +19482,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T03:30:35.352111Z"
+    },
+    {
+      "key": "a83da666c5aef9eee7ff7856",
+      "url": "https://www.nhl.com/news/new-york-islanders-philadelphia-flyers-game-recap-november-28-2026",
+      "fingerprint": "00ce7ef1278dfef9",
+      "title_norm": "sorokin makes 21 saves, isles hold off flyers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T03:45:41.158635Z"
     }
   ],
   "known_sources": [
