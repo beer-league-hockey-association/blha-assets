@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T02:30:46.190602Z",
+  "updated_at": "2026-11-29T02:45:42.959164Z",
   "seen": [
     {
       "key": "2844293dbe8db0a09559f6e7",
@@ -19372,6 +19372,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-29T02:15:43.499460Z"
+    },
+    {
+      "key": "ca3c919f85c37b42876a358e",
+      "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
+      "fingerprint": "0b67cae46e8a2dd6",
+      "title_norm": "mikhail sergachev (uta) — sergachev (lower-body) is questionable to return vs. dallas on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T02:45:41.920460Z"
+    },
+    {
+      "key": "2c7aeca4a246e7ec1839b20f",
+      "url": "https://www.sportsnet.ca/nhl/article/ducks-cutter-gauthier-ties-nhl-record-for-most-goals-in-a-month",
+      "fingerprint": "4b618e0343f1430e",
+      "title_norm": "ducks' cutter gauthier ties nhl record for most goals in a month",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T02:45:42.838577Z"
     }
   ],
   "known_sources": [
