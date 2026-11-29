@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T01:15:43.703959Z",
+  "updated_at": "2026-11-29T01:30:35.287053Z",
   "seen": [
     {
       "key": "06d12778ffd893d6dfa31c81",
@@ -19372,6 +19372,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-29T01:15:43.600741Z"
+    },
+    {
+      "key": "add8a6e390ac375a947ea3ab",
+      "url": "https://www.sportsnet.ca/nhl/article/lightnings-kucherov-leaves-vs-panthers-with-apparent-injury",
+      "fingerprint": "1245d1bccadbc91f",
+      "title_norm": "lightning's kucherov leaves vs. panthers with apparent injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T01:30:35.240225Z"
     }
   ],
   "known_sources": [
