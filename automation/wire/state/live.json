@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T03:45:41.246969Z",
+  "updated_at": "2026-11-29T04:00:38.592267Z",
   "seen": [
     {
       "key": "bf422399a0fb6b08a8a120a1",
@@ -19492,6 +19492,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-29T03:45:41.158635Z"
+    },
+    {
+      "key": "dad366fc633a45179594f985",
+      "url": "https://www.dailyfaceoff.com/players/news/roope-hintz/2863",
+      "fingerprint": "06260477ecbb75bb",
+      "title_norm": "roope hintz (dal) — hintz (upper-body) left saturday's game vs. utah and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T04:00:38.515487Z"
     }
   ],
   "known_sources": [
