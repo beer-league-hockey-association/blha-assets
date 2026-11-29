@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T00:30:37.397588Z",
+  "updated_at": "2026-11-29T00:45:32.452500Z",
   "seen": [
     {
       "key": "22fb12292db01095453ac665",
@@ -19372,6 +19372,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T00:30:37.281549Z"
+    },
+    {
+      "key": "579fa72536af312b310cfe47",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-losing-streak-hits-four-games-with-setback-against-golden-knights",
+      "fingerprint": "b7b80153828c2ca7",
+      "title_norm": "canadiens' losing streak hits four games with setback against golden knights",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:45:32.415849Z"
     }
   ],
   "known_sources": [
