@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T01:00:39.086497Z",
+  "updated_at": "2026-11-29T01:15:43.703959Z",
   "seen": [
-    {
-      "key": "0874a587b0884a86c6521d84",
-      "url": "https://www.nhl.com/news/red-wings-will-wait-as-long-as-necessary-to-trade-dylan-larkin",
-      "fingerprint": "25fb35907253efa5",
-      "title_norm": "red wings will 'wait as long as necessary' to trade larkin",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T01:15:29.992432Z"
-    },
     {
       "key": "06d12778ffd893d6dfa31c81",
       "url": "https://www.sportsnet.ca/nhl/article/lane-hutson-breaks-canadiens-record-for-most-assists-before-age-23",
@@ -19372,6 +19362,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T00:45:32.415849Z"
+    },
+    {
+      "key": "bc13efdcf7ad24c34dde98ea",
+      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
+      "fingerprint": "3259424b5c414498",
+      "title_norm": "nikita kucherov (tbl) — kucherov (undisclosed) left saturday's game vs. florida and is unlikely to return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T01:15:43.600741Z"
     }
   ],
   "known_sources": [
