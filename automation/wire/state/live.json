@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T05:45:32.312309Z",
+  "updated_at": "2026-11-29T06:00:38.249796Z",
   "seen": [
     {
       "key": "ca72a599f4d52ce650b0a0a6",
@@ -19482,6 +19482,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-29T05:45:32.244902Z"
+    },
+    {
+      "key": "18afa6469a37491fd3888b8a",
+      "url": "https://www.dailyfaceoff.com/players/news/bobby-mcmann/32922",
+      "fingerprint": "7065e3b1e3fcbaf0",
+      "title_norm": "bobby mcmann (sea) — mcmann (upper-body) left saturday's game vs. edmonton and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T06:00:37.713363Z"
+    },
+    {
+      "key": "af4c057eb69170181fb4cde4",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-cant-finish-the-job-for-bobrovsky-lose-to-penguins-in-ot",
+      "fingerprint": "8cbce486f4f649b4",
+      "title_norm": "maple leafs can't finish the job for bobrovsky, lose to penguins in ot",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T06:00:38.192926Z"
     }
   ],
   "known_sources": [
