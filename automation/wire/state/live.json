@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T15:45:39.703977Z",
+  "updated_at": "2026-11-29T16:15:43.445796Z",
   "seen": [
-    {
-      "key": "6d688021ee7d9cab6f316862",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-october-30-2026",
-      "fingerprint": "43b1228c94391136",
-      "title_norm": "nhl on tap: devils likely to go back to hellebuyck",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T16:00:48.683788Z"
-    },
-    {
-      "key": "66164a7dbcc77ba9042d5829",
-      "url": "https://www.nhl.com/news/european-notebook-nhl-prospects-eight-defensemen-contributing-offense",
-      "fingerprint": "5a418ddf27ab6b42",
-      "title_norm": "european notebook: 8 defensemen contributing offense",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T16:00:49.083632Z"
-    },
-    {
-      "key": "6bbff2b66fc94cb7cbdefc3b",
-      "url": "https://www.sportsnet.ca/nhl/article/32-thoughts-whats-next-for-the-red-wings-and-dylan-larkin",
-      "fingerprint": "e809c0e7d34d520b",
-      "title_norm": "32 thoughts: what's next for the red wings and dylan larkin",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T16:00:49.339051Z"
-    },
-    {
-      "key": "b82b2e2727325aa9b82742bc",
-      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
-      "fingerprint": "a44cd1b70fcb808f",
-      "title_norm": "owen tippett (phi) — tippett (upper-body) returned to practice on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T16:15:34.370162Z"
-    },
-    {
-      "key": "0d5a925bb710cb39447b76ab",
-      "url": "https://www.dailyfaceoff.com/players/news/travis-konecny/2498",
-      "fingerprint": "6296edfc3b90a188",
-      "title_norm": "travis konecny (phi) — konecny (lower-body) returned to practice in a non-contact jersey on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T16:15:34.640848Z"
-    },
-    {
-      "key": "12ed316c71c77645d4785e07",
-      "url": "https://www.nhl.com/news/hayden-hodgson-to-have-player-safety-hearing-for-actions-in-ottawa-senators-game",
-      "fingerprint": "88880bb09cee9da9",
-      "title_norm": "senators' hodgson to have player safety hearing",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-30T16:15:34.982810Z"
-    },
     {
       "key": "b24898f5aee87a921daaa88d",
       "url": "https://www.dailyfaceoff.com/players/news/joel-eriksson-ek/2494",
@@ -19492,6 +19432,16 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-11-29T15:45:39.584930Z"
+    },
+    {
+      "key": "f0d14e4157710bc12734453d",
+      "url": "https://www.dailyfaceoff.com/players/news/conor-garland/3791",
+      "fingerprint": "2dcf6aed88ad4886",
+      "title_norm": "conor garland (cbj) — garland (upper body) was at practice in a non-contact jersey on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T16:15:43.360616Z"
     }
   ],
   "known_sources": [
