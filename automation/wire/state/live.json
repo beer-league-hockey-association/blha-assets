@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T14:45:35.774991Z",
+  "updated_at": "2026-11-29T15:15:37.569619Z",
   "seen": [
     {
       "key": "b1798cfc70bb73c7a5e4a58e",
@@ -19482,6 +19482,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T14:45:35.720440Z"
+    },
+    {
+      "key": "d8dc04a29be21950eb85c0d2",
+      "url": "https://www.texasstars.com/news/detail/trust-your-instincts-ellis-rickwoods-journey-to-texas",
+      "fingerprint": "30c49aa39146c402",
+      "title_norm": "rickwood still trusting instincts as pro career begins",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-11-29T15:15:37.486789Z"
     }
   ],
   "known_sources": [
