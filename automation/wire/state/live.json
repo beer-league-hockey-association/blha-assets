@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T18:30:42.327417Z",
+  "updated_at": "2026-11-29T18:45:35.035633Z",
   "seen": [
-    {
-      "key": "6fdc516e9d0ca298ab69c4bf",
-      "url": "https://www.sportsnet.ca/nhl/article/what-connor-hellebuyck-does-for-devils-run-at-the-stanley-cup",
-      "fingerprint": "afdae8bb9bb9331c",
-      "title_norm": "what connor hellebuyck does for devils' run at the stanley cup",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T18:45:33.357766Z"
-    },
-    {
-      "key": "54ae5a23d4566661c2a79dda",
-      "url": "https://www.dailyfaceoff.com/players/news/dakota-joshua/25020",
-      "fingerprint": "ae51c06caa590e2e",
-      "title_norm": "dakota joshua (tor) — joshua (core) is expected to return vs. vancouver on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-30T18:45:33.766351Z"
-    },
     {
       "key": "747a2aa76b6da0f23e28771e",
       "url": "https://www.dailyfaceoff.com/players/news/connor-zary/29510",
@@ -19392,6 +19372,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-29T17:45:36.468893Z"
+    },
+    {
+      "key": "c4237f72bb95de51d922fabe",
+      "url": "https://www.dailyfaceoff.com/players/news/danila-yurov/36363",
+      "fingerprint": "0896cbf32ce3aee5",
+      "title_norm": "danila yurov (min) — yurov (upper body) will not play on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T18:45:34.594266Z"
+    },
+    {
+      "key": "32b7187bbc52db3df385eddb",
+      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
+      "fingerprint": "9a8343bac70b4713",
+      "title_norm": "quinn hughes (min) — hughes (upper body) will not play on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T18:45:34.878510Z"
     }
   ],
   "known_sources": [
