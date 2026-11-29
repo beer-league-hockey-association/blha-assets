@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T20:15:35.408857Z",
+  "updated_at": "2026-11-29T20:30:46.506744Z",
   "seen": [
-    {
-      "key": "dcd6cf1ea2a70140be5dada8",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-chris-tanev-says-hes-ready-to-return-against-canucks",
-      "fingerprint": "4907f04655351dbf",
-      "title_norm": "maple leafs' chris tanev says he's ready to return against canucks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T20:15:36.839138Z"
-    },
     {
       "key": "1ba5904cdf49c6c989b27ad9",
       "url": "https://www.sportsnet.ca/nhl/article/canucks-filip-chytil-to-miss-game-vs-maple-leafs",
