@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T19:00:39.879394Z",
+  "updated_at": "2026-11-29T19:15:31.633830Z",
   "seen": [
     {
       "key": "4e53aa13f60e9fcb06db8b50",
@@ -19372,6 +19372,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-29T18:45:34.878510Z"
+    },
+    {
+      "key": "4dc09ec0b40d2aa2695e1fac",
+      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
+      "fingerprint": "4cdb16ba949bf026",
+      "title_norm": "ivan demidov (mtl) — demidov (lower body) was a full participant at practice on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T19:15:31.548778Z"
     }
   ],
   "known_sources": [
