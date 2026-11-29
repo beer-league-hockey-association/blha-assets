@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T12:30:36.316090Z",
+  "updated_at": "2026-11-29T14:15:32.849641Z",
   "seen": [
     {
       "key": "da48f082564c5a679878afec",
@@ -19492,6 +19492,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T12:15:35.099288Z"
+    },
+    {
+      "key": "218927e60d6a1f3e35ba97b7",
+      "url": "https://www.sportsnet.ca/nhl/article/report-longtime-minor-leaguer-chase-wouters-set-for-nhl-debut-with-canucks",
+      "fingerprint": "0c86836f6bd58ede",
+      "title_norm": "report: longtime minor-leaguer chase wouters set for nhl debut with canucks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T14:15:32.799690Z"
     }
   ],
   "known_sources": [
