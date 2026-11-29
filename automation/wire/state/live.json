@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T00:00:50.754430Z",
+  "updated_at": "2026-11-29T00:15:36.761555Z",
   "seen": [
     {
       "key": "22fb12292db01095453ac665",
@@ -19312,6 +19312,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T00:00:50.283913Z"
+    },
+    {
+      "key": "16bf9f1be5019a2aaa96c6ac",
+      "url": "https://www.dailyfaceoff.com/players/news/mackenzie-blackwood/3792",
+      "fingerprint": "8d996a72f943546b",
+      "title_norm": "mackenzie blackwood (col) — blackwood (lower-body) is out vs. san jose on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:15:35.670379Z"
+    },
+    {
+      "key": "c647438b5eefa3b034695541",
+      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
+      "fingerprint": "1452758b39b95ab8",
+      "title_norm": "owen tippett (phi) — tippett (lower-body) will be out vs. new york on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:15:35.882369Z"
+    },
+    {
+      "key": "336e2309e93f3f20b71d9d8c",
+      "url": "https://www.dailyfaceoff.com/players/news/joshua-morrissey/2144",
+      "fingerprint": "52b7f2c0f5f263c6",
+      "title_norm": "josh morrissey (wpg) — morrissey (undisclosed) is a late scratch vs. new jersey on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:15:36.165932Z"
+    },
+    {
+      "key": "49d748ae98237a38ea9c8eaf",
+      "url": "https://www.sportsnet.ca/nhl/article/flyers-matvei-michkov-out-vs-islanders-with-illness",
+      "fingerprint": "b4eae7a39b6dbe88",
+      "title_norm": "flyers' matvei michkov out vs. islanders with illness",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T00:15:36.439377Z"
+    },
+    {
+      "key": "448dea4fa5c13a622c805aae",
+      "url": "https://www.nhl.com/news/montreal-canadiens-vegas-golden-knights-game-recap-november-28-2026",
+      "fingerprint": "2abb1d6426afe5f6",
+      "title_norm": "karlsson scores hat trick, vegas defeats canadiens",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-29T00:15:36.665650Z"
     }
   ],
   "known_sources": [
