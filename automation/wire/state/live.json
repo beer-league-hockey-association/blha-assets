@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T22:30:38.514964Z",
+  "updated_at": "2026-11-29T23:15:40.526828Z",
   "seen": [
-    {
-      "key": "2b24c40158cd548f9b0fd8db",
-      "url": "https://www.sportsnet.ca/nhl/article/sources-nikita-kucherov-tells-lightning-he-wont-re-sign-asks-for-trade",
-      "fingerprint": "15a2ff9e514ea779",
-      "title_norm": "sources: nikita kucherov tells lightning he won't re-sign, asks for trade",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T23:00:41.318103Z"
-    },
-    {
-      "key": "f15e7c5cb90e0baf0c0ab0c5",
-      "url": "https://www.sportsnet.ca/nhl/article/tanev-joshua-set-to-boost-maple-leafs-in-vancouver",
-      "fingerprint": "fc831c674be98832",
-      "title_norm": "tanev, joshua set to boost maple leafs in vancouver",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T23:15:37.777413Z"
-    },
-    {
-      "key": "27cd046554d450d4de9165f0",
-      "url": "https://www.sportsnet.ca/nhl/article/never-a-dull-moment-fans-react-to-kucherov-trade-request-from-lightning",
-      "fingerprint": "e0fb3dc26b397db7",
-      "title_norm": "'never a dull moment': fans react to kucherov trade request from lightning",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-30T23:15:38.019394Z"
-    },
     {
       "key": "97c4f51d56d589ff08d61e5b",
       "url": "https://www.sportsnet.ca/nhl/article/canucks-leevi-merilainen-making-most-of-unexpected-opportunity",
