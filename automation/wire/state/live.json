@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T20:45:45.077711Z",
+  "updated_at": "2026-11-29T21:00:39.456949Z",
   "seen": [
     {
       "key": "f5f29e7b459db0b8074f88cd",
@@ -19332,6 +19332,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-29T20:15:35.287347Z"
+    },
+    {
+      "key": "4a39479e3bc24129b903fe79",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-activate-rookie-james-hagens-from-injured-reserve-ahead-of-canucks-game",
+      "fingerprint": "c8a8d485540aaac1",
+      "title_norm": "bruins activate rookie james hagens from injured reserve ahead of canucks game",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T21:00:39.336507Z"
     }
   ],
   "known_sources": [
