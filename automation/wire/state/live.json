@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T16:45:38.499006Z",
+  "updated_at": "2026-11-29T17:00:39.724558Z",
   "seen": [
     {
       "key": "bbb23d2839d4065e55ed5b18",
@@ -19422,6 +19422,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T16:45:38.463637Z"
+    },
+    {
+      "key": "5ae266ec67c342140d89af9b",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-remain-overly-reliant-on-stars-despite-comeback-over-kraken",
+      "fingerprint": "9bcc7091a0deb1e4",
+      "title_norm": "oilers remain overly reliant on stars despite comeback over kraken",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T17:00:39.650199Z"
     }
   ],
   "known_sources": [
