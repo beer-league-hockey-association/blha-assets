@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T09:30:38.247789Z",
+  "updated_at": "2026-11-29T12:15:35.141275Z",
   "seen": [
     {
       "key": "93dae395baf039f1c505fd9c",
@@ -19492,6 +19492,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-29T09:00:47.369793Z"
+    },
+    {
+      "key": "c5ba3268bae5b45a5d5b7af7",
+      "url": "https://www.sportsnet.ca/nhl/article/draisaitl-scores-winner-after-oilers-force-ot-with-late-rally-vs-kraken",
+      "fingerprint": "b167363488be9656",
+      "title_norm": "draisaitl scores winner after oilers force ot with late rally vs. kraken",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T12:15:35.099288Z"
     }
   ],
   "known_sources": [
