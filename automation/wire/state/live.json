@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T22:00:43.972907Z",
+  "updated_at": "2026-11-29T22:30:38.514964Z",
   "seen": [
     {
       "key": "2b24c40158cd548f9b0fd8db",
@@ -19362,6 +19362,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T22:00:43.755598Z"
+    },
+    {
+      "key": "9b7b008095d09ca68846dfdf",
+      "url": "https://www.sportsnet.ca/article/kaisers-late-goal-lifts-blackhawks-past-wild-for-fifth-straight-win",
+      "fingerprint": "26b6265348d5946e",
+      "title_norm": "kaiser's late goal lifts blackhawks past wild for fifth straight win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-29T22:30:38.464009Z"
     }
   ],
   "known_sources": [
