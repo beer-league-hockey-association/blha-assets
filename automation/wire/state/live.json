@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T18:45:39.522121Z",
+  "updated_at": "2026-11-30T19:00:46.625631Z",
   "seen": [
     {
       "key": "b4b950faa6fc7e051bae589c",
@@ -19502,6 +19502,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-30T18:45:39.417081Z"
+    },
+    {
+      "key": "457f6ebe6cf96b458ed3ec3a",
+      "url": "https://www.dailyfaceoff.com/players/news/jacob-trouba/2099",
+      "fingerprint": "50674c18f9b61a2e",
+      "title_norm": "jacob trouba (sjs) — trouba (lower-body) will be a game-time decision in new jersey on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T19:00:45.934371Z"
+    },
+    {
+      "key": "ca21a5035004ebb52302081a",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-prospect-wyttenbach-creating-chances-like-crazy-en-route-to-nhl",
+      "fingerprint": "5030c32b750c7406",
+      "title_norm": "flames prospect wyttenbach 'creating chances like crazy' en route to nhl",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T19:00:46.550970Z"
+    },
+    {
+      "key": "11a6bbca588fb4f4f41bc73e",
+      "url": "https://www.sportsnet.ca/nhl/article/penguins-bryan-rust-back-from-ir-andrei-kuzmenko-waived",
+      "fingerprint": "9947efd8c4f67368",
+      "title_norm": "penguins' bryan rust back from ir, andrei kuzmenko waived",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T19:00:46.561542Z"
     }
   ],
   "known_sources": [
