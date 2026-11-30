@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T16:00:47.197580Z",
+  "updated_at": "2026-11-30T16:15:38.779603Z",
   "seen": [
     {
       "key": "94d6a7b7c648b47098b0b88a",
@@ -19332,6 +19332,26 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-11-30T15:45:48.205928Z"
+    },
+    {
+      "key": "cfbd4ad8dc9f3e6d790b0370",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-place-elias-lindholm-david-pastrnak-on-injured-reserve",
+      "fingerprint": "bcd972e7402777ea",
+      "title_norm": "bruins place elias lindholm, david pastrnak on injured reserve",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T16:15:38.365462Z"
+    },
+    {
+      "key": "0733ca845cab59aef7bc64f2",
+      "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
+      "fingerprint": "abfee25062a5591b",
+      "title_norm": "filip chytil (van) — chytil (upper-body) has been placed on ir retroactive to november 27th.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T16:15:38.671240Z"
     }
   ],
   "known_sources": [
