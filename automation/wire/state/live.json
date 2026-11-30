@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T04:45:34.252392Z",
+  "updated_at": "2026-11-30T05:30:46.127622Z",
   "seen": [
-    {
-      "key": "9acdf436ef9cae11b4fd6aa0",
-      "url": "https://www.sportsnet.ca/nhl/article/klapkas-heavyweight-fight-sets-tone-in-flames-win-over-kraken",
-      "fingerprint": "4fd6753cbcd3b14e",
-      "title_norm": "klapka's heavyweight fight sets tone in flames' win over kraken",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-31T05:15:43.657662Z"
-    },
     {
       "key": "b955ce4a2429ae87362e4e04",
       "url": "https://www.nhl.com/news/colorado-avalanche-josh-manson-injury-status-update-october-30-2026",
