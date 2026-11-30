@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T17:15:50.190848Z",
+  "updated_at": "2026-11-30T17:30:39.938498Z",
   "seen": [
     {
       "key": "f78981531d97eb506731767a",
@@ -19422,6 +19422,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-30T17:15:50.075192Z"
+    },
+    {
+      "key": "3e3b2dcfc0aef7289e0882ef",
+      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
+      "fingerprint": "a260c96831e07e1f",
+      "title_norm": "owen tippett (phi) — tippett (lower-body) will be a game-time decision vs. toronto on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T17:30:39.324922Z"
+    },
+    {
+      "key": "e0b466033cf530311185017c",
+      "url": "https://www.sportsnet.ca/nhl/article/flyers-matvei-michkov-says-hell-play-vs-maple-leafs",
+      "fingerprint": "46241eeca168c71b",
+      "title_norm": "flyers' matvei michkov says he'll play vs. maple leafs",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T17:30:39.535506Z"
+    },
+    {
+      "key": "abdf310ad2d9c2272ffe21ef",
+      "url": "https://www.dailyfaceoff.com/players/news/artem-duda/36382",
+      "fingerprint": "319394237beb51e2",
+      "title_norm": "artem duda (uta) — duda (lower-body) returned to practice in a full contact jersey on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T17:30:39.840037Z"
     }
   ],
   "known_sources": [
