@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T06:45:36.821887Z",
+  "updated_at": "2026-11-30T08:00:46.643668Z",
   "seen": [
-    {
-      "key": "ea8bc272ba621ed0ed51110e",
-      "url": "https://www.nhl.com/news/tampa-bay-lightning-have-no-intention-of-trading-nikita-kucherov",
-      "fingerprint": "27510c474713f10b",
-      "title_norm": "bolts have no intention of trading kucherov, gm says",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-31T08:00:39.491659Z"
-    },
     {
       "key": "9a5bb5322190671490f3af9d",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-6-Waiver-Wire-Best-Adds--Streams--Drops-e3rfd6i",
