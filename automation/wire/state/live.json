@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T04:00:40.739457Z",
+  "updated_at": "2026-11-30T04:45:34.252392Z",
   "seen": [
     {
       "key": "9acdf436ef9cae11b4fd6aa0",
@@ -19322,6 +19322,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T04:00:40.657882Z"
+    },
+    {
+      "key": "a65a7369f466c63a369fb66f",
+      "url": "https://www.nhl.com/news/shootout-specialist-tj-oshie-brought-joy-to-game-on-way-to-us-hockey-hall-of-fame",
+      "fingerprint": "3ffa656c78d8afec",
+      "title_norm": "oshie brought joy to game on way to u.s. hall",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T04:45:33.746893Z"
+    },
+    {
+      "key": "6fd91cba02179c6d08fe1f04",
+      "url": "https://www.nhl.com/news/rookie-watch-roman-kantserov-trevor-connelly-trending-up-with-blackhawks-golden-knights",
+      "fingerprint": "3c21d6f1993c0ac1",
+      "title_norm": "rookie watch: kantserov, connelly trending up",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T04:45:33.938340Z"
+    },
+    {
+      "key": "74d298867ab82efc7b46eb6d",
+      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-november-30-2026",
+      "fingerprint": "5d80bc4dd3c8f61d",
+      "title_norm": "nhl nationally televised games for week of nov. 30",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T04:45:34.122000Z"
     }
   ],
   "known_sources": [
