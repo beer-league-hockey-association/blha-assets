@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T14:00:57.178627Z",
+  "updated_at": "2026-11-30T14:15:39.445423Z",
   "seen": [
     {
       "key": "db4ef3c2048919c7405c015e",
@@ -19312,6 +19312,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T14:00:57.070380Z"
+    },
+    {
+      "key": "17207c072e9d95d79c514ee2",
+      "url": "https://theahl.com/news/wouters-makes-nhl-debut-after-six-ahl-seasons",
+      "fingerprint": "da90afe07209c9e5",
+      "title_norm": "wouters makes nhl debut after six ahl seasons",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-11-30T14:15:39.085028Z"
+    },
+    {
+      "key": "8ea0ce3370a6dd7313eebdb0",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-st-louis-well-equipped-to-once-again-silence-doubters",
+      "fingerprint": "851944e7d77fd6d0",
+      "title_norm": "canadiens' st. louis well-equipped to once again silence doubters",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T14:15:39.372831Z"
     }
   ],
   "known_sources": [
