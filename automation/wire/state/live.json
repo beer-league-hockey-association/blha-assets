@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T09:30:40.135145Z",
+  "updated_at": "2026-11-30T10:15:37.950916Z",
   "seen": [
     {
       "key": "b68a791089dfd12dbf59f7f8",
@@ -19302,6 +19302,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-30T04:45:34.122000Z"
+    },
+    {
+      "key": "41a7b54103c9953b7b2de090",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-10-e3t8c8s",
+      "fingerprint": "775c1c2c7358b075",
+      "title_norm": "puzzling players: what do we do with these guys? | fantasy hockey week 10",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-11-30T10:15:37.888236Z"
     }
   ],
   "known_sources": [
