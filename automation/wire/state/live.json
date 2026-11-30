@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T20:30:40.963315Z",
+  "updated_at": "2026-11-30T21:00:43.059686Z",
   "seen": [
-    {
-      "key": "aa60f5466eb99c99a723da54",
-      "url": "https://www.nhl.com/news/edmonton-oilers-new-york-islanders-game-recap-october-31-2026",
-      "fingerprint": "86b2c03b4fa10b46",
-      "title_norm": "mcdavid extends season-opening point streak to 14, oilers blank islanders",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-31T20:45:36.364497Z"
-    },
-    {
-      "key": "0d729aace9a37f8250e42856",
-      "url": "https://www.sportsnet.ca/nhl/article/lindholms-overtime-goal-lifts-bruins-past-blackhawks-as-pastrnak-moves-past-bergeron",
-      "fingerprint": "ee29b07a82216928",
-      "title_norm": "lindholm's overtime goal lifts bruins past blackhawks as pastrnak moves past bergeron",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-31T20:45:36.641445Z"
-    },
-    {
-      "key": "f1198f71ccdc0e092a0943d6",
-      "url": "https://theahl.com/news/wild-shaking-things-up-as-they-try-to-snap-skid",
-      "fingerprint": "00c112d0194c7942",
-      "title_norm": "wild shaking things up as they try to snap skid",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-10-31T21:00:37.220678Z"
-    },
     {
       "key": "9bf4cd416b44870ff0f4f8a4",
       "url": "https://www.nhl.com/news/tampa-bay-lightning-nashville-predators-game-recap-october-31-2026",
@@ -19552,6 +19522,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T20:30:40.829622Z"
+    },
+    {
+      "key": "9a93da9bca57db325b65fc1f",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-picks-props-daily-fantasy-hockey-projections-for-2026-27-season",
+      "fingerprint": "a25f8fc39de3784d",
+      "title_norm": "fantasy picks; foerster has strong advanced stats",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T21:00:42.967092Z"
     }
   ],
   "known_sources": [
