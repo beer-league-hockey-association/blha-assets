@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T00:30:40.559635Z",
+  "updated_at": "2026-11-30T00:45:35.250705Z",
   "seen": [
-    {
-      "key": "e8cb8cb2df6721e1fe5e0a59",
-      "url": "https://www.nhl.com/news/hayden-hodgson-suspended-two-games-for-actions-in-senators-game",
-      "fingerprint": "52bf9ee9e74469c0",
-      "title_norm": "hodgson suspended 2 games for actions in senators game",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-31T00:45:33.844994Z"
-    },
     {
       "key": "d22c2e1b634a73e3381d7eb3",
       "url": "https://www.sportsnet.ca/nhl/article/hellebuyck-helps-devils-over-golden-knights-for-second-straight-win-since-trade",
