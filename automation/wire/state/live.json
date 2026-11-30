@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T17:45:37.319994Z",
+  "updated_at": "2026-11-30T18:15:40.925071Z",
   "seen": [
-    {
-      "key": "6ea8f15a4e3aacb0abff201f",
-      "url": "https://www.dailyfaceoff.com/players/news/ian-moore/31897",
-      "fingerprint": "fad6a54d7e64045e",
-      "title_norm": "ian moore (ana) — moore (lower body) was a full participant at practice on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T18:00:55.441282Z"
-    },
-    {
-      "key": "dc7e10c5e13be54e298b6d73",
-      "url": "https://www.dailyfaceoff.com/players/news/troy-terry/4645",
-      "fingerprint": "0584d2217bed12d9",
-      "title_norm": "troy terry (ana) — terry (hip) was a full participant at practice on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T18:00:56.004388Z"
-    },
-    {
-      "key": "d5369847265df1a65367e55c",
-      "url": "https://www.dailyfaceoff.com/players/news/ivan-provorov/2478",
-      "fingerprint": "9cc9abd6a189967e",
-      "title_norm": "ivan provorov (cbj) — provorov (lower body) is hopeful to make his season debut on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T18:00:56.518768Z"
-    },
-    {
-      "key": "d15bbb75c15736fb0c14ff23",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/683a4499-b2be-436f-95ec-46a0a94907f9",
-      "fingerprint": "aab617dbaed601e7",
-      "title_norm": "oilers on sportsnet: edmonton vs. n.y. islanders",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-31T18:00:56.788605Z"
-    },
-    {
-      "key": "44b235d8a3250df0c023c760",
-      "url": "https://www.dailyfaceoff.com/players/news/adrian-kempe/2747",
-      "fingerprint": "b02efee6df510548",
-      "title_norm": "adrian kempe (lak) — kempe (undisclosed) will not play on saturday and is day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T18:15:36.226069Z"
-    },
-    {
-      "key": "ec5e11c87f0df135a604862b",
-      "url": "https://www.sportsnet.ca/nhl/article/nothing-has-changed-for-lightning-amid-kucherov-trade-ask-says-cooper",
-      "fingerprint": "ed24a4eea2b4895e",
-      "title_norm": "'nothing has changed' for lightning amid kucherov trade ask, says cooper",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-31T18:15:36.500426Z"
-    },
     {
       "key": "fef926162b9fcb7f62d88e9c",
       "url": "https://www.dailyfaceoff.com/players/news/warren-foegele/3911",
@@ -19462,6 +19402,56 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-30T17:45:37.242401Z"
+    },
+    {
+      "key": "3230331ff21c4d10883bcd66",
+      "url": "https://www.dailyfaceoff.com/players/news/zach-hyman/2468",
+      "fingerprint": "eb98b2740ddf4bfb",
+      "title_norm": "zach hyman (edm) — hyman (migraine) is out indefinitely.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:15:39.873392Z"
+    },
+    {
+      "key": "36da96236af70b2623d5174c",
+      "url": "https://www.nhl.com/news/topic/3-stars/knight-connor-nelson-named-nhl-3-stars-of-week-november-30-2026",
+      "fingerprint": "bc9be26e6d128615",
+      "title_norm": "knight, connor, nelson named 3 stars of week",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T18:15:40.260444Z"
+    },
+    {
+      "key": "9184df0ac41a0e802ff38dda",
+      "url": "https://theahl.com/news/seminoff-ahl-player-week",
+      "fingerprint": "1a34accdb19e4b60",
+      "title_norm": "stars' seminoff named ahl player of the week",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:15:40.534823Z"
+    },
+    {
+      "key": "2ff7dedfb2e1bc77579c5238",
+      "url": "https://www.sportsnet.ca/nhl/article/hes-going-to-get-traded-red-wings-mclellan-on-disgruntled-d-edvinsson",
+      "fingerprint": "a8b232077816726e",
+      "title_norm": "'he's going to get traded': red wings' mclellan on disgruntled d edvinsson",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:15:40.573853Z"
+    },
+    {
+      "key": "ca37a25a534f3a69d67af695",
+      "url": "https://www.sportsnet.ca/nhl/article/flyers-joseph-woll-wont-start-against-maple-leafs",
+      "fingerprint": "3cfa6e93ab030d68",
+      "title_norm": "flyers' joseph woll won't start against maple leafs",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:15:40.855524Z"
     }
   ],
   "known_sources": [
