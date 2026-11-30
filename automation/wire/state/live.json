@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T15:15:39.577332Z",
+  "updated_at": "2026-11-30T15:30:40.197439Z",
   "seen": [
     {
       "key": "db4ef3c2048919c7405c015e",
@@ -19352,6 +19352,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-30T15:15:39.461850Z"
+    },
+    {
+      "key": "ecc70e2926227cfe78d17885",
+      "url": "https://www.sportsnet.ca/nhl/article/capitals-place-jakob-chychrun-on-ir-recall-justin-holl",
+      "fingerprint": "6c28c1167ab3df43",
+      "title_norm": "capitals place jakob chychrun on ir, recall justin holl",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T15:30:40.089762Z"
     }
   ],
   "known_sources": [
