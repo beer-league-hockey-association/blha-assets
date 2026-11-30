@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T02:45:32.816998Z",
+  "updated_at": "2026-11-30T03:15:44.184569Z",
   "seen": [
-    {
-      "key": "285d82daaaac1a9f24776aca",
-      "url": "https://theahl.com/news/tynan-reaches-700-ahl-points",
-      "fingerprint": "99720cb9707a8450",
-      "title_norm": "tynan reaches 700 ahl points",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-10-31T03:00:44.240544Z"
-    },
-    {
-      "key": "1bb1a29827627853f8c61c0c",
-      "url": "https://www.nhl.com/news/seattle-kraken-calgary-flames-game-recap-october-30-2026",
-      "fingerprint": "e3c3e8451c959402",
-      "title_norm": "coronato has four points, flames cruise past kraken",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-31T03:15:39.359384Z"
-    },
     {
       "key": "dd9415dda47a22e2e8dfbb32",
       "url": "https://www.sportsnet.ca/nhl/video/elliotte-friedman-sheds-light-on-kucherovs-trade-request",
