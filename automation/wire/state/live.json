@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T21:15:37.071867Z",
+  "updated_at": "2026-11-30T21:30:38.415680Z",
   "seen": [
-    {
-      "key": "9bf4cd416b44870ff0f4f8a4",
-      "url": "https://www.nhl.com/news/tampa-bay-lightning-nashville-predators-game-recap-october-31-2026",
-      "fingerprint": "75d099c6379f1448",
-      "title_norm": "lightning fall to predators in shootout after kucherov's trade request",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-31T21:30:35.889120Z"
-    },
     {
       "key": "290a4dafa2c422b146f17442",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-stifle-islanders-as-jarry-records-second-straight-shutout",
