@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T01:30:47.479844Z",
+  "updated_at": "2026-11-30T01:45:40.876445Z",
   "seen": [
-    {
-      "key": "8d111642ed32e79980f486dc",
-      "url": "https://www.sportsnet.ca/nhl/article/lightning-have-no-intention-of-trading-nikita-kucherov",
-      "fingerprint": "b71a7aa50876957e",
-      "title_norm": "lightning 'have no intention' of trading nikita kucherov",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-31T01:45:38.457160Z"
-    },
     {
       "key": "f7603f06c2cc0935ee2f5242",
       "url": "https://www.nhl.com/news/matt-pavelich-1st-hall-of-fame-linesman-dies-at-92",
