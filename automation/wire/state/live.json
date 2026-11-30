@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T16:45:37.354731Z",
+  "updated_at": "2026-11-30T17:00:46.146557Z",
   "seen": [
-    {
-      "key": "3e2d6bfd32b5eef92e7a02dd",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/478c8166-67c5-4911-996d-128091d5b588",
-      "fingerprint": "6609f53b3da5820b",
-      "title_norm": "nhl on sportsnet: blackhawks vs. bruins",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-31T17:00:38.037799Z"
-    },
     {
       "key": "1dcbb3190def2837b5e492b0",
       "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
@@ -19412,6 +19402,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-30T16:45:37.101269Z"
+    },
+    {
+      "key": "8cc77c85aa4224ba9def062f",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-josh-morrissey-to-return-against-blackhawks",
+      "fingerprint": "47a1da4a82631a8a",
+      "title_norm": "jets' josh morrissey to return against blackhawks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T17:00:46.046546Z"
     }
   ],
   "known_sources": [
