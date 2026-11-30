@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T21:00:43.059686Z",
+  "updated_at": "2026-11-30T21:15:37.071867Z",
   "seen": [
     {
       "key": "9bf4cd416b44870ff0f4f8a4",
@@ -19532,6 +19532,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-30T21:00:42.967092Z"
+    },
+    {
+      "key": "7646dacdc84a79945eb3b076",
+      "url": "https://www.nhl.com/news/sitting-down-with-andrew-ladd-talks-post-hockey-career-heritage-classic-appearance",
+      "fingerprint": "a4c0b5de702ff7d0",
+      "title_norm": "ladd's mental health initiative helping youth thrive",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T21:15:36.481794Z"
+    },
+    {
+      "key": "602a283eff5a26f9aa8ddc37",
+      "url": "https://www.nhl.com/news/ottawa-senators-nashville-predators-game-recap-november-30-2026",
+      "fingerprint": "3c6da35c52df3c23",
+      "title_norm": "matinpalo scores late in third period, senators rally past predators",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T21:15:36.719309Z"
+    },
+    {
+      "key": "4d65266ff0409d013347a47d",
+      "url": "https://www.sportsnet.ca/nhl/article/matinpalos-late-goal-seals-senators-comeback-win-over-predators",
+      "fingerprint": "9e9a1a80c5d65c19",
+      "title_norm": "matinpalo's late goal seals senators' comeback win over predators",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T21:15:37.002002Z"
     }
   ],
   "known_sources": [
