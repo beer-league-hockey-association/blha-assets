@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T02:15:40.836064Z",
+  "updated_at": "2026-11-30T02:45:32.816998Z",
   "seen": [
     {
       "key": "285d82daaaac1a9f24776aca",
@@ -19332,6 +19332,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-30T01:30:47.437428Z"
+    },
+    {
+      "key": "8621d46d41f1e415d51274e1",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson-d/36406",
+      "fingerprint": "25160a16cdd18903",
+      "title_norm": "elias nils pettersson (van) — pettersson (d) left sunday's game vs. boston with an undisclosed injury and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T02:45:32.751549Z"
     }
   ],
   "known_sources": [
