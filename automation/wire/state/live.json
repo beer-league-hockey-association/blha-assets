@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T18:15:40.925071Z",
+  "updated_at": "2026-11-30T18:30:51.724886Z",
   "seen": [
-    {
-      "key": "fef926162b9fcb7f62d88e9c",
-      "url": "https://www.dailyfaceoff.com/players/news/warren-foegele/3911",
-      "fingerprint": "39da0bc860e2c099",
-      "title_norm": "warren foegele (ott) — foegele (knee) will miss 3-4 weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T18:30:37.669178Z"
-    },
-    {
-      "key": "0382f77bc3c0e4fe5ce52209",
-      "url": "https://www.dailyfaceoff.com/players/news/andre-burakovsky/2154",
-      "fingerprint": "2a7d4b0600212229",
-      "title_norm": "andre burakovsky (ott) — burakovsky (lower body) will miss 3-4 weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T18:30:37.957163Z"
-    },
     {
       "key": "b4b950faa6fc7e051bae589c",
       "url": "https://www.sportsnet.ca/nhl/article/matt-pavelich-first-linesman-in-hockey-hall-of-fame-dead-at-92",
@@ -19452,6 +19432,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T18:15:40.855524Z"
+    },
+    {
+      "key": "dc031aca582aef207c896d6e",
+      "url": "https://www.dailyfaceoff.com/players/news/justin-hryckowian/31798",
+      "fingerprint": "08a9f8988708a982",
+      "title_norm": "justin hryckowian (dal) — hryckowian (maintenance) missed practice on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:30:50.266750Z"
+    },
+    {
+      "key": "4ea794b7a7fa4ed46f226c90",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
+      "fingerprint": "d07184287f497f64",
+      "title_norm": "logan cooley (uta) — cooley (undisclosed) is expected to be out vs. montreal on monday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:30:50.840320Z"
+    },
+    {
+      "key": "016344347aadfa721a623178",
+      "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
+      "fingerprint": "80ab30817fa879dd",
+      "title_norm": "mikhail sergachev (uta) — sergachev (lower-body) is considered week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:30:51.133522Z"
+    },
+    {
+      "key": "6ba753753e25cac9ac60fb1f",
+      "url": "https://www.nhl.com/news/elias-lindholm-injury-status-update-november-30-2026",
+      "fingerprint": "f786b8ccddcd0d0f",
+      "title_norm": "e. lindholm out 'long term' for bruins with injury",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T18:30:51.142470Z"
     }
   ],
   "known_sources": [
