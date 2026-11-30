@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T18:30:51.724886Z",
+  "updated_at": "2026-11-30T18:45:39.522121Z",
   "seen": [
     {
       "key": "b4b950faa6fc7e051bae589c",
@@ -19472,6 +19472,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-30T18:30:51.142470Z"
+    },
+    {
+      "key": "ef03ec9971b6d29d5381712c",
+      "url": "https://www.sportsnet.ca/nhl/article/its-intense-william-nylander-offers-unique-take-on-simon-edvinsson-deadline",
+      "fingerprint": "5f418cfb59a99bf8",
+      "title_norm": "'it's intense': william nylander offers unique take on simon edvinsson deadline",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:45:38.802744Z"
+    },
+    {
+      "key": "9a4f719b9af77e99725bdb3b",
+      "url": "https://www.dailyfaceoff.com/players/news/laurent-brossoit/2101",
+      "fingerprint": "b8159607525d585c",
+      "title_norm": "laurent brossoit (ana) — brossoit (illness) missed practice on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:45:39.110100Z"
+    },
+    {
+      "key": "fad57805d5051676dec7445d",
+      "url": "https://www.dailyfaceoff.com/players/news/roope-hintz/2863",
+      "fingerprint": "223c183a38c8b5f3",
+      "title_norm": "roope hintz (dal) — hintz (upper-body) missed practice on monday but will travel on dallas' upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T18:45:39.417081Z"
     }
   ],
   "known_sources": [
