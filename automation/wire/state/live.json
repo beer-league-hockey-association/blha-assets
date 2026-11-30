@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T19:15:39.812438Z",
+  "updated_at": "2026-11-30T19:30:47.196552Z",
   "seen": [
-    {
-      "key": "cac790c78045d7ff71500036",
-      "url": "https://www.dailyfaceoff.com/players/news/isaac-howard/33270",
-      "fingerprint": "260ccb3636eb5cb0",
-      "title_norm": "isaac howard (edm) — howard (lower body) left saturday's game and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T19:30:38.366206Z"
-    },
-    {
-      "key": "f042c77152720a3f25d5b4c6",
-      "url": "https://www.dailyfaceoff.com/players/news/victor-olofsson/4718",
-      "fingerprint": "8f422e31383dbb90",
-      "title_norm": "victor olofsson (vgk) — olofsson (undisclosed) will travel with vegas on its upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T19:30:38.961421Z"
-    },
     {
       "key": "fe6d67ef6f744aa4f92438d2",
       "url": "https://www.nhl.com/news/st-louis-blues-detroit-red-wings-game-recap-october-31-2026",
@@ -19572,6 +19552,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-30T19:15:39.490277Z"
+    },
+    {
+      "key": "0fc74a3cffa2fb7df0be3e2b",
+      "url": "https://www.nhl.com/news/simon-edvinsson-contract-saga-over-already-for-detroit-despite-no-deal",
+      "fingerprint": "bfe8b9d3ed45823e",
+      "title_norm": "edvinsson saga 'over already' for wings; still no deal",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T19:30:47.056629Z"
     }
   ],
   "known_sources": [
