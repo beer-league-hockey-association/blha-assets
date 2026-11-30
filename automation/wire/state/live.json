@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T23:30:52.601048Z",
+  "updated_at": "2026-11-30T23:45:48.193413Z",
   "seen": [
     {
       "key": "3b418daa1d250e1ff1ae6ae2",
@@ -19512,6 +19512,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T23:15:41.566626Z"
+    },
+    {
+      "key": "cb8aa6d9ca19c38c23c6d895",
+      "url": "https://www.dailyfaceoff.com/players/news/rickard-rakell/1682",
+      "fingerprint": "2e6c5e175cba6ec5",
+      "title_norm": "rickard rakell (pit) — rakell (lower-body) will be back in the penguins lineup on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T23:45:47.840386Z"
+    },
+    {
+      "key": "f3474ac25990912d6f96919b",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-stankoven/34617",
+      "fingerprint": "8d7bf45e16c5a3b3",
+      "title_norm": "logan stankoven (car) — stankoven (lower-body) will not play on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T23:45:48.072627Z"
     }
   ],
   "known_sources": [
