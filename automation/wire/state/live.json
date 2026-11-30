@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T16:15:38.779603Z",
+  "updated_at": "2026-11-30T16:30:49.382171Z",
   "seen": [
-    {
-      "key": "94d6a7b7c648b47098b0b88a",
-      "url": "https://dobberprospects.com/2026/10/31/october-liiga-report-quarter-mark",
-      "fingerprint": "a7c8b63f8982bfd5",
-      "title_norm": "october liiga report: quarter mark",
-      "channel": "prospect-wire",
-      "source_id": "dobber_prospects",
-      "tier": 2,
-      "seen_at": "2026-10-31T16:15:43.254005Z"
-    },
-    {
-      "key": "7376028ee48f67c64dd05b2c",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-durzi/27104",
-      "fingerprint": "fdf74a33e25fb6c9",
-      "title_norm": "sean durzi (nyr) — durzi (undisclosed) will be a game-time decision on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T16:30:37.582149Z"
-    },
-    {
-      "key": "792593e2cf7488102270198d",
-      "url": "https://www.dailyfaceoff.com/players/news/braden-schneider/29483",
-      "fingerprint": "784eec371f5d41b7",
-      "title_norm": "braden schneider (nyr) — schneider (undisclosed) will be a game-time decision on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T16:30:37.886004Z"
-    },
     {
       "key": "3e2d6bfd32b5eef92e7a02dd",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/478c8166-67c5-4911-996d-128091d5b588",
@@ -19352,6 +19322,56 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-30T16:15:38.671240Z"
+    },
+    {
+      "key": "d96879e07e8c971829085555",
+      "url": "https://www.dailyfaceoff.com/players/news/danila-yurov/36363",
+      "fingerprint": "82452414732382ab",
+      "title_norm": "danila yurov (min) — yurov (upper-body) is expected to be out for 1-2 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T16:30:47.531599Z"
+    },
+    {
+      "key": "c22b08db11173d6d59c6011e",
+      "url": "https://www.dailyfaceoff.com/players/news/rickard-rakell/1682",
+      "fingerprint": "2cb90f3a5406c234",
+      "title_norm": "rickard rakell (pit) — rakell (lower-body) will be a game-time decision vs. columbus on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T16:30:47.979448Z"
+    },
+    {
+      "key": "13f4d08054e3617e592546dd",
+      "url": "https://www.dailyfaceoff.com/players/news/bryan-rust/2407",
+      "fingerprint": "8918829a31635de6",
+      "title_norm": "bryan rust (pit) — rust (lower-body) is a game-time decision vs. columbus on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T16:30:48.756163Z"
+    },
+    {
+      "key": "743353f758b7cca19c91c5ec",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-adviser-mats-sundin-talks-mckenna-nylander-hiller",
+      "fingerprint": "d1e0ba48961e85be",
+      "title_norm": "maple leafs adviser mats sundin talks mckenna, nylander, hiller",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T16:30:49.061892Z"
+    },
+    {
+      "key": "9af62237956969e1184d09e6",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-place-filip-chytil-on-injured-reserve-recall-kirill-kudryavtsev",
+      "fingerprint": "f11f09bc3420e1b4",
+      "title_norm": "canucks place filip chytil on injured reserve, recall kirill kudryavtsev",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T16:30:49.076790Z"
     }
   ],
   "known_sources": [
