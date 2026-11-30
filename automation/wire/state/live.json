@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T17:30:39.938498Z",
+  "updated_at": "2026-11-30T17:45:37.319994Z",
   "seen": [
-    {
-      "key": "f78981531d97eb506731767a",
-      "url": "https://www.dailyfaceoff.com/players/news/erik-cernak/2749",
-      "fingerprint": "99cbc422f487467e",
-      "title_norm": "erik cernak (tbl) — cernak (undisclosed) will not play on saturday and is day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T17:45:32.210552Z"
-    },
     {
       "key": "6ea8f15a4e3aacb0abff201f",
       "url": "https://www.dailyfaceoff.com/players/news/ian-moore/31897",
@@ -19452,6 +19442,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-30T17:30:39.840037Z"
+    },
+    {
+      "key": "81400f635f42f1485f1a292f",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-lindholm/2133",
+      "fingerprint": "23d5b08827bcf254",
+      "title_norm": "elias lindholm (bos) — lindholm (lower-body) has been placed on ir and is expected to be out long term.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T17:45:36.995579Z"
+    },
+    {
+      "key": "1ee78ed0a4e5d61f246bd941",
+      "url": "https://www.dailyfaceoff.com/players/news/nate-schmidt/2093",
+      "fingerprint": "706ba8d4831ed746",
+      "title_norm": "nate schmidt (uta) — schmidt (upper-body) returned to practice in a full contact jersey on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T17:45:37.242401Z"
     }
   ],
   "known_sources": [
