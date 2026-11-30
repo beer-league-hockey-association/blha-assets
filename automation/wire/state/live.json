@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T15:30:40.197439Z",
+  "updated_at": "2026-11-30T15:45:48.259908Z",
   "seen": [
-    {
-      "key": "db4ef3c2048919c7405c015e",
-      "url": "https://www.dailyfaceoff.com/players/news/nick-suzuki/2789",
-      "fingerprint": "897b6b76b66e755f",
-      "title_norm": "nick suzuki (mtl) — suzuki (upper-body) participated in saturday's morning skate but will not play vs. the penguins.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T15:30:42.201692Z"
-    },
-    {
-      "key": "e5ad844fc2b7509afcc723bc",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
-      "fingerprint": "a806f7db04c53b0c",
-      "title_norm": "mike matheson (mtl) — matheson will miss two weeks with a lower-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T15:30:42.427059Z"
-    },
-    {
-      "key": "bc434d4a9988c292ce29c0b1",
-      "url": "https://www.dailyfaceoff.com/players/news/chris-tanev/1494",
-      "fingerprint": "c2d5121ea4e451c4",
-      "title_norm": "chris tanev (tor) — tanev (upper-body) has been activated from ir and is expected to play on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-10-31T15:30:42.765256Z"
-    },
     {
       "key": "7da311f364b5a83273b44197",
       "url": "https://www.dailyfaceoff.com/players/news/joel-eriksson-ek/2494",
@@ -19362,6 +19332,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T15:30:40.089762Z"
+    },
+    {
+      "key": "7b316f2c3178f6674ec55598",
+      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
+      "fingerprint": "1cd4d27fbad91699",
+      "title_norm": "david pastrnak (bos) — pastrnak (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T15:45:47.258425Z"
+    },
+    {
+      "key": "95d71c067028b13133b69d91",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-lindholm/2133",
+      "fingerprint": "631b575224a6cddf",
+      "title_norm": "elias lindholm (bos) — lindholm (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T15:45:47.540691Z"
+    },
+    {
+      "key": "3c04c3770caf0d4f92290f96",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-30-2026",
+      "fingerprint": "053e7f26c509f48a",
+      "title_norm": "status report: duclair out 4-6 weeks for islanders",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T15:45:47.802259Z"
+    },
+    {
+      "key": "1ecd4940ffae610a259c242a",
+      "url": "https://dobberprospects.com/2026/11/30/november-ncaa-report-michigan-hage-weekend-live-watch",
+      "fingerprint": "ff73bc561d4a3cc9",
+      "title_norm": "november ncaa report: michigan, hage, weekend live watch",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-11-30T15:45:48.205928Z"
     }
   ],
   "known_sources": [
