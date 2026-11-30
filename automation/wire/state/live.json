@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T20:15:43.661320Z",
+  "updated_at": "2026-11-30T20:30:40.963315Z",
   "seen": [
-    {
-      "key": "bf4c29384d999f5e97f9dd4b",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-boston-bruins-game-recap-october-31-2026",
-      "fingerprint": "4c072b674172a969",
-      "title_norm": "bruins rally late in 3rd, top blackhawks in ot",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-31T20:30:39.632059Z"
-    },
-    {
-      "key": "9a93da9bca57db325b65fc1f",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-picks-props-daily-fantasy-hockey-projections-for-2026-27-season",
-      "fingerprint": "7cacb69c6d6804b0",
-      "title_norm": "fantasy picks: mckenna on pace for 28 goals as rookie",
-      "channel": "prospect-wire",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-31T20:30:39.940173Z"
-    },
     {
       "key": "aa60f5466eb99c99a723da54",
       "url": "https://www.nhl.com/news/edmonton-oilers-new-york-islanders-game-recap-october-31-2026",
@@ -19552,6 +19532,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T20:00:40.214560Z"
+    },
+    {
+      "key": "2743f8bdee718bfef7f9ac2d",
+      "url": "https://www.dailyfaceoff.com/players/news/mark-stone/1779",
+      "fingerprint": "fb2b54b560585a54",
+      "title_norm": "mark stone (vgk) — stone is day-to-day with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T20:30:40.538574Z"
+    },
+    {
+      "key": "cae5717fec430ae4e57b92c2",
+      "url": "https://www.sportsnet.ca/nhl/article/mike-babcock-just-the-latest-coach-at-risk-of-overusing-connor-mcdavid",
+      "fingerprint": "bd954746e1c54647",
+      "title_norm": "mike babcock just the latest coach at risk of overusing connor mcdavid",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T20:30:40.829622Z"
     }
   ],
   "known_sources": [
