@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-29T23:30:45.818795Z",
+  "updated_at": "2026-11-30T00:00:46.990334Z",
   "seen": [
-    {
-      "key": "97c4f51d56d589ff08d61e5b",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-leevi-merilainen-making-most-of-unexpected-opportunity",
-      "fingerprint": "1eb78b5ce02a35b6",
-      "title_norm": "canucks' leevi merilainen making most of unexpected opportunity",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-31T00:00:44.238364Z"
-    },
     {
       "key": "e8cb8cb2df6721e1fe5e0a59",
       "url": "https://www.nhl.com/news/hayden-hodgson-suspended-two-games-for-actions-in-senators-game",
