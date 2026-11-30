@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T21:30:38.415680Z",
+  "updated_at": "2026-11-30T21:45:43.416766Z",
   "seen": [
     {
       "key": "290a4dafa2c422b146f17442",
@@ -19552,6 +19552,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T21:15:37.002002Z"
+    },
+    {
+      "key": "4d0383b05d182b373539faff",
+      "url": "https://www.nhl.com/news/adam-henrique-retires-from-nhl-after-15-seasons",
+      "fingerprint": "c9f344c49ec3a83f",
+      "title_norm": "henrique retires from nhl after 15 seasons",
+      "channel": "breaking-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T21:45:43.354877Z"
     }
   ],
   "known_sources": [
