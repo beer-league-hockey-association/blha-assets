@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T03:15:44.184569Z",
+  "updated_at": "2026-11-30T04:00:40.739457Z",
   "seen": [
-    {
-      "key": "dd9415dda47a22e2e8dfbb32",
-      "url": "https://www.sportsnet.ca/nhl/video/elliotte-friedman-sheds-light-on-kucherovs-trade-request",
-      "fingerprint": "4aaefe997bdee154",
-      "title_norm": "elliotte friedman sheds light on kucherov's trade request",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-31T03:45:32.561470Z"
-    },
     {
       "key": "9acdf436ef9cae11b4fd6aa0",
       "url": "https://www.sportsnet.ca/nhl/article/klapkas-heavyweight-fight-sets-tone-in-flames-win-over-kraken",
@@ -19322,6 +19312,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-30T02:45:32.751549Z"
+    },
+    {
+      "key": "5aced8807655921ff38b423f",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-use-bits-of-positivity-to-get-first-point-of-road-trip",
+      "fingerprint": "34fd8e88d89bd51d",
+      "title_norm": "canucks use bits of positivity to get first point of road trip",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T04:00:40.657882Z"
     }
   ],
   "known_sources": [
