@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T19:30:47.196552Z",
+  "updated_at": "2026-11-30T20:00:40.256976Z",
   "seen": [
-    {
-      "key": "fe6d67ef6f744aa4f92438d2",
-      "url": "https://www.nhl.com/news/st-louis-blues-detroit-red-wings-game-recap-october-31-2026",
-      "fingerprint": "4fc36749a2428657",
-      "title_norm": "blues get three goals in third period to rally past red wings",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-10-31T20:00:40.222155Z"
-    },
     {
       "key": "6150894a72e8e4c9dc37ef6b",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/69b1c59f-0e35-413c-b5ca-5cdcc4a062f8",
@@ -19562,6 +19552,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-30T19:30:47.056629Z"
+    },
+    {
+      "key": "6db2e545e522d99bd98a058e",
+      "url": "https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms",
+      "fingerprint": "cb3c5145716b5a58",
+      "title_norm": "what's at stake as simon edvinsson contract deadline looms",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T20:00:40.214560Z"
     }
   ],
   "known_sources": [
