@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T14:15:39.445423Z",
+  "updated_at": "2026-11-30T15:15:39.577332Z",
   "seen": [
     {
       "key": "db4ef3c2048919c7405c015e",
@@ -19332,6 +19332,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T14:15:39.372831Z"
+    },
+    {
+      "key": "9b22975fdc51bc78f56dc1df",
+      "url": "https://www.dailyfaceoff.com/players/news/jakob-chychrun/2643",
+      "fingerprint": "6dc6b98b62a2255f",
+      "title_norm": "jakob chychrun (wsh) — chychrun (upper-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T15:15:39.141982Z"
+    },
+    {
+      "key": "9924923e2f1e9461f8206f8b",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-30-2026",
+      "fingerprint": "dfdf9fcdc71c4aef",
+      "title_norm": "on tap: senators-predators primetime in europe",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T15:15:39.461850Z"
     }
   ],
   "known_sources": [
