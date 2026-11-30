@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T21:45:43.416766Z",
+  "updated_at": "2026-11-30T22:15:49.487975Z",
   "seen": [
     {
       "key": "290a4dafa2c422b146f17442",
@@ -19562,6 +19562,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-11-30T21:45:43.354877Z"
+    },
+    {
+      "key": "5a11295a223cfbbb312f268c",
+      "url": "https://www.nhl.com/news/goalie-jaroslav-halak-hoping-for-nhl-return-at-age-41",
+      "fingerprint": "9bdae7a6c449b05e",
+      "title_norm": "'flame is back' for halak, hoping to play again",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T22:15:49.135756Z"
+    },
+    {
+      "key": "1a17bc56a1820a5cad00542f",
+      "url": "https://www.sportsnet.ca/nhl/article/adam-henrique-announces-retirement-after-16-nhl-seasons",
+      "fingerprint": "e8a38032748082cb",
+      "title_norm": "adam henrique announces retirement after 16 nhl seasons",
+      "channel": "breaking-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T22:15:49.413068Z"
     }
   ],
   "known_sources": [
