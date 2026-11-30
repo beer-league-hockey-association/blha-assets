@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T19:00:46.625631Z",
+  "updated_at": "2026-11-30T19:15:39.812438Z",
   "seen": [
-    {
-      "key": "b4b950faa6fc7e051bae589c",
-      "url": "https://www.sportsnet.ca/nhl/article/matt-pavelich-first-linesman-in-hockey-hall-of-fame-dead-at-92",
-      "fingerprint": "f8c351da54ff4d4d",
-      "title_norm": "matt pavelich, first linesman in hockey hall of fame, dead at 92",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-10-31T19:15:35.548769Z"
-    },
     {
       "key": "cac790c78045d7ff71500036",
       "url": "https://www.dailyfaceoff.com/players/news/isaac-howard/33270",
@@ -19532,6 +19522,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-30T19:00:46.561542Z"
+    },
+    {
+      "key": "4128ed11a8f30261962a141a",
+      "url": "https://www.dailyfaceoff.com/players/news/bobby-mcmann/32922",
+      "fingerprint": "8333c9560f7f1072",
+      "title_norm": "bobby mcmann (sea) — mcmann (upper body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T19:15:38.523962Z"
+    },
+    {
+      "key": "8c7f8bb1324acf4cdbcd4e31",
+      "url": "https://www.dailyfaceoff.com/players/news/berkly-catton/36542",
+      "fingerprint": "32a0fb6aaf9d7894",
+      "title_norm": "berkly catton (sea) — catton (lower body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T19:15:38.736761Z"
+    },
+    {
+      "key": "001c03eb0553129f5a9930f3",
+      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
+      "fingerprint": "03a56fc011a0e6f0",
+      "title_norm": "ivan demidov (mtl) — demidov (lower body) will return to the lineup on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T19:15:39.091983Z"
+    },
+    {
+      "key": "5e798c596ff66e7510de72f1",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-ivan-demidov-to-return-vs-mammoth",
+      "fingerprint": "958b3f31fae38a9c",
+      "title_norm": "canadiens' ivan demidov to return vs. mammoth",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T19:15:39.436993Z"
+    },
+    {
+      "key": "49bc110f28064a5bc1244477",
+      "url": "https://www.dailyfaceoff.com/players/news/zachary-bolduc/31240",
+      "fingerprint": "7d637792af9612fb",
+      "title_norm": "zack bolduc (mtl) — bolduc (undisclosed) will not play on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T19:15:39.490277Z"
     }
   ],
   "known_sources": [
