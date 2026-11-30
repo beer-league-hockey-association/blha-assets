@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T00:15:34.588890Z",
+  "updated_at": "2026-11-30T00:30:40.559635Z",
   "seen": [
     {
       "key": "e8cb8cb2df6721e1fe5e0a59",
@@ -19372,6 +19372,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-30T00:15:34.481810Z"
+    },
+    {
+      "key": "67b074c3c93bc96226e27977",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-d-elias-pettersson-exits-vs-bruins-with-apparent-injury",
+      "fingerprint": "72cb87fd875f87f7",
+      "title_norm": "canucks d elias pettersson exits vs. bruins with apparent injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-11-30T00:30:40.514466Z"
     }
   ],
   "known_sources": [
