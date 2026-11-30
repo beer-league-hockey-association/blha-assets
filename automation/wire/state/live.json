@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-11-30T00:00:46.990334Z",
+  "updated_at": "2026-11-30T00:15:34.588890Z",
   "seen": [
     {
       "key": "e8cb8cb2df6721e1fe5e0a59",
@@ -19352,6 +19352,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-11-29T23:30:45.728424Z"
+    },
+    {
+      "key": "8fc49b5ee4a9d04f1bb2f214",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-having-fun-turning-season-around-with-fifth-straight-win",
+      "fingerprint": "0e7d57ac4a0cc5aa",
+      "title_norm": "blackhawks having 'freaking fun' with 5th straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-11-30T00:15:34.220319Z"
+    },
+    {
+      "key": "3c5117c15325705f42a34854",
+      "url": "https://www.dailyfaceoff.com/players/news/anthony-duclair/2380",
+      "fingerprint": "33ff306e6c94be04",
+      "title_norm": "anthony duclair (nyi) — duclair will be out for the next 4-6 weeks with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-11-30T00:15:34.481810Z"
     }
   ],
   "known_sources": [
