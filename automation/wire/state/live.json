@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T03:30:44.184484Z",
+  "updated_at": "2026-12-01T03:45:53.060069Z",
   "seen": [
     {
       "key": "e4bdfee78bdbe70ca4db940f",
@@ -19552,6 +19552,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-01T03:30:44.068195Z"
+    },
+    {
+      "key": "32c95e59556d25f2a1e684c3",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-toronto-maple-leafs-game-recap-november-30-2026",
+      "fingerprint": "a368c2f9231aab17",
+      "title_norm": "mckenna scores game-winning goal, maple leafs edge flyers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T03:45:52.813989Z"
+    },
+    {
+      "key": "b972b74164b5635236f01dbd",
+      "url": "https://www.sportsnet.ca/nhl/article/mckenna-paul-help-maple-leafs-hold-off-flyers",
+      "fingerprint": "13663613827717f4",
+      "title_norm": "mckenna, paul help maple leafs hold off flyers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T03:45:53.020636Z"
     }
   ],
   "known_sources": [
