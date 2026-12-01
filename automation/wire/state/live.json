@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T05:00:47.888347Z",
+  "updated_at": "2026-12-01T05:15:39.055340Z",
   "seen": [
-    {
-      "key": "603124a3965c8af7ac521c53",
-      "url": "https://www.nhl.com/news/calgary-flames-colorado-avalanche-game-recap-october-31-2026",
-      "fingerprint": "f3cc0f3c5e3697ed",
-      "title_norm": "lehkonen scores twice, avalanche cruise past flames",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-01T05:15:34.555162Z"
-    },
     {
       "key": "24080d7f80a4646aba9660f2",
       "url": "https://www.sportsnet.ca/nhl/article/flames-fall-to-avalanche-after-makars-four-assist-night",
@@ -19552,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T05:00:47.814280Z"
+    },
+    {
+      "key": "e5fab5910b0219dd30736d92",
+      "url": "https://www.nhl.com/news/devils-jack-hughes-sharks-macklin-celebrini-first-meeting-since-olympics",
+      "fingerprint": "1681003347c42b83",
+      "title_norm": "hughes faces celebrini in olympic rematch tonight",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T05:15:38.948619Z"
     }
   ],
   "known_sources": [
