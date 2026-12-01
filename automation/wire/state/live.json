@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T04:15:44.085510Z",
+  "updated_at": "2026-12-01T05:00:47.888347Z",
   "seen": [
     {
       "key": "603124a3965c8af7ac521c53",
@@ -19542,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T03:45:53.020636Z"
+    },
+    {
+      "key": "86bb4d7a8b880bd6373f4b25",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-blue-jackets-down-penguins-to-snap-three-game-skid",
+      "fingerprint": "6a576149a8285578",
+      "title_norm": "nhl roundup: blue jackets down penguins to snap three-game skid",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T05:00:47.814280Z"
     }
   ],
   "known_sources": [
