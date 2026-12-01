@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T19:30:40.723666Z",
+  "updated_at": "2026-12-01T19:45:36.823558Z",
   "seen": [
     {
       "key": "d284bf5dbb8a06cea3807c68",
@@ -19782,6 +19782,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T19:30:40.664384Z"
+    },
+    {
+      "key": "b19f15f73f091edf68032e10",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-lindholm/2133",
+      "fingerprint": "e685e11ae9320fd0",
+      "title_norm": "elias lindholm (bos) — lindholm underwent successful wrist surgery and will be re-evaluated in four months.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T19:45:36.236680Z"
+    },
+    {
+      "key": "0150f036415d840b362c89c1",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-elias-lindholm-out-at-least-four-months-after-wrist-surgery",
+      "fingerprint": "b969cc610edf6d97",
+      "title_norm": "bruins' elias lindholm out at least four months after wrist surgery",
+      "channel": "breaking-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T19:45:36.478843Z"
+    },
+    {
+      "key": "dc9352b06ad20f278c28ae0b",
+      "url": "https://www.dailyfaceoff.com/players/news/roope-hintz/2863",
+      "fingerprint": "2fbb12966c62a3ff",
+      "title_norm": "roope hintz (dal) — hintz (upper-body) will play in seattle on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T19:45:36.733160Z"
     }
   ],
   "known_sources": [
