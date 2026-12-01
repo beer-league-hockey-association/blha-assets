@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T06:30:43.738721Z",
+  "updated_at": "2026-12-01T07:30:39.891202Z",
   "seen": [
     {
       "key": "4d8935796fe5c615c666ec80",
@@ -19582,6 +19582,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T06:30:43.660193Z"
+    },
+    {
+      "key": "b765b6a58034056ca4cd82f8",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-regain-some-confidence-still-searching-for-swagger-after-ot-loss",
+      "fingerprint": "9b194b32c6a18b2d",
+      "title_norm": "canadiens regain some confidence, still searching for swagger after ot loss",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T07:30:39.818769Z"
     }
   ],
   "known_sources": [
