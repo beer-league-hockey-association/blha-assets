@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T20:15:47.354866Z",
+  "updated_at": "2026-12-01T20:30:41.356881Z",
   "seen": [
     {
       "key": "544f0c525943a050b1e80f0a",
@@ -19822,6 +19822,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-01T20:15:47.277330Z"
+    },
+    {
+      "key": "5602250db8c3c5fca2fbca96",
+      "url": "https://www.sportsnet.ca/nhl/article/wilds-quinn-hughes-out-against-ducks-but-return-imminent",
+      "fingerprint": "05855e7fe78f3273",
+      "title_norm": "wild's quinn hughes out against ducks, but return 'imminent'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T20:30:41.216677Z"
     }
   ],
   "known_sources": [
