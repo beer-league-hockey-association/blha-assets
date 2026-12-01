@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T03:00:50.077462Z",
+  "updated_at": "2026-12-01T03:15:50.383356Z",
   "seen": [
-    {
-      "key": "c455bd83f9c94def87c38c12",
-      "url": "https://www.nhl.com/news/columbus-blue-jackets-dallas-stars-game-recap-october-31-2026",
-      "fingerprint": "1fab02159cd4713d",
-      "title_norm": "rantanen stays hot, stars defeat blue jackets",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-01T03:15:38.346480Z"
-    },
     {
       "key": "e4bdfee78bdbe70ca4db940f",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-talk-kucherov-trade-possibility-after-win-over-canucks",
@@ -19522,6 +19512,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-01T03:00:49.982089Z"
+    },
+    {
+      "key": "b9b82fb9451ba075a273f967",
+      "url": "https://www.nhl.com/news/capitals-alex-ovechkin-presents-grant-for-pediatric-cancer-research",
+      "fingerprint": "41f6df543d2c672d",
+      "title_norm": "ovechkin presents grant for pediatric cancer research",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T03:15:49.794374Z"
+    },
+    {
+      "key": "c6ee7a518aa7017cdc2bece3",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-new-york-rangers-game-recap-november-30-2026",
+      "fingerprint": "f282ff645df4eedc",
+      "title_norm": "hurricanes win fifth straight, push point streak to 10 with shutout of rangers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T03:15:50.035694Z"
+    },
+    {
+      "key": "58e7df2c9040d8c0b29b7960",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-leading-hurricanes-shut-out-rangers",
+      "fingerprint": "bc05621b6b1dd647",
+      "title_norm": "nhl-leading hurricanes shut out rangers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T03:15:50.331839Z"
     }
   ],
   "known_sources": [
