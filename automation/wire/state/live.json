@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T19:45:36.823558Z",
+  "updated_at": "2026-12-01T20:00:44.074208Z",
   "seen": [
-    {
-      "key": "d284bf5dbb8a06cea3807c68",
-      "url": "https://www.sportsnet.ca/nhl/article/flyers-activate-konecny-tippett-off-injured-reserve",
-      "fingerprint": "20a1abb4bbbd14b3",
-      "title_norm": "flyers activate konecny, tippett off injured reserve",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T20:00:41.948451Z"
-    },
     {
       "key": "544f0c525943a050b1e80f0a",
       "url": "https://www.dailyfaceoff.com/players/news/john-marino/25570",
@@ -19812,6 +19802,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-01T19:45:36.733160Z"
+    },
+    {
+      "key": "feca0d93c9addf47acfef20a",
+      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
+      "fingerprint": "f9639adaeaaafcc4",
+      "title_norm": "quinn hughes (min) — hughes (upper-body) is close to returning but will remain out on tuesday in anaheim.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T20:00:43.967588Z"
     }
   ],
   "known_sources": [
