@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T16:30:48.013162Z",
+  "updated_at": "2026-12-01T16:45:44.857611Z",
   "seen": [
-    {
-      "key": "c18746da6fadcb84a73f82e8",
-      "url": "https://www.nhl.com/news/boston-bruins-goalie-michael-dipietro-went-through-hell-on-road-to-nhl",
-      "fingerprint": "83603981df9914f6",
-      "title_norm": "dipietro's hard road to nhl inspired by late mom",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-01T16:45:34.351909Z"
-    },
     {
       "key": "a0a8a6cfad3365c7b1a31ca8",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-1-2026",
@@ -19682,6 +19672,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-01T16:30:47.917234Z"
+    },
+    {
+      "key": "36a7296b4f792cea39b986dd",
+      "url": "https://www.nhl.com/news/devon-levi-thriving-for-edmonton-oilers-after-long-road-back-to-nhl",
+      "fingerprint": "e925175a857e1ee2",
+      "title_norm": "levi thriving for oilers after traveling long road back to nhl",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:45:44.036541Z"
+    },
+    {
+      "key": "db0fe5b754ccb211a98552fb",
+      "url": "https://www.dailyfaceoff.com/players/news/jonathan-huberdeau/1798",
+      "fingerprint": "16c7a37dfd6decc0",
+      "title_norm": "jonathan huberdeau (cgy) — huberdeau (undisclosed) is considered week-to-week with a new injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:45:44.339646Z"
+    },
+    {
+      "key": "2d109f481581ce8f20cd00a1",
+      "url": "https://audioboom.com/posts/8983329",
+      "fingerprint": "6986e013c94fed28",
+      "title_norm": "week 10 pickups; atlantic division race",
+      "channel": "media",
+      "source_id": "pod_nhl_fantasy_on_ice",
+      "tier": 2,
+      "seen_at": "2026-12-01T16:45:44.819445Z"
     }
   ],
   "known_sources": [
