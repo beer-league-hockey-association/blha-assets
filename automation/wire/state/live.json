@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T03:15:50.383356Z",
+  "updated_at": "2026-12-01T03:30:44.184484Z",
   "seen": [
     {
       "key": "e4bdfee78bdbe70ca4db940f",
@@ -19542,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T03:15:50.331839Z"
+    },
+    {
+      "key": "c672c1cc1e06debe8ec61211",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-recap-november-30-2026",
+      "fingerprint": "22f48a86ea214156",
+      "title_norm": "frondell has two points, blackhawks edge jets for sixth straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T03:30:44.068195Z"
     }
   ],
   "known_sources": [
