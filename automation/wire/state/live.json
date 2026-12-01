@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T19:15:43.915061Z",
+  "updated_at": "2026-12-01T19:30:40.723666Z",
   "seen": [
-    {
-      "key": "0dd9530c7c2a2a84b00e3d2d",
-      "url": "https://www.sportsnet.ca/nhl/article/ducks-defenceman-nick-jensen-clears-waivers",
-      "fingerprint": "59c5b477ad1733ea",
-      "title_norm": "ducks defenceman nick jensen clears waivers",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T19:30:38.096366Z"
-    },
     {
       "key": "d284bf5dbb8a06cea3807c68",
       "url": "https://www.sportsnet.ca/nhl/article/flyers-activate-konecny-tippett-off-injured-reserve",
@@ -19782,6 +19772,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T19:15:43.865817Z"
+    },
+    {
+      "key": "160339c531e831906ec26afe",
+      "url": "https://www.sportsnet.ca/nhl/article/compensation-thresholds-for-2026-nhl-offer-sheets-revealed",
+      "fingerprint": "5cc34cc644adcdb1",
+      "title_norm": "compensation thresholds for 2026 nhl offer sheets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T19:30:40.664384Z"
     }
   ],
   "known_sources": [
