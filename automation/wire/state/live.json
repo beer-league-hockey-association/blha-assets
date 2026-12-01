@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T17:45:40.143281Z",
+  "updated_at": "2026-12-01T18:15:42.608048Z",
   "seen": [
-    {
-      "key": "9fd1a7d662cb08465f578224",
-      "url": "https://www.nhl.com/news/jacob-fowler-named-nhl-rookie-of-the-month-for-november-2026",
-      "fingerprint": "f4ef3615ec624f71",
-      "title_norm": "habs goalie fowler named rookie of month",
-      "channel": "prospect-wire",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-01T18:15:38.864200Z"
-    },
     {
       "key": "06474549079702f5985ba22b",
       "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
@@ -19742,6 +19732,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T17:45:40.050280Z"
+    },
+    {
+      "key": "aed0c09557f1774d52e4b8ac",
+      "url": "https://www.nhl.com/news/roman-kantserov-named-nhl-rookie-of-the-month-for-november-2026",
+      "fingerprint": "7dbbb3d6ef773c3d",
+      "title_norm": "hawks forward kantserov named rookie of month",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T18:15:42.238280Z"
+    },
+    {
+      "key": "4b3d6f03e3e874ddaa89597d",
+      "url": "https://www.dailyfaceoff.com/players/news/a-j-greer/2706",
+      "fingerprint": "30e4a4ce70877ff9",
+      "title_norm": "a.j. greer (ana) — greer (upper-body) returned to practice in a non-contact jersey on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T18:15:42.478285Z"
     }
   ],
   "known_sources": [
