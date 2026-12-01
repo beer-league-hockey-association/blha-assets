@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T09:15:48.510439Z",
+  "updated_at": "2026-12-01T09:30:47.704544Z",
   "seen": [
     {
       "key": "bdeec976a04c8f08294899b3",
@@ -19582,6 +19582,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T07:30:39.818769Z"
+    },
+    {
+      "key": "b3a5337403f9ab020fe28979",
+      "url": "https://www.sportsnet.ca/nhl/article/surging-blackhawks-beat-jets-for-sixth-straight-win",
+      "fingerprint": "492c0e46376c6bfa",
+      "title_norm": "surging blackhawks beat jets for sixth straight win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T09:30:47.630571Z"
     }
   ],
   "known_sources": [
