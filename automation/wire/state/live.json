@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T05:30:52.348142Z",
+  "updated_at": "2026-12-01T05:45:45.727879Z",
   "seen": [
     {
       "key": "4d8935796fe5c615c666ec80",
@@ -19542,6 +19542,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-01T05:15:38.948619Z"
+    },
+    {
+      "key": "34da55e9c4e7f58076dde13b",
+      "url": "https://www.nhl.com/news/montreal-canadiens-utah-mammoth-game-recap-november-30-2026",
+      "fingerprint": "21c40b2c6900280b",
+      "title_norm": "trocheck scores lone goal in ot, mammoth blank canadiens",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T05:45:45.347568Z"
+    },
+    {
+      "key": "e0831456a4741ca6c2b0e85a",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-mckenna-makes-good-on-third-period-opportunity",
+      "fingerprint": "a633b020bbdc51da",
+      "title_norm": "maple leafs' mckenna makes good on third-period opportunity",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T05:45:45.519068Z"
+    },
+    {
+      "key": "d90b3c1a707da6e9c39c06b9",
+      "url": "https://www.sportsnet.ca/nhl/article/stolarz-maple-leafs-use-late-game-resolve-to-hold-off-flyers",
+      "fingerprint": "c361909be97a50ff",
+      "title_norm": "stolarz, maple leafs use late-game resolve to hold off flyers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T05:45:45.688419Z"
     }
   ],
   "known_sources": [
