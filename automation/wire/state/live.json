@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T16:45:44.857611Z",
+  "updated_at": "2026-12-01T17:00:53.499515Z",
   "seen": [
     {
       "key": "a0a8a6cfad3365c7b1a31ca8",
@@ -19702,6 +19702,66 @@
       "source_id": "pod_nhl_fantasy_on_ice",
       "tier": 2,
       "seen_at": "2026-12-01T16:45:44.819445Z"
+    },
+    {
+      "key": "d70391bb4cc3ad6f743a550d",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-1-2026",
+      "fingerprint": "46ed09bec9076c11",
+      "title_norm": "on tap: bruins face avs on bergeron's big night",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T17:00:51.908835Z"
+    },
+    {
+      "key": "a1d1e4cea7f4f97aed940310",
+      "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
+      "fingerprint": "8bcbed84d43ce2f3",
+      "title_norm": "mcdavid making most of heavy workload with oilers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T17:00:52.148584Z"
+    },
+    {
+      "key": "f6b2a61b0417ee26c35c54ec",
+      "url": "https://www.nhl.com/news/us-hockey-hall-of-fame-inductees-bullish-on-us-hockey",
+      "fingerprint": "5ec7167e7434577c",
+      "title_norm": "ushhof inductees bullish on u.s. hockey after big year",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T17:00:52.480762Z"
+    },
+    {
+      "key": "064ccf604093158e559ce067",
+      "url": "https://www.nhl.com/news/coaches-room-new-jersey-devils-defending-moving-puck-better-since-acquiring-connor-hellebuyck",
+      "fingerprint": "7a758b5f2883a13f",
+      "title_norm": "coaches room: devils defending better with hellebuyck",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T17:00:52.492172Z"
+    },
+    {
+      "key": "67b0095d131b3895e540c3dd",
+      "url": "https://www.nhl.com/news/dima-zhilkin-ready-to-take-spotlight-at-chl-usa-prospects-challenge",
+      "fingerprint": "2d563725f2fb357d",
+      "title_norm": "zhilkin making case for no. 1 pick in 2027 nhl draft",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T17:00:52.824250Z"
+    },
+    {
+      "key": "b2a4f912f81ed8ff795eb7ad",
+      "url": "https://www.cbc.ca/news/canada/manitoba/carter-bear-ahl-grand-rapids-griffins-hockey-peguis-9.7436940",
+      "fingerprint": "3dc3d9b5adfd80d2",
+      "title_norm": "busloads of peguis first nation fans cheer on 'role model' bear",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-01T17:00:53.152487Z"
     }
   ],
   "known_sources": [
