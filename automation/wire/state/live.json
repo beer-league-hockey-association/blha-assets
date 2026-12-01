@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T21:00:43.707939Z",
+  "updated_at": "2026-12-01T21:15:42.584348Z",
   "seen": [
-    {
-      "key": "944ac3a6c4e7554ab7cd94e9",
-      "url": "https://www.nhl.com/news/winnipeg-jets-carolina-hurricanes-game-recap-november-1-2026",
-      "fingerprint": "c40956843722f239",
-      "title_norm": "kochetkov wins 10th straight to open season, hurricanes shut out jets",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-01T21:15:37.455683Z"
-    },
-    {
-      "key": "6784f07a0cfea6e47467fdd4",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-shut-out-by-hurricanes-red-hot-goalie-pyotr-kochetkov",
-      "fingerprint": "f6c365077f34e036",
-      "title_norm": "jets shut out by hurricanes' red-hot goalie pyotr kochetkov",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T21:15:38.043822Z"
-    },
     {
       "key": "901b7f4ddb125de0c8d20b5d",
       "url": "https://www.dailyfaceoff.com/players/news/isaiah-george/33251",
@@ -19822,6 +19802,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T20:45:49.532657Z"
+    },
+    {
+      "key": "f5657064781a6125954bbc9c",
+      "url": "https://theahl.com/news/patera-ahl-goaltender-month",
+      "fingerprint": "fb5d671721aefcaf",
+      "title_norm": "bruins' patera named ahl goaltender of the month for november",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-01T21:15:42.235334Z"
+    },
+    {
+      "key": "96b51b8d520cae6f13e1a5c3",
+      "url": "https://www.sportsnet.ca/nhl/article/how-the-simon-edvinsson-saga-ended-with-an-offer-sheet-and-what-comes-next",
+      "fingerprint": "6405761c9a2a6ce0",
+      "title_norm": "how the simon edvinsson saga ended with an offer sheet and what comes next",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T21:15:42.509077Z"
     }
   ],
   "known_sources": [
