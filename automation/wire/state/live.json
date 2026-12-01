@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T20:45:49.610620Z",
+  "updated_at": "2026-12-01T21:00:43.707939Z",
   "seen": [
-    {
-      "key": "978dfa1e07911880c55a146d",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/78e07a3d-caea-4ed5-b181-50f038aa7da6",
-      "fingerprint": "b42b568982176f4e",
-      "title_norm": "nhl on sportsnet: mammoth vs. flyers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T21:00:37.426925Z"
-    },
     {
       "key": "944ac3a6c4e7554ab7cd94e9",
       "url": "https://www.nhl.com/news/winnipeg-jets-carolina-hurricanes-game-recap-november-1-2026",
