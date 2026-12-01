@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T05:15:39.055340Z",
+  "updated_at": "2026-12-01T05:30:52.348142Z",
   "seen": [
-    {
-      "key": "24080d7f80a4646aba9660f2",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-fall-to-avalanche-after-makars-four-assist-night",
-      "fingerprint": "07f4e35154835a51",
-      "title_norm": "flames fall to avalanche after makar's four-assist night",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T05:30:36.740806Z"
-    },
     {
       "key": "4d8935796fe5c615c666ec80",
       "url": "https://www.nhl.com/news/pittsburgh-penguins-montreal-canadiens-game-recap-october-31-2026",
