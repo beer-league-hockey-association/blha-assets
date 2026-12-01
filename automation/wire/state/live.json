@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T00:45:36.270819Z",
+  "updated_at": "2026-12-01T01:00:48.857075Z",
   "seen": [
     {
       "key": "779a8fc40de3a101dc9f00e6",
@@ -19562,6 +19562,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T00:45:36.197395Z"
+    },
+    {
+      "key": "e823779000e18a6209a94f5b",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-give-anthem-singer-another-shot-after-flubbing-o-canada",
+      "fingerprint": "e78a3ba505026257",
+      "title_norm": "maple leafs give anthem singer another shot after flubbing o canada",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T01:00:48.784482Z"
     }
   ],
   "known_sources": [
