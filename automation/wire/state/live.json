@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T21:15:42.584348Z",
+  "updated_at": "2026-12-01T21:30:47.028488Z",
   "seen": [
     {
       "key": "901b7f4ddb125de0c8d20b5d",
@@ -19822,6 +19822,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T21:15:42.509077Z"
+    },
+    {
+      "key": "55385666dc855dbf0a52ad95",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-reinbacher-asserting-himself-building-confidence-with-each-game",
+      "fingerprint": "8bc30c51327109ae",
+      "title_norm": "canadiens' reinbacher asserting himself, building confidence with each game",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T21:30:46.945656Z"
     }
   ],
   "known_sources": [
