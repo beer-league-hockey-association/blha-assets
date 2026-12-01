@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T01:00:48.857075Z",
+  "updated_at": "2026-12-01T01:30:43.960540Z",
   "seen": [
-    {
-      "key": "779a8fc40de3a101dc9f00e6",
-      "url": "https://www.sportsnet.ca/nhl/article/kucherov-would-consider-trade-to-maple-leafs-or-canadiens",
-      "fingerprint": "8d411611aaf5bbfe",
-      "title_norm": "kucherov would consider trade to maple leafs or canadiens",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T01:30:34.604397Z"
-    },
-    {
-      "key": "2984eadec53fc3cc2310f919",
-      "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-could-kucherov-change-his-mind",
-      "fingerprint": "66035b49385cd1b6",
-      "title_norm": "saturday headlines: could kucherov change his mind?",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T01:30:34.947418Z"
-    },
-    {
-      "key": "284c30a557584354026c6672",
-      "url": "https://www.sportsnet.ca/nhl/article/red-wings-dylan-larkin-may-alter-trade-list",
-      "fingerprint": "359244555028687e",
-      "title_norm": "red wings' dylan larkin may alter trade list",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T01:30:35.538049Z"
-    },
     {
       "key": "d9b803e38d24d172b52557f6",
       "url": "https://www.nhl.com/news/toronto-maple-leafs-vancouver-canucks-game-recap-october-31-2026",
@@ -19572,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T01:00:48.784482Z"
+    },
+    {
+      "key": "1366861e791f43a707f9ff9c",
+      "url": "https://www.nhl.com/news/tj-oshie-finds-home-game-as-ushhof-induction-has-capital-flavor",
+      "fingerprint": "f33eac88ac98e126",
+      "title_norm": "ushhof induction has capital flavor with oshie, leonsis",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T01:30:43.827772Z"
     }
   ],
   "known_sources": [
