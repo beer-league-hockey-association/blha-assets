@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T18:15:42.608048Z",
+  "updated_at": "2026-12-01T18:30:41.814407Z",
   "seen": [
     {
       "key": "06474549079702f5985ba22b",
@@ -19752,6 +19752,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-01T18:15:42.478285Z"
+    },
+    {
+      "key": "320e61afbaae1b80db3b4764",
+      "url": "https://www.dailyfaceoff.com/players/news/james-snuggerud/31706",
+      "fingerprint": "8f1665dba3e1b706",
+      "title_norm": "jimmy snuggerud (stl) — snuggerud (upper-body) returned to practice on tuesday and will be a game-time decision vs. pittsburgh on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T18:30:41.453281Z"
+    },
+    {
+      "key": "2e3fac3eb600702fd7dd1277",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-carlo/2692",
+      "fingerprint": "0bfca806794c7db2",
+      "title_norm": "brandon carlo (stl) — carlo (lower-body) returned to practice on tuesday and will be a game-time decision vs. pittsburgh on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T18:30:41.735485Z"
     }
   ],
   "known_sources": [
