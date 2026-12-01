@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T19:00:51.762429Z",
+  "updated_at": "2026-12-01T19:15:43.915061Z",
   "seen": [
-    {
-      "key": "789e8723b906df5ac8bf1c85",
-      "url": "https://www.nhl.com/news/mcdavid-kaprizov-kochetkov-named-3-stars-of-the-month-for-october-2026",
-      "fingerprint": "bd4e9f24b17a0022",
-      "title_norm": "mcdavid, kaprizov, kochetkov named 3 stars of month",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-01T19:15:33.757351Z"
-    },
     {
       "key": "0dd9530c7c2a2a84b00e3d2d",
       "url": "https://www.sportsnet.ca/nhl/article/ducks-defenceman-nick-jensen-clears-waivers",
@@ -19752,6 +19742,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T19:00:51.719803Z"
+    },
+    {
+      "key": "fb841e2cdfdb54b7c5123c09",
+      "url": "https://www.nhl.com/news/gauthier-kaprizov-draisaitl-named-3-stars-of-month-for-november-2026",
+      "fingerprint": "bc25e9d2abfdbdc9",
+      "title_norm": "gauthier, kaprizov, draisaitl named 3 stars of month",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T19:15:43.396550Z"
+    },
+    {
+      "key": "3e1784e34484ca1c58c595f4",
+      "url": "https://theahl.com/news/bear-ahl-rookie-month",
+      "fingerprint": "4e19e538060cf744",
+      "title_norm": "griffins' bear named ahl rookie of the month for november",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-01T19:15:43.630401Z"
+    },
+    {
+      "key": "f4e30728cd696d67f08d809d",
+      "url": "https://www.dailyfaceoff.com/players/news/roger-mcqueen/37324",
+      "fingerprint": "d2d5fb209252a52b",
+      "title_norm": "roger mcqueen (ana) — mcqueen (illness) is out vs. minnesota on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T19:15:43.844263Z"
+    },
+    {
+      "key": "1841913b02ab3d00cd0afa3e",
+      "url": "https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet",
+      "fingerprint": "b30ed9447764125a",
+      "title_norm": "kraken sign red wings' simon edvinsson to offer sheet",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T19:15:43.865817Z"
     }
   ],
   "known_sources": [
