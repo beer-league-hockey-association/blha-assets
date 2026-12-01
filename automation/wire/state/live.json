@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T13:45:40.341020Z",
+  "updated_at": "2026-12-01T15:30:45.467216Z",
   "seen": [
     {
       "key": "da28021ae79e8d7a87af4406",
@@ -19582,6 +19582,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T09:30:47.630571Z"
+    },
+    {
+      "key": "16078e266af02153be442d61",
+      "url": "https://www.dailyfaceoff.com/players/news/martin-necas/2804",
+      "fingerprint": "55faaf3bd6d9dca0",
+      "title_norm": "martin necas (col) — necas (lower-body) is not travelling with the team on their current road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T15:30:45.364192Z"
     }
   ],
   "known_sources": [
