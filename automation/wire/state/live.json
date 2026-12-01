@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T16:00:51.949597Z",
+  "updated_at": "2026-12-01T16:15:41.006192Z",
   "seen": [
     {
       "key": "da28021ae79e8d7a87af4406",
@@ -19622,6 +19622,56 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-01T16:00:51.814443Z"
+    },
+    {
+      "key": "d3a6f0346b74f2138f31e658",
+      "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
+      "fingerprint": "4415eff104375b99",
+      "title_norm": "victor hedman (tbl) — hedman (undisclosed) will likely remain out on wednesday vs. montreal.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:15:39.748731Z"
+    },
+    {
+      "key": "f2ee331c5a848213ed5fcd7d",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "7ba02fd5c9cb94aa",
+      "title_norm": "brandon hagel (tbl) — hagel (lower-body) will likely remain out for wednesday's game vs. montreal.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:15:40.038780Z"
+    },
+    {
+      "key": "a0b7c6f7902cfc9ca296d109",
+      "url": "https://www.dailyfaceoff.com/players/news/erik-cernak/2749",
+      "fingerprint": "8a98f6a7f7d6c301",
+      "title_norm": "erik cernak (tbl) — cernak (illness) is unlikely to play on wednesday vs. montreal.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:15:40.323218Z"
+    },
+    {
+      "key": "25920b78647c802b4e55d3b6",
+      "url": "https://www.sportsnet.ca/nhl/article/capitals-head-coach-spencer-carbery-out-vs-canucks-with-illness",
+      "fingerprint": "63f6b3666dce9bbe",
+      "title_norm": "capitals head coach spencer carbery out vs. canucks with illness",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:15:40.710116Z"
+    },
+    {
+      "key": "8045324c1a76c026ea114455",
+      "url": "https://www.sportsnet.ca/erik-cernak/article/lightnings-kucherov-hedman-likely-out-vs-canadiens",
+      "fingerprint": "65c651595b6d1ce0",
+      "title_norm": "lightning's kucherov, hedman likely out vs. canadiens",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:15:40.953823Z"
     }
   ],
   "known_sources": [
