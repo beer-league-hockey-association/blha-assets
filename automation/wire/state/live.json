@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T17:15:45.560136Z",
+  "updated_at": "2026-12-01T17:30:43.742478Z",
   "seen": [
-    {
-      "key": "aa8ec6efc1fad90fde1184c5",
-      "url": "https://www.dailyfaceoff.com/players/news/isaac-howard/33270",
-      "fingerprint": "ff18c72bf0e11971",
-      "title_norm": "isaac howard (edm) — howard (lower-body) will not play on sunday and will be re-evaluted; but it's believed that he avoided serious injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-01T17:30:38.880154Z"
-    },
     {
       "key": "9fd1a7d662cb08465f578224",
       "url": "https://www.nhl.com/news/jacob-fowler-named-nhl-rookie-of-the-month-for-november-2026",
