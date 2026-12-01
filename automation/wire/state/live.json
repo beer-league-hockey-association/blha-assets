@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T15:30:45.467216Z",
+  "updated_at": "2026-12-01T16:00:51.949597Z",
   "seen": [
     {
       "key": "da28021ae79e8d7a87af4406",
@@ -19592,6 +19592,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-01T15:30:45.364192Z"
+    },
+    {
+      "key": "b5b520af473ac5b078baed1a",
+      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
+      "fingerprint": "82b7fa2777143365",
+      "title_norm": "nikita kucherov (tbl) — kucherov (undisclosed) will likely miss wednesday's game vs. montreal.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:00:50.430101Z"
+    },
+    {
+      "key": "8011a548bc1b2c5a6ad46629",
+      "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
+      "fingerprint": "8b5628eaff84cdc4",
+      "title_norm": "anthony cirelli (tbl) — cirelli (undisclosed) left practice early on tuesday and is questionable for wednesday vs. montreal.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:00:51.575837Z"
+    },
+    {
+      "key": "f36ad2deba9a673a5b4d7b1f",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-1-2026",
+      "fingerprint": "7e90967107ddd0ac",
+      "title_norm": "status report: hughes could return for wild tonight",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T16:00:51.814443Z"
     }
   ],
   "known_sources": [
