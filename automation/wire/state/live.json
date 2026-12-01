@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T20:00:44.074208Z",
+  "updated_at": "2026-12-01T20:15:47.354866Z",
   "seen": [
     {
       "key": "544f0c525943a050b1e80f0a",
@@ -19812,6 +19812,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-01T20:00:43.967588Z"
+    },
+    {
+      "key": "36e2b9f65b52d6af0987f317",
+      "url": "https://www.nhl.com/news/simon-edvinsson-signs-two-year-offer-sheet-with-seattle-kraken",
+      "fingerprint": "ff6ae8d16db6d374",
+      "title_norm": "edvinsson signs offer sheet with kraken: report",
+      "channel": "nhl-transactions",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T20:15:47.277330Z"
     }
   ],
   "known_sources": [
