@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T23:00:54.894342Z",
+  "updated_at": "2026-12-01T23:15:43.441809Z",
   "seen": [
-    {
-      "key": "9ebd24f97c2f781cdb0b788d",
-      "url": "https://www.nhl.com/news/scott-arniel-not-concerned-about-his-job-status-as-winnipeg-jets-struggle",
-      "fingerprint": "5ae39f57de01f4ec",
-      "title_norm": "arniel not concerned about job security as jets coach",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-01T23:15:30.879182Z"
-    },
-    {
-      "key": "45ebe6499d4f1168a8dfda5a",
-      "url": "https://www.nhl.com/news/topic/trade-coverage/shane-wright-traded-to-nashville-predators-by-seattle-kraken-for-matthew-wood",
-      "fingerprint": "8e3117208d6a0447",
-      "title_norm": "wright traded to predators by kraken for wood",
-      "channel": "nhl-transactions",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-01T23:15:30.881192Z"
-    },
     {
       "key": "e9b367cfe8bde4717db0724d",
       "url": "https://www.sportsnet.ca/nhl/article/two-early-goals-lift-wild-to-win-over-capitals",
