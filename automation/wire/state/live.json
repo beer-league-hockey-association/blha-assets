@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T23:15:43.441809Z",
+  "updated_at": "2026-12-01T23:45:40.237268Z",
   "seen": [
-    {
-      "key": "e9b367cfe8bde4717db0724d",
-      "url": "https://www.sportsnet.ca/nhl/article/two-early-goals-lift-wild-to-win-over-capitals",
-      "fingerprint": "9cdd60552c292f4b",
-      "title_norm": "two early goals lift wild to win over capitals",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T23:30:41.531866Z"
-    },
-    {
-      "key": "0bf92e2ba34d8a2a41dd87fa",
-      "url": "https://www.nhl.com/news/minnesota-wild-washington-capitals-game-recap-november-1-2026",
-      "fingerprint": "6f0e6bd7852ff3cb",
-      "title_norm": "wallstedt makes 26 saves, wild pull away from capitals",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-01T23:45:37.201232Z"
-    },
-    {
-      "key": "787ee40c8e4206308e86070a",
-      "url": "https://www.sportsnet.ca/nhl/video/oilers-mcdavid-flies-by-rangers-defence-to-score-in-opening-minute",
-      "fingerprint": "5d7de39b2bb6f66e",
-      "title_norm": "oilers' mcdavid flies by rangers defence to score in opening minute",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T23:45:37.430331Z"
-    },
     {
       "key": "bbd17744dfe8918781461760",
       "url": "https://www.nhl.com/news/utah-mammoth-philadelphia-flyers-game-recap-november-1-2026",
@@ -19762,6 +19732,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T21:30:46.945656Z"
+    },
+    {
+      "key": "9de1cbb1874c90c36a291bf6",
+      "url": "https://www.dailyfaceoff.com/players/news/ze-ev-buium/33153",
+      "fingerprint": "39dda00e2162bb62",
+      "title_norm": "zeev buium (van) — buium (lower-body) will not play on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T23:45:39.716581Z"
+    },
+    {
+      "key": "425044a78352fd35caa952b9",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson-d/36406",
+      "fingerprint": "eb5b3bee6c666b17",
+      "title_norm": "elias nils pettersson (van) — pettersson (upper-body) will not play tuesday in washington.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T23:45:39.949098Z"
+    },
+    {
+      "key": "1ca3e0dad4c9f116b5bbacc3",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-salvage-their-season-with-a-november-to-remember",
+      "fingerprint": "2572f45a518f2147",
+      "title_norm": "jets salvage their season with a november to remember",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T23:45:40.152049Z"
     }
   ],
   "known_sources": [
