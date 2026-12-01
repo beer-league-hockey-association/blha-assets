@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T20:30:41.356881Z",
+  "updated_at": "2026-12-01T20:45:49.610620Z",
   "seen": [
-    {
-      "key": "544f0c525943a050b1e80f0a",
-      "url": "https://www.dailyfaceoff.com/players/news/john-marino/25570",
-      "fingerprint": "73993fdb67a3f059",
-      "title_norm": "john marino (uta) — marino (upper-body) has been placed on ir retroactive to october 17th.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-01T20:42:43.711734Z"
-    },
-    {
-      "key": "a62fdcb95d7d35bdd17b5afa",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-carcone/3864",
-      "fingerprint": "16416d637950ba90",
-      "title_norm": "michael carcone (uta) — carcone (upper-body) has been activated from ir and will play on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-01T20:42:44.124940Z"
-    },
-    {
-      "key": "3b8acf9dd1529333dec7f6eb",
-      "url": "https://www.dailyfaceoff.com/players/news/kailer-yamamoto/2796",
-      "fingerprint": "22a8a608a5477dc5",
-      "title_norm": "kailer yamamoto (uta) — yamamoto (upper-body) is day-to-day and will not play on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-01T20:42:44.369926Z"
-    },
     {
       "key": "978dfa1e07911880c55a146d",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/78e07a3d-caea-4ed5-b181-50f038aa7da6",
@@ -19832,6 +19802,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T20:30:41.216677Z"
+    },
+    {
+      "key": "0022d25f10bc7785128fc744",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-linus-ullmark-ottawa-senators-2026-27",
+      "fingerprint": "c409f99c6497c32e",
+      "title_norm": "edge stats: ullmark emerges as vezina contender",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-01T20:45:48.927896Z"
+    },
+    {
+      "key": "f9c0fb015e658f60116c7228",
+      "url": "https://www.sportsnet.ca/nhl/video/what-does-kraken-offer-sheet-mean-for-edvinsson-and-red-wings",
+      "fingerprint": "4736a14b3fcc65e6",
+      "title_norm": "what does kraken offer sheet mean for edvinsson and red wings?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T20:45:49.213643Z"
+    },
+    {
+      "key": "06601d07ccc6e6ce4b4cffe8",
+      "url": "https://www.sportsnet.ca/juniors/article/nine-players-to-watch-at-the-chl-usa-prospects-challenge",
+      "fingerprint": "619fa18f56c31e29",
+      "title_norm": "nine players to watch at the chl-usa prospects challenge",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T20:45:49.532657Z"
     }
   ],
   "known_sources": [
