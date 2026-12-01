@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T00:00:49.779517Z",
+  "updated_at": "2026-12-01T00:15:39.914814Z",
   "seen": [
-    {
-      "key": "d765fc0c806cd3fe09e51b48",
-      "url": "https://www.nhl.com/news/tampa-bay-lightning-nikita-kucherov-contract-his-business-say-teammates",
-      "fingerprint": "2497e9f26ee021af",
-      "title_norm": "kucherov's contract 'his business' say teammates",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-01T00:15:37.546175Z"
-    },
-    {
-      "key": "934ad13c5a0ea3cff7ca5620",
-      "url": "https://www.sportsnet.ca/nhl/video/canadiens-kapanen-anderson-stun-penguins-with-two-goals-in-24-seconds",
-      "fingerprint": "e0585301c2669f6f",
-      "title_norm": "canadiens' kapanen, anderson stun penguins with two goals in 24 seconds",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T00:15:37.739302Z"
-    },
     {
       "key": "779a8fc40de3a101dc9f00e6",
       "url": "https://www.sportsnet.ca/nhl/article/kucherov-would-consider-trade-to-maple-leafs-or-canadiens",
@@ -19522,6 +19502,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-11-30T23:45:48.072627Z"
+    },
+    {
+      "key": "5543020d853e880bd5957dd3",
+      "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
+      "fingerprint": "70e8cc08398e2a87",
+      "title_norm": "mikhail sergachev (uta) — the mammoth have placed mikhail sergachev (lower-body) on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T00:15:39.526115Z"
+    },
+    {
+      "key": "ab1926492c660741508a931e",
+      "url": "https://www.dailyfaceoff.com/players/news/artem-duda/36382",
+      "fingerprint": "07f9fe9b4c00159e",
+      "title_norm": "artem duda (uta) — the mammoth have activated artem duda (lower-body) from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T00:15:39.847925Z"
     }
   ],
   "known_sources": [
