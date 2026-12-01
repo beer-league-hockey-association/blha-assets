@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T16:15:41.006192Z",
+  "updated_at": "2026-12-01T16:30:48.013162Z",
   "seen": [
-    {
-      "key": "da28021ae79e8d7a87af4406",
-      "url": "https://www.sportsnet.ca/nhl/article/bruins-nikita-zadorov-fined-5000-for-roughing-blackhawks-alex-vlasic",
-      "fingerprint": "50254285b4b7b142",
-      "title_norm": "bruins' nikita zadorov fined $5,000 for roughing blackhawks' alex vlasic",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T16:26:50.748213Z"
-    },
     {
       "key": "c18746da6fadcb84a73f82e8",
       "url": "https://www.nhl.com/news/boston-bruins-goalie-michael-dipietro-went-through-hell-on-road-to-nhl",
@@ -19672,6 +19662,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T16:15:40.953823Z"
+    },
+    {
+      "key": "3c3e66ad9cf67a933440d95e",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson-d/36406",
+      "fingerprint": "e66dbffe8bf56326",
+      "title_norm": "elias nils pettersson (van) — elias (d) pettersson is a game-time decision in washington with an undisclosed injury on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:30:47.586432Z"
+    },
+    {
+      "key": "dd387af79abca51e2047bb0b",
+      "url": "https://www.dailyfaceoff.com/players/news/mason-appleton/4582",
+      "fingerprint": "839929f9da12dddc",
+      "title_norm": "mason appleton (det) — appleton (undisclosed) will be out vs. calgary on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T16:30:47.917234Z"
     }
   ],
   "known_sources": [
