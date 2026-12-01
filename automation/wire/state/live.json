@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T18:45:41.228472Z",
+  "updated_at": "2026-12-01T19:00:51.762429Z",
   "seen": [
     {
       "key": "789e8723b906df5ac8bf1c85",
@@ -19742,6 +19742,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-01T18:30:41.735485Z"
+    },
+    {
+      "key": "d093c7f7d77ad41f367c1c1f",
+      "url": "https://www.sportsnet.ca/nhl/article/real-kyper-vs-bourne-should-mckenna-be-on-matthews-line-for-maple-leafs",
+      "fingerprint": "0b2a1576deb59e4c",
+      "title_norm": "real kyper vs. bourne: should mckenna be on matthews' line for maple leafs?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T19:00:51.719803Z"
     }
   ],
   "known_sources": [
