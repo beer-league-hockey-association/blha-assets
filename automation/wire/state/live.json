@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T09:30:47.704544Z",
+  "updated_at": "2026-12-01T13:45:40.341020Z",
   "seen": [
-    {
-      "key": "bdeec976a04c8f08294899b3",
-      "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-lightning-wild-cant-risk-losing-stars-for-nothing",
-      "fingerprint": "ffe70e04974ea308",
-      "title_norm": "sunday overreactions: lightning, wild can't risk losing stars for nothing",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T13:45:31.837606Z"
-    },
     {
       "key": "da28021ae79e8d7a87af4406",
       "url": "https://www.sportsnet.ca/nhl/article/bruins-nikita-zadorov-fined-5000-for-roughing-blackhawks-alex-vlasic",
