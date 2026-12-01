@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T00:15:39.914814Z",
+  "updated_at": "2026-12-01T00:30:39.989266Z",
   "seen": [
     {
       "key": "779a8fc40de3a101dc9f00e6",
@@ -19522,6 +19522,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-01T00:15:39.847925Z"
+    },
+    {
+      "key": "fcbf48b491234e95657f7f19",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
+      "fingerprint": "0dc3fe76704fab67",
+      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) will not play monday in winnipeg.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T00:30:39.259890Z"
+    },
+    {
+      "key": "fc8a792ac07a7a6772c42e83",
+      "url": "https://watch.sportsnet.ca/event/Philadelphia_Toronto_230588",
+      "fingerprint": "a9f356a1437dfadb",
+      "title_norm": "monday night hockey on sportsnet+: maple leafs vs. flyers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T00:30:39.604095Z"
+    },
+    {
+      "key": "8f34d38b8bf0a43f16861782",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/57d91b21-3320-4cee-8bfa-4c5b55f1aff9",
+      "fingerprint": "66a5f8089f5ef8f6",
+      "title_norm": "monday night hockey: jets vs. blackhawks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T00:30:39.929594Z"
     }
   ],
   "known_sources": [
