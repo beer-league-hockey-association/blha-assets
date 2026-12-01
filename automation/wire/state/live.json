@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T17:30:43.742478Z",
+  "updated_at": "2026-12-01T17:45:40.143281Z",
   "seen": [
     {
       "key": "9fd1a7d662cb08465f578224",
@@ -19722,6 +19722,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-01T17:15:45.432357Z"
+    },
+    {
+      "key": "db524838989a5c53d8a30920",
+      "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
+      "fingerprint": "21ce6d13b16cda70",
+      "title_norm": "zach benson (buf) — benson (upper-body) will remain out on tuesday but is an option to return on thursday vs. calgary.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-01T17:45:39.479042Z"
+    },
+    {
+      "key": "8f6ed6e544d6f1c007825c22",
+      "url": "https://www.sportsnet.ca/nhl/article/how-oilers-reliance-on-superstars-lack-of-depth-could-backfire",
+      "fingerprint": "1c73e98f996eb450",
+      "title_norm": "how oilers' reliance on superstars, lack of depth could backfire",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-01T17:45:40.050280Z"
     }
   ],
   "known_sources": [
