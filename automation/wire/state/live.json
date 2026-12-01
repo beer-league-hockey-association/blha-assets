@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T02:15:39.054456Z",
+  "updated_at": "2026-12-01T02:45:38.821285Z",
   "seen": [
-    {
-      "key": "4b3faee09c7c2402d85377d7",
-      "url": "https://www.sportsnet.ca/nhl/article/tage-thompson-scores-twice-in-sabres-win-over-kings",
-      "fingerprint": "711326ff1045f682",
-      "title_norm": "nhl roundup: tage thompson scores twice in sabres' win over kings",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-01T02:45:32.069649Z"
-    },
     {
       "key": "c455bd83f9c94def87c38c12",
       "url": "https://www.nhl.com/news/columbus-blue-jackets-dallas-stars-game-recap-october-31-2026",
