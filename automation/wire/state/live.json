@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T03:00:50.758370Z",
+  "updated_at": "2026-12-02T03:15:43.469724Z",
   "seen": [
-    {
-      "key": "91a005f27c66d07ffd2cf7a0",
-      "url": "https://www.sportsnet.ca/nhl/article/mcdavid-becomes-fastest-player-in-nhl-history-to-reach-30-assists-in-a-season",
-      "fingerprint": "802072ccb2561ed5",
-      "title_norm": "mcdavid becomes fastest player in nhl history to reach 30 assists in a season",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T03:15:36.222480Z"
-    },
     {
       "key": "028d2b7d14bdbc58767578b9",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-journeyman-matt-tomkins-earns-win-in-first-msg-start",
@@ -19772,6 +19762,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-02T03:00:50.606254Z"
+    },
+    {
+      "key": "d392b5294f9d27e69fe2ffc7",
+      "url": "https://www.nhl.com/news/florida-panthers-new-york-islanders-game-recap-december-1-2026",
+      "fingerprint": "6b5aa62e4377f24b",
+      "title_norm": "b. tkachuk scores twice, panthers stay hot against isles",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T03:15:43.071873Z"
+    },
+    {
+      "key": "51f5526aabf21f97151159b0",
+      "url": "https://www.nhl.com/news/calgary-flames-detroit-red-wings-game-recap-december-1-2026",
+      "fingerprint": "b5559e1ae0a1b02a",
+      "title_norm": "cooley makes 29 saves, flames hold off red wings",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T03:15:43.258056Z"
+    },
+    {
+      "key": "424a24c2112b340ecf165e02",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-strike-in-36-seconds-close-road-trip-with-win-over-red-wings",
+      "fingerprint": "27e7fb29b968cba7",
+      "title_norm": "flames strike in 36 seconds, close road trip with win over red wings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T03:15:43.430850Z"
     }
   ],
   "known_sources": [
