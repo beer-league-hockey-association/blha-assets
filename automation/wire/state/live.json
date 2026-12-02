@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T15:15:47.728484Z",
+  "updated_at": "2026-12-02T15:45:44.864898Z",
   "seen": [
-    {
-      "key": "a4bf1d7cffe39d86dc03df22",
-      "url": "https://www.dailyfaceoff.com/players/news/kirby-dach/29585",
-      "fingerprint": "ef6c911385a48ad2",
-      "title_norm": "kirby dach (mtl) — dach (illness) will miss monday's practice.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T15:30:53.652116Z"
-    },
     {
       "key": "03a75d52078a8cdb7a3086d5",
       "url": "https://theahl.com/news/allard-suspended-26nov02",
