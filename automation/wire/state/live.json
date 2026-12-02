@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T23:00:42.289794Z",
+  "updated_at": "2026-12-02T23:45:41.341593Z",
   "seen": [
     {
       "key": "217de001f6f739c0b4c88090",
@@ -19862,6 +19862,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T21:01:00.203060Z"
+    },
+    {
+      "key": "ff2cb12e23049e87fcdb3360",
+      "url": "https://www.nhl.com/news/sergei-bobrovsky-to-face-florida-panthers-for-first-time-since-joining-toronto-maple-leafs",
+      "fingerprint": "013d73fc5b1c29d2",
+      "title_norm": "bobrovsky set to face panthers with maple leafs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T23:45:41.182976Z"
     }
   ],
   "known_sources": [
