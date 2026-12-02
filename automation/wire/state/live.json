@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T10:15:37.031595Z",
+  "updated_at": "2026-12-02T10:30:42.558885Z",
   "seen": [
-    {
-      "key": "2f1c928cb19fed54781eef70",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-6-e3ritbe",
-      "fingerprint": "e173346a8e4b432c",
-      "title_norm": "puzzling players: what do we do with these guys? | fantasy hockey week 6",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-02T10:15:38.001499Z"
-    },
     {
       "key": "46aa9fe802afc5fffc688168",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-notebook-texier-confident-guhle-throwing-it-back-kreider-coming",
