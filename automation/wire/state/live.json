@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T01:15:47.910230Z",
+  "updated_at": "2026-12-02T01:45:38.294098Z",
   "seen": [
-    {
-      "key": "60c97a875bb7ab539dda43a0",
-      "url": "https://www.nhl.com/news/keith-tkachuk-powered-way-to-hockey-hall-of-fame",
-      "fingerprint": "c186c12f57d38e78",
-      "title_norm": "tkachuk powered way to hockey hall of fame",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-02T01:45:34.823091Z"
-    },
     {
       "key": "2d68321b96a9b1c47e58842a",
       "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-has-goal-and-assist-to-lead-oilers-past-rangers",
@@ -19782,6 +19772,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T01:15:47.856347Z"
+    },
+    {
+      "key": "4332f303dbc8d3b94874ab69",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-legend-patrice-bergeron-has-no-37-raised-to-td-garden-rafters",
+      "fingerprint": "dcc0ddff5c06cd0b",
+      "title_norm": "bruins legend patrice bergeron has no. 37 raised to td garden rafters",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T01:45:38.217087Z"
     }
   ],
   "known_sources": [
