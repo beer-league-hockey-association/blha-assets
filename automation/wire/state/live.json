@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T03:45:42.749801Z",
+  "updated_at": "2026-12-02T04:00:47.691821Z",
   "seen": [
     {
       "key": "d50e60ddddedb18800e5f12e",
@@ -19792,6 +19792,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-02T03:30:44.929139Z"
+    },
+    {
+      "key": "4b21bac9798f5352a6a8bc73",
+      "url": "https://www.nhl.com/news/boston-bruins-retire-patrice-bergeron-number-37",
+      "fingerprint": "d1f87bf0ae8d1c18",
+      "title_norm": "emotional bergeron has number retired by bruins",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T04:00:47.615794Z"
     }
   ],
   "known_sources": [
