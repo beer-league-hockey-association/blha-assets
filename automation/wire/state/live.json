@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T18:45:39.016906Z",
+  "updated_at": "2026-12-02T19:01:00.370076Z",
   "seen": [
-    {
-      "key": "3d50c15b40b91cafc499a2c8",
-      "url": "https://www.dailyfaceoff.com/players/news/a-j-greer/2706",
-      "fingerprint": "829054b05e1f7751",
-      "title_norm": "a.j. greer (ana) — greer has been placed on ir with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T18:45:40.148847Z"
-    },
     {
       "key": "f1c8b92575f7014eeb5204f9",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-place-forward-bo-groulx-on-waivers",
@@ -19892,6 +19882,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T18:26:12.078889Z"
+    },
+    {
+      "key": "817733da8680c96e4ffbe890",
+      "url": "https://www.dailyfaceoff.com/players/news/berkly-catton/36542",
+      "fingerprint": "40405981d3b7ffc1",
+      "title_norm": "berkly catton (sea) — catton (fractured patella) will be out for the next 5+ months as he recovers from a successful surgery.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T19:00:59.999033Z"
+    },
+    {
+      "key": "dc98e2e6015cc522742388de",
+      "url": "https://theahl.com/news/barracuda-sharks-joe-will-hockey-fights-cancer",
+      "fingerprint": "4e317c021ce0f8dc",
+      "title_norm": "will thankful for early diagnosis, second chance",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-02T19:01:00.260669Z"
     }
   ],
   "known_sources": [
