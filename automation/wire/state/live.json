@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T19:01:00.370076Z",
+  "updated_at": "2026-12-02T19:15:47.356004Z",
   "seen": [
     {
       "key": "f1c8b92575f7014eeb5204f9",
@@ -19902,6 +19902,36 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-02T19:01:00.260669Z"
+    },
+    {
+      "key": "e6a8582e5035315916e0dadb",
+      "url": "https://www.dailyfaceoff.com/players/news/daniil-but/38459",
+      "fingerprint": "a69c048a99ff073c",
+      "title_norm": "daniil but (uta) — but (undisclosed) will be a game-time decision vs. winnipeg on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T19:15:46.340857Z"
+    },
+    {
+      "key": "a913c020eb9431a1a29ef2fc",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
+      "fingerprint": "414e9aad82c23a4a",
+      "title_norm": "logan cooley (uta) — cooley (undisclosed) will be a game-time decision vs. winnipeg on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T19:15:46.810250Z"
+    },
+    {
+      "key": "d80a135cb97d3de98283b78d",
+      "url": "https://www.sportsnet.ca/nhl/article/krakens-berkly-catton-out-at-least-five-months",
+      "fingerprint": "42441c8307c69021",
+      "title_norm": "kraken's berkly catton out at least five months",
+      "channel": "breaking-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T19:15:47.178506Z"
     }
   ],
   "known_sources": [
