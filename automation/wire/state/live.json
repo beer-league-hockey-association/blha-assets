@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T21:01:00.285155Z",
+  "updated_at": "2026-12-02T22:00:47.014969Z",
   "seen": [
-    {
-      "key": "700f8c14497545cf65eb68ff",
-      "url": "https://www.sportsnet.ca/nhl/article/cowan-matthews-reunite-as-maple-leafs-shuffle-lines-for-mammoth-test",
-      "fingerprint": "3c39bb3dca65a58b",
-      "title_norm": "cowan, matthews reunite as maple leafs shuffle lines for mammoth test",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T21:45:40.017756Z"
-    },
-    {
-      "key": "44e69bcd2390fc8afac07bd1",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-rumour-roundup-breaking-down-the-nikita-kucherov-situation",
-      "fingerprint": "382ba15ec7e65049",
-      "title_norm": "breaking down the nikita kucherov situation",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T22:00:41.007949Z"
-    },
     {
       "key": "ef23a6e037b79fc3289ab921",
       "url": "https://www.coloradoeagles.com/news/detail/from-sweden-to-the-states-gustav-stjernbergs-journey-to-the-ahl",
