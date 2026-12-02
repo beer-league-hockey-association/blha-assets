@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T06:30:47.272424Z",
+  "updated_at": "2026-12-02T10:15:37.031595Z",
   "seen": [
-    {
-      "key": "a84a4358a89b437965e2204a",
-      "url": "https://www.nhl.com/news/ottawa-senators-anaheim-ducks-game-recap-november-1-2026",
-      "fingerprint": "45d33fe5c44e2cf5",
-      "title_norm": "ducks race past senators, powered by gauthier hat trick",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-02T10:15:36.795033Z"
-    },
     {
       "key": "2f1c928cb19fed54781eef70",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-6-e3ritbe",
