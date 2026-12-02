@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T19:15:47.356004Z",
+  "updated_at": "2026-12-02T19:30:51.906568Z",
   "seen": [
-    {
-      "key": "f1c8b92575f7014eeb5204f9",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-place-forward-bo-groulx-on-waivers",
-      "fingerprint": "1fca4534f142ea97",
-      "title_norm": "maple leafs place forward bo groulx on waivers",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T19:30:46.357650Z"
-    },
     {
       "key": "bc9406afd83f0c3e44fab928",
       "url": "https://www.nhl.com/news/hometown-remix-jerseys-bring-fresh-hyperlocal-look-to-32-nhl-teams",
@@ -19932,6 +19922,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T19:15:47.178506Z"
+    },
+    {
+      "key": "af2c8b57e4407b7fdbb6ba84",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
+      "fingerprint": "eea488ae624acc77",
+      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) has a chance to return on thursday vs. nashville.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T19:30:51.774525Z"
     }
   ],
   "known_sources": [
