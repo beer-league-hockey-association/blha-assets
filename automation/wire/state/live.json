@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T04:00:47.691821Z",
+  "updated_at": "2026-12-02T04:15:38.249302Z",
   "seen": [
-    {
-      "key": "d50e60ddddedb18800e5f12e",
-      "url": "https://www.sportsnet.ca/nhl/article/cutter-gauthier-has-hat-trick-in-ducks-victory-over-senators",
-      "fingerprint": "b5737789e5485e20",
-      "title_norm": "cutter gauthier has hat trick in ducks' victory over senators",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T04:15:32.236501Z"
-    },
     {
       "key": "0cba523dc2c9247209bb7028",
       "url": "https://www.nhl.com/news/nhl-chat-room-steven-stamkos-talks-predators-former-lightning-teammate-nikita-kucherov",
@@ -19802,6 +19792,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-02T04:00:47.615794Z"
+    },
+    {
+      "key": "5d8e931174d962a7e395dab8",
+      "url": "https://www.nhl.com/news/colorado-avalanche-boston-bruins-game-recap-december-1-2026",
+      "fingerprint": "da47de4fb9504f74",
+      "title_norm": "makar, landeskog propel avalanche past bruins for fifth straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T04:15:37.984158Z"
+    },
+    {
+      "key": "fb3c539e68bcf0b8fa3e0f11",
+      "url": "https://www.sportsnet.ca/nhl/article/golden-knights-rookie-connelly-injured-in-collision-with-kings-kempe",
+      "fingerprint": "86a2792fe66261e8",
+      "title_norm": "golden knights rookie connelly injured in collision with kings' kempe",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T04:15:38.169590Z"
     }
   ],
   "known_sources": [
