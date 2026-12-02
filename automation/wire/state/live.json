@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T17:45:39.997172Z",
+  "updated_at": "2026-12-02T18:00:56.498112Z",
   "seen": [
-    {
-      "key": "e9339c853b29a06c59259213",
-      "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
-      "fingerprint": "d3365acb9fd66aad",
-      "title_norm": "zach benson (buf) — benson (undisclosed) missed practice on monday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T17:45:40.876932Z"
-    },
-    {
-      "key": "24d67ead4b553b045805aea3",
-      "url": "https://www.dailyfaceoff.com/players/news/bowen-byram/28523",
-      "fingerprint": "dcae56e14efe97df",
-      "title_norm": "bowen byram (chi) — byram (upper-body) has yet to be cleared to return to chicago's practices.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T17:45:41.051407Z"
-    },
-    {
-      "key": "ed80f2527c8429040720e859",
-      "url": "https://www.dailyfaceoff.com/players/news/evan-rodrigues/2620",
-      "fingerprint": "57df7f7a2e31574d",
-      "title_norm": "evan rodrigues (njd) — rodrigues (illness) missed practice on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T18:00:50.567534Z"
-    },
-    {
-      "key": "4480d93d5622e6801d50f2fc",
-      "url": "https://www.sportsnet.ca/nhl/article/lightnings-kucherov-says-trade-request-was-due-to-poor-communication-and-respect",
-      "fingerprint": "b0c893b8f0c17ce9",
-      "title_norm": "lightning's kucherov says trade request was due to 'poor communication and respect'",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T18:00:50.597553Z"
-    },
-    {
-      "key": "da23640ef269e0551b793978",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-tab-sergei-bobrovsky-for-start-against-mammoth",
-      "fingerprint": "fb2133e5989f08b1",
-      "title_norm": "maple leafs tab sergei bobrovsky for start against mammoth",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T18:00:50.874363Z"
-    },
     {
       "key": "1900e96784773b04be2af7ab",
       "url": "https://www.nhl.com/news/thompson-jarry-carlsson-named-nhl-3-stars-of-week-november-2-2026",
@@ -19972,6 +19922,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T17:45:39.694472Z"
+    },
+    {
+      "key": "2309b4317bacbea3b2c31ab4",
+      "url": "https://www.dailyfaceoff.com/players/news/william-eklund/34666",
+      "fingerprint": "ebed849c29b4c4dd",
+      "title_norm": "william eklund (ott) — eklund (ankle) resumed skating and is hopeful to return after christmas.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T18:00:56.211255Z"
+    },
+    {
+      "key": "f6ee6d861f24c0afd3bd38f1",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
+      "fingerprint": "b95b0b12b932683e",
+      "title_norm": "logan cooley (uta) — cooley (undisclosed) is expected to return vs. winnipeg on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T18:00:56.371747Z"
     }
   ],
   "known_sources": [
