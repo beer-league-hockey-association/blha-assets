@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T00:15:37.274844Z",
+  "updated_at": "2026-12-02T00:45:40.923345Z",
   "seen": [
-    {
-      "key": "92a5a6d2a68f884e3111a437",
-      "url": "https://www.dailyfaceoff.com/players/news/pavel-mintyukov/34372",
-      "fingerprint": "1c2da1fb4b2cf829",
-      "title_norm": "pavel mintyukov (ana) — mintyukov (lower-body) has been activated from ir and will play on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T00:30:42.412936Z"
-    },
-    {
-      "key": "66d5e76b31ce89328728dd71",
-      "url": "https://lakingsinsider.com/2026/11/01/martin-chromiaks-impressive-debut-put-the-focus-on-how-he-was-playing-not-just-that-he-was-playing",
-      "fingerprint": "4911025149bbcf7d",
-      "title_norm": "chromiak impressive in long-awaited nhl debut",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-02T00:45:37.426604Z"
-    },
     {
       "key": "60c97a875bb7ab539dda43a0",
       "url": "https://www.nhl.com/news/keith-tkachuk-powered-way-to-hockey-hall-of-fame",
@@ -19782,6 +19762,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T00:15:37.162045Z"
+    },
+    {
+      "key": "aba583303f1234da6f5ae1e4",
+      "url": "https://www.dailyfaceoff.com/players/news/colton-dach/32903",
+      "fingerprint": "dd2b4ad2b3245e2a",
+      "title_norm": "colton dach (edm) — dach (undisclosed) is on the ice for warmups and is expected to play tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T00:45:40.803933Z"
     }
   ],
   "known_sources": [
