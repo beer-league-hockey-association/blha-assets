@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T13:45:46.994858Z",
+  "updated_at": "2026-12-02T14:15:42.896841Z",
   "seen": [
-    {
-      "key": "f45f89609250c605ea5e46fb",
-      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/time-to-move-on",
-      "fingerprint": "aa2e9767b75ab711",
-      "title_norm": "32 thoughts podcast: unpacking what's behind nikita kucherov's trade request",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T14:00:45.680879Z"
-    },
     {
       "key": "c19bff02f15440d81c0db543",
       "url": "https://www.sportsnet.ca/nhl/article/nhl-unveils-hometown-remix-jerseys-for-all-32-teams",
@@ -19912,6 +19902,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-02T06:30:47.221910Z"
+    },
+    {
+      "key": "b27b30d0b93a119ec7203259",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-ullmark-celebrates-mental-health-journey-with-custom-jacket",
+      "fingerprint": "58b1ccadf5f2d8a2",
+      "title_norm": "senators' ullmark celebrates mental-health journey with custom jacket",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T14:15:42.815972Z"
     }
   ],
   "known_sources": [
