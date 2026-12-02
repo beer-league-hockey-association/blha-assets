@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T16:00:54.151799Z",
+  "updated_at": "2026-12-02T16:15:40.662074Z",
   "seen": [
     {
       "key": "194195f11b1dc75fe8f8cb83",
@@ -19872,6 +19872,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T16:00:53.994927Z"
+    },
+    {
+      "key": "c9e0e9639a37913775ae9564",
+      "url": "https://www.dailyfaceoff.com/players/news/nikolaj-ehlers/2370",
+      "fingerprint": "4ca9d53ff304f81b",
+      "title_norm": "nikolaj ehlers (car) — ehlers (lower-body) returned to practice on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T16:15:40.004447Z"
+    },
+    {
+      "key": "538d275f7139cc0a396a4e6a",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-stankoven/34617",
+      "fingerprint": "a43d7154eb420e1b",
+      "title_norm": "logan stankoven (car) — stankoven (lower-body) returned to practice in a regular jersey on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T16:15:40.351779Z"
+    },
+    {
+      "key": "c616ee48630f20f4278027c0",
+      "url": "https://www.dailyfaceoff.com/players/news/erik-cernak/2749",
+      "fingerprint": "23d46e286cd7a961",
+      "title_norm": "erik cernak (tbl) — cernak (illness) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T16:15:40.570986Z"
     }
   ],
   "known_sources": [
