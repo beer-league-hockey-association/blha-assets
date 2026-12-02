@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T18:00:56.498112Z",
+  "updated_at": "2026-12-02T18:26:12.244385Z",
   "seen": [
-    {
-      "key": "1900e96784773b04be2af7ab",
-      "url": "https://www.nhl.com/news/thompson-jarry-carlsson-named-nhl-3-stars-of-week-november-2-2026",
-      "fingerprint": "a24316d5bbcdc63a",
-      "title_norm": "t. thompson, jarry, carlsson named 3 stars of week",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-02T18:15:49.384335Z"
-    },
-    {
-      "key": "de3aec45a91b9ba9ada28445",
-      "url": "https://theahl.com/news/hebig-ahl-player-week",
-      "fingerprint": "3e24a756e0982a79",
-      "title_norm": "roadrunners' hebig named ahl player of the week",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-02T18:15:49.691098Z"
-    },
     {
       "key": "007306c4a46696c4d38e5bed",
       "url": "https://www.dailyfaceoff.com/players/news/joshua-morrissey/2144",
@@ -19942,6 +19922,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T18:00:56.371747Z"
+    },
+    {
+      "key": "235db4550c290cd7e9002840",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "d7f055318cd3805f",
+      "title_norm": "brandon hagel (tbl) — hagel (lower-body) will remain out in montreal on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T18:26:11.805230Z"
+    },
+    {
+      "key": "b9c7e3baeb52ef430a42c471",
+      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
+      "fingerprint": "fa184c3dc8e21b9a",
+      "title_norm": "nikita kucherov (tbl) — kucherov (undisclosed) is out vs. montreal on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T18:26:12.078889Z"
     }
   ],
   "known_sources": [
