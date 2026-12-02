@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T17:30:43.373226Z",
+  "updated_at": "2026-12-02T17:45:39.997172Z",
   "seen": [
-    {
-      "key": "7e70a45702ae76280110cf9d",
-      "url": "https://www.dailyfaceoff.com/players/news/konsta-helenius/38139",
-      "fingerprint": "ea6c2b36074a4948",
-      "title_norm": "konsta helenius (buf) — helenius (upper-body) is considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T17:31:00.247217Z"
-    },
     {
       "key": "e9339c853b29a06c59259213",
       "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
@@ -19932,6 +19922,56 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T17:30:43.005257Z"
+    },
+    {
+      "key": "bae7d5874f420b72f919525e",
+      "url": "https://www.dailyfaceoff.com/players/news/conor-garland/3791",
+      "fingerprint": "fd300ea3b74675d8",
+      "title_norm": "conor garland (cbj) — garland (upper-body) is considered day-to-day and will travel on columbus' road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:45:38.736628Z"
+    },
+    {
+      "key": "51660a43f14d3929dc139bb8",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-stankoven/34617",
+      "fingerprint": "0f26c74ed8ad68ca",
+      "title_norm": "logan stankoven (car) — stankoven (lower-body) is expected to return vs. columbus on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:45:38.980311Z"
+    },
+    {
+      "key": "92e43e8cec732578c0355aed",
+      "url": "https://www.dailyfaceoff.com/players/news/nikolaj-ehlers/2370",
+      "fingerprint": "dddd490739f972ec",
+      "title_norm": "nikolaj ehlers (car) — ehlers (lower-body) returned to practice on wednesday but is questionable vs. columbus on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:45:39.254641Z"
+    },
+    {
+      "key": "9299076c206116a4c52141d2",
+      "url": "https://www.dailyfaceoff.com/players/news/denton-mateychuk/31514",
+      "fingerprint": "acda4d19c23d0b15",
+      "title_norm": "denton mateychuk (cbj) — mateychuk (upper-body) will remain out on thursday but will travel with columbus on their upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:45:39.311774Z"
+    },
+    {
+      "key": "b5fe344b1fa0c7935484064c",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-bobrovsky-to-start-against-panthers",
+      "fingerprint": "22b554cc69c3a20d",
+      "title_norm": "maple leafs' bobrovsky to start against panthers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:45:39.694472Z"
     }
   ],
   "known_sources": [
