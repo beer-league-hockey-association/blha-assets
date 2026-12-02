@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T15:00:47.265640Z",
+  "updated_at": "2026-12-02T15:15:47.728484Z",
   "seen": [
-    {
-      "key": "c19bff02f15440d81c0db543",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-unveils-hometown-remix-jerseys-for-all-32-teams",
-      "fingerprint": "b8931642b768e3a8",
-      "title_norm": "nhl unveils hometown remix jerseys for all 32 teams",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T15:15:35.713821Z"
-    },
     {
       "key": "a4bf1d7cffe39d86dc03df22",
       "url": "https://www.dailyfaceoff.com/players/news/kirby-dach/29585",
