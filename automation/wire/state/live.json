@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T04:15:38.249302Z",
+  "updated_at": "2026-12-02T04:30:43.198072Z",
   "seen": [
     {
       "key": "0cba523dc2c9247209bb7028",
@@ -19812,6 +19812,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T04:15:38.169590Z"
+    },
+    {
+      "key": "c11257ad78765570f59c75a1",
+      "url": "https://www.nhl.com/news/teammates-say-return-of-simon-edvinsson-would-improve-detroit-red-wings",
+      "fingerprint": "61a8ff5c9fd91c84",
+      "title_norm": "red wings 'better team' with edvinsson, say teammates",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T04:30:42.593487Z"
+    },
+    {
+      "key": "932f05dfaefe0e7428fcd02b",
+      "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
+      "fingerprint": "67a753496546f520",
+      "title_norm": "mcdavid pushes point streak to six, oilers defeat sabres in shootout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T04:30:42.829922Z"
+    },
+    {
+      "key": "46c4d7008cd13acb775ed48f",
+      "url": "https://www.sportsnet.ca/nhl/article/mcdavid-leads-oilers-comeback-in-shootout-win-over-sabres",
+      "fingerprint": "87fd855059e46e45",
+      "title_norm": "mcdavid leads oilers comeback in shootout win over sabres",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T04:30:43.109638Z"
     }
   ],
   "known_sources": [
