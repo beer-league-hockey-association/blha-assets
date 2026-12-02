@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T00:45:40.923345Z",
+  "updated_at": "2026-12-02T01:15:47.910230Z",
   "seen": [
     {
       "key": "60c97a875bb7ab539dda43a0",
@@ -19772,6 +19772,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T00:45:40.803933Z"
+    },
+    {
+      "key": "6ef98f22271e76950018311f",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/1b1c85b1-8aa1-4c54-833c-a52b011910be",
+      "fingerprint": "bd0242280baba484",
+      "title_norm": "oilers on sportsnet: edmonton vs. buffalo",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T01:15:47.856347Z"
     }
   ],
   "known_sources": [
