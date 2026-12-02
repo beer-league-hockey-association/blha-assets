@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T05:45:35.252864Z",
+  "updated_at": "2026-12-02T06:00:58.310238Z",
   "seen": [
     {
       "key": "2b6f0a44e60332ea230f11a6",
@@ -19912,6 +19912,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-02T05:45:35.132227Z"
+    },
+    {
+      "key": "3f7d6253cb28c5ded770bc16",
+      "url": "https://www.sportsnet.ca/nhl/article/lankinen-finds-his-footing-in-return-to-crease-despite-canucks-loss",
+      "fingerprint": "a52b7dd7656534a8",
+      "title_norm": "lankinen impresses in return to crease despite canucks' loss",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T06:00:58.252842Z"
     }
   ],
   "known_sources": [
