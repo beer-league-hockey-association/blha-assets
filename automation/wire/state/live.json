@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T03:30:45.043760Z",
+  "updated_at": "2026-12-02T03:45:42.749801Z",
   "seen": [
-    {
-      "key": "028d2b7d14bdbc58767578b9",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-journeyman-matt-tomkins-earns-win-in-first-msg-start",
-      "fingerprint": "9dbccc98659967fa",
-      "title_norm": "oilers' journeyman matt tomkins earns win in first msg start",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T03:45:36.421514Z"
-    },
     {
       "key": "d50e60ddddedb18800e5f12e",
       "url": "https://www.sportsnet.ca/nhl/article/cutter-gauthier-has-hat-trick-in-ducks-victory-over-senators",
