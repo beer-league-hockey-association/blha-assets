@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T19:45:37.428108Z",
+  "updated_at": "2026-12-02T20:00:54.435294Z",
   "seen": [
-    {
-      "key": "bc9406afd83f0c3e44fab928",
-      "url": "https://www.nhl.com/news/hometown-remix-jerseys-bring-fresh-hyperlocal-look-to-32-nhl-teams",
-      "fingerprint": "a2ae8c10a7f180e4",
-      "title_norm": "hometown remix uniforms unveiled by nhl, fanatics",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-02T20:00:41.693709Z"
-    },
     {
       "key": "115d46797fc918ea2cf710fe",
       "url": "https://theahl.com/news/eyssimont-ahl-player-month",
@@ -19942,6 +19932,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T19:45:37.382228Z"
+    },
+    {
+      "key": "949be13e54ad40b75ca7a4a7",
+      "url": "https://www.sportsnet.ca/nhl/video/why-red-wings-should-match-krakens-offer-sheet-for-edvinsson",
+      "fingerprint": "271be3011b05bfee",
+      "title_norm": "why red wings should match kraken's offer sheet for edvinsson",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T20:00:54.362330Z"
     }
   ],
   "known_sources": [
