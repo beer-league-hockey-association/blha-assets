@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T15:45:44.864898Z",
+  "updated_at": "2026-12-02T16:00:54.151799Z",
   "seen": [
-    {
-      "key": "03a75d52078a8cdb7a3086d5",
-      "url": "https://theahl.com/news/allard-suspended-26nov02",
-      "fingerprint": "d66c16f14866ce5f",
-      "title_norm": "crunch's allard suspended three games",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-02T15:45:51.587940Z"
-    },
-    {
-      "key": "76dc63e3c691f179c387a791",
-      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
-      "fingerprint": "90371034e7c0618f",
-      "title_norm": "evgeni malkin (pit) — malkin (lower-body) will miss practice on monday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T16:00:47.340271Z"
-    },
-    {
-      "key": "16cc3cc10cbb28fd050ad51f",
-      "url": "https://www.dailyfaceoff.com/players/news/elmer-soderblom/30683",
-      "fingerprint": "d7697bd2e2e26ab4",
-      "title_norm": "elmer soderblom (pit) — soderblom (upper-body) is now considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T16:00:47.585716Z"
-    },
-    {
-      "key": "42b4d66ccfa71ae784d40723",
-      "url": "https://www.dailyfaceoff.com/players/news/kaedan-korczak/28524",
-      "fingerprint": "415d97a5c1247b02",
-      "title_norm": "kaedan korczak (pit) — korczak (lower-body) missed practice on monday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T16:00:48.477820Z"
-    },
     {
       "key": "194195f11b1dc75fe8f8cb83",
       "url": "https://www.dailyfaceoff.com/players/news/jiri-kulich/36381",
@@ -19902,6 +19862,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T15:00:47.221426Z"
+    },
+    {
+      "key": "2ba685530fb0eac3cd302136",
+      "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
+      "fingerprint": "962300a68bfefd31",
+      "title_norm": "victor hedman (tbl) — hedman (undisclosed) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T16:00:53.994927Z"
     }
   ],
   "known_sources": [
