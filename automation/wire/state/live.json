@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T19:30:51.906568Z",
+  "updated_at": "2026-12-02T19:45:37.428108Z",
   "seen": [
     {
       "key": "bc9406afd83f0c3e44fab928",
@@ -19932,6 +19932,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T19:30:51.774525Z"
+    },
+    {
+      "key": "9db1279c60afc672c43c1f56",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-johansson-clears-waivers-after-contract-termination-agreement",
+      "fingerprint": "af1cde54b39a0b7a",
+      "title_norm": "senators' johansson clears waivers after contract termination agreement",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T19:45:37.382228Z"
     }
   ],
   "known_sources": [
