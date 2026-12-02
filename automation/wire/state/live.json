@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T02:45:40.747397Z",
+  "updated_at": "2026-12-02T03:00:50.758370Z",
   "seen": [
     {
       "key": "91a005f27c66d07ffd2cf7a0",
@@ -19762,6 +19762,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T02:45:40.627770Z"
+    },
+    {
+      "key": "af6f2c63f4a6a53a57935e41",
+      "url": "https://www.nhl.com/news/vancouver-canucks-washington-capitals-game-recap-december-1-2026",
+      "fingerprint": "e617137f85387588",
+      "title_norm": "hutson scores again, capitals shut out canucks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T03:00:50.606254Z"
     }
   ],
   "known_sources": [
