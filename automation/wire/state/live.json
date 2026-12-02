@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T16:45:44.150310Z",
+  "updated_at": "2026-12-02T17:01:03.736858Z",
   "seen": [
-    {
-      "key": "4e4ecb71a0080765282ea58e",
-      "url": "https://audioboom.com/posts/8972216",
-      "fingerprint": "50c17f819b7ab9da",
-      "title_norm": "week 6 pickups; kucherov situation",
-      "channel": "media",
-      "source_id": "pod_nhl_fantasy_on_ice",
-      "tier": 2,
-      "seen_at": "2026-11-02T16:46:03.526273Z"
-    },
-    {
-      "key": "a55615d706b37826ebeed94d",
-      "url": "https://www.dailyfaceoff.com/players/news/joshua-morrissey/2144",
-      "fingerprint": "36bce8ed237271ba",
-      "title_norm": "josh morrissey (wpg) — morrissey (upper-body) practiced in a non-contact jersey on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T17:00:49.733366Z"
-    },
-    {
-      "key": "0fe802e51adaa70a48c2583c",
-      "url": "https://www.sportsnet.ca/nhl/article/panthers-markstrom-to-return-from-injury-vs-devils",
-      "fingerprint": "eae4beaa04779759",
-      "title_norm": "panthers' markstrom to return from injury vs. devils",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T17:00:50.118415Z"
-    },
     {
       "key": "010afdbfea6fe8b69e46bf9d",
       "url": "https://www.dailyfaceoff.com/players/news/trevor-zegras/30202",
@@ -19902,6 +19872,66 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T16:45:43.849828Z"
+    },
+    {
+      "key": "3fe3cfdc1de2ecc5f498e9fb",
+      "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
+      "fingerprint": "957aff5df941fc66",
+      "title_norm": "anthony cirelli (tbl) — cirelli (undisclosed) will be a game-time decision in montreal on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:01:02.216093Z"
+    },
+    {
+      "key": "fb75faae2c8f0f6d2b630e9f",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-2-2026",
+      "fingerprint": "896b553091290ad1",
+      "title_norm": "status report: kucherov, hagel, hedman likely out",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T17:01:02.569863Z"
+    },
+    {
+      "key": "eea6c3e86ccb7da619733cc5",
+      "url": "https://www.nhl.com/news/jamie-glance-impresses-at-2026-chl-usa-prospects-challenge-once-again",
+      "fingerprint": "120ba71f1db5eb09",
+      "title_norm": "glance impresses at prospects challenge once again",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T17:01:02.814560Z"
+    },
+    {
+      "key": "e305e6dee83a6a15178df693",
+      "url": "https://www.nhl.com/news/nhl-fanatics-to-open-duesseldorf-for-global-series",
+      "fingerprint": "2bd1459c845fc0af",
+      "title_norm": "nhl, fanatics to open dusseldorf pop-up store",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T17:01:03.131446Z"
+    },
+    {
+      "key": "0a5841b3cde38539c12a3c2a",
+      "url": "https://www.sportsnet.ca/nhl/article/why-difficult-start-to-2026-27-season-means-end-of-penguins-era",
+      "fingerprint": "d3b752664a382247",
+      "title_norm": "why difficult start to 2026-27 season means end of penguins era",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:01:03.419353Z"
+    },
+    {
+      "key": "14fb511f1a39ee16620b864b",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-josh-anderson-set-to-return-against-lightning",
+      "fingerprint": "17a52a11d8f13149",
+      "title_norm": "canadiens' josh anderson set to return against lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:01:03.449109Z"
     }
   ],
   "known_sources": [
