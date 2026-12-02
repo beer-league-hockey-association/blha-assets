@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T00:00:55.203947Z",
+  "updated_at": "2026-12-02T00:15:37.274844Z",
   "seen": [
     {
       "key": "92a5a6d2a68f884e3111a437",
@@ -19772,6 +19772,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T00:00:55.150425Z"
+    },
+    {
+      "key": "b6fdf981cc0a464e2342de5d",
+      "url": "https://www.dailyfaceoff.com/players/news/jacob-trouba/2099",
+      "fingerprint": "fc4f561cd05e7ad0",
+      "title_norm": "jacob trouba (sjs) — trouba (lower-body) is on the ice for warmups and is expected to play tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T00:15:37.162045Z"
     }
   ],
   "known_sources": [
