@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T20:30:43.560476Z",
+  "updated_at": "2026-12-02T20:45:43.209861Z",
   "seen": [
-    {
-      "key": "39588e965b0477bdb22e4f02",
-      "url": "https://www.sportsnet.ca/nhl/article/plug-and-play-nugent-hopkins-closing-in-on-monster-milestone-for-oilers",
-      "fingerprint": "08240dbc63d7ab85",
-      "title_norm": "'plug-and-play' nugent-hopkins closing in on monster milestone for oilers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T20:45:36.154636Z"
-    },
-    {
-      "key": "b4b4873fc4b7a09f3ee39927",
-      "url": "https://www.sportsnet.ca/nhl/article/ducks-greer-placed-on-ir-after-hit-from-senators-cozens",
-      "fingerprint": "5a7a16ae8400863f",
-      "title_norm": "ducks' greer placed on ir after hit from senators' cozens",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T20:45:36.391490Z"
-    },
     {
       "key": "06f88994efc1c7a2e3caba04",
       "url": "https://www.dailyfaceoff.com/players/news/brandt-clarke/30833",
