@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T14:15:42.896841Z",
+  "updated_at": "2026-12-02T15:00:47.265640Z",
   "seen": [
     {
       "key": "c19bff02f15440d81c0db543",
@@ -19912,6 +19912,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T14:15:42.815972Z"
+    },
+    {
+      "key": "af9b3a0e57aeebc8182d85ea",
+      "url": "https://www.sportsnet.ca/world-juniors/article/canucks-prospect-adam-novotny-headlines-czechias-world-juniors-roster",
+      "fingerprint": "a670ca04fbe21a90",
+      "title_norm": "canucks prospect adam novotny headlines czechia's world-juniors roster",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T15:00:47.221426Z"
     }
   ],
   "known_sources": [
