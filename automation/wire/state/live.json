@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T22:30:42.403497Z",
+  "updated_at": "2026-12-02T22:45:49.787835Z",
   "seen": [
-    {
-      "key": "726cee7626db94d25d8f709a",
-      "url": "https://www.sportsnet.ca/nhl/article/long-island-cancer-centre-unveils-room-named-for-late-mother-of-islanders-schaefer",
-      "fingerprint": "70d49826fe3ae2da",
-      "title_norm": "long island cancer centre unveils room named for late mother of islanders' schaefer",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T22:45:40.133209Z"
-    },
     {
       "key": "87d98219a3c5ee56881ca5af",
       "url": "https://www.sportsnet.ca/nhl/article/ranking-all-32-nhl-hometown-remix-jerseys",
