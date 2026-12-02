@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T17:15:51.983778Z",
+  "updated_at": "2026-12-02T17:30:43.373226Z",
   "seen": [
     {
       "key": "7e70a45702ae76280110cf9d",
@@ -19892,6 +19892,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T17:15:51.909824Z"
+    },
+    {
+      "key": "f487e2e7ed99e90759f260af",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
+      "fingerprint": "6fb91c40ac5f6439",
+      "title_norm": "logan cooley (uta) — cooley (undisclosed) returned to practice in a regular jersey on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:30:42.321436Z"
+    },
+    {
+      "key": "195c25801e421bd50fce10c9",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-buchnevich/2673",
+      "fingerprint": "6bce168c8fd73ba1",
+      "title_norm": "pavel buchnevich (stl) — buchnevich (upper-body) will be a game-time decision vs. pittsburgh on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:30:42.588940Z"
+    },
+    {
+      "key": "d1bf2651c31a9f7cfaeeef84",
+      "url": "https://www.dailyfaceoff.com/players/news/james-snuggerud/31706",
+      "fingerprint": "4ea19d6205ab89ad",
+      "title_norm": "jimmy snuggerud (stl) — snuggerud (upper-body) has been activated from ir and will return vs. pittsburgh on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:30:42.950121Z"
+    },
+    {
+      "key": "2d51a645bcfcf30837c2281d",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-carlo/2692",
+      "fingerprint": "d9658242b96d8077",
+      "title_norm": "brandon carlo (stl) — carlo (lower-body) has been activated from ir and is expected to return vs. pittsburgh on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T17:30:43.005257Z"
     }
   ],
   "known_sources": [
