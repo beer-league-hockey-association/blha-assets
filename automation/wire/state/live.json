@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-01T23:45:40.237268Z",
+  "updated_at": "2026-12-02T00:00:55.203947Z",
   "seen": [
-    {
-      "key": "bbd17744dfe8918781461760",
-      "url": "https://www.nhl.com/news/utah-mammoth-philadelphia-flyers-game-recap-november-1-2026",
-      "fingerprint": "2c89b6ecab62f0cc",
-      "title_norm": "konecny has 2 points in return, flyers hold off mammoth",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-02T00:00:40.905208Z"
-    },
     {
       "key": "92a5a6d2a68f884e3111a437",
       "url": "https://www.dailyfaceoff.com/players/news/pavel-mintyukov/34372",
@@ -19762,6 +19752,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-01T23:45:40.152049Z"
+    },
+    {
+      "key": "c4c7b015483564b303a42c93",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/7c5ca220-2e7d-4714-be4a-c93002cb8839",
+      "fingerprint": "2790977091194806",
+      "title_norm": "canucks on sportsnet: vancouver vs. washington",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T00:00:54.893376Z"
+    },
+    {
+      "key": "225c3cca574805d46f430b4a",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/cd78f0d1-03fe-4fb1-abd7-84ad464ad045",
+      "fingerprint": "536ec9d356c507fb",
+      "title_norm": "flames on sportsnet: calgary vs. detroit",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T00:00:55.150425Z"
     }
   ],
   "known_sources": [
