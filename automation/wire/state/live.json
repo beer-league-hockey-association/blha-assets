@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T16:30:53.494954Z",
+  "updated_at": "2026-12-02T16:45:44.150310Z",
   "seen": [
     {
       "key": "4e4ecb71a0080765282ea58e",
@@ -19852,6 +19852,56 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T16:15:40.570986Z"
+    },
+    {
+      "key": "479557c50a602c3bb680a90a",
+      "url": "https://www.dailyfaceoff.com/players/news/warren-foegele/3911",
+      "fingerprint": "9369ed23fabc86a5",
+      "title_norm": "warren foegele (ott) — foegele (knee) returned to practice in a full-contact jersey on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T16:45:42.963040Z"
+    },
+    {
+      "key": "e80b7c9dbe9c78e5e2de74eb",
+      "url": "https://www.sportsnet.ca/nhl/article/lightning-place-captain-victor-hedman-on-injured-reserve",
+      "fingerprint": "539c1336f2e8ab4f",
+      "title_norm": "lightning place captain victor hedman on injured reserve",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T16:45:43.255861Z"
+    },
+    {
+      "key": "033a5072dfd5f4897f99a15a",
+      "url": "https://www.dailyfaceoff.com/players/news/josh-anderson2/21932",
+      "fingerprint": "3a62709e9571c778",
+      "title_norm": "josh anderson (mtl) — anderson (lower-body) will return vs. tampa bay on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T16:45:43.536492Z"
+    },
+    {
+      "key": "807e3025ddea16e882a2d1ef",
+      "url": "https://www.dailyfaceoff.com/players/news/zachary-bolduc/31240",
+      "fingerprint": "86240731f90102c3",
+      "title_norm": "zack bolduc (mtl) — bolduc (undisclosed) will remain out vs. tampa bay on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T16:45:43.550672Z"
+    },
+    {
+      "key": "87b9a28fbc4883e5c5f4482b",
+      "url": "https://www.sportsnet.ca/nhl/article/clean-slate-flyers-looking-to-move-forward-following-locker-room-drama",
+      "fingerprint": "ff5abc7eda2c6eec",
+      "title_norm": "'clean slate': flyers looking to move forward following locker-room drama",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T16:45:43.849828Z"
     }
   ],
   "known_sources": [
