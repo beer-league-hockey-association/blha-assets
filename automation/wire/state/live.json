@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T06:15:44.163990Z",
+  "updated_at": "2026-12-02T06:30:47.272424Z",
   "seen": [
     {
       "key": "a84a4358a89b437965e2204a",
@@ -19922,6 +19922,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T06:15:44.080585Z"
+    },
+    {
+      "key": "5e0cff82422b8b3b77de28fe",
+      "url": "https://www.nhl.com/news/topic/game-recap/vegas-golden-knights-los-angeles-kings-game-recap-december-1-2026",
+      "fingerprint": "867bea3c291c3a18",
+      "title_norm": "kings edge vegas in shootout for 4th straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T06:30:46.625621Z"
+    },
+    {
+      "key": "d536adb2364a382b48bedb2e",
+      "url": "https://www.nhl.com/news/minnesota-wild-anaheim-ducks-game-recap-december-1-2026",
+      "fingerprint": "72e265cc66b3bff7",
+      "title_norm": "kaprizov scores in ot, wild recover against ducks in back-and-forth game",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T06:30:47.221910Z"
     }
   ],
   "known_sources": [
