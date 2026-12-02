@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T05:00:49.367164Z",
+  "updated_at": "2026-12-02T05:15:40.314930Z",
   "seen": [
     {
       "key": "2b6f0a44e60332ea230f11a6",
@@ -19862,6 +19862,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-02T05:00:49.298446Z"
+    },
+    {
+      "key": "1a7e82242d5ac533753e0d7a",
+      "url": "https://www.nhl.com/news/brady-tkachuk-finds-right-place-right-time-for-florida-panthers",
+      "fingerprint": "00cbe4cbee877b79",
+      "title_norm": "b. tkachuk finds 'right place, right time' for panthers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T05:15:39.882883Z"
+    },
+    {
+      "key": "a370074cbcdfca12322b5b43",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-devils-beat-sharks-for-fifth-straight-win",
+      "fingerprint": "43d4149d182f2914",
+      "title_norm": "nhl roundup: devils beat sharks for fifth straight win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T05:15:40.231112Z"
     }
   ],
   "known_sources": [
