@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T22:45:49.787835Z",
+  "updated_at": "2026-12-02T23:00:42.289794Z",
   "seen": [
-    {
-      "key": "87d98219a3c5ee56881ca5af",
-      "url": "https://www.sportsnet.ca/nhl/article/ranking-all-32-nhl-hometown-remix-jerseys",
-      "fingerprint": "4e66c1fa13cfca8d",
-      "title_norm": "ranking all 32 nhl hometown remix jerseys",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-02T23:00:40.772204Z"
-    },
     {
       "key": "217de001f6f739c0b4c88090",
       "url": "https://www.nhl.com/news/connor-hellebuyck-praises-teammates-ahead-of-likely-home-debut",
