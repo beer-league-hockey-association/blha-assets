@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T20:45:43.209861Z",
+  "updated_at": "2026-12-02T21:01:00.285155Z",
   "seen": [
-    {
-      "key": "06f88994efc1c7a2e3caba04",
-      "url": "https://www.dailyfaceoff.com/players/news/brandt-clarke/30833",
-      "fingerprint": "b0bca33f9ad7e79a",
-      "title_norm": "brandt clarke (lak) — clarke (upper-body) left practice on monday and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-02T21:00:41.783878Z"
-    },
     {
       "key": "700f8c14497545cf65eb68ff",
       "url": "https://www.sportsnet.ca/nhl/article/cowan-matthews-reunite-as-maple-leafs-shuffle-lines-for-mammoth-test",
@@ -19912,6 +19902,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T20:00:54.362330Z"
+    },
+    {
+      "key": "e40881dc62eb07d1ccbbfcd8",
+      "url": "https://www.dailyfaceoff.com/players/news/radek-faksa/1989",
+      "fingerprint": "1a2683f4c041e251",
+      "title_norm": "radek faksa (dal) — faksa (lower-body) is out week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T21:01:00.203060Z"
     }
   ],
   "known_sources": [
