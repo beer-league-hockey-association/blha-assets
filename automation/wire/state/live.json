@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T02:15:41.358266Z",
+  "updated_at": "2026-12-02T02:45:40.747397Z",
   "seen": [
     {
       "key": "91a005f27c66d07ffd2cf7a0",
@@ -19752,6 +19752,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T01:45:38.217087Z"
+    },
+    {
+      "key": "06892080d469c654ee6cff94",
+      "url": "https://www.dailyfaceoff.com/players/news/casey-mittelstadt/2782",
+      "fingerprint": "130477946e512e29",
+      "title_norm": "casey mittelstadt (bos) — mittelstadt left tuesday's game with a lower-body injury and is not expected to return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T02:45:40.627770Z"
     }
   ],
   "known_sources": [
