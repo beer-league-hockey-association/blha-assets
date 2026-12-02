@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T04:30:43.198072Z",
+  "updated_at": "2026-12-02T04:45:42.787500Z",
   "seen": [
     {
       "key": "0cba523dc2c9247209bb7028",
@@ -19842,6 +19842,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T04:30:43.109638Z"
+    },
+    {
+      "key": "5106972a1d0bb48153e6e086",
+      "url": "https://www.dailyfaceoff.com/players/news/jesper-bratt/2845",
+      "fingerprint": "3e3a126288f6efe6",
+      "title_norm": "jesper bratt (njd) — bratt (upper-body) is expected to be out vs. ottawa on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T04:45:42.358419Z"
+    },
+    {
+      "key": "201db5ec87594c0331b5c49e",
+      "url": "https://www.sportsnet.ca/nhl/article/cooley-finds-his-focus-in-unlikely-spot-to-help-flames-fend-off-red-wings",
+      "fingerprint": "9c4828f647beacef",
+      "title_norm": "cooley finds his focus in unlikely spot to help flames fend off red wings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T04:45:42.693178Z"
     }
   ],
   "known_sources": [
