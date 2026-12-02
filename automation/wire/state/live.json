@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T04:45:42.787500Z",
+  "updated_at": "2026-12-02T05:00:49.367164Z",
   "seen": [
-    {
-      "key": "0cba523dc2c9247209bb7028",
-      "url": "https://www.nhl.com/news/nhl-chat-room-steven-stamkos-talks-predators-former-lightning-teammate-nikita-kucherov",
-      "fingerprint": "c5a4c665d2095571",
-      "title_norm": "stamkos talks preds, former teammate kucherov",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-02T05:00:42.736994Z"
-    },
-    {
-      "key": "347ac5fea6e6410ab3347c80",
-      "url": "https://www.nhl.com/news/gavin-mckenna-watch-toronto-maple-leafs-prepare-for-six-game-homestand",
-      "fingerprint": "6b053fa70f6d4e56",
-      "title_norm": "mckenna watch: leafs prepare for 6-game homestand",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-02T05:00:43.010533Z"
-    },
-    {
-      "key": "5e1cf907a7dbc72ddee7044b",
-      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-november-2-2026",
-      "fingerprint": "c1cc209f6496d858",
-      "title_norm": "nhl nationally televised games for week of nov. 2",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-02T05:00:43.969459Z"
-    },
     {
       "key": "2b6f0a44e60332ea230f11a6",
       "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-wild-strike-quick-to-end-capitals-winning-streak",
@@ -19862,6 +19832,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T04:45:42.693178Z"
+    },
+    {
+      "key": "c0d7ced3e268831032d449be",
+      "url": "https://www.dailyfaceoff.com/players/news/trevor-connelly/36773",
+      "fingerprint": "62139ad7d6b6f31e",
+      "title_norm": "trevor connelly (vgk) — connelly (lower-body) left wednesday's game vs. los angeles and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T05:00:46.815714Z"
+    },
+    {
+      "key": "0aae5e20cd02f2eb7954d7d6",
+      "url": "https://www.nhl.com/news/flames-jonathan-huberdeau-return-from-hip-surgery-delayed",
+      "fingerprint": "ab0b07730d0f9cee",
+      "title_norm": "huberdeau return to flames delayed due to injury",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T05:00:49.032055Z"
+    },
+    {
+      "key": "7aef10c87ab339f0d514dafb",
+      "url": "https://www.dailyfaceoff.com/players/news/radek-faksa/1989",
+      "fingerprint": "5450ab4e49509b3f",
+      "title_norm": "radek faksa (dal) — faksa (lower-body) left tuesday's game vs. seattle and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-02T05:00:49.298446Z"
     }
   ],
   "known_sources": [
