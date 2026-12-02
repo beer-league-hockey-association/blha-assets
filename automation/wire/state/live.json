@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T05:15:40.314930Z",
+  "updated_at": "2026-12-02T05:45:35.252864Z",
   "seen": [
     {
       "key": "2b6f0a44e60332ea230f11a6",
@@ -19882,6 +19882,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-02T05:15:40.231112Z"
+    },
+    {
+      "key": "04a25d4af05ea725e62267da",
+      "url": "https://www.sportsnet.ca/nhl/article/all-the-potential-devon-levi-continues-to-make-his-case-for-oilers",
+      "fingerprint": "87d3aa3f4cfa65a4",
+      "title_norm": "'all the potential': devon levi continues to make his case for oilers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-02T05:45:34.566112Z"
+    },
+    {
+      "key": "db7a64a502a8ee1ba250bd23",
+      "url": "https://www.nhl.com/news/dallas-stars-seattle-kraken-game-recap-december-1-2026",
+      "fingerprint": "24463a498c1b511c",
+      "title_norm": "johnston has hat trick, stars fend off kraken's late push",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T05:45:34.854620Z"
+    },
+    {
+      "key": "72559866f3f65d21ad57c401",
+      "url": "https://www.nhl.com/news/2026-chl-usa-prospects-challenge-3-things-learned-in-game-1",
+      "fingerprint": "41c3acd45d984dc0",
+      "title_norm": "2026 prospects challenge: 3 things learned in game 1",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-02T05:45:35.132227Z"
     }
   ],
   "known_sources": [
