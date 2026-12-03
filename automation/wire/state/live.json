@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T02:30:53.607056Z",
+  "updated_at": "2026-12-03T03:00:41.687236Z",
   "seen": [
-    {
-      "key": "258bccd20efce167cbae4310",
-      "url": "https://www.nhl.com/news/detroit-red-wings-florida-panthers-game-recap-november-2-2026",
-      "fingerprint": "a4418b585d3928e6",
-      "title_norm": "brandsegg-nygard, faulk lift red wings past panthers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T03:00:40.738276Z"
-    },
     {
       "key": "65d76482838888686792a51f",
       "url": "https://www.nhl.com/news/vegas-golden-knights-boston-bruins-game-recap-november-2-2026",
