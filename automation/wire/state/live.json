@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T19:45:42.441535Z",
+  "updated_at": "2026-12-03T20:00:47.496363Z",
   "seen": [
-    {
-      "key": "c9fd168183af474ff2991fc4",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-forward-group-set-to-be-bolstered-by-john-tavares-impending-return",
-      "fingerprint": "98daa03c5c6b6f1f",
-      "title_norm": "maple leafs forward group set to be bolstered by john tavares' impending return",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T19:46:05.661537Z"
-    },
-    {
-      "key": "b627a1ca65696cfc92222d05",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-legend-jarome-iginla-battling-health-issues",
-      "fingerprint": "511759992d847a18",
-      "title_norm": "flames legend jarome iginla battling health issues",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T19:46:06.578525Z"
-    },
     {
       "key": "9a8d2cd221f55324a0472d5f",
       "url": "https://theahl.com/news/griffins-postava-named-ahl-goaltender-of-the-month-for-october",
@@ -19952,6 +19932,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T19:45:42.404321Z"
+    },
+    {
+      "key": "aca016856ce46bcff4e9d307",
+      "url": "https://www.dailyfaceoff.com/players/news/trevor-connelly/36773",
+      "fingerprint": "e00cc402ec5e1f5a",
+      "title_norm": "trevor connelly (vgk) — connelly (lower-body) is expected to play vs. utah on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T20:00:46.591541Z"
+    },
+    {
+      "key": "bbf8d48cf42baf4cc39b3345",
+      "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
+      "fingerprint": "9ecc93931f30a9cf",
+      "title_norm": "leo carlsson (ana) — carlsson (upper-body) is hopeful to return vs. seattle on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T20:00:47.157214Z"
+    },
+    {
+      "key": "0943b62674549d3629ae4ed6",
+      "url": "https://www.nhl.com/news/alex-ovechkin-farewell-tour-hits-edmonton-for-matchup-vs-connor-mcdavid",
+      "fingerprint": "7d6ce8ca97002582",
+      "title_norm": "ovechkin set to face mcdavid on farewell tour",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-03T20:00:47.388235Z"
     }
   ],
   "known_sources": [
