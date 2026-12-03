@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T01:00:43.578785Z",
+  "updated_at": "2026-12-03T01:30:58.735491Z",
   "seen": [
     {
       "key": "3efeb79c4fac4caf399b7232",
@@ -19842,6 +19842,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-03T00:30:51.315936Z"
+    },
+    {
+      "key": "08bc46c926a7d4b0866192ed",
+      "url": "https://www.nhl.com/news/kraken-berkly-catton-out-at-least-5-months-with-fractured-patella",
+      "fingerprint": "5741b157b2574eb0",
+      "title_norm": "kraken's leading scorer catton out at least 5 months",
+      "channel": "breaking-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-03T01:30:58.589437Z"
     }
   ],
   "known_sources": [
