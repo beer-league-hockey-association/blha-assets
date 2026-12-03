@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T18:30:38.439906Z",
+  "updated_at": "2026-12-03T18:45:55.198664Z",
   "seen": [
-    {
-      "key": "090f0a8e918ba6872fc5b9ab",
-      "url": "https://www.dailyfaceoff.com/players/news/curtis-douglas/27811",
-      "fingerprint": "a633e4d95d9af400",
-      "title_norm": "curtis douglas (sea) — douglas (upper-body) missed practice on tuesday and is day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T18:30:58.834260Z"
-    },
-    {
-      "key": "211f9711d97358b8446d3c7f",
-      "url": "https://www.dailyfaceoff.com/players/news/brock-faber/30792",
-      "fingerprint": "a6f55de41caec8ce",
-      "title_norm": "brock faber (min) — faber (head) has begun working out and is close to returning to practice with minnesota.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T18:30:59.049050Z"
-    },
     {
       "key": "80f5946a0f1e0915664df49d",
       "url": "https://www.dailyfaceoff.com/players/news/matthew-beniers/30804",
@@ -19922,6 +19902,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T18:30:38.379703Z"
+    },
+    {
+      "key": "44ea5413f89e299d5fd13c88",
+      "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
+      "fingerprint": "000da17932feca8b",
+      "title_norm": "leo carlsson (ana) — carlsson (upper-body) returned to practice on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T18:45:51.533580Z"
+    },
+    {
+      "key": "ed61f236835b0fe09859ce9e",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
+      "fingerprint": "2aeac40b292450ba",
+      "title_norm": "elias pettersson (van) — pettersson (upper-body) will remain out this weekend and has no timeline to return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T18:45:54.700429Z"
+    },
+    {
+      "key": "a58ab7cfc5c9bfc3f23e3474",
+      "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
+      "fingerprint": "556ac3d52d9d50f5",
+      "title_norm": "filip chytil (van) — chytil is out indefinitely with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T18:45:55.125935Z"
     }
   ],
   "known_sources": [
