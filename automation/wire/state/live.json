@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T22:15:53.740819Z",
+  "updated_at": "2026-12-03T23:00:46.543682Z",
   "seen": [
-    {
-      "key": "3ae59afe767cdb3e3917ee94",
-      "url": "https://www.sportsnet.ca/world-juniors/article/prime-minister-mark-carney-says-russia-will-not-be-allowed-to-compete-at-world-juniors",
-      "fingerprint": "36acf4ccfe9d8771",
-      "title_norm": "prime minister mark carney says russia will not be allowed to compete at world juniors",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T22:45:44.643754Z"
-    },
     {
       "key": "bf8ffe2ddb61eb265341130f",
       "url": "https://www.nhl.com/news/pekka-rinne-was-a-hall-of-fame-person-as-well-as-goalie-says-ben-vanderklok",
@@ -19942,6 +19932,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T22:15:53.686761Z"
+    },
+    {
+      "key": "faf1a1511b792b1bbfd921f5",
+      "url": "https://www.sportsnet.ca/nhl/article/capitals-alex-ovechkin-opens-farewell-tour-of-western-canada-against-oilers",
+      "fingerprint": "1e54a4e2c8fdc062",
+      "title_norm": "capitals' alex ovechkin opens farewell tour of western canada against oilers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T23:00:46.436808Z"
     }
   ],
   "known_sources": [
