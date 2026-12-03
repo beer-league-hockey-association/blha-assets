@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T01:45:43.722538Z",
+  "updated_at": "2026-12-03T02:15:51.926317Z",
   "seen": [
     {
       "key": "2e65396959d046fda4f6ed07",
@@ -19852,6 +19852,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T01:45:43.688746Z"
+    },
+    {
+      "key": "98e821642a492e630df0c1ba",
+      "url": "https://www.dailyfaceoff.com/players/news/daniil-but/38459",
+      "fingerprint": "aa6459186593c3b4",
+      "title_norm": "daniil but (uta) — but (undisclosed) is on the ice for warmups and is expected to play wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T02:15:51.540379Z"
+    },
+    {
+      "key": "a66738c46d904186c2a79a52",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
+      "fingerprint": "a5166f9331592142",
+      "title_norm": "logan cooley (uta) — cooley (undisclosed) is on the ice for warmups and is expected to play wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T02:15:51.777449Z"
     }
   ],
   "known_sources": [
