@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T16:30:42.117120Z",
+  "updated_at": "2026-12-03T16:45:42.979888Z",
   "seen": [
-    {
-      "key": "1f518feb751f4fe267ae3f49",
-      "url": "https://www.dailyfaceoff.com/players/news/erik-cernak/2749",
-      "fingerprint": "e5eb285bc1498799",
-      "title_norm": "erik cernak (tbl) — cernak (undisclosed) will return vs. detroit on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T16:45:40.299356Z"
-    },
-    {
-      "key": "07eaa0626a742429ffef9c8e",
-      "url": "https://www.dailyfaceoff.com/players/news/matthew-poitras/33196",
-      "fingerprint": "09dd672d56359e75",
-      "title_norm": "matthew poitras (bos) — poitras (upper-body) missed practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T16:45:40.606215Z"
-    },
     {
       "key": "69ed3b09657354a98279aea8",
       "url": "https://www.sportsnet.ca/nhl/article/golden-knights-bowman-not-facing-additional-discipline-for-elbowing-bruins-poitras",
@@ -19932,6 +19912,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-03T16:30:41.978329Z"
+    },
+    {
+      "key": "6c3ed36c209b31d19450ecc8",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-each-teams-top-minute-munchers",
+      "fingerprint": "1628f9bba4a266c9",
+      "title_norm": "nhl power rankings: each team's top minute-munchers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T16:45:42.664158Z"
+    },
+    {
+      "key": "bc06c271d56edb669c5e67f2",
+      "url": "https://audioboom.com/posts/8984387",
+      "fingerprint": "881aa2b843ce3be9",
+      "title_norm": "edvinsson offer sheet; week 10 mailbag",
+      "channel": "media",
+      "source_id": "pod_nhl_fantasy_on_ice",
+      "tier": 2,
+      "seen_at": "2026-12-03T16:45:42.944590Z"
     }
   ],
   "known_sources": [
