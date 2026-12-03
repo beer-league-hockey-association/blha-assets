@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T02:15:51.926317Z",
+  "updated_at": "2026-12-03T02:30:53.607056Z",
   "seen": [
-    {
-      "key": "2e65396959d046fda4f6ed07",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/d2c262e3-65d8-47dd-b6f2-2ae786df7971",
-      "fingerprint": "21630b75fa4265c1",
-      "title_norm": "monday night hockey on sportsnet: flames vs. sharks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T02:30:38.311774Z"
-    },
     {
       "key": "258bccd20efce167cbae4310",
       "url": "https://www.nhl.com/news/detroit-red-wings-florida-panthers-game-recap-november-2-2026",
@@ -19872,6 +19862,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-03T02:15:51.777449Z"
+    },
+    {
+      "key": "07a266f75fde6001aa2dc922",
+      "url": "https://www.dailyfaceoff.com/players/news/daniil-but/38459",
+      "fingerprint": "4c9875d96e6f5150",
+      "title_norm": "daniil but (uta) — but (undisclosed) is on the ice for warmups but will not play vs. winnipeg.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T02:30:53.454924Z"
     }
   ],
   "known_sources": [
