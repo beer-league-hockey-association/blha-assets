@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T17:45:48.487547Z",
+  "updated_at": "2026-12-03T18:00:52.009853Z",
   "seen": [
-    {
-      "key": "f077fa0bc89d1c3551328ee8",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-forward-isaac-howard-out-a-couple-weeks-per-babcock",
-      "fingerprint": "8d46c8385ea40817",
-      "title_norm": "oilers forward isaac howard out 'a couple weeks,' per babcock",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T17:45:55.381977Z"
-    },
     {
       "key": "090f0a8e918ba6872fc5b9ab",
       "url": "https://www.dailyfaceoff.com/players/news/curtis-douglas/27811",
