@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T01:30:58.735491Z",
+  "updated_at": "2026-12-03T01:45:43.722538Z",
   "seen": [
-    {
-      "key": "3efeb79c4fac4caf399b7232",
-      "url": "https://www.sportsnet.ca/nhl/article/golden-knights-bowman-ejected-for-elbowing-bruins-poitras",
-      "fingerprint": "257b1c3ddf02e7ac",
-      "title_norm": "golden knights' bowman ejected for elbowing bruins' poitras",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T01:45:40.261716Z"
-    },
     {
       "key": "2e65396959d046fda4f6ed07",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/d2c262e3-65d8-47dd-b6f2-2ae786df7971",
@@ -19852,6 +19842,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-03T01:30:58.589437Z"
+    },
+    {
+      "key": "eaa7547e582f2d1bc265e7e7",
+      "url": "https://www.sportsnet.ca/nhl/article/penguins-crosby-malkin-and-letang-tie-record-for-most-games-played-by-trio",
+      "fingerprint": "722b741cbfae162e",
+      "title_norm": "penguins' crosby, malkin and letang tie record for most games played by trio",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T01:45:43.688746Z"
     }
   ],
   "known_sources": [
