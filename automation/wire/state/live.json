@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T19:15:50.796349Z",
+  "updated_at": "2026-12-03T19:30:54.856286Z",
   "seen": [
     {
       "key": "c9fd168183af474ff2991fc4",
@@ -19922,6 +19922,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-03T19:15:50.715828Z"
+    },
+    {
+      "key": "8b73eec62bd81808bb9d3f40",
+      "url": "https://www.hamiltonhammers.com/news/detail/feature-from-local-rinks-to-the-hometown-spotlight",
+      "fingerprint": "0c0e50c45ef273a3",
+      "title_norm": "from local rinks to the hometown spotlight",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-03T19:30:54.771669Z"
     }
   ],
   "known_sources": [
