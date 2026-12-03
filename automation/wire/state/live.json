@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T16:00:53.455279Z",
+  "updated_at": "2026-12-03T16:15:37.009638Z",
   "seen": [
     {
       "key": "6f1ebc838aa650fb1cf32e24",
@@ -19922,6 +19922,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-03T16:00:53.333894Z"
+    },
+    {
+      "key": "b30d997edc72cb0f9e8df7bb",
+      "url": "https://www.dailyfaceoff.com/players/news/danila-yurov/36363",
+      "fingerprint": "ec57872425fc804d",
+      "title_norm": "danila yurov (min) — yurov (upper-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T16:15:36.928093Z"
     }
   ],
   "known_sources": [
