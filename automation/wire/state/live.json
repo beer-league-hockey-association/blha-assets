@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T19:00:48.661332Z",
+  "updated_at": "2026-12-03T19:15:50.796349Z",
   "seen": [
-    {
-      "key": "a4f566fd76e9c1470a3e794b",
-      "url": "https://www.dailyfaceoff.com/players/news/taylor-hall/537",
-      "fingerprint": "e307d43cffa7dfd0",
-      "title_norm": "taylor hall (car) — hall (upper-body) is unlikely to return in nashville on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T19:01:35.622336Z"
-    },
-    {
-      "key": "1d05698d7f7a2e1bdc5e62b5",
-      "url": "https://www.nhl.com/news/ryan-nugent-hopkins-set-to-make-edmonton-oilers-history",
-      "fingerprint": "28781850bb8145aa",
-      "title_norm": "nugent-hopkins set to make oilers history",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T19:01:35.921299Z"
-    },
     {
       "key": "c9fd168183af474ff2991fc4",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-forward-group-set-to-be-bolstered-by-john-tavares-impending-return",
@@ -19932,6 +19912,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T19:00:48.598855Z"
+    },
+    {
+      "key": "839e545bd72b9cde07c1c6da",
+      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
+      "fingerprint": "54f716e8ca58f9ee",
+      "title_norm": "quinn hughes (min) — hughes (upper-body) will return in los angeles on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T19:15:50.715828Z"
     }
   ],
   "known_sources": [
