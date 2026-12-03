@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T06:00:55.258882Z",
+  "updated_at": "2026-12-03T10:15:38.323205Z",
   "seen": [
     {
       "key": "7d633ab6386c017e7c3c4e8f",
@@ -19872,6 +19872,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T06:00:55.200018Z"
+    },
+    {
+      "key": "cd7e970352c4bac97435a8f5",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Trade-Talks-Week-10--Nylanders-Nightmare--Mackinnons-Worth--Timo-Time--and-More-e3tf26d",
+      "fingerprint": "0dc7abf4b2264212",
+      "title_norm": "trade talks week 10 | nylander's nightmare, mackinnon's worth, timo time, and more",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-03T10:15:38.244177Z"
     }
   ],
   "known_sources": [
