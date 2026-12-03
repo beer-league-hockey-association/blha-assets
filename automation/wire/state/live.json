@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T03:45:39.778150Z",
+  "updated_at": "2026-12-03T04:00:47.399749Z",
   "seen": [
-    {
-      "key": "bf9585c1b7440db8c7d29eb4",
-      "url": "https://www.sportsnet.ca/nhl/article/pastrnak-scores-lone-shootout-goal-to-give-bruins-win-over-golden-knights",
-      "fingerprint": "77be4892008e5966",
-      "title_norm": "pastrnak scores lone shootout goal to give bruins win over golden knights",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T04:00:41.783803Z"
-    },
     {
       "key": "0dbc23b18838c4c37e55805c",
       "url": "https://www.nhl.com/news/colorado-avalanche-chicago-blackhawks-game-recap-november-2-2026",
@@ -19832,6 +19822,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-03T03:45:39.664217Z"
+    },
+    {
+      "key": "4a7262941e3b1f75ee7554db",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-montreal-canadiens-game-recap-december-2-2026",
+      "fingerprint": "173e08ec06bb5011",
+      "title_norm": "mercuri scores first nhl goal, lightning edge canadiens",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-03T04:00:46.986381Z"
+    },
+    {
+      "key": "2061dcc87a946ea8fcdf3d35",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-fall-to-injury-riddled-lightning-extend-winless-skid-to-six-games",
+      "fingerprint": "bbb11b213fae9681",
+      "title_norm": "canadiens fall to injury-riddled lightning, extend winless skid to six games",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T04:00:47.313820Z"
     }
   ],
   "known_sources": [
