@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T16:45:42.979888Z",
+  "updated_at": "2026-12-03T17:00:52.638398Z",
   "seen": [
-    {
-      "key": "69ed3b09657354a98279aea8",
-      "url": "https://www.sportsnet.ca/nhl/article/golden-knights-bowman-not-facing-additional-discipline-for-elbowing-bruins-poitras",
-      "fingerprint": "c5704951baa63b34",
-      "title_norm": "golden knights' bowman not facing additional discipline for elbowing bruins' poitras",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T17:00:45.971266Z"
-    },
     {
       "key": "1dff7adf315a3ab4668e52f6",
       "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
@@ -19932,6 +19922,16 @@
       "source_id": "pod_nhl_fantasy_on_ice",
       "tier": 2,
       "seen_at": "2026-12-03T16:45:42.944590Z"
+    },
+    {
+      "key": "eb49e50953d2e70010d34fa2",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-xhekaj-fined-for-hit-to-lightnings-oreilly",
+      "fingerprint": "cff23374aa25fec6",
+      "title_norm": "canadiens' xhekaj fined for hit to lightning's o'reilly",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T17:00:52.561416Z"
     }
   ],
   "known_sources": [
