@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T05:45:46.902209Z",
+  "updated_at": "2026-12-03T06:00:55.258882Z",
   "seen": [
     {
       "key": "7d633ab6386c017e7c3c4e8f",
@@ -19852,6 +19852,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T05:45:46.832942Z"
+    },
+    {
+      "key": "3369178fbab82af222e91680",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-top-guns-buckling-under-weight-of-expectations-as-skid-continues",
+      "fingerprint": "e6298d182d0d3f89",
+      "title_norm": "canadiens' top guns buckling under weight of expectations as skid continues",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T06:00:54.700675Z"
+    },
+    {
+      "key": "4698229e6b56f67b11ae3b52",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-fall-to-mammoth-in-shootout-after-high-scoring-contest",
+      "fingerprint": "e557da6d44cdb3d6",
+      "title_norm": "jets fall to mammoth in shootout after high-scoring contest",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T06:00:55.200018Z"
     }
   ],
   "known_sources": [
