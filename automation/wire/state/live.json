@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T14:45:42.774347Z",
+  "updated_at": "2026-12-03T15:30:50.691380Z",
   "seen": [
-    {
-      "key": "7d633ab6386c017e7c3c4e8f",
-      "url": "https://www.marlies.ca/articles/toronto-marlies-reveal-2026-calder-cup-championship-ring",
-      "fingerprint": "8cfde3bbe697ecd1",
-      "title_norm": "marlies reveal 2026 calder cup championship ring",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-03T15:30:42.300811Z"
-    },
     {
       "key": "0d419cd047bb60bd9528f13c",
       "url": "https://www.dailyfaceoff.com/players/news/john-tavares/1016",
@@ -19902,6 +19892,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T14:45:42.691496Z"
+    },
+    {
+      "key": "9af9568d92ebce372ccea9cb",
+      "url": "https://www.dailyfaceoff.com/players/news/connor-dewar/25396",
+      "fingerprint": "9e410fa8890b68cd",
+      "title_norm": "connor dewar (pit) — dewar (lower-body) left wednesday's game vs. st. louis and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T15:30:50.565308Z"
     }
   ],
   "known_sources": [
