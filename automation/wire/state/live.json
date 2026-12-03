@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T03:15:45.770105Z",
+  "updated_at": "2026-12-03T03:45:39.778150Z",
   "seen": [
-    {
-      "key": "73bae42069afee713f7a2417",
-      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-patrick-kane-leaves-with-injury-vs-avalanche",
-      "fingerprint": "921b0eb64e761380",
-      "title_norm": "blackhawks' patrick kane leaves with injury vs. avalanche",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T03:30:40.780094Z"
-    },
-    {
-      "key": "d784a94deacc77f8b1688e94",
-      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
-      "fingerprint": "d3745648af01f71c",
-      "title_norm": "patrick kane (chi) — kane (undisclosed) left monday's game vs. colorado and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T03:45:34.611420Z"
-    },
-    {
-      "key": "be47e4a535f017778a7f5461",
-      "url": "https://www.nhl.com/news/patrick-kane-leaves-game-for-chicago-blackhawks-against-colorado-avalanche",
-      "fingerprint": "e5e656565bc6d5b0",
-      "title_norm": "kane leaves game for blackhawks against avalanche",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T03:45:34.795289Z"
-    },
     {
       "key": "bf9585c1b7440db8c7d29eb4",
       "url": "https://www.sportsnet.ca/nhl/article/pastrnak-scores-lone-shootout-goal-to-give-bruins-win-over-golden-knights",
@@ -19852,6 +19822,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-03T02:30:53.454924Z"
+    },
+    {
+      "key": "7ada1b54fd4a44adf8786c9e",
+      "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-top-nhl-storylines-before-2026-ends",
+      "fingerprint": "fd50e29a63d20fab",
+      "title_norm": "rosen: winter classic among top december storylines",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-03T03:45:39.664217Z"
     }
   ],
   "known_sources": [
