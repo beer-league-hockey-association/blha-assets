@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T15:45:40.366753Z",
+  "updated_at": "2026-12-03T16:00:53.455279Z",
   "seen": [
     {
       "key": "6f1ebc838aa650fb1cf32e24",
@@ -19892,6 +19892,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-03T15:30:50.565308Z"
+    },
+    {
+      "key": "0e864e039b9e3d4c3d47b700",
+      "url": "https://www.dailyfaceoff.com/players/news/kiefer-sherwood/4675",
+      "fingerprint": "d5bb5b5e2303ba97",
+      "title_norm": "kiefer sherwood (sjs) — sherwood (upper-body) returned to practice in a regular jersey on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T16:00:52.227468Z"
+    },
+    {
+      "key": "a342a06d2f2e4f41fe43bd6b",
+      "url": "https://www.dailyfaceoff.com/players/news/warren-foegele/3911",
+      "fingerprint": "3f7e792fa2b8bbf7",
+      "title_norm": "warren foegele (ott) — foegele (knee) will likely return vs. new jersey on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T16:00:52.457538Z"
+    },
+    {
+      "key": "48f6af2032f6f913e6e956a5",
+      "url": "https://www.dailyfaceoff.com/players/news/rasmus-ristolainen/2140",
+      "fingerprint": "172124669f3b6d99",
+      "title_norm": "rasmus ristolainen (phi) — ristolainen (upper-body) will return vs. the islanders on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T16:00:53.333894Z"
     }
   ],
   "known_sources": [
