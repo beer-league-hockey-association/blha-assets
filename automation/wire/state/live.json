@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T19:30:54.856286Z",
+  "updated_at": "2026-12-03T19:45:42.441535Z",
   "seen": [
     {
       "key": "c9fd168183af474ff2991fc4",
@@ -19932,6 +19932,26 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-03T19:30:54.771669Z"
+    },
+    {
+      "key": "6ee568063c05c014bc018404",
+      "url": "https://www.sportsnet.ca/nhl/article/wild-activate-defenceman-quinn-hughes-from-injured-reserve",
+      "fingerprint": "63b7c4ed40678492",
+      "title_norm": "wild activate defenceman quinn hughes from injured reserve",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T19:45:42.121619Z"
+    },
+    {
+      "key": "e4846d8044222318d228c093",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-injury-issues-continue-as-pettersson-chytil-buium-remain-out",
+      "fingerprint": "6a63a254ff159cdd",
+      "title_norm": "canucks' injury issues continue as pettersson, chytil, buium remain out",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T19:45:42.404321Z"
     }
   ],
   "known_sources": [
