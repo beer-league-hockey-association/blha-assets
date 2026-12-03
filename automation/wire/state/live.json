@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T18:00:52.009853Z",
+  "updated_at": "2026-12-03T18:15:36.520475Z",
   "seen": [
     {
       "key": "090f0a8e918ba6872fc5b9ab",
@@ -19882,6 +19882,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-03T17:45:48.399857Z"
+    },
+    {
+      "key": "0afa8c8b262a8f8e3e157b4d",
+      "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
+      "fingerprint": "220cdbe71eb79ca9",
+      "title_norm": "zach benson (buf) — benson (upper-body) is a game-time decision in calgary on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T18:15:36.415513Z"
     }
   ],
   "known_sources": [
