@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T20:30:44.078005Z",
+  "updated_at": "2026-12-03T20:45:39.625402Z",
   "seen": [
-    {
-      "key": "f8e544ef1aa23fa2d5aedaff",
-      "url": "https://www.sportsnet.ca/nhl/video/hagens-takes-rookie-scoring-lead-but-is-fowler-clear-cut-calder-frontrunner",
-      "fingerprint": "a30c57e2b2c652d3",
-      "title_norm": "hagens takes rookie scoring lead, but is fowler clear-cut calder frontrunner?",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T20:31:17.882113Z"
-    },
-    {
-      "key": "67be1b2c9d5c2db49dc6fe87",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-brad-lambert-placed-on-waivers-maple-leafs-bo-groulx-clears",
-      "fingerprint": "21fd4d8f3d83dcd5",
-      "title_norm": "jets' brad lambert placed on waivers, maple leafs' bo groulx clears",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T20:31:17.897182Z"
-    },
     {
       "key": "a005122a5543836db02bb966",
       "url": "https://www.dailyfaceoff.com/players/news/brandt-clarke/30833",
