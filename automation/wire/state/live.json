@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T04:00:47.399749Z",
+  "updated_at": "2026-12-03T04:15:41.507002Z",
   "seen": [
-    {
-      "key": "0dbc23b18838c4c37e55805c",
-      "url": "https://www.nhl.com/news/colorado-avalanche-chicago-blackhawks-game-recap-november-2-2026",
-      "fingerprint": "348ab7d5ba3ef4a4",
-      "title_norm": "schwartz, kadri each scores twice, avs top blackhawks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T04:15:37.120097Z"
-    },
     {
       "key": "cb5b7144d76674f0c0127b02",
       "url": "https://www.sportsnet.ca/nhl/article/kadri-schwartz-lead-avalanche-past-blackhawks-for-third-straight-win",
@@ -19842,6 +19832,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T04:00:47.313820Z"
+    },
+    {
+      "key": "1c9a616e350a593dba83c5b3",
+      "url": "https://www.nhl.com/news/pittsburgh-penguins-st-louis-blues-game-recap-december-2-2026",
+      "fingerprint": "a55195d731027d0b",
+      "title_norm": "kindel breaks tie late, penguins edge blues",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-03T04:15:41.078500Z"
+    },
+    {
+      "key": "721bdbd7486115f897512c91",
+      "url": "https://www.sportsnet.ca/nhl/article/penguins-beat-blues-to-escape-eastern-conference-cellar",
+      "fingerprint": "c19cace6128f9e16",
+      "title_norm": "penguins beat blues to escape eastern conference cellar",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T04:15:41.432203Z"
     }
   ],
   "known_sources": [
