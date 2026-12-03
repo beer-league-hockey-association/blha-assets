@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T05:15:36.029274Z",
+  "updated_at": "2026-12-03T05:45:46.902209Z",
   "seen": [
-    {
-      "key": "6057cd976aaf73abdc9a56a6",
-      "url": "https://www.sportsnet.ca/nhl/article/takeaways-wolf-continues-return-to-form-as-flames-beat-sharks",
-      "fingerprint": "a6ce09490eca25f2",
-      "title_norm": "takeaways: wolf continues return to form as flames beat sharks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T05:45:39.326298Z"
-    },
     {
       "key": "7d633ab6386c017e7c3c4e8f",
       "url": "https://www.marlies.ca/articles/toronto-marlies-reveal-2026-calder-cup-championship-ring",
@@ -19842,6 +19832,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-03T05:15:35.879710Z"
+    },
+    {
+      "key": "2cc265d1646adc872c3d28f6",
+      "url": "https://www.nhl.com/news/winnipeg-jets-utah-mammoth-game-recap-december-2-2026",
+      "fingerprint": "7c8ff95f8b2a6e40",
+      "title_norm": "mammoth edge jets in shootout after trocheck ties it late",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-03T05:45:46.594745Z"
+    },
+    {
+      "key": "0179a59c1d80805745e232a7",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-notebook-bobrovsky-to-face-panthers-cowan-talks-edvinsson-rumours",
+      "fingerprint": "ed86d07d32a23667",
+      "title_norm": "maple leafs notebook: bobrovsky to face panthers, cowan talks edvinsson rumours",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T05:45:46.832942Z"
     }
   ],
   "known_sources": [
