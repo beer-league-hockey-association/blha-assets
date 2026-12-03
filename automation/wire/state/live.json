@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T20:15:46.919574Z",
+  "updated_at": "2026-12-03T20:30:44.078005Z",
   "seen": [
-    {
-      "key": "9a8d2cd221f55324a0472d5f",
-      "url": "https://theahl.com/news/griffins-postava-named-ahl-goaltender-of-the-month-for-october",
-      "fingerprint": "2b32c6ed560e03ea",
-      "title_norm": "griffins' postava named ahl goaltender of the month for october",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-03T20:16:19.533814Z"
-    },
-    {
-      "key": "c613c39841cd12d9693414f2",
-      "url": "https://thehockeywriters.com/blues-weekly-prospect-report-dagenais-and-korotky-among-prospects-heating-up",
-      "fingerprint": "200f05294a6c0172",
-      "title_norm": "blues weekly prospect report: dagenais and korotky among prospects heating up",
-      "channel": "prospect-wire",
-      "source_id": "thw_prospects",
-      "tier": 2,
-      "seen_at": "2026-11-03T20:16:19.862414Z"
-    },
     {
       "key": "f8e544ef1aa23fa2d5aedaff",
       "url": "https://www.sportsnet.ca/nhl/video/hagens-takes-rookie-scoring-lead-but-is-fowler-clear-cut-calder-frontrunner",
@@ -19972,6 +19952,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T20:15:46.863433Z"
+    },
+    {
+      "key": "c613c39841cd12d9693414f2",
+      "url": "https://thehockeywriters.com/blues-weekly-prospect-report-dagenais-and-korotky-among-prospects-heating-up",
+      "fingerprint": "200f05294a6c0172",
+      "title_norm": "blues weekly prospect report: dagenais and korotky among prospects heating up",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-03T20:30:44.072657Z"
     }
   ],
   "known_sources": [
