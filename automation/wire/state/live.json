@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T18:15:36.520475Z",
+  "updated_at": "2026-12-03T18:30:38.439906Z",
   "seen": [
     {
       "key": "090f0a8e918ba6872fc5b9ab",
@@ -19892,6 +19892,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-03T18:15:36.415513Z"
+    },
+    {
+      "key": "770fce3466a0e8a18cce88a4",
+      "url": "https://www.dailyfaceoff.com/players/news/ze-ev-buium/33153",
+      "fingerprint": "d0d683ae325da63d",
+      "title_norm": "zeev buium (van) — buium is out week-to-week with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T18:30:37.772630Z"
+    },
+    {
+      "key": "4f64e18e05e2988db4579006",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
+      "fingerprint": "8f0f8e4018936093",
+      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) is expected to return vs. nashville on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T18:30:37.962453Z"
+    },
+    {
+      "key": "46255296b2c4eed00088a772",
+      "url": "https://www.sportsnet.ca/nhl/article/the-pros-and-cons-of-the-simon-edvinsson-saga",
+      "fingerprint": "8d38a2528ca0e0c2",
+      "title_norm": "the pros and cons of the simon edvinsson saga",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T18:30:38.379703Z"
     }
   ],
   "known_sources": [
