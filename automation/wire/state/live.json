@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T20:45:39.625402Z",
+  "updated_at": "2026-12-03T21:15:39.610379Z",
   "seen": [
-    {
-      "key": "a005122a5543836db02bb966",
-      "url": "https://www.dailyfaceoff.com/players/news/brandt-clarke/30833",
-      "fingerprint": "f3081c30971af1d0",
-      "title_norm": "brandt clarke (lak) — clarke (upper-body) returned to practice and will play vs. san jose on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T21:00:57.070088Z"
-    },
     {
       "key": "da1a797832dd38d3257cdf18",
       "url": "https://www.sportsnet.ca/nhl/article/taking-stock-of-early-nhl-playoff-picture",
@@ -19942,6 +19932,16 @@
       "source_id": "thw_prospects",
       "tier": 2,
       "seen_at": "2026-12-03T20:30:44.072657Z"
+    },
+    {
+      "key": "968f286258b21ed2a619ed92",
+      "url": "https://www.nhl.com/news/scott-wedgewood-to-visit-nhl-shop-promote-reading-to-fifth-graders",
+      "fingerprint": "7d5bc362cbc44d47",
+      "title_norm": "wedgewood to visit 5th graders at nhl shop on friday",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-03T21:15:39.470519Z"
     }
   ],
   "known_sources": [
