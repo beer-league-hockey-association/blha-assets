@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T10:15:38.323205Z",
+  "updated_at": "2026-12-03T14:45:42.774347Z",
   "seen": [
     {
       "key": "7d633ab6386c017e7c3c4e8f",
@@ -19882,6 +19882,26 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-03T10:15:38.244177Z"
+    },
+    {
+      "key": "692e13a239b237df3d7afb3d",
+      "url": "https://www.sportsnet.ca/nhl/article/macklin-celebrini-is-considered-crosby-2-0-heres-one-major-reason-why",
+      "fingerprint": "2b26a04304f5528e",
+      "title_norm": "macklin celebrini is considered crosby 2.0. here's one major reason why",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T14:45:42.417947Z"
+    },
+    {
+      "key": "5e264084a042bebf3993374c",
+      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/seattles-big-swing",
+      "fingerprint": "aae8d7d3ea6cdf2e",
+      "title_norm": "32 thoughts podcast: seattle's big swing",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T14:45:42.691496Z"
     }
   ],
   "known_sources": [
