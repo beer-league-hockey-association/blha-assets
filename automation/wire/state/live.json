@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T18:45:55.198664Z",
+  "updated_at": "2026-12-03T19:00:48.661332Z",
   "seen": [
-    {
-      "key": "80f5946a0f1e0915664df49d",
-      "url": "https://www.dailyfaceoff.com/players/news/matthew-beniers/30804",
-      "fingerprint": "60475ed1924cb458",
-      "title_norm": "matty beniers (sea) — beniers (undisclosed) returned to practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T18:46:09.337570Z"
-    },
-    {
-      "key": "df6d6fd65ebbfb21df56a3e7",
-      "url": "https://www.dailyfaceoff.com/players/news/linus-ullmark/2534",
-      "fingerprint": "38b49700600f00d2",
-      "title_norm": "linus ullmark (ott) — ullmark (lower-body) returned to the ice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T18:46:09.647497Z"
-    },
-    {
-      "key": "9052cdb43335114d6a48502c",
-      "url": "https://www.sportsnet.ca/nhl/article/weegar-loves-watching-russia-play-hockey-but-says-europe-may-see-it-differently",
-      "fingerprint": "d57e41714de4f5c9",
-      "title_norm": "weegar loves watching russia play hockey, but says europe may see it differently",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T18:46:09.928570Z"
-    },
     {
       "key": "a4f566fd76e9c1470a3e794b",
       "url": "https://www.dailyfaceoff.com/players/news/taylor-hall/537",
@@ -19932,6 +19902,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-03T18:45:55.125935Z"
+    },
+    {
+      "key": "6a9797f17e0999dbf855952b",
+      "url": "https://www.dailyfaceoff.com/players/news/noah-hanifin/2473",
+      "fingerprint": "4fe883ea5853218e",
+      "title_norm": "noah hanifin (vgk) — hanifin (undisclosed) returned to practice in a non-contact jersey on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T19:00:47.917282Z"
+    },
+    {
+      "key": "f0c8f376072fcb49aa916e00",
+      "url": "https://www.dailyfaceoff.com/players/news/mackenzie-blackwood/3792",
+      "fingerprint": "d6bdb4f33b7f0ba9",
+      "title_norm": "mackenzie blackwood (col) — blackwood is dealing with a lower-body injury ahead of colorado's game vs. detroit on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T19:00:48.202071Z"
+    },
+    {
+      "key": "37ae3c0ec2fcc09d10cd96bb",
+      "url": "https://www.sportsnet.ca/nhl/video/best-market-in-the-world-marchand-wasnt-surprised-bobrovsky-chose-toronto",
+      "fingerprint": "b49f776f97f93b1b",
+      "title_norm": "'best market in the world': why marchand wasn't surprised bobrovsky chose leafs",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T19:00:48.598855Z"
     }
   ],
   "known_sources": [
