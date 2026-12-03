@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T21:15:39.610379Z",
+  "updated_at": "2026-12-03T22:15:53.740819Z",
   "seen": [
-    {
-      "key": "da1a797832dd38d3257cdf18",
-      "url": "https://www.sportsnet.ca/nhl/article/taking-stock-of-early-nhl-playoff-picture",
-      "fingerprint": "0f89e36e19925854",
-      "title_norm": "taking stock of early nhl playoff picture",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T22:15:43.772168Z"
-    },
     {
       "key": "3ae59afe767cdb3e3917ee94",
       "url": "https://www.sportsnet.ca/world-juniors/article/prime-minister-mark-carney-says-russia-will-not-be-allowed-to-compete-at-world-juniors",
@@ -19942,6 +19932,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-03T21:15:39.470519Z"
+    },
+    {
+      "key": "9fc37523106b23fd31061382",
+      "url": "https://www.sportsnet.ca/nhl/video/kyper-and-bourne-react-to-edvinsson-maple-leafs-offer-sheet-reports",
+      "fingerprint": "6dc7f1df98799c90",
+      "title_norm": "kyper and bourne react to edvinsson, maple leafs offer sheet reports",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T22:15:53.686761Z"
     }
   ],
   "known_sources": [
