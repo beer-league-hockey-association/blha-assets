@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-02T23:45:41.341593Z",
+  "updated_at": "2026-12-03T00:15:54.322286Z",
   "seen": [
-    {
-      "key": "217de001f6f739c0b4c88090",
-      "url": "https://www.nhl.com/news/connor-hellebuyck-praises-teammates-ahead-of-likely-home-debut",
-      "fingerprint": "9b007354c6e56bfe",
-      "title_norm": "hellebuyck lauds devils ahead of likely home debut",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T00:15:36.624165Z"
-    },
-    {
-      "key": "175df13d3799ef3e6d6ec72e",
-      "url": "https://www.nhl.com/news/sergei-bobrovsky-looking-to-become-winningest-nhl-goalie-born-outside-north-america",
-      "fingerprint": "5d7093c4dba295aa",
-      "title_norm": "bobrovsky to start for leafs, can pass lundqvist",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T00:15:36.947310Z"
-    },
     {
       "key": "26b272e14d6695c2f63721a6",
       "url": "https://www.nhl.com/news/matthew-schaefer-family-honors-mom-with-dedicated-kids-room-at-cancer-center",
