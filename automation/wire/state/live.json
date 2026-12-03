@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T03:00:41.687236Z",
+  "updated_at": "2026-12-03T03:15:45.770105Z",
   "seen": [
-    {
-      "key": "65d76482838888686792a51f",
-      "url": "https://www.nhl.com/news/vegas-golden-knights-boston-bruins-game-recap-november-2-2026",
-      "fingerprint": "6662a76689605dda",
-      "title_norm": "bruins recover to defeat golden knights in shootout",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T03:15:32.692621Z"
-    },
     {
       "key": "73bae42069afee713f7a2417",
       "url": "https://www.sportsnet.ca/nhl/article/blackhawks-patrick-kane-leaves-with-injury-vs-avalanche",
