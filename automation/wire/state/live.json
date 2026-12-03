@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T04:15:41.507002Z",
+  "updated_at": "2026-12-03T04:45:45.592898Z",
   "seen": [
-    {
-      "key": "cb5b7144d76674f0c0127b02",
-      "url": "https://www.sportsnet.ca/nhl/article/kadri-schwartz-lead-avalanche-past-blackhawks-for-third-straight-win",
-      "fingerprint": "4fc10cf80d06f117",
-      "title_norm": "kadri, schwartz lead avalanche past blackhawks for third straight win",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T04:45:34.916572Z"
-    },
     {
       "key": "f5bc5379547bfcd8d9dae756",
       "url": "https://www.nhl.com/news/nhl-fanatics-hometown-remix-jersey-descriptions",
@@ -19852,6 +19842,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T04:15:41.432203Z"
+    },
+    {
+      "key": "bc987152e44c07a854d864d2",
+      "url": "https://www.sportsnet.ca/nhl/article/lightnings-sam-oreilly-exits-after-late-hit-from-canadiens-arber-xhekaj",
+      "fingerprint": "25e49c7ce12a4295",
+      "title_norm": "lightning's sam o'reilly exits after late hit from canadiens arber xhekaj",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T04:45:45.517651Z"
     }
   ],
   "known_sources": [
