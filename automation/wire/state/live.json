@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T17:00:52.638398Z",
+  "updated_at": "2026-12-03T17:15:38.823051Z",
   "seen": [
     {
       "key": "1dff7adf315a3ab4668e52f6",
@@ -19932,6 +19932,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T17:00:52.561416Z"
+    },
+    {
+      "key": "20be67f2ae16da955c822a4d",
+      "url": "https://www.nhl.com/news/dima-zhilkin-shines-at-chl-usa-prospects-challenge",
+      "fingerprint": "2c3fe49b2ad2e3df",
+      "title_norm": "zhilkin's full impact on display at chl usa challenge",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-03T17:15:38.218383Z"
+    },
+    {
+      "key": "3eb7b2742f966c648e58a534",
+      "url": "https://www.nhl.com/news/montreal-canadiens-arber-xhekaj-fined-for-interference-against-tampa-bay-lightning-sam-o-reilly",
+      "fingerprint": "733ba6b5005c0476",
+      "title_norm": "canadiens' a. xhekaj fined maximum for interference",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-03T17:15:38.509776Z"
+    },
+    {
+      "key": "d9ed63b4123978eec1908cdb",
+      "url": "https://www.sportsnet.ca/nhl/article/how-michkovs-clear-talent-further-complicates-flyers-situation",
+      "fingerprint": "552a9a9a289a72dd",
+      "title_norm": "how michkov's clear talent further complicates flyers' situation",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T17:15:38.741461Z"
     }
   ],
   "known_sources": [
