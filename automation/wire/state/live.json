@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T20:00:47.496363Z",
+  "updated_at": "2026-12-03T20:15:46.919574Z",
   "seen": [
     {
       "key": "9a8d2cd221f55324a0472d5f",
@@ -19962,6 +19962,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-03T20:00:47.388235Z"
+    },
+    {
+      "key": "884e0dd57626ae99add81b09",
+      "url": "https://www.sportsnet.ca/nhl/article/report-simon-edvinsson-felt-disrespected-by-red-wings-contract-offer",
+      "fingerprint": "292db74b1ded9b6c",
+      "title_norm": "report: simon edvinsson felt 'disrespected' by red wings' contract offer",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-03T20:15:46.863433Z"
     }
   ],
   "known_sources": [
