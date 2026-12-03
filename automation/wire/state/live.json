@@ -1,118 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T17:15:38.823051Z",
+  "updated_at": "2026-12-03T17:30:59.948253Z",
   "seen": [
-    {
-      "key": "1dff7adf315a3ab4668e52f6",
-      "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
-      "fingerprint": "8353099d4c74ad94",
-      "title_norm": "zach benson (buf) — benson (undisclosed) practiced on tuesday and is expected to return vs. ottawa on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T17:15:43.608412Z"
-    },
-    {
-      "key": "de30e162c5bd51721403f8bb",
-      "url": "https://www.dailyfaceoff.com/players/news/bowen-byram/28523",
-      "fingerprint": "6aaf59bfa229d3e0",
-      "title_norm": "bowen byram (chi) — byram (upper-body) has been placed on ir retroactive to october 15th.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T17:15:43.976441Z"
-    },
-    {
-      "key": "dd87f556ce48c559fd93714b",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-3-2026",
-      "fingerprint": "5d57dd59d94a9ced",
-      "title_norm": "on tap: mcdavid puts streak up against hellebuyck",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T17:15:44.257491Z"
-    },
-    {
-      "key": "e668a173e61bf5b0b2164c7d",
-      "url": "https://www.nhl.com/news/hometown-remix-jerseys-receive-rave-reviews-from-nhl-players",
-      "fingerprint": "ea3b2dfdc1abce32",
-      "title_norm": "players love 'pretty funky' hometown remix jerseys",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T17:15:44.482064Z"
-    },
-    {
-      "key": "7dab70121355252399be6bf9",
-      "url": "https://www.nhl.com/news/pekka-rinne-evolved-from-long-shot-to-hockey-hall-of-famer",
-      "fingerprint": "40fdb9ba6e87f2b2",
-      "title_norm": "rinne evolved from long shot to hall of famer",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T17:15:44.666050Z"
-    },
-    {
-      "key": "ca19341cae799ffaf4156308",
-      "url": "https://theahl.com/news/mittelstadt-ahl-rookie-month",
-      "fingerprint": "56df040697b214d2",
-      "title_norm": "rocket's mittelstadt named ahl rookie of the month for october",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-03T17:15:44.878181Z"
-    },
-    {
-      "key": "2fcd79b1073ac895ae3b0f53",
-      "url": "https://www.sportsnet.ca/nhl/article/checking-in-on-early-returns-of-maple-leafs-go-to-goalie-sergei-bobrovsky",
-      "fingerprint": "068b27da9cca16a4",
-      "title_norm": "checking in on early returns of maple leafs' go-to goalie sergei bobrovsky",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-03T17:15:44.926352Z"
-    },
-    {
-      "key": "205c5bad7fd97f51c83ce009",
-      "url": "https://dobberprospects.com/2026/11/03/november-ohl-report-four-forwards-turning-heads-in-the-ohls-western-conference",
-      "fingerprint": "0f6e0009d46622bb",
-      "title_norm": "november ohl report: four forwards turning heads in the ohl's western conference",
-      "channel": "prospect-wire",
-      "source_id": "dobber_prospects",
-      "tier": 2,
-      "seen_at": "2026-11-03T17:15:44.956736Z"
-    },
-    {
-      "key": "ef4c0dc46bbef53e5e6cff9d",
-      "url": "https://www.dailyfaceoff.com/players/news/dawson-mercer/29327",
-      "fingerprint": "0b05c629d4b55aa5",
-      "title_norm": "dawson mercer (wpg) — mercer (upper-body) will play in montreal on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T17:30:55.935306Z"
-    },
-    {
-      "key": "37ad6e25bb65fe29141ecc84",
-      "url": "https://www.dailyfaceoff.com/players/news/isaac-howard/33270",
-      "fingerprint": "280c33537c1b27a4",
-      "title_norm": "isaac howard (edm) — howard (lower-body) is considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T17:30:56.284150Z"
-    },
-    {
-      "key": "2fb6cac19cc864b1d18a5ac7",
-      "url": "https://www.dailyfaceoff.com/players/news/alex-lyon/2873",
-      "fingerprint": "4f0bfd7175e508e4",
-      "title_norm": "alex lyon (buf) — lyon (upper-body) is days away from return to buffalo's lineup.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-03T17:30:56.844018Z"
-    },
     {
       "key": "f077fa0bc89d1c3551328ee8",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-forward-isaac-howard-out-a-couple-weeks-per-babcock",
@@ -19962,6 +19852,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T17:15:38.741461Z"
+    },
+    {
+      "key": "8fa02d32fad0fb584f432b84",
+      "url": "https://www.dailyfaceoff.com/players/news/jesper-bratt/2845",
+      "fingerprint": "fd52ddf49a1fa1bf",
+      "title_norm": "jesper bratt (njd) — bratt (upper-body) is out on thursday and will miss the remainder of the road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T17:30:59.419011Z"
+    },
+    {
+      "key": "05ae4b1b233c2220d1203bbd",
+      "url": "https://www.dailyfaceoff.com/players/news/fyodor-svechkov/34353",
+      "fingerprint": "8d56e492e124a9b6",
+      "title_norm": "fedor svechkov (col) — svechkov (undisclosed) is out vs. detroit on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T17:30:59.876486Z"
     }
   ],
   "known_sources": [
