@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T23:00:46.543682Z",
+  "updated_at": "2026-12-03T23:45:39.235751Z",
   "seen": [
     {
       "key": "bf8ffe2ddb61eb265341130f",
@@ -19942,6 +19942,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-03T23:00:46.436808Z"
+    },
+    {
+      "key": "6e9ad94de3b96459c4f837ba",
+      "url": "https://www.dailyfaceoff.com/players/news/andrei-svechnikov/4787",
+      "fingerprint": "d0d176c8ca83247e",
+      "title_norm": "andrei svechnikov (car) — svechnikov (lower-body) will not play thursday vs. the blue jackets.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T23:45:38.945483Z"
+    },
+    {
+      "key": "4ff43b527a1b428c8e9f9682",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
+      "fingerprint": "e8ede386c3c884da",
+      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower-body) will not play thursday vs. the sharks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-03T23:45:39.139012Z"
     }
   ],
   "known_sources": [
