@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T04:45:45.592898Z",
+  "updated_at": "2026-12-03T05:01:00.427982Z",
   "seen": [
-    {
-      "key": "f5bc5379547bfcd8d9dae756",
-      "url": "https://www.nhl.com/news/nhl-fanatics-hometown-remix-jersey-descriptions",
-      "fingerprint": "b23ae5cf23fbb401",
-      "title_norm": "a look at all 32 hometown remix jerseys",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T05:00:48.420939Z"
-    },
-    {
-      "key": "757f0776a760f65baa1cc8f9",
-      "url": "https://www.nhl.com/news/calgary-flames-san-jose-sharks-game-recap-november-2-2026",
-      "fingerprint": "edb168304bb3b858",
-      "title_norm": "klapka has two points, flames edge sharks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-03T05:00:51.824021Z"
-    },
     {
       "key": "abc0173957dc8b48f547ad96",
       "url": "https://www.sportsnet.ca/nhl/article/klapka-and-stromgren-step-up-to-back-wolf-in-flames-win-over-sharks",
