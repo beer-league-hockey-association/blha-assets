@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T19:15:33.137511Z",
+  "updated_at": "2026-12-04T19:30:41.624846Z",
   "seen": [
-    {
-      "key": "03d60c9473112b1b63ff27ab",
-      "url": "https://www.sportsnet.ca/nhl/video/all-about-helping-the-team-friedman-on-nugent-hopkins-impact-with-oilers",
-      "fingerprint": "02849eea9cf04fbd",
-      "title_norm": "'all about helping the team': friedman on nugent-hopkins' impact with oilers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T19:15:37.305265Z"
-    },
-    {
-      "key": "e190688f2c841d2f026c9cbc",
-      "url": "https://www.dailyfaceoff.com/players/news/adam-gaudette/4646",
-      "fingerprint": "7febc338f792a9ac",
-      "title_norm": "adam gaudette (sjs) — gaudette is expected to be a healthy scratch vs. los angeles on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T19:30:38.592936Z"
-    },
-    {
-      "key": "c1f2b83ca14ddbdce5f772e0",
-      "url": "https://www.sportsnet.ca/nhl/article/blue-jackets-andrae-heinen-hit-waivers-as-jets-lambert-clears",
-      "fingerprint": "98692ec3d4733682",
-      "title_norm": "blue jackets' andrae, heinen hit waivers as jets' lambert clears",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T19:30:38.632342Z"
-    },
     {
       "key": "3a4e5c7af4bc00eb08c8ed69",
       "url": "https://theahl.com/news/fast-start-puts-roadrunners-ahead-of-pack",
@@ -20002,6 +19972,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-04T18:00:51.121540Z"
+    },
+    {
+      "key": "586920601abf6ef9eede65a6",
+      "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-key-takeaways-from-the-chl-usa-prospects-challenge",
+      "fingerprint": "a7326847ded4130d",
+      "title_norm": "scout's analysis: key takeaways from the chl-usa prospects challenge",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T19:30:41.550967Z"
     }
   ],
   "known_sources": [
