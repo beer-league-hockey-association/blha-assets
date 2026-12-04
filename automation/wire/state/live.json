@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T00:45:43.919945Z",
+  "updated_at": "2026-12-04T01:01:21.881895Z",
   "seen": [
     {
       "key": "398213af1d0f754aa43234a7",
@@ -19932,6 +19932,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-04T00:45:43.811470Z"
+    },
+    {
+      "key": "7116647c53b78ccd091e08d9",
+      "url": "https://www.sportsnet.ca/nhl/article/sportsnets-eric-francis-to-be-inducted-into-alberta-sports-hall-of-fame",
+      "fingerprint": "0b1bfdc81a8d8023",
+      "title_norm": "sportsnet's eric francis to be inducted into alberta sports hall of fame",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T01:01:21.845432Z"
     }
   ],
   "known_sources": [
