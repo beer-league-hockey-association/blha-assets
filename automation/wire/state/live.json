@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T22:00:48.169954Z",
+  "updated_at": "2026-12-04T22:45:34.613521Z",
   "seen": [
-    {
-      "key": "9ceaf5929566b9c65ee6fda7",
-      "url": "https://www.dailyfaceoff.com/players/news/albert-johansson/30661",
-      "fingerprint": "cbea749ea4f18690",
-      "title_norm": "albert johansson (det) — johansson (undisclosed) has been placed on ir retroactive to october 24th.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T22:30:51.779523Z"
-    },
-    {
-      "key": "5bc4e1510fa343229c251c43",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-hoping-for-confidence-boost-from-historic-win-were-not-looking-back",
-      "fingerprint": "26da8f59c29d1cdb",
-      "title_norm": "jets hoping for confidence boost from historic win: 'we're not looking back'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T22:45:32.898012Z"
-    },
     {
       "key": "70d023575554a804f5293cab",
       "url": "https://www.dailyfaceoff.com/players/news/ridly-greig/30383",
@@ -20042,6 +20022,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-04T21:45:33.196414Z"
+    },
+    {
+      "key": "487b280f6835a56192a8847a",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-depth-aiming-to-defend-defer-as-top-guns-drive-offence",
+      "fingerprint": "a94384d4b70a5e9a",
+      "title_norm": "oilers' depth aiming to defend, defer as top guns drive offence",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T22:45:34.529708Z"
     }
   ],
   "known_sources": [
