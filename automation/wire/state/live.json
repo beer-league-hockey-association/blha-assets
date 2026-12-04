@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T14:30:41.964274Z",
+  "updated_at": "2026-12-04T15:30:47.117354Z",
   "seen": [
     {
       "key": "134eec00a72695cc653673e9",
@@ -20032,6 +20032,16 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-04T14:30:41.860503Z"
+    },
+    {
+      "key": "fea9265950be80aa8a10e822",
+      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
+      "fingerprint": "08639df4e81a42b3",
+      "title_norm": "david pastrnak (bos) — pastrnak (lower-body) returned to practice in a full contact jersey on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T15:30:47.040373Z"
     }
   ],
   "known_sources": [
