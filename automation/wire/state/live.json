@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T05:45:38.993146Z",
+  "updated_at": "2026-12-04T06:15:40.254693Z",
   "seen": [
     {
       "key": "70b1ae64d6853cb46c8c4789",
@@ -19972,6 +19972,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T05:30:55.013944Z"
+    },
+    {
+      "key": "88b43c9ef58e72a1ecfa3ad1",
+      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-wilds-wallstedt-scores-empty-netter-late-in-third",
+      "fingerprint": "4e8ffda10b405fad",
+      "title_norm": "gotta see it: wild's jesper wallstedt scores goalie goal vs. kings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T06:15:39.851598Z"
+    },
+    {
+      "key": "ff4839bdd9b8a61e05c4aee9",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-lack-offensive-finish-again-in-shutout-loss-to-sabres",
+      "fingerprint": "8bc9526ea64bd7cb",
+      "title_norm": "flames lack offensive finish again in shutout loss to sabres",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T06:15:40.181560Z"
     }
   ],
   "known_sources": [
