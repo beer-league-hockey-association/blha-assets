@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T17:30:52.847393Z",
+  "updated_at": "2026-12-04T17:45:39.314610Z",
   "seen": [
     {
       "key": "2fe9b68b2f1a9fab61cce587",
@@ -20032,6 +20032,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T17:30:52.573256Z"
+    },
+    {
+      "key": "f2199ad4241e139c21c18b98",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fox/27251",
+      "fingerprint": "e25ae426c2cd2a84",
+      "title_norm": "adam fox (nyr) — fox missed practice due to an upper-body injury on friday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:45:39.173374Z"
     }
   ],
   "known_sources": [
