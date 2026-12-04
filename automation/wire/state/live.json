@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-03T23:45:39.235751Z",
+  "updated_at": "2026-12-04T00:30:53.430490Z",
   "seen": [
-    {
-      "key": "bf8ffe2ddb61eb265341130f",
-      "url": "https://www.nhl.com/news/pekka-rinne-was-a-hall-of-fame-person-as-well-as-goalie-says-ben-vanderklok",
-      "fingerprint": "befa84a854e97cbb",
-      "title_norm": "rinne a hall of famer on, off the ice, says vanderklok",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T00:30:38.124091Z"
-    },
-    {
-      "key": "4f3104b633ea116dc603189d",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
-      "fingerprint": "1bccfaada7d606e1",
-      "title_norm": "fantasy top 200 rankings; new podcast episode",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T00:30:38.391152Z"
-    },
     {
       "key": "2d68ab10fa119f78929e8615",
       "url": "https://www.dailyfaceoff.com/players/news/jonathan-marchessault2/2399",
