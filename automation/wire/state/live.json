@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T03:15:40.142033Z",
+  "updated_at": "2026-12-04T03:30:36.966413Z",
   "seen": [
-    {
-      "key": "d682c54a97ea8509decca37e",
-      "url": "https://www.nhl.com/news/st-louis-blues-new-york-rangers-game-recap-november-3-2026",
-      "fingerprint": "e4a03b0d4780c862",
-      "title_norm": "garand makes 32 saves, rangers end 4-game skid",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T03:30:36.721984Z"
-    },
     {
       "key": "0452b771d9d459b39f02b62b",
       "url": "https://www.nhl.com/news/edmonton-oilers-new-jersey-devils-game-recap-november-3-2026",
@@ -19982,6 +19972,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-04T03:15:40.058994Z"
+    },
+    {
+      "key": "dd723421fd520a61e1011d02",
+      "url": "https://www.nhl.com/news/new-york-islanders-philadelphia-flyers-game-recap-december-3-2026",
+      "fingerprint": "34312d632a97d391",
+      "title_norm": "islanders defeat flyers for 2nd time in 6 days",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T03:30:36.435878Z"
+    },
+    {
+      "key": "179052ee67e5a1ed3e86b7ee",
+      "url": "https://www.sportsnet.ca/nhl/article/red-wings-players-react-to-edvinssons-offer-sheet-being-matched",
+      "fingerprint": "4786351948e38389",
+      "title_norm": "red wings players react to edvinsson's offer sheet being matched",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T03:30:36.897860Z"
     }
   ],
   "known_sources": [
