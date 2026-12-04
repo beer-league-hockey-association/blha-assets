@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T22:45:34.613521Z",
+  "updated_at": "2026-12-04T23:00:41.968952Z",
   "seen": [
     {
       "key": "70d023575554a804f5293cab",
@@ -20032,6 +20032,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T22:45:34.529708Z"
+    },
+    {
+      "key": "25b369217297547b2594026c",
+      "url": "https://www.sportsnet.ca/nhl/article/vladimir-tarasenko-joins-rangers-on-one-year-deal",
+      "fingerprint": "1604b0afa4b66cf2",
+      "title_norm": "vladimir tarasenko joins rangers on one-year deal",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T23:00:41.856636Z"
     }
   ],
   "known_sources": [
