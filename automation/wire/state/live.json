@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T18:45:40.005356Z",
+  "updated_at": "2026-12-04T19:15:33.137511Z",
   "seen": [
-    {
-      "key": "0b4df236b6e60ceb4715e7f6",
-      "url": "https://www.sportsnet.ca/nhl/article/how-teams-and-star-players-would-benefit-from-shorter-term-contracts",
-      "fingerprint": "0e704a11d36cf990",
-      "title_norm": "how teams and star players would benefit from shorter-term contracts",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T19:00:45.177498Z"
-    },
     {
       "key": "03d60c9473112b1b63ff27ab",
       "url": "https://www.sportsnet.ca/nhl/video/all-about-helping-the-team-friedman-on-nugent-hopkins-impact-with-oilers",
