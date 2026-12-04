@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T23:00:41.968952Z",
+  "updated_at": "2026-12-04T23:30:41.250343Z",
   "seen": [
     {
       "key": "70d023575554a804f5293cab",
@@ -20042,6 +20042,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T23:00:41.856636Z"
+    },
+    {
+      "key": "e2d8fe9e472283e0220eab3f",
+      "url": "https://www.nhl.com/news/winnipeg-jets-trade-nino-niederreiter-to-nashville-predators-for-ilya-lyubushkin",
+      "fingerprint": "b986fe89b995bea3",
+      "title_norm": "jets trade niederreiter to predators for lyubushkin",
+      "channel": "nhl-transactions",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T23:30:41.099893Z"
+    },
+    {
+      "key": "0819d47331c372ab3d67667d",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-acquire-lyubushkin-from-predators-for-niederreiter",
+      "fingerprint": "1a54c628f35d0962",
+      "title_norm": "jets acquire lyubushkin from predators for niederreiter",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T23:30:41.173820Z"
     }
   ],
   "known_sources": [
