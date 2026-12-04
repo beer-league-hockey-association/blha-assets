@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T06:30:45.681981Z",
+  "updated_at": "2026-12-04T06:45:33.780213Z",
   "seen": [
     {
       "key": "851ecea775a635c2f3fa3516",
@@ -20012,6 +20012,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-04T06:30:45.590222Z"
+    },
+    {
+      "key": "a2b3435798d6a8f3e9398028",
+      "url": "https://www.sportsnet.ca/nhl/article/jesper-wallstedt-scores-goalie-goal-as-wild-beat-kings",
+      "fingerprint": "ec6da845cdbbb1a3",
+      "title_norm": "jesper wallstedt scores goalie goal as wild beat kings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T06:45:33.691242Z"
     }
   ],
   "known_sources": [
