@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T06:15:40.254693Z",
+  "updated_at": "2026-12-04T06:30:45.681981Z",
   "seen": [
-    {
-      "key": "70b1ae64d6853cb46c8c4789",
-      "url": "https://www.sportsnet.ca/nhl/article/gauthier-scores-three-ducks-hold-off-vancouver-canucks-for-narrow-win",
-      "fingerprint": "b45a65825d491f60",
-      "title_norm": "gauthier scores three, ducks hold off canucks for narrow win",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T06:30:40.832991Z"
-    },
     {
       "key": "851ecea775a635c2f3fa3516",
       "url": "https://www.sportsnet.ca/nhl/article/canucks-battle-to-the-end-in-combative-loss-to-ducks",
@@ -19992,6 +19982,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T06:15:40.181560Z"
+    },
+    {
+      "key": "36f95d6d9b8f4eb888eadfb9",
+      "url": "https://www.nhl.com/news/nhl-goalie-goals-all-time-313758920",
+      "fingerprint": "d6f0ead3464d2284",
+      "title_norm": "wild's wallstedt becomes latest goalie to score",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T06:30:45.016108Z"
+    },
+    {
+      "key": "2bd95b44803b5589755d6c1d",
+      "url": "https://www.nhl.com/news/utah-mammoth-vegas-golden-knights-game-recap-december-3-2026",
+      "fingerprint": "adce888b0c0bd5e7",
+      "title_norm": "vegas gets 4 goals from defensemen in win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T06:30:45.358131Z"
+    },
+    {
+      "key": "c72606d4c54eb5e35ed98d74",
+      "url": "https://www.nhl.com/news/dallas-stars-seattle-kraken-game-recap-december-3-2026",
+      "fingerprint": "5a252f0f1dedde05",
+      "title_norm": "eberle, montour help kraken hold off stars",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T06:30:45.590222Z"
     }
   ],
   "known_sources": [
