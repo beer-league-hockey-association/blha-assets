@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T01:01:21.881895Z",
+  "updated_at": "2026-12-04T01:15:51.479957Z",
   "seen": [
     {
       "key": "398213af1d0f754aa43234a7",
@@ -19942,6 +19942,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T01:01:21.845432Z"
+    },
+    {
+      "key": "41327a195bc22b5adb9c26a7",
+      "url": "https://www.sportsnet.ca/nhl/article/red-wings-match-krakens-offer-sheet-for-simon-edvinsson",
+      "fingerprint": "275b766a0903aabc",
+      "title_norm": "red wings match kraken's offer sheet for simon edvinsson",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T01:15:50.763055Z"
+    },
+    {
+      "key": "56f3649c7cc627817d1770c8",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/9f203f7f-2b6b-432e-9a55-c11384908446",
+      "fingerprint": "8c307487ab0e705a",
+      "title_norm": "oilers on sportsnet: edmonton vs. washington",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T01:15:50.993131Z"
+    },
+    {
+      "key": "2a1c56945f0d12598d886e47",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/c452fe75-5eb1-4536-9007-0e3f52d8d388/preview",
+      "fingerprint": "76a5af0104dd1702",
+      "title_norm": "flames on sportsnet: calgary vs. buffalo",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T01:15:51.406828Z"
     }
   ],
   "known_sources": [
