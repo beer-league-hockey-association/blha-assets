@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T23:30:41.250343Z",
+  "updated_at": "2026-12-04T23:45:35.621174Z",
   "seen": [
     {
       "key": "70d023575554a804f5293cab",
@@ -20062,6 +20062,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T23:30:41.173820Z"
+    },
+    {
+      "key": "521a0a628d1a7da6012b2229",
+      "url": "https://www.nhl.com/news/vladimir-tarasenko-signs-one-year-contract-with-new-york-rangers",
+      "fingerprint": "61c1b556b866608e",
+      "title_norm": "tarasenko signs 1-year contract with rangers",
+      "channel": "nhl-transactions",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T23:45:35.477672Z"
     }
   ],
   "known_sources": [
