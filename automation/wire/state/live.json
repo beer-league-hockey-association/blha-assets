@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T04:30:44.184354Z",
+  "updated_at": "2026-12-04T05:00:44.876810Z",
   "seen": [
-    {
-      "key": "e421b939f8cc09f46e7b591b",
-      "url": "https://www.nhl.com/news/winnipeg-jets-montreal-canadiens-game-recap-november-3-2026",
-      "fingerprint": "56a01f20792b9557",
-      "title_norm": "jets rally from four goals down late in 3rd, shock canadiens in ot to end skid at nine",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T05:00:39.039468Z"
-    },
     {
       "key": "f28a7a4194b154e53df3ee4e",
       "url": "https://www.nhl.com/news/anaheim-ducks-vancouver-canucks-game-recap-november-3-2026",
@@ -19982,6 +19972,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T04:15:51.605406Z"
+    },
+    {
+      "key": "b278727889c03f344f9f369c",
+      "url": "https://www.sportsnet.ca/nhl/video/oilers-mcdavid-shows-off-speed-to-score-slick-goal",
+      "fingerprint": "b991d8396dcdf84a",
+      "title_norm": "oilers' mcdavid shows off speed to score slick goal",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T05:00:44.266516Z"
+    },
+    {
+      "key": "cf51824f6029a2d431911f2a",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-hiller-challenges-nylander-amidst-scoring-slump",
+      "fingerprint": "b689ccbaac2826bd",
+      "title_norm": "maple leafs' hiller challenges nylander amidst scoring slump",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T05:00:44.796852Z"
     }
   ],
   "known_sources": [
