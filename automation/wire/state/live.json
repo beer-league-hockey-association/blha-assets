@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T19:45:37.657819Z",
+  "updated_at": "2026-12-04T20:15:34.887025Z",
   "seen": [
     {
       "key": "59a4630b5e4344e399d23eeb",
@@ -19982,6 +19982,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-04T19:45:37.515752Z"
+    },
+    {
+      "key": "ddda6282281f21eac3b800d7",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-zach-hyman-will-not-travel-with-team-on-road-trip",
+      "fingerprint": "7dd1ffbba1022abc",
+      "title_norm": "oilers' zach hyman will not travel with team on road trip",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T20:15:34.627543Z"
+    },
+    {
+      "key": "3ffec93817456a56e36296de",
+      "url": "https://www.sportsnet.ca/nhl/video/maple-leafs-nylander-on-getting-back-on-track-trade-speculation",
+      "fingerprint": "0b86aa5d1c5510bc",
+      "title_norm": "maple leafs' nylander on getting back on track, trade speculation",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T20:15:34.840961Z"
     }
   ],
   "known_sources": [
