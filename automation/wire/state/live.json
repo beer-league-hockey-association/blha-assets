@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T16:00:45.535251Z",
+  "updated_at": "2026-12-04T16:15:37.211738Z",
   "seen": [
     {
       "key": "b18f157e5f21530bb385336b",
@@ -20022,6 +20022,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-04T16:00:45.450661Z"
+    },
+    {
+      "key": "22d8590834a96dc8edfe6217",
+      "url": "https://www.dailyfaceoff.com/players/news/connor-dewar/25396",
+      "fingerprint": "c04ef7e870206ffb",
+      "title_norm": "connor dewar (pit) — dewar (lower-body) is practicing on friday after leaving pittsburgh's previous game.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T16:15:37.117644Z"
     }
   ],
   "known_sources": [
