@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T17:00:57.632569Z",
+  "updated_at": "2026-12-04T17:15:35.071664Z",
   "seen": [
     {
       "key": "d039a0a72300d696e1b27ae8",
@@ -20032,6 +20032,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T17:00:56.999581Z"
+    },
+    {
+      "key": "c4c96584bb0932b914e29e43",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fox/27251",
+      "fingerprint": "c6d343b407c772bc",
+      "title_norm": "adam fox (nyr) — fox missed practice due to an upper-body injury on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:15:33.975379Z"
+    },
+    {
+      "key": "4871f23e852a6691e033698a",
+      "url": "https://www.dailyfaceoff.com/players/news/jesper-bratt/2845",
+      "fingerprint": "9658b19df966aa42",
+      "title_norm": "jesper bratt (njd) — bratt (facial injury) has been placed on ir retroactive to december 1st.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:15:34.244096Z"
+    },
+    {
+      "key": "5fc06e992d9e8a2a84133d89",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gavin-mckenna-absent-from-practice",
+      "fingerprint": "a695b1c30e390a8a",
+      "title_norm": "maple leafs' gavin mckenna absent from practice",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:15:34.468815Z"
+    },
+    {
+      "key": "1a4aafe6b7d16d11afa635c2",
+      "url": "https://www.nhl.com/news/mika-zibanejad-set-to-pass-mark-messier-on-new-york-rangers-all-time-points-list",
+      "fingerprint": "6d3100c69403e1ff",
+      "title_norm": "zibanejad set to pass messier on rangers points list",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T17:15:34.969777Z"
     }
   ],
   "known_sources": [
