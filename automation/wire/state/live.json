@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T20:30:40.541476Z",
+  "updated_at": "2026-12-04T20:45:39.345922Z",
   "seen": [
-    {
-      "key": "289b38213dfa3f1f8d077efd",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-pick-up-the-pieces-after-embarrassing-unacceptable-collapse-against-jets",
-      "fingerprint": "0e34cfdf5c4ea05a",
-      "title_norm": "canadiens pick up the pieces after 'embarrassing, unacceptable' collapse against jets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T20:30:43.833458Z"
-    },
     {
       "key": "7012ae134b4a82bbd7aebaa6",
       "url": "https://www.sportsnet.ca/nhl/article/why-hillers-maple-leafs-need-more-from-william-nylander",
@@ -19992,6 +19982,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T20:15:34.840961Z"
+    },
+    {
+      "key": "1cb15bd5ec1cfbaa8689993c",
+      "url": "https://www.dailyfaceoff.com/players/news/isak-rosen/34670",
+      "fingerprint": "5de7fcdb26b55848",
+      "title_norm": "isak rosen (wpg) — rosen (undisclosed) will be a game-time decision on saturday in vegas.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T20:45:39.236738Z"
     }
   ],
   "known_sources": [
