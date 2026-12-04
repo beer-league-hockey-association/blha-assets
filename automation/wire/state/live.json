@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T04:00:40.399719Z",
+  "updated_at": "2026-12-04T04:15:52.206048Z",
   "seen": [
-    {
-      "key": "c284154a3fa95cb95b478ce5",
-      "url": "https://www.sportsnet.ca/nhl/article/lightnings-kucherov-has-two-helpers-in-first-home-game-since-asking-for-trade",
-      "fingerprint": "32a947b9a9ef3f90",
-      "title_norm": "lightning's kucherov has two helpers in first home game since asking for trade",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T04:00:41.709039Z"
-    },
-    {
-      "key": "7551619e92b05c0e631de2ee",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-nashville-predators-game-recap-november-3-2026",
-      "fingerprint": "8cee01cda4dd2c83",
-      "title_norm": "josi, colton each has goal, assist, predators cool off hurricanes",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T04:15:32.345542Z"
-    },
     {
       "key": "0ca147d00ebd1104036b0306",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-fall-to-hellebuyck-devils-in-shootout",
@@ -19972,6 +19952,56 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-04T04:00:40.285732Z"
+    },
+    {
+      "key": "e1853a3f87a4eae4a4c6f0ce",
+      "url": "https://www.nhl.com/news/detroit-red-wings-will-welcome-simon-edvinsson-with-open-arms",
+      "fingerprint": "0a0c97d818dbee8e",
+      "title_norm": "wings to welcome edvinsson with 'open arms,' seider says",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T04:15:51.119476Z"
+    },
+    {
+      "key": "f5c8e75aa92bfd5e8c815dd2",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-nashville-predators-game-recap-december-3-2026",
+      "fingerprint": "084a5589e46a3d8e",
+      "title_norm": "predators end blackhawks win streak with shutout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T04:15:51.299078Z"
+    },
+    {
+      "key": "b74b28492456d8e33b70b7e8",
+      "url": "https://www.nhl.com/news/washington-capitals-edmonton-oilers-game-recap-december-3-2026",
+      "fingerprint": "648acbca3cc2157e",
+      "title_norm": "mcdavid extends goal streak to five, oilers hang on to defeat capitals",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T04:15:51.543382Z"
+    },
+    {
+      "key": "cfd6dc2feabaf2d795b59a59",
+      "url": "https://www.sportsnet.ca/nhl/article/podkolzin-mcdavid-lead-oilers-past-capitals-for-third-straight-win",
+      "fingerprint": "62f7cec75ac0460f",
+      "title_norm": "podkolzin, mcdavid lead oilers past capitals for third straight win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T04:15:51.586410Z"
+    },
+    {
+      "key": "a04fc6f7c5cfc7416ddbc987",
+      "url": "https://www.sportsnet.ca/nhl/article/samuelsson-scores-twice-luukkonen-perfect-as-sabres-shut-out-flames",
+      "fingerprint": "ebc5cd07ec227c28",
+      "title_norm": "samuelsson scores twice, luukkonen perfect as sabres shut out flames",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T04:15:51.605406Z"
     }
   ],
   "known_sources": [
