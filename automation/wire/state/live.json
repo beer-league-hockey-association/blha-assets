@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T15:30:47.117354Z",
+  "updated_at": "2026-12-04T15:45:48.054526Z",
   "seen": [
-    {
-      "key": "134eec00a72695cc653673e9",
-      "url": "https://www.dailyfaceoff.com/players/news/mathew-barzal/2482",
-      "fingerprint": "2f121bad06e6c005",
-      "title_norm": "mathew barzal (nyi) — barzal (lower-body) returned to practice in a non-contact jersey on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T15:45:37.268440Z"
-    },
     {
       "key": "6e1d5cb9c655cd330901602d",
       "url": "https://www.dailyfaceoff.com/players/news/jiri-kulich/36381",
