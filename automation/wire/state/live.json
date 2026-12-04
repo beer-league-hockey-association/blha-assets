@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T01:15:51.479957Z",
+  "updated_at": "2026-12-04T01:45:35.628325Z",
   "seen": [
-    {
-      "key": "398213af1d0f754aa43234a7",
-      "url": "https://www.dailyfaceoff.com/players/news/john-gibson/1870",
-      "fingerprint": "01e9dbaa11888654",
-      "title_norm": "john gibson (det) — gibson (lower-body) left tuesday's game vs. tampa bay and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T01:30:44.869833Z"
-    },
     {
       "key": "87971599953a604e2075186f",
       "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
@@ -19972,6 +19962,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T01:15:51.406828Z"
+    },
+    {
+      "key": "8be660b504cb66359b49cc12",
+      "url": "https://www.sportsnet.ca/nhl/article/what-nhl-can-learn-from-edvinsson-offer-sheet-as-red-wings-match",
+      "fingerprint": "8ea5f97d757aec79",
+      "title_norm": "what nhl can learn from edvinsson offer sheet as red wings match",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T01:45:35.519759Z"
     }
   ],
   "known_sources": [
