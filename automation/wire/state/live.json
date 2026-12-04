@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T20:15:34.887025Z",
+  "updated_at": "2026-12-04T20:30:40.541476Z",
   "seen": [
-    {
-      "key": "59a4630b5e4344e399d23eeb",
-      "url": "https://www.flohockey.tv/articles/16348550-every-ahl-team-is-playing-this-saturday-heres-what-to-know",
-      "fingerprint": "9211dae860e8c424",
-      "title_norm": "every ahl team is playing saturday: here's what to know",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-04T20:15:41.516657Z"
-    },
     {
       "key": "289b38213dfa3f1f8d077efd",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-pick-up-the-pieces-after-embarrassing-unacceptable-collapse-against-jets",
