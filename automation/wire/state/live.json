@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T20:45:39.345922Z",
+  "updated_at": "2026-12-04T21:00:44.505419Z",
   "seen": [
     {
       "key": "7012ae134b4a82bbd7aebaa6",
@@ -19992,6 +19992,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-04T20:45:39.236738Z"
+    },
+    {
+      "key": "5c8ef93b32fbe94075b24f05",
+      "url": "https://www.nhl.com/news/william-nylander-wont-be-traded-assured-by-maple-leafs-gm-john-chayka",
+      "fingerprint": "86d25dfeff915d39",
+      "title_norm": "nylander won't be traded by maple leafs, gm says",
+      "channel": "nhl-transactions",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T21:00:44.176113Z"
+    },
+    {
+      "key": "72c927b3142b9a7a4a16604c",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-goalie-frederik-andersen-returns-to-practice",
+      "fingerprint": "9d003e18967493a5",
+      "title_norm": "oilers goalie frederik andersen returns to practice",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T21:00:44.465901Z"
     }
   ],
   "known_sources": [
