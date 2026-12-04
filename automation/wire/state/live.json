@@ -1,108 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T17:15:35.071664Z",
+  "updated_at": "2026-12-04T17:30:52.847393Z",
   "seen": [
-    {
-      "key": "d039a0a72300d696e1b27ae8",
-      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
-      "fingerprint": "0b8a5aa2c8cf9559",
-      "title_norm": "evgeni malkin (pit) — malkin (lower body) returned to practice on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T17:15:48.086998Z"
-    },
-    {
-      "key": "84f8e09f2d495f7e51532694",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-4-2026",
-      "fingerprint": "b572a2e8081f8b35",
-      "title_norm": "on tap: bedard can join blackhawks' exclusive list",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T17:15:48.342862Z"
-    },
-    {
-      "key": "a82244f9a6f9d117a947d2f1",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-4-2026",
-      "fingerprint": "cbb8d3f7b711aa3a",
-      "title_norm": "status report: heiskanen injured in stars win",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T17:15:48.592025Z"
-    },
-    {
-      "key": "9e2d0a5566fe4a169d19fc1e",
-      "url": "https://www.nhl.com/news/brandt-clarke-happy-to-be-a-key-contributor-for-los-angeles-kings",
-      "fingerprint": "0918c40e0378f24b",
-      "title_norm": "clarke 'happy to be a key contributor' for kings",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T17:15:48.889530Z"
-    },
-    {
-      "key": "1ff85ecef87fb5aa096953b4",
-      "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-active-players-trending-towards-hall-of-fame",
-      "fingerprint": "21655a9b1b8394b2",
-      "title_norm": "national hockey list: trending toward hall of fame",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T17:15:49.168023Z"
-    },
-    {
-      "key": "2bc9fd71601ca5180822d056",
-      "url": "https://www.nhl.com/news/brian-burke-impacted-many-at-all-levels-on-his-path-to-hockey-hall-of-fame-as-builder",
-      "fingerprint": "c5ea9e05fb33303f",
-      "title_norm": "burke's legacy impacted many on path to hall of fame",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T17:15:49.184833Z"
-    },
-    {
-      "key": "490030918d6c780b737a0d83",
-      "url": "https://www.nhl.com/news/nhl-partners-with-dusseldorf-s-ko-on-ice-ahead-of-global-series",
-      "fingerprint": "c4aef508679f02e5",
-      "title_norm": "nhl, dusseldorf's ko on ice announce partnership",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T17:15:49.204337Z"
-    },
-    {
-      "key": "4e169c5947663f27f2b44cb4",
-      "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
-      "fingerprint": "50c4caa933c6c23b",
-      "title_norm": "ryan pulock (nyi) — pulock (upper body) practiced in a non-contact jersey and is 2-4 weeks away.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T17:30:39.514311Z"
-    },
-    {
-      "key": "462e807c4f136a058ed3925f",
-      "url": "https://www.dailyfaceoff.com/players/news/matias-maccelli/30063",
-      "fingerprint": "5c466435943d6e22",
-      "title_norm": "matias maccelli (nyi) — maccelli (lower body) practiced in a non-contact jersey and is 2-4 weeks away.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T17:30:39.961226Z"
-    },
-    {
-      "key": "04464f1f80cb0eb1014362cb",
-      "url": "https://www.sportsnet.ca/nhl/article/voters-reject-proposed-taxes-tied-to-planned-new-arena-for-dallas-stars",
-      "fingerprint": "c0e2e1f0a5158a42",
-      "title_norm": "voters reject proposed taxes tied to planned new arena for dallas stars",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T17:30:41.292681Z"
-    },
     {
       "key": "2fe9b68b2f1a9fab61cce587",
       "url": "https://www.dailyfaceoff.com/players/news/yanni-gourde/2566",
@@ -20072,6 +19972,66 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-04T17:15:34.969777Z"
+    },
+    {
+      "key": "fe1a5e2d7d849a71a9c53c71",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-rasmussen/2784",
+      "fingerprint": "93b2120bdadb39b2",
+      "title_norm": "michael rasmussen (det) — rasmussen (lower-body) is out vs. boston on saturday and considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:30:51.229893Z"
+    },
+    {
+      "key": "381a5b2fb43a174cba753911",
+      "url": "https://www.dailyfaceoff.com/players/news/william-wallinder/33029",
+      "fingerprint": "649057468440b41f",
+      "title_norm": "william wallinder (det) — wallinder (upper-body) is a possibility to return in boston on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:30:51.477649Z"
+    },
+    {
+      "key": "52973f0a5954555ef1c9e694",
+      "url": "https://www.dailyfaceoff.com/players/news/ross-colton/27086",
+      "fingerprint": "14037c32b8b029c2",
+      "title_norm": "ross colton (nsh) — colton (undisclosed) missed nashville's practice on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:30:51.792272Z"
+    },
+    {
+      "key": "817f995fc0cb43ef82b60a07",
+      "url": "https://www.dailyfaceoff.com/players/news/jack-drury/27584",
+      "fingerprint": "20320123039a5b4d",
+      "title_norm": "jack drury (nsh) — drury (undisclosed) missed nashville's practice on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:30:51.806964Z"
+    },
+    {
+      "key": "e0f9c36c4c54994a1767239e",
+      "url": "https://www.sportsnet.ca/nhl/article/friday-four-how-significant-ufa-signings-are-performing",
+      "fingerprint": "cfddf3082c496d19",
+      "title_norm": "friday four: how significant ufa signings are performing",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:30:52.264775Z"
+    },
+    {
+      "key": "69ccab10374117311d83fd6f",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-recall-rory-kerins-alex-nylander-from-ahl",
+      "fingerprint": "1b67d447cc2a1f9b",
+      "title_norm": "flames recall rory kerins, alex nylander from ahl",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T17:30:52.573256Z"
     }
   ],
   "known_sources": [
