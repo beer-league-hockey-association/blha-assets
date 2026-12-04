@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T21:30:43.064621Z",
+  "updated_at": "2026-12-04T21:45:33.271119Z",
   "seen": [
     {
       "key": "7012ae134b4a82bbd7aebaa6",
@@ -20032,6 +20032,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T21:30:42.991396Z"
+    },
+    {
+      "key": "57aae60e0b4664b5d2b0faa8",
+      "url": "https://www.dailyfaceoff.com/players/news/kiefer-sherwood/4675",
+      "fingerprint": "3d3d1af0bfa16e6d",
+      "title_norm": "kiefer sherwood (sjs) — sherwood (upper-body) will return vs. new york on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T21:45:32.488518Z"
+    },
+    {
+      "key": "70d62196bcf3f910623ca363",
+      "url": "https://www.nhl.com/news/capitals-alex-ovechkin-to-join-elite-company-with-1-600-nhl-games",
+      "fingerprint": "35adf14d4c145c89",
+      "title_norm": "ovechkin to join elite company with 1,600 games played",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T21:45:32.941387Z"
+    },
+    {
+      "key": "1844a0893366bcc59daac90a",
+      "url": "https://www.nhl.com/news/edmonton-oilers-frederik-andersen-injury-status-report-december-4-2026",
+      "fingerprint": "161a9a4a709f3c94",
+      "title_norm": "andersen on ice with oilers; no timetable for return",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T21:45:33.196414Z"
     }
   ],
   "known_sources": [
