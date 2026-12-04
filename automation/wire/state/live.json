@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T02:30:45.765507Z",
+  "updated_at": "2026-12-04T02:45:38.768807Z",
   "seen": [
     {
       "key": "43f4b9ef9adae7f07f1789b5",
@@ -19962,6 +19962,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T02:30:45.701686Z"
+    },
+    {
+      "key": "2e9c31c93c2c96df18eff36a",
+      "url": "https://www.dailyfaceoff.com/players/news/trevor-connelly/36773",
+      "fingerprint": "e5b3dd5b66e815a3",
+      "title_norm": "trevor connelly (vgk) — connelly (lower-body) will play thursday vs. utah.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T02:45:38.621548Z"
     }
   ],
   "known_sources": [
