@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T05:00:44.876810Z",
+  "updated_at": "2026-12-04T05:30:55.052606Z",
   "seen": [
-    {
-      "key": "f28a7a4194b154e53df3ee4e",
-      "url": "https://www.nhl.com/news/anaheim-ducks-vancouver-canucks-game-recap-november-3-2026",
-      "fingerprint": "074fdfb151ec0a8a",
-      "title_norm": "gauthier has second straight hat trick, ducks hold on",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T05:15:37.770842Z"
-    },
-    {
-      "key": "50e8a8e674113245d7b03639",
-      "url": "https://www.nhl.com/news/seth-jones-trying-to-be-best-player-he-can-for-florida-panthers-after-foot-injury-last-season",
-      "fingerprint": "3bf5a94d227525c4",
-      "title_norm": "'awesome' jones doing it all for panthers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T05:15:38.074313Z"
-    },
     {
       "key": "ed098ae1226e1760c181fb5b",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-on-wrong-side-of-history-in-skid-stopping-comeback-win-for-jets",
@@ -19992,6 +19972,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T05:00:44.796852Z"
+    },
+    {
+      "key": "de5db1e29178a454fa7f50a4",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-mckenna-marchenko-show-promising-chemistry",
+      "fingerprint": "f49e129857bbe215",
+      "title_norm": "maple leafs' mckenna, marchenko show promising chemistry",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T05:30:54.466499Z"
+    },
+    {
+      "key": "a9793359103a899ab2b8f022",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-finding-ways-to-win-without-their-best-game",
+      "fingerprint": "1e447a410554d603",
+      "title_norm": "oilers finding ways to win without their best game",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T05:30:54.740062Z"
+    },
+    {
+      "key": "1c2e6f4ed1b60a5fa3262d0c",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-rangers-score-10-in-win-over-sharks",
+      "fingerprint": "ca918f7cbf562c94",
+      "title_norm": "nhl roundup: rangers score 10 in win over sharks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T05:30:55.013944Z"
     }
   ],
   "known_sources": [
