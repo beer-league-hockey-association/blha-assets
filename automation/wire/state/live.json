@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T01:45:35.628325Z",
+  "updated_at": "2026-12-04T02:00:55.827107Z",
   "seen": [
-    {
-      "key": "87971599953a604e2075186f",
-      "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
-      "fingerprint": "a9aced7c9d481a43",
-      "title_norm": "miro heiskanen (dal) — heiskanen left tuesday's game with an upper-body injury and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T02:00:38.006682Z"
-    },
     {
       "key": "b8082b7f563975ad413b8ee6",
       "url": "https://www.sportsnet.ca/nhl/article/stars-miro-heiskanen-exits-vs-capitals-with-upper-body-injury",
@@ -19972,6 +19962,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T01:45:35.519759Z"
+    },
+    {
+      "key": "45887a7000656c9acd87f634",
+      "url": "https://www.sportsnet.ca/nhl/article/wild-stuff-hockey-world-reacts-to-red-wings-matching-edvinssons-offer-sheet",
+      "fingerprint": "1f95372ead757bbb",
+      "title_norm": "'wild stuff': hockey world reacts to red wings matching edvinsson's offer sheet",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T02:00:55.761664Z"
     }
   ],
   "known_sources": [
