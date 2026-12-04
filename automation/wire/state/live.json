@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T03:30:36.966413Z",
+  "updated_at": "2026-12-04T03:45:35.873478Z",
   "seen": [
-    {
-      "key": "0452b771d9d459b39f02b62b",
-      "url": "https://www.nhl.com/news/edmonton-oilers-new-jersey-devils-game-recap-november-3-2026",
-      "fingerprint": "0b70af4c372c832a",
-      "title_norm": "jack hughes scores twice for devils, hellebuyck wins home debut against oilers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T03:45:35.362226Z"
-    },
     {
       "key": "2c51e5fc41be12c94262aaec",
       "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-jets-score-four-goals-in-under-two-minutes-to-stun-canadiens",
