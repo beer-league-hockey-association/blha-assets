@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T12:15:46.788739Z",
+  "updated_at": "2026-12-04T12:45:38.134809Z",
   "seen": [
     {
       "key": "24129b0ac5e7dc2972a28c98",
@@ -20002,6 +20002,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T06:45:33.691242Z"
+    },
+    {
+      "key": "43c17faf79b7364cf3516102",
+      "url": "https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-recap-december-3-2026",
+      "fingerprint": "a3627ab97f76f231",
+      "title_norm": "wallstedt scores goalie goal for wild in win against kings",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T12:45:38.015284Z"
     }
   ],
   "known_sources": [
