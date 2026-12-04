@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T17:45:39.314610Z",
+  "updated_at": "2026-12-04T18:00:51.246213Z",
   "seen": [
-    {
-      "key": "2fe9b68b2f1a9fab61cce587",
-      "url": "https://www.dailyfaceoff.com/players/news/yanni-gourde/2566",
-      "fingerprint": "a84319705b80c990",
-      "title_norm": "yanni gourde (tbl) — gourde (hip) will travel on the upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T17:45:54.436949Z"
-    },
-    {
-      "key": "320a47c5433f91bc04f9a4a2",
-      "url": "https://www.nhl.com/news/connor-hellebuyck-wishes-winnipeg-jets-and-fans-nothing-but-the-best",
-      "fingerprint": "d9d171d6a83cdd02",
-      "title_norm": "hellebuyck wishes jets, fans 'nothing but the best'",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-04T18:00:43.789657Z"
-    },
     {
       "key": "583ed83f5a742e376f468eb3",
       "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
@@ -20042,6 +20022,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-04T17:45:39.173374Z"
+    },
+    {
+      "key": "ce1b61ab56a116b27a9ac01c",
+      "url": "https://www.dailyfaceoff.com/players/news/connor-dewar/25396",
+      "fingerprint": "8f4d6aed13d87891",
+      "title_norm": "connor dewar (pit) — dewar (lower-body) is expected to be available for saturday's game vs. new jersey on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T18:00:50.826877Z"
+    },
+    {
+      "key": "e9774264027f019a60c67d35",
+      "url": "https://www.dailyfaceoff.com/players/news/roger-mcqueen/37324",
+      "fingerprint": "554bd95eb977a998",
+      "title_norm": "roger mcqueen (ana) — mcqueen (illness) returned to anaheim's morning skate on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T18:00:51.121540Z"
     }
   ],
   "known_sources": [
