@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T12:45:38.134809Z",
+  "updated_at": "2026-12-04T14:01:09.299253Z",
   "seen": [
     {
       "key": "24129b0ac5e7dc2972a28c98",
@@ -20012,6 +20012,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-04T12:45:38.015284Z"
+    },
+    {
+      "key": "e8da23865389e9e3784c3536",
+      "url": "https://thehockeywriters.com/sabres-prospect-daxon-rudolph-on-track-to-be-a-star-nhl-defenseman",
+      "fingerprint": "b2425069384618cf",
+      "title_norm": "sabres' prospect daxon rudolph on track to be a star nhl defenseman",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-04T14:01:09.034937Z"
+    },
+    {
+      "key": "67543b5d433b7540ed5dc495",
+      "url": "https://thehockeywriters.com/top-performers-2026-chl-usa-prospects-challenge",
+      "fingerprint": "808fdeab00194d5c",
+      "title_norm": "top performers from the 2026 chl/ usa prospects challenge",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-04T14:01:09.289795Z"
     }
   ],
   "known_sources": [
