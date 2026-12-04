@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T19:30:41.624846Z",
+  "updated_at": "2026-12-04T19:45:37.657819Z",
   "seen": [
-    {
-      "key": "3a4e5c7af4bc00eb08c8ed69",
-      "url": "https://theahl.com/news/fast-start-puts-roadrunners-ahead-of-pack",
-      "fingerprint": "4058bfe50e436dc0",
-      "title_norm": "fast start puts roadrunners ahead of pack",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-04T19:45:31.844894Z"
-    },
-    {
-      "key": "1fa08b98ae0347bde6b1b76f",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-tavares-could-return-saturday-roslovic-misses-practice",
-      "fingerprint": "efaa9eda3a2c2957",
-      "title_norm": "maple leafs' tavares could return saturday, roslovic misses practice",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T19:45:32.203607Z"
-    },
     {
       "key": "59a4630b5e4344e399d23eeb",
       "url": "https://www.flohockey.tv/articles/16348550-every-ahl-team-is-playing-this-saturday-heres-what-to-know",
@@ -19982,6 +19962,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T19:30:41.550967Z"
+    },
+    {
+      "key": "c6dc97dc180e316f5289cad8",
+      "url": "https://www.dailyfaceoff.com/players/news/kiefer-sherwood/4675",
+      "fingerprint": "f3a1c1f0f622646a",
+      "title_norm": "kiefer sherwood (sjs) — sherwood (upper-body) has been activated off injured reserve.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T19:45:37.173843Z"
+    },
+    {
+      "key": "cb75b872b96cce6b14e2499e",
+      "url": "https://www.dailyfaceoff.com/players/news/mark-stone/1779",
+      "fingerprint": "f06dfad0c3517ff5",
+      "title_norm": "mark stone (vgk) — stone (upper-body) practiced in a non-contact jersey on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T19:45:37.515752Z"
     }
   ],
   "known_sources": [
