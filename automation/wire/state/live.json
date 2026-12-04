@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T02:45:38.768807Z",
+  "updated_at": "2026-12-04T03:00:44.959233Z",
   "seen": [
     {
       "key": "43f4b9ef9adae7f07f1789b5",
@@ -19972,6 +19972,76 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-04T02:45:38.621548Z"
+    },
+    {
+      "key": "5c209369182dd964e39b170c",
+      "url": "https://www.dailyfaceoff.com/players/news/daniil-but/38459",
+      "fingerprint": "5b370c03798a19ed",
+      "title_norm": "daniil but (uta) — but (undisclosed) will draw into the mammoth lineup on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T03:00:42.662732Z"
+    },
+    {
+      "key": "a3b9ae0b2cad8400476cd4a6",
+      "url": "https://www.sportsnet.ca/nhl/article/jack-hughes-and-arseny-gritsyuk-lead-devils-past-senators",
+      "fingerprint": "5ce49658b8a46f44",
+      "title_norm": "jack hughes and arseny gritsyuk lead devils past senators",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T03:00:43.005734Z"
+    },
+    {
+      "key": "718129889521d5807e1f4728",
+      "url": "https://www.nhl.com/news/new-jersey-devils-ottawa-senators-game-recap-december-3-2026",
+      "fingerprint": "b76e5971c5701ef3",
+      "title_norm": "devils stay hot, top senators for 6th straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T03:00:43.567863Z"
+    },
+    {
+      "key": "2cd25edda3f7807c8550c59d",
+      "url": "https://www.nhl.com/news/florida-panthers-toronto-maple-leafs-game-recap-december-3-2026",
+      "fingerprint": "5c4859fedec171c4",
+      "title_norm": "panthers edge maple leafs, get win against bobrovsky",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T03:00:43.958671Z"
+    },
+    {
+      "key": "d0a079a84bbae6971ebba382",
+      "url": "https://www.nhl.com/news/colorado-avalanche-detroit-red-wings-game-recap-december-3-2026",
+      "fingerprint": "af889c216ca33479",
+      "title_norm": "wedgewood makes 31 saves, avalanche blank red wings for sixth win in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T03:00:43.972938Z"
+    },
+    {
+      "key": "2566ac2da954b1c37bd36bd6",
+      "url": "https://www.dailyfaceoff.com/players/news/kailer-yamamoto/2796",
+      "fingerprint": "c1b438e68d5cf0c4",
+      "title_norm": "kailer yamamoto (uta) — yamamoto (illness) will not play thursday in vegas.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-04T03:00:44.585624Z"
+    },
+    {
+      "key": "01e3263ff11944faf24e9e65",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fall-to-panthers-in-bobrovskys-first-game-against-old-team",
+      "fingerprint": "3f87e043ed224d39",
+      "title_norm": "maple leafs fall to panthers in bobrovsky's first game against old team",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T03:00:44.632125Z"
     }
   ],
   "known_sources": [
