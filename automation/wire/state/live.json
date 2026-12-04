@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T21:00:44.505419Z",
+  "updated_at": "2026-12-04T21:30:43.064621Z",
   "seen": [
     {
       "key": "7012ae134b4a82bbd7aebaa6",
@@ -20012,6 +20012,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T21:00:44.465901Z"
+    },
+    {
+      "key": "a8540697c7d12eb73d824b51",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-nylander-assured-he-wont-be-traded-amid-slump",
+      "fingerprint": "f2f37ac60b8008af",
+      "title_norm": "maple leafs' nylander assured he won't be traded amid slump",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T21:30:42.630362Z"
+    },
+    {
+      "key": "c0f5dd2f54d693e1a59bae5b",
+      "url": "https://www.sportsnet.ca/nhl/article/prospects-report-why-senators-pick-hensler-feels-like-a-kid-again-at-wisconsin",
+      "fingerprint": "0cf170f699889f86",
+      "title_norm": "prospects report: why senators pick hensler feels like 'a kid again' at wisconsin",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T21:30:42.991396Z"
     }
   ],
   "known_sources": [
