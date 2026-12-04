@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T02:15:38.520815Z",
+  "updated_at": "2026-12-04T02:30:45.765507Z",
   "seen": [
     {
       "key": "43f4b9ef9adae7f07f1789b5",
@@ -19942,6 +19942,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T02:00:55.761664Z"
+    },
+    {
+      "key": "b11377c5c6c7748295a2ce0c",
+      "url": "https://www.sportsnet.ca/nhl/article/mika-zibanejad-ties-mark-messier-for-fifth-on-the-rangers-career-scoring-list",
+      "fingerprint": "7d1c38c3baa1ac0e",
+      "title_norm": "mika zibanejad ties mark messier for fifth on the rangers' career scoring list",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T02:30:45.288257Z"
+    },
+    {
+      "key": "0dbeb1ca428a984bc48fd848",
+      "url": "https://www.sportsnet.ca/juniors/article/matthew-mayichs-parents-plan-to-sue-asu-for-negligence",
+      "fingerprint": "ebb7c845d9b9c03d",
+      "title_norm": "matthew mayich's parents plan to sue asu for negligence",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-04T02:30:45.701686Z"
     }
   ],
   "known_sources": [
