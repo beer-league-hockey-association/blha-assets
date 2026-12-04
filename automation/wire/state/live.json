@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T14:01:09.299253Z",
+  "updated_at": "2026-12-04T14:30:41.964274Z",
   "seen": [
-    {
-      "key": "24129b0ac5e7dc2972a28c98",
-      "url": "https://www.sportsnet.ca/hockey/article/iihf-maintains-opposition-to-russias-reinstatement-silent-on-canadas-position",
-      "fingerprint": "953836c7dec1f27f",
-      "title_norm": "iihf maintains opposition to russia's reinstatement, silent on canada's position",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T14:30:40.937069Z"
-    },
     {
       "key": "134eec00a72695cc653673e9",
       "url": "https://www.dailyfaceoff.com/players/news/mathew-barzal/2482",
@@ -20032,6 +20022,16 @@
       "source_id": "thw_prospects",
       "tier": 2,
       "seen_at": "2026-12-04T14:01:09.289795Z"
+    },
+    {
+      "key": "2ab12b5677ae4952c71cf4df",
+      "url": "https://pickinsplinters.com/2026/12/02/time-behind-amerks-bench-built-a-coaching-foundation-for-tortorella",
+      "fingerprint": "bd2a39bcc329022f",
+      "title_norm": "time with amerks built coaching foundation for tortorella",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-04T14:30:41.860503Z"
     }
   ],
   "known_sources": [
