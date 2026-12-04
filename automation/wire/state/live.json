@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T16:15:37.211738Z",
+  "updated_at": "2026-12-04T16:30:41.121820Z",
   "seen": [
-    {
-      "key": "b18f157e5f21530bb385336b",
-      "url": "https://www.dailyfaceoff.com/players/news/matthew-poitras/33196",
-      "fingerprint": "c04ccc825bcbd359",
-      "title_norm": "matthew poitras (bos) — poitras (upper-body) returned to practice on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-04T16:15:41.683814Z"
-    },
     {
       "key": "71aed9345766b53188891227",
       "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
