@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T03:45:35.873478Z",
+  "updated_at": "2026-12-04T04:00:40.399719Z",
   "seen": [
-    {
-      "key": "2c51e5fc41be12c94262aaec",
-      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-jets-score-four-goals-in-under-two-minutes-to-stun-canadiens",
-      "fingerprint": "815afb96ddab6a5e",
-      "title_norm": "gotta see it: jets score four goals in two minutes to stun canadiens",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T03:45:37.904230Z"
-    },
-    {
-      "key": "4b61d4a6a5ad35c452ea2e51",
-      "url": "https://www.sportsnet.ca/nhl/article/what-happened-hockey-world-reacts-to-jets-improbable-comeback",
-      "fingerprint": "dce9610932cd9ae3",
-      "title_norm": "'what happened?': hockey world reacts to jets' improbable comeback",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-04T03:45:38.163145Z"
-    },
     {
       "key": "c284154a3fa95cb95b478ce5",
       "url": "https://www.sportsnet.ca/nhl/article/lightnings-kucherov-has-two-helpers-in-first-home-game-since-asking-for-trade",
@@ -19982,6 +19962,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-04T03:30:36.897860Z"
+    },
+    {
+      "key": "c22240deb770bf858725d6bc",
+      "url": "https://www.nhl.com/news/buffalo-sabres-calgary-flames-game-recap-december-3-2026",
+      "fingerprint": "e10c3c9613b30730",
+      "title_norm": "luukkonen makes 35 saves, sabres blank flames",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-04T04:00:40.285732Z"
     }
   ],
   "known_sources": [
