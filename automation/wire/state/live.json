@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T07:00:42.610768Z",
+  "updated_at": "2026-12-04T12:15:46.788739Z",
   "seen": [
-    {
-      "key": "c29f1237680322ecd28da54b",
-      "url": "http://youtube.com/flohockey",
-      "fingerprint": "c3defc94aaf7ef31",
-      "title_norm": "griffins host stars in ahltv youtube freeview tonight",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-04T12:15:44.773403Z"
-    },
     {
       "key": "24129b0ac5e7dc2972a28c98",
       "url": "https://www.sportsnet.ca/hockey/article/iihf-maintains-opposition-to-russias-reinstatement-silent-on-canadas-position",
