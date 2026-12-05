@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T18:15:36.224474Z",
+  "updated_at": "2026-12-05T18:26:42.332197Z",
   "seen": [
-    {
-      "key": "5578e0b362e3f4ff1beab0a2",
-      "url": "https://www.sportsnet.ca/nhl/article/the-kucherov-calculator-why-the-lightning-are-playing-the-long-game",
-      "fingerprint": "5e28e23561e5de24",
-      "title_norm": "the kucherov calculator: why lightning are playing the long game",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T18:15:37.358948Z"
-    },
-    {
-      "key": "b4b5c27fab0c33400b841184",
-      "url": "https://www.sportsnet.ca/nhl/article/panthers-brad-marchand-feared-injury-could-be-worse-eager-to-resume-play",
-      "fingerprint": "032c1dfc1fe6cfe3",
-      "title_norm": "panthers' brad marchand feared injury could be worse, eager to resume play",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T18:15:37.549061Z"
-    },
     {
       "key": "8c1479058c59f1f33dec36a4",
       "url": "https://www.dailyfaceoff.com/players/news/devin-cooley/32944",
