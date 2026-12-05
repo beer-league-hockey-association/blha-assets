@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T03:30:49.377042Z",
+  "updated_at": "2026-12-05T04:00:44.399827Z",
   "seen": [
-    {
-      "key": "98b984ffaf1672997d5e68c5",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-florida-panthers-game-recap-november-4-2026",
-      "fingerprint": "fd97b40e55c9dae8",
-      "title_norm": "vilmanis gets two goals, two assists to help panthers hold off blackhawks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T03:45:44.077948Z"
-    },
-    {
-      "key": "cb8348973534574353adc856",
-      "url": "https://www.sportsnet.ca/nhl/article/amadios-clutch-goal-lifts-senators-past-sabres",
-      "fingerprint": "856fe28ca1f72e27",
-      "title_norm": "amadio's clutch goal lifts senators past sabres",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T04:00:44.272395Z"
-    },
     {
       "key": "f83fc62c97e768cef6ca629f",
       "url": "https://www.sportsnet.ca/nhl/article/vilmanis-has-first-two-goal-game-panthers-top-blackhawks-to-cap-homestand",
@@ -20112,6 +20092,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T03:30:49.323478Z"
+    },
+    {
+      "key": "d7e678c412a2c93152a2a869",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-st-louis-blues-game-recap-december-4-2026",
+      "fingerprint": "5ad86cfc6694645e",
+      "title_norm": "hofer makes 19 saves, blues shut out blackhawks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T04:00:44.294635Z"
     }
   ],
   "known_sources": [
