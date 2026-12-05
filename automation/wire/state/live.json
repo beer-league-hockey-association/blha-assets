@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T16:45:32.778154Z",
+  "updated_at": "2026-12-05T17:00:42.897447Z",
   "seen": [
     {
       "key": "5ce0168086e53b10c035f356",
@@ -20012,6 +20012,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T16:45:32.694675Z"
+    },
+    {
+      "key": "b784da92e0f83c5142c3d82c",
+      "url": "https://www.dailyfaceoff.com/players/news/gavin-mckenna/37717",
+      "fingerprint": "ad35a32394a3d001",
+      "title_norm": "gavin mckenna (tor) — mckenna (maintenance) will be a game-time decision vs. carolina on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T17:00:40.753884Z"
+    },
+    {
+      "key": "23356e60f1b26efbf8464a81",
+      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
+      "fingerprint": "b423a6f0153dc4ab",
+      "title_norm": "david pastrnak (bos) — pastrnak (lower-body) is a game-time decision vs. detroit on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T17:00:41.898091Z"
+    },
+    {
+      "key": "462a299d5d518419db31b9fa",
+      "url": "https://www.nhl.com/news/chl-notebook-chase-harrington-nikita-klepov-luca-romano-top-forwards",
+      "fingerprint": "7ea65d7571961cc1",
+      "title_norm": "chl notebook: harrington, klepov among top forwards",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T17:00:42.493018Z"
+    },
+    {
+      "key": "84b9c2be20662dc41ab8929a",
+      "url": "https://www.dailyfaceoff.com/players/news/sam-o-reilly/36872",
+      "fingerprint": "06025418c2e42855",
+      "title_norm": "sam o'reilly (tbl) — o'reilly (undisclosed) is expected to be out in ottawa on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T17:00:42.832509Z"
     }
   ],
   "known_sources": [
