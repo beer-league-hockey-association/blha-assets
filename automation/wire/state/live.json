@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T21:30:39.044599Z",
+  "updated_at": "2026-12-05T21:45:53.432404Z",
   "seen": [
-    {
-      "key": "9bacb2c2a09e95ece178b422",
-      "url": "https://www.dailyfaceoff.com/players/news/taylor-hall/537",
-      "fingerprint": "288864154eab9568",
-      "title_norm": "taylor hall (car) — hall (upper-body) is hopeful to return on thursday in new york.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T21:45:35.721072Z"
-    },
     {
       "key": "cf4364aa9ed29c0a7e40c6ed",
       "url": "https://www.dailyfaceoff.com/players/news/matthew-poitras/33196",
@@ -20052,6 +20042,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-05T21:15:42.125159Z"
+    },
+    {
+      "key": "5101f19a8f0b87a16bc48e87",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
+      "fingerprint": "ed09812fc1b71b67",
+      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower-body) is expected to be out week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T21:45:53.028341Z"
+    },
+    {
+      "key": "313a1b9c83776d2dfccb1da6",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-end-six-game-skid-with-win-over-panthers",
+      "fingerprint": "f9f7151430d459bf",
+      "title_norm": "canadiens end six-game skid with win over panthers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T21:45:53.385823Z"
     }
   ],
   "known_sources": [
