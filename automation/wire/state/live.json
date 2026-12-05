@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T23:15:45.657376Z",
+  "updated_at": "2026-12-05T23:45:32.063670Z",
   "seen": [
     {
       "key": "0b95d774b53615ab6dcfa249",
@@ -20172,6 +20172,66 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T23:15:45.582840Z"
+    },
+    {
+      "key": "66c0edf5b0600e0e125c02fb",
+      "url": "https://www.dailyfaceoff.com/players/news/gavin-mckenna/37717",
+      "fingerprint": "be89030cb36376b1",
+      "title_norm": "gavin mckenna (tor) — mckenna (upper-body) is out vs. carolina on saturday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T23:45:30.578326Z"
+    },
+    {
+      "key": "fb32fb900c9f818755729b1a",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fox/27251",
+      "fingerprint": "b18e48fb2df8a7ee",
+      "title_norm": "adam fox (nyr) — fox (upper-body) is out vs. colorado on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T23:45:30.794051Z"
+    },
+    {
+      "key": "267e24721f49a901ca791dbf",
+      "url": "https://www.nhl.com/news/washington-capitals-calgary-flames-game-recap-december-5-2026",
+      "fingerprint": "34544dee590fce62",
+      "title_norm": "ovechkin ends goal drought, capitals score 10 in win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T23:45:31.070125Z"
+    },
+    {
+      "key": "0c124cd8afb3be2bde5e361d",
+      "url": "https://www.dailyfaceoff.com/players/news/brett-pesce/2541",
+      "fingerprint": "cd2e0732fcbe5c78",
+      "title_norm": "brett pesce (njd) — pesce (upper-body) left saturday's game vs. pittsburgh and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T23:45:31.344560Z"
+    },
+    {
+      "key": "6acbb47c101d5c6628ebd535",
+      "url": "https://www.dailyfaceoff.com/players/news/nic-dowd/2607",
+      "fingerprint": "24b9bf79cac1b9c1",
+      "title_norm": "nic dowd (vgk) — dowd (lower-body) is out vs. winnipeg on saturday and considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T23:45:31.356568Z"
+    },
+    {
+      "key": "7402dcebb1c07cea3295028f",
+      "url": "https://www.sportsnet.ca/article/capitals-rout-flames-as-ovechkin-snaps-scoring-drought",
+      "fingerprint": "7c8527a035ce86fe",
+      "title_norm": "capitals rout flames as ovechkin snaps scoring drought",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T23:45:31.595015Z"
     }
   ],
   "known_sources": [
