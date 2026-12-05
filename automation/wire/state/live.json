@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T20:15:41.852470Z",
+  "updated_at": "2026-12-05T20:30:41.976581Z",
   "seen": [
-    {
-      "key": "f69be3d15078c6ea9ebd79d4",
-      "url": "https://www.dailyfaceoff.com/players/news/tristan-jarry/2626",
-      "fingerprint": "5379680760891074",
-      "title_norm": "tristan jarry (edm) — jarry (illness) is expected to back up vs. anaheim on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T20:30:36.387284Z"
-    },
     {
       "key": "e263c090f18939a4f1606145",
       "url": "https://www.nhl.com/news/patrice-bergeron-ability-to-connect-with-teammates-helped-pave-hall-of-fame-path",
@@ -20022,6 +20012,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T20:15:41.793782Z"
+    },
+    {
+      "key": "31ff0692fef4b66f925a5ab8",
+      "url": "https://www.dailyfaceoff.com/players/news/kailer-yamamoto/2796",
+      "fingerprint": "3d413a151adc7162",
+      "title_norm": "kailer yamamoto (uta) — yamamoto will be a game-time decision vs. los angeles but is unlikely to play.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T20:30:41.858554Z"
     }
   ],
   "known_sources": [
