@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T21:45:53.432404Z",
+  "updated_at": "2026-12-05T22:00:41.256087Z",
   "seen": [
     {
       "key": "cf4364aa9ed29c0a7e40c6ed",
@@ -20062,6 +20062,66 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T21:45:53.385823Z"
+    },
+    {
+      "key": "28cc6e78b267688b6b89fd54",
+      "url": "https://www.dailyfaceoff.com/players/news/mackenzie-blackwood/3792",
+      "fingerprint": "2c870ed389f9e571",
+      "title_norm": "mackenzie blackwood (col) — blackwood (lower-body) is expected to miss at least a week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T22:00:40.126873Z"
+    },
+    {
+      "key": "52bb1a1ae06bb57d346562b0",
+      "url": "https://www.dailyfaceoff.com/players/news/martin-necas/2804",
+      "fingerprint": "9acfc446a1e435b3",
+      "title_norm": "martin necas (col) — necas (lower-body) will return in new york on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T22:00:40.320539Z"
+    },
+    {
+      "key": "ecc590a38d2153fff89b325f",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fox/27251",
+      "fingerprint": "eb3fb396a02245be",
+      "title_norm": "adam fox (nyr) — fox (upper-body) will be a game-time decision vs. colorado on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T22:00:40.524032Z"
+    },
+    {
+      "key": "01289f93d85a4184eb328fd6",
+      "url": "https://www.nhl.com/news/columbus-blue-jackets-nashville-predators-game-recap-december-5-2026",
+      "fingerprint": "cc8320057951f3ca",
+      "title_norm": "nichushkin scores twice, blue jackets top predators for third straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T22:00:40.772233Z"
+    },
+    {
+      "key": "34ab08989f821437494b8c46",
+      "url": "https://www.sportsnet.ca/nhl/video/canadiens-suzuki-scores-power-play-goal-against-panthers",
+      "fingerprint": "13780c59d27998a8",
+      "title_norm": "canadiens' suzuki scores power-play goal against panthers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T22:00:41.038254Z"
+    },
+    {
+      "key": "aaddcc2accc555d2b3e0bc89",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-and-capitals-combine-for-seven-goals-in-first-period-cooley-pulled",
+      "fingerprint": "6afcb7654f28075d",
+      "title_norm": "flames and capitals combine for seven goals in first period, cooley pulled",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T22:00:41.200013Z"
     }
   ],
   "known_sources": [
