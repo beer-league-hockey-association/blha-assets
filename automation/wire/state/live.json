@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T00:15:34.580247Z",
+  "updated_at": "2026-12-05T00:30:46.476200Z",
   "seen": [
-    {
-      "key": "70d023575554a804f5293cab",
-      "url": "https://www.dailyfaceoff.com/players/news/ridly-greig/30383",
-      "fingerprint": "813ad5d65571bfc0",
-      "title_norm": "ridly greig (ott) — greig (undisclosed) will not play on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T00:30:38.081805Z"
-    },
     {
       "key": "aac731dfac0f2dd8fa9cbc40",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-winnipeg-jets-historic-comeback-november-3-2026",
@@ -20092,6 +20082,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-05T00:15:34.441632Z"
+    },
+    {
+      "key": "066d1612abfe1706ced25daf",
+      "url": "https://www.sportsnet.ca/ahl/article/marlies-danford-returns-to-lineup-after-missing-a-month-due-to-injury",
+      "fingerprint": "bbf622f27806295f",
+      "title_norm": "marlies' danford returns to lineup after missing a month due to injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T00:30:46.403964Z"
     }
   ],
   "known_sources": [
