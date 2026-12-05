@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T22:30:34.945843Z",
+  "updated_at": "2026-12-05T23:00:46.616304Z",
   "seen": [
-    {
-      "key": "cf4364aa9ed29c0a7e40c6ed",
-      "url": "https://www.dailyfaceoff.com/players/news/matthew-poitras/33196",
-      "fingerprint": "3d0a12b7d85f04cb",
-      "title_norm": "matthew poitras (bos) — poitras (upper-body) is out vs. pittsburgh on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T23:00:43.705090Z"
-    },
     {
       "key": "0b95d774b53615ab6dcfa249",
       "url": "https://www.dailyfaceoff.com/players/news/taylor-hall/537",
@@ -20142,6 +20132,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T22:30:34.903435Z"
+    },
+    {
+      "key": "304224c763582f88e1be765d",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-xhekaj-leading-by-example-plays-huge-role-in-slump-busting-win",
+      "fingerprint": "5a829b899d00cdf7",
+      "title_norm": "canadiens' xhekaj leading by example, plays huge role in slump-busting win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T23:00:46.553395Z"
     }
   ],
   "known_sources": [
