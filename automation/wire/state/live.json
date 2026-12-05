@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T10:15:37.895383Z",
+  "updated_at": "2026-12-05T10:45:35.650562Z",
   "seen": [
-    {
-      "key": "1d0fd63e17e96b71f26dc269",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Trade-Talks-Week-6-e3rpmeg",
-      "fingerprint": "1988992799769eb0",
-      "title_norm": "trade talks week 6",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-05T10:45:34.990685Z"
-    },
     {
       "key": "cc2ce9d657a7afd0f64b5654",
       "url": "https://www.sportsnet.ca/nhl/article/senators-ridly-greig-day-to-day-with-lower-body-injury",
