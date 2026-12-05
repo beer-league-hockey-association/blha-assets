@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T16:00:44.239456Z",
+  "updated_at": "2026-12-05T16:15:42.828569Z",
   "seen": [
     {
       "key": "29997376f22f5d4d4ccdd7a9",
@@ -20052,6 +20052,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T16:00:44.166489Z"
+    },
+    {
+      "key": "d2a1ec0805c0d98c0040c6ae",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "22862b5f6985a9c7",
+      "title_norm": "brandon hagel (tbl) — hagel (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T16:15:42.739633Z"
     }
   ],
   "known_sources": [
