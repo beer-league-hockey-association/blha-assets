@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-04T23:45:35.621174Z",
+  "updated_at": "2026-12-05T00:15:34.580247Z",
   "seen": [
     {
       "key": "70d023575554a804f5293cab",
@@ -20072,6 +20072,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-04T23:45:35.477672Z"
+    },
+    {
+      "key": "fa448c35b686d0b7e0a14c1f",
+      "url": "https://www.dailyfaceoff.com/players/news/mattias-samuelsson/28792",
+      "fingerprint": "08c8e78d37b8974f",
+      "title_norm": "mattias samuelsson (buf) — samuelsson blocked a shot late on thursday and will be a game-time decision on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T00:15:34.072347Z"
+    },
+    {
+      "key": "91fa2540b8e130cc6e81684a",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-buchnevich/2673",
+      "fingerprint": "fedfcfa51ab2a437",
+      "title_norm": "pavel buchnevich (stl) — buchnevich (upper-body) will not play on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T00:15:34.441632Z"
     }
   ],
   "known_sources": [
