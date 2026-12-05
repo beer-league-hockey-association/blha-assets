@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T03:00:41.959554Z",
+  "updated_at": "2026-12-05T03:15:39.497193Z",
   "seen": [
-    {
-      "key": "a1cfbd6fe70bf8cc13d1b6cd",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/a2d7a3a2-e220-4424-8401-fbdeb379ce96",
-      "fingerprint": "4491f2824a5df447",
-      "title_norm": "flames on sportsnet: calgary vs. seattle",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T03:00:49.789589Z"
-    },
     {
       "key": "9c1b0957640ff00e7887d494",
       "url": "https://www.nhl.com/news/ottawa-senators-buffalo-sabres-game-recap-november-4-2026",
@@ -20112,6 +20102,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T03:00:41.899160Z"
+    },
+    {
+      "key": "6bca06cd9657f808e71a93f6",
+      "url": "https://www.nhl.com/news/san-jose-sharks-new-york-islanders-game-recap-december-4-2026",
+      "fingerprint": "85f1a723f28e5015",
+      "title_norm": "celebrini scores in fifth straight, sharks defeat islanders to end skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T03:15:39.368461Z"
     }
   ],
   "known_sources": [
