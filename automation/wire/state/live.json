@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T17:00:42.897447Z",
+  "updated_at": "2026-12-05T17:15:39.236864Z",
   "seen": [
-    {
-      "key": "5ce0168086e53b10c035f356",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-5-2026",
-      "fingerprint": "d9ca2ac5edaeb80b",
-      "title_norm": "on tap: canes at islanders 1 week from global series",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T17:00:51.325979Z"
-    },
-    {
-      "key": "9dd3c09a9d565045a240cb61",
-      "url": "https://www.nhl.com/news/florida-panthers-brad-marchand-injury-status-update-november-5-2026",
-      "fingerprint": "d2b34496b42bc6fa",
-      "title_norm": "marchand likely out for panthers until next month",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T17:00:51.577638Z"
-    },
-    {
-      "key": "3830898df301ab7dcce26394",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-durzi/27104",
-      "fingerprint": "1d8be60f5bac8583",
-      "title_norm": "sean durzi (nyr) — durzi will remain out on thursday and is not expected to travel to start the rangers' upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T17:15:38.477916Z"
-    },
-    {
-      "key": "c42a04ba5d71468fd08349cb",
-      "url": "https://www.dailyfaceoff.com/players/news/joonas-korpisalo/2556",
-      "fingerprint": "461da70a0f8df75b",
-      "title_norm": "joonas korpisalo (nyr) — korpisalo (lower-body) is expected to join the rangers on their upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T17:15:38.748736Z"
-    },
-    {
-      "key": "80a39ff4beeaa914270d78ee",
-      "url": "https://www.dailyfaceoff.com/players/news/brock-faber/30792",
-      "fingerprint": "d249b4aec2ad1397",
-      "title_norm": "brock faber (min) — faber (skull fracture) returned to practice on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T17:15:39.003174Z"
-    },
     {
       "key": "fe6cc03b608a3e4377af4ce5",
       "url": "https://www.dailyfaceoff.com/players/news/colton-parayko/2531",
@@ -20052,6 +20002,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-05T17:00:42.832509Z"
+    },
+    {
+      "key": "6bf8f2b5353a1c5ba57fcba8",
+      "url": "https://www.dailyfaceoff.com/players/news/denton-mateychuk/31514",
+      "fingerprint": "6e845453a6a301b5",
+      "title_norm": "denton mateychuk (cbj) — mateychuk (upper-body) will draw back into the lineup in nashville on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T17:15:39.125331Z"
     }
   ],
   "known_sources": [
