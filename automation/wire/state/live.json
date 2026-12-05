@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T02:30:40.600851Z",
+  "updated_at": "2026-12-05T03:00:41.959554Z",
   "seen": [
     {
       "key": "a1cfbd6fe70bf8cc13d1b6cd",
@@ -20102,6 +20102,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T02:30:40.523816Z"
+    },
+    {
+      "key": "c43af6aced674b3643d7213f",
+      "url": "https://www.sportsnet.ca/nhl/article/marchment-scores-twice-to-help-sharks-beat-islanders",
+      "fingerprint": "17349a9dc240594c",
+      "title_norm": "marchment scores twice to help sharks beat islanders",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T03:00:41.899160Z"
     }
   ],
   "known_sources": [
