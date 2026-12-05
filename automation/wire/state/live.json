@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T05:00:40.880257Z",
+  "updated_at": "2026-12-05T05:15:45.606681Z",
   "seen": [
     {
       "key": "85453fc4203b336ec18a24a6",
@@ -20102,6 +20102,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-05T05:00:40.763318Z"
+    },
+    {
+      "key": "5c24a0f97e846116f154a2ed",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-blues-beat-blackhawks-as-hofer-posts-shutout",
+      "fingerprint": "e4b1c5f8f56dd1dc",
+      "title_norm": "nhl roundup: blues beat blackhawks as hofer posts shutout",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T05:15:45.563610Z"
     }
   ],
   "known_sources": [
