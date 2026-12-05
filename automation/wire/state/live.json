@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T02:15:50.769176Z",
+  "updated_at": "2026-12-05T02:30:40.600851Z",
   "seen": [
-    {
-      "key": "6dc5268bb4789ce7ea94de38",
-      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
-      "fingerprint": "3f8917e8f4d5af25",
-      "title_norm": "ivan demidov (mtl) — demidov (fractured ankle) is still considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T02:30:38.021038Z"
-    },
     {
       "key": "a1cfbd6fe70bf8cc13d1b6cd",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/a2d7a3a2-e220-4424-8401-fbdeb379ce96",
@@ -20102,6 +20092,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T02:15:50.723489Z"
+    },
+    {
+      "key": "f85744a812610fd95f12f0b5",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/bfcd48a7-47e0-44e1-ac7a-6340db1f1797",
+      "fingerprint": "3c0217941ac12581",
+      "title_norm": "canucks on sportsnet: vancouver vs. buffalo",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T02:30:40.523816Z"
     }
   ],
   "known_sources": [
