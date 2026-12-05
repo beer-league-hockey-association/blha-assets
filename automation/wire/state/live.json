@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T20:45:40.145908Z",
+  "updated_at": "2026-12-05T21:00:47.736335Z",
   "seen": [
     {
       "key": "e263c090f18939a4f1606145",
@@ -20032,6 +20032,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T20:45:40.105186Z"
+    },
+    {
+      "key": "e2dcbc4199e2687731fb8523",
+      "url": "https://www.dailyfaceoff.com/players/news/a-j-greer/2706",
+      "fingerprint": "d2a3a4b99cfd327d",
+      "title_norm": "a.j. greer (ana) — greer (upper-body) is expected to return vs. winnipeg on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T21:00:47.405116Z"
+    },
+    {
+      "key": "a6b1e65579bb9efbc5054780",
+      "url": "https://www.sportsnet.ca/nhl/article/penguins-crosby-malkin-letang-set-record-for-most-games-as-trio",
+      "fingerprint": "498d2489c2dbc3fb",
+      "title_norm": "penguins' crosby, malkin, letang set record for most games as trio",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T21:00:47.666999Z"
     }
   ],
   "known_sources": [
