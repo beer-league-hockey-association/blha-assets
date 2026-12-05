@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T01:43:06.846043Z",
+  "updated_at": "2026-12-05T02:00:44.149542Z",
   "seen": [
-    {
-      "key": "00b71492da5c1c0c8d6831d4",
-      "url": "https://www.sportsnet.ca/nhl/article/evander-kane-heading-to-khl-agent-says",
-      "fingerprint": "585285cb519bedee",
-      "title_norm": "evander kane heading to khl, agent says",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T01:45:37.294232Z"
-    },
     {
       "key": "6dc5268bb4789ce7ea94de38",
       "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
@@ -20092,6 +20082,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-05T01:43:06.723354Z"
+    },
+    {
+      "key": "f57624d3bd70cab2848efd68",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson-d/36406",
+      "fingerprint": "9d078bf1b11fdfe3",
+      "title_norm": "elias nils pettersson (van) — pettersson (upper-body) will return to the canucks lineup on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T02:00:44.026223Z"
     }
   ],
   "known_sources": [
