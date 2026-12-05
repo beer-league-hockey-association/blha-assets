@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T04:15:39.579270Z",
+  "updated_at": "2026-12-05T05:00:40.880257Z",
   "seen": [
     {
       "key": "85453fc4203b336ec18a24a6",
@@ -20092,6 +20092,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-05T04:00:44.294635Z"
+    },
+    {
+      "key": "7e05fed6cc94b08a5cb9b40e",
+      "url": "https://www.nhl.com/news/buffalo-sabres-vancouver-canucks-game-recap-december-4-2026",
+      "fingerprint": "480c8b07e08ed7b0",
+      "title_norm": "benson has four points, sabres overcome early deficit against canucks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T05:00:40.763318Z"
     }
   ],
   "known_sources": [
