@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T17:30:48.700710Z",
+  "updated_at": "2026-12-05T18:00:42.250253Z",
   "seen": [
-    {
-      "key": "661815297d9d27302f16f678",
-      "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
-      "fingerprint": "16125ae62720d3d6",
-      "title_norm": "miro heiskanen (dal) — heiskanen (upper-body) will be out vs. columbus on thursday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T17:45:38.816998Z"
-    },
     {
       "key": "5578e0b362e3f4ff1beab0a2",
       "url": "https://www.sportsnet.ca/nhl/article/the-kucherov-calculator-why-the-lightning-are-playing-the-long-game",
@@ -20002,6 +19992,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T17:30:48.612792Z"
+    },
+    {
+      "key": "fd40fb56eb95846686f7b2ac",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-activate-david-pastrnak-from-ir-ahead-of-game-against-red-wings",
+      "fingerprint": "070d412bbdf96bea",
+      "title_norm": "bruins activate david pastrnak from ir ahead of game against red wings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T18:00:41.556155Z"
+    },
+    {
+      "key": "df6653318c9415d4d155212e",
+      "url": "https://theahl.com/news/shepard-signs-ahl-tryout-with-penguins",
+      "fingerprint": "46dad840a92f4b9b",
+      "title_norm": "shepard signs ahl tryout with penguins",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-05T18:00:41.874030Z"
+    },
+    {
+      "key": "64ce5e08e66e9fa48ca06c00",
+      "url": "https://www.dailyfaceoff.com/players/news/amadeus-lombardi/31074",
+      "fingerprint": "c98f0f93efeb18f1",
+      "title_norm": "amadeus lombardi (njd) — lombardi (concussion) is out vs. nashville on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T18:00:42.134982Z"
     }
   ],
   "known_sources": [
