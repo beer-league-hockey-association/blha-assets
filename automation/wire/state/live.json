@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T06:45:36.454556Z",
+  "updated_at": "2026-12-05T07:00:42.481921Z",
   "seen": [
-    {
-      "key": "5cc687370059aa1cf5e3144a",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-healthy-culture-allowing-room-for-growth-after-tough-start",
-      "fingerprint": "c32ca72c392ae09b",
-      "title_norm": "flames' healthy culture allowing room for growth after tough start",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T07:00:41.208083Z"
-    },
     {
       "key": "1d0fd63e17e96b71f26dc269",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Trade-Talks-Week-6-e3rpmeg",
