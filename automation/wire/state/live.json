@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T06:30:42.048449Z",
+  "updated_at": "2026-12-05T06:45:36.454556Z",
   "seen": [
-    {
-      "key": "fb35a7ed350ab3b46b13fd4e",
-      "url": "https://www.sportsnet.ca/nhl/article/reports-sharks-hold-players-only-meeting-after-rout-by-kings",
-      "fingerprint": "98ad011da269ad49",
-      "title_norm": "reports: sharks hold players-only meeting after rout by kings",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T06:45:35.291891Z"
-    },
     {
       "key": "5cc687370059aa1cf5e3144a",
       "url": "https://www.sportsnet.ca/nhl/article/flames-healthy-culture-allowing-room-for-growth-after-tough-start",
@@ -20072,6 +20062,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-05T06:15:34.911172Z"
+    },
+    {
+      "key": "067d386d10a8188eac17ed62",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-tough-season-encapsulated-by-loss-to-sabres",
+      "fingerprint": "85768d01e7249ae2",
+      "title_norm": "canucks' tough season encapsulated by loss to sabres",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T06:45:36.377364Z"
     }
   ],
   "known_sources": [
