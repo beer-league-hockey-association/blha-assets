@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T06:15:35.010382Z",
+  "updated_at": "2026-12-05T06:30:42.048449Z",
   "seen": [
-    {
-      "key": "8f19ecaa84002a7cd6cdd698",
-      "url": "https://www.nhl.com/news/calgary-flames-seattle-kraken-game-recap-november-4-2026",
-      "fingerprint": "98268adfb36cb17f",
-      "title_norm": "beniers scores in ot, propels kraken past flames",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T06:15:42.436564Z"
-    },
-    {
-      "key": "dd409a674e445c7460461bac",
-      "url": "https://www.nhl.com/news/san-jose-sharks-los-angeles-kings-game-recap-november-4-2026",
-      "fingerprint": "64157103a3929b1c",
-      "title_norm": "kempe has hat trick, assist in return, kings ease past sharks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T06:15:42.663082Z"
-    },
-    {
-      "key": "c084157f9975de4b38f851f7",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-fall-to-kraken-for-first-overtime-loss-of-season",
-      "fingerprint": "804897d78045cb20",
-      "title_norm": "flames fall to kraken for first overtime loss of season",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T06:15:42.913555Z"
-    },
-    {
-      "key": "0067102191568f5f2547f52a",
-      "url": "https://www.nhl.com/news/ncaa-notebook-undrafted-forwards-to-watch",
-      "fingerprint": "0424903379d82865",
-      "title_norm": "ncaa notebook: undrafted forwards to watch",
-      "channel": "prospect-wire",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T06:30:37.377408Z"
-    },
     {
       "key": "fb35a7ed350ab3b46b13fd4e",
       "url": "https://www.sportsnet.ca/nhl/article/reports-sharks-hold-players-only-meeting-after-rout-by-kings",
