@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T21:00:47.736335Z",
+  "updated_at": "2026-12-05T21:15:42.199071Z",
   "seen": [
-    {
-      "key": "e263c090f18939a4f1606145",
-      "url": "https://www.nhl.com/news/patrice-bergeron-ability-to-connect-with-teammates-helped-pave-hall-of-fame-path",
-      "fingerprint": "8e9052eaecb75f51",
-      "title_norm": "bergeron's ability to connect helped pave hall path",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T21:15:35.819600Z"
-    },
-    {
-      "key": "0295ffa584c0b08544285e17",
-      "url": "https://www.nhl.com/news/2026-nhl-global-series-highlights-week-of-hockey-in-helsinki-finland",
-      "fingerprint": "f3854b30ae7826f6",
-      "title_norm": "incredible week of hockey starting in helsinki",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T21:15:36.078047Z"
-    },
     {
       "key": "40bc4006deb75144a5e90a29",
       "url": "https://www.sportsnet.ca/nhl/article/five-early-front-runners-for-nhl-rookie-of-the-year",
@@ -20052,6 +20032,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T21:00:47.666999Z"
+    },
+    {
+      "key": "8274321984f1c624df9ddd0a",
+      "url": "https://www.nhl.com/news/florida-panthers-montreal-canadiens-game-recap-december-5-2026",
+      "fingerprint": "cfef3a685b467f0b",
+      "title_norm": "kapanen, habs edge panthers to end 6-game slide",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T21:15:41.605741Z"
+    },
+    {
+      "key": "99144a3e9bcee297d5eac957",
+      "url": "https://www.nhl.com/news/red-wings-match-kraken-offer-for-edvinsson-focused-on-repairing-relationship-says-gm-horcoff",
+      "fingerprint": "fdf2d00d783857c1",
+      "title_norm": "wings focused on repairing relationship with edvinsson",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T21:15:41.802322Z"
+    },
+    {
+      "key": "deff30ffcdb727c8bc1d072d",
+      "url": "https://www.nhl.com/news/detroit-red-wings-boston-bruins-game-recap-december-5-2026",
+      "fingerprint": "cd8c891ed0979a53",
+      "title_norm": "geekie scores twice for bruins in win against red wings",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T21:15:42.125159Z"
     }
   ],
   "known_sources": [
