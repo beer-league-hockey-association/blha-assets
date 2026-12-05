@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T00:30:46.476200Z",
+  "updated_at": "2026-12-05T01:00:55.635027Z",
   "seen": [
-    {
-      "key": "aac731dfac0f2dd8fa9cbc40",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-winnipeg-jets-historic-comeback-november-3-2026",
-      "fingerprint": "fb0611b016fc7682",
-      "title_norm": "jets' comeback for ages through nhl edge lens",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T00:45:44.196130Z"
-    },
     {
       "key": "00b71492da5c1c0c8d6831d4",
       "url": "https://www.sportsnet.ca/nhl/article/evander-kane-heading-to-khl-agent-says",
