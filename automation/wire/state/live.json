@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T18:45:40.385308Z",
+  "updated_at": "2026-12-05T19:15:42.078759Z",
   "seen": [
     {
       "key": "a3617472f5f55b7e42025665",
@@ -20032,6 +20032,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-05T18:45:40.069283Z"
+    },
+    {
+      "key": "42087dc2b1c907b3f372e933",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-buchnevich/2673",
+      "fingerprint": "c404430651fde677",
+      "title_norm": "pavel buchnevich (stl) — buchnevich (upper-body) practiced on saturday and is hopeful to return vs. nashville on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T19:15:41.990437Z"
     }
   ],
   "known_sources": [
