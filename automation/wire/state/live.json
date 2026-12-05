@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T03:15:39.497193Z",
+  "updated_at": "2026-12-05T03:30:49.377042Z",
   "seen": [
-    {
-      "key": "9c1b0957640ff00e7887d494",
-      "url": "https://www.nhl.com/news/ottawa-senators-buffalo-sabres-game-recap-november-4-2026",
-      "fingerprint": "ca234e58ffffc8f3",
-      "title_norm": "amadio scores winner late in 3rd, sens edge sabres",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-05T03:30:39.378702Z"
-    },
     {
       "key": "98b984ffaf1672997d5e68c5",
       "url": "https://www.nhl.com/news/chicago-blackhawks-florida-panthers-game-recap-november-4-2026",
@@ -20112,6 +20102,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-05T03:15:39.368461Z"
+    },
+    {
+      "key": "793ee7c327725493648a7547",
+      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-korchinski-injured-on-big-hit-vs-blues",
+      "fingerprint": "92745c66751e291e",
+      "title_norm": "blackhawks' korchinski injured on big hit vs. blues",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T03:30:49.323478Z"
     }
   ],
   "known_sources": [
