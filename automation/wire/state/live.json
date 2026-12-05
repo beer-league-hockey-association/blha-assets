@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T19:30:42.239516Z",
+  "updated_at": "2026-12-05T20:00:45.021131Z",
   "seen": [
     {
       "key": "42e20da8be4133f2c0f9fad0",
@@ -20012,6 +20012,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-05T19:15:41.990437Z"
+    },
+    {
+      "key": "742d930a0cf675e83cf7f7bb",
+      "url": "https://www.dailyfaceoff.com/players/news/john-marino/25570",
+      "fingerprint": "5782c3cf1ba06b25",
+      "title_norm": "john marino (uta) — marino (upper-body) returned to practice in a full contact jersey on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T20:00:44.949197Z"
     }
   ],
   "known_sources": [
