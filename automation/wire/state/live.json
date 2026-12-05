@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T06:00:50.776266Z",
+  "updated_at": "2026-12-05T06:15:35.010382Z",
   "seen": [
     {
       "key": "8f19ecaa84002a7cd6cdd698",
@@ -20102,6 +20102,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-05T06:00:50.673402Z"
+    },
+    {
+      "key": "3cc4712785f28a0727a80f67",
+      "url": "https://www.nhl.com/news/seattle-kraken-anaheim-ducks-game-recap-december-4-2026",
+      "fingerprint": "09a06fb366f6a798",
+      "title_norm": "ducks score 7 to defeat kraken, end slide at three",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T06:15:34.911172Z"
     }
   ],
   "known_sources": [
