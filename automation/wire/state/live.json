@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T16:30:44.068338Z",
+  "updated_at": "2026-12-05T16:45:32.778154Z",
   "seen": [
     {
       "key": "5ce0168086e53b10c035f356",
@@ -19992,6 +19992,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-05T16:15:42.739633Z"
+    },
+    {
+      "key": "73c0d83562ca3363a6bc655d",
+      "url": "https://www.dailyfaceoff.com/players/news/zach-hyman/2468",
+      "fingerprint": "73f0fe77614c58ef",
+      "title_norm": "zach hyman (edm) — hyman (concussion) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T16:45:31.981480Z"
+    },
+    {
+      "key": "cf359aa44220efa5518bc9e5",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-place-zach-hyman-on-ir-recall-viljami-marjala",
+      "fingerprint": "fa4be05380ee08ad",
+      "title_norm": "oilers place zach hyman on ir, recall viljami marjala",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T16:45:32.694675Z"
     }
   ],
   "known_sources": [
