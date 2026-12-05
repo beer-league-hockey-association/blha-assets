@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T20:30:41.976581Z",
+  "updated_at": "2026-12-05T20:45:40.145908Z",
   "seen": [
     {
       "key": "e263c090f18939a4f1606145",
@@ -20022,6 +20022,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-05T20:30:41.858554Z"
+    },
+    {
+      "key": "ac4ebd98f586e1c7e3ee94df",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/7f76d5c3-afb0-4b4b-825e-a55704f86371",
+      "fingerprint": "d4377457c6d14b41",
+      "title_norm": "flames on sportsnet: washington vs. calgary",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T20:45:40.105186Z"
     }
   ],
   "known_sources": [
