@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T04:00:44.399827Z",
+  "updated_at": "2026-12-05T04:15:39.579270Z",
   "seen": [
-    {
-      "key": "f83fc62c97e768cef6ca629f",
-      "url": "https://www.sportsnet.ca/nhl/article/vilmanis-has-first-two-goal-game-panthers-top-blackhawks-to-cap-homestand",
-      "fingerprint": "2bfe1d31d2194288",
-      "title_norm": "vilmanis has first two-goal game, panthers top blackhawks to cap homestand",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T04:00:44.472762Z"
-    },
     {
       "key": "85453fc4203b336ec18a24a6",
       "url": "https://www.nhl.com/news/patrice-bergeron-sacrifice-fortitude-made-him-worthy-of-hockey-hall-of-fame-says-brad-marchand",
