@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T23:00:46.616304Z",
+  "updated_at": "2026-12-05T23:15:45.657376Z",
   "seen": [
     {
       "key": "0b95d774b53615ab6dcfa249",
@@ -20142,6 +20142,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T23:00:46.553395Z"
+    },
+    {
+      "key": "762049c64694492d5f1d9f9f",
+      "url": "https://www.nhl.com/news/new-jersey-devils-pittsburgh-penguins-game-recap-december-5-2026",
+      "fingerprint": "c9025dfad9b40f08",
+      "title_norm": "jack hughes has four points, devils top penguins for seventh win in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-05T23:15:45.095695Z"
+    },
+    {
+      "key": "aed5751aded9ceb0f6bb270b",
+      "url": "https://www.dailyfaceoff.com/players/news/dan-vladar/3831",
+      "fingerprint": "5b923de94ced0b11",
+      "title_norm": "dan vladar (phi) — vladar (undisclosed) has been placed on ir retroactive to december 4th.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T23:15:45.327830Z"
+    },
+    {
+      "key": "378ba14abb0a97b35f894db3",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-allow-10-goals-for-first-time-in-over-30-years",
+      "fingerprint": "0ab92067b524caa0",
+      "title_norm": "flames allow 10 goals for first time in over 30 years",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T23:15:45.582840Z"
     }
   ],
   "known_sources": [
