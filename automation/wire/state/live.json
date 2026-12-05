@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T20:00:45.021131Z",
+  "updated_at": "2026-12-05T20:15:41.852470Z",
   "seen": [
-    {
-      "key": "42e20da8be4133f2c0f9fad0",
-      "url": "https://www.sportsnet.ca/nhl/article/rangers-put-goalie-james-reimer-on-waivers-after-one-start",
-      "fingerprint": "8566a10ff4dbea17",
-      "title_norm": "rangers put goalie james reimer on waivers after one start",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T20:15:40.636937Z"
-    },
     {
       "key": "f69be3d15078c6ea9ebd79d4",
       "url": "https://www.dailyfaceoff.com/players/news/tristan-jarry/2626",
@@ -20022,6 +20012,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-05T20:00:44.949197Z"
+    },
+    {
+      "key": "cb3fb430837dcd5555bbaf9d",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-waive-newly-acquired-defenceman-ilya-lyubushkin",
+      "fingerprint": "25bd4edae9a6a62c",
+      "title_norm": "jets waive newly acquired defenceman ilya lyubushkin",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T20:15:41.793782Z"
     }
   ],
   "known_sources": [
