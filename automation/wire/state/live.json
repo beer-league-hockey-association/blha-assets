@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T22:00:41.256087Z",
+  "updated_at": "2026-12-05T22:30:34.945843Z",
   "seen": [
     {
       "key": "cf4364aa9ed29c0a7e40c6ed",
@@ -20122,6 +20122,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T22:00:41.200013Z"
+    },
+    {
+      "key": "7f4be1612a45603f5b6195fd",
+      "url": "https://www.dailyfaceoff.com/players/news/dan-vladar/3831",
+      "fingerprint": "a1a345f257ee47da",
+      "title_norm": "dan vladar (phi) — vladar (undisclosed) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T22:30:34.674341Z"
+    },
+    {
+      "key": "e6616a4dbca9bf1e7a5af9c1",
+      "url": "https://www.sportsnet.ca/nhl/article/capitals-head-coach-spencer-carbery-ejected-for-delay-of-game",
+      "fingerprint": "cf552b5f2c3b90f1",
+      "title_norm": "capitals head coach spencer carbery ejected for delay of game",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T22:30:34.903435Z"
     }
   ],
   "known_sources": [
