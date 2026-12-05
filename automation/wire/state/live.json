@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T07:00:42.481921Z",
+  "updated_at": "2026-12-05T10:15:37.895383Z",
   "seen": [
     {
       "key": "1d0fd63e17e96b71f26dc269",
@@ -20062,6 +20062,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T06:45:36.377364Z"
+    },
+    {
+      "key": "8b9e7314d01c86a653fc9694",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Fantasy-Hockey-Week-11-Waiver-Wire--MUST-ADD-Players--Best-Streamers--Players-to-Drop-e3tjm5k",
+      "fingerprint": "39b0eb9886689274",
+      "title_norm": "fantasy hockey week 11 waiver wire | must-add players, best streamers & players to drop",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-05T10:15:37.821470Z"
     }
   ],
   "known_sources": [
