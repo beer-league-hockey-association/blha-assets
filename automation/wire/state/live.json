@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T01:00:55.635027Z",
+  "updated_at": "2026-12-05T01:43:06.846043Z",
   "seen": [
     {
       "key": "00b71492da5c1c0c8d6831d4",
@@ -20082,6 +20082,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T00:30:46.403964Z"
+    },
+    {
+      "key": "0a19fcf5a67654a4318878ba",
+      "url": "https://www.dailyfaceoff.com/players/news/mattias-samuelsson/28792",
+      "fingerprint": "c52b499be43d7f45",
+      "title_norm": "mattias samuelsson (buf) — samuelsson will miss at least one month with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T01:43:06.723354Z"
     }
   ],
   "known_sources": [
