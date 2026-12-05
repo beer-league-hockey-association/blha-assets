@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T18:26:42.332197Z",
+  "updated_at": "2026-12-05T18:45:40.385308Z",
   "seen": [
-    {
-      "key": "8c1479058c59f1f33dec36a4",
-      "url": "https://www.dailyfaceoff.com/players/news/devin-cooley/32944",
-      "fingerprint": "2bae8a88d02626e2",
-      "title_norm": "devin cooley (cgy) — cooley (lower-body) has been activated off ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T18:30:39.903006Z"
-    },
-    {
-      "key": "5da95d6fea432c3e887e1df5",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-activate-goalie-devin-cooley-assign-arsenii-sergeev-to-ahl",
-      "fingerprint": "a7d20a2de5cc1c94",
-      "title_norm": "flames activate goalie devin cooley, assign arsenii sergeev to ahl",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T18:45:38.661374Z"
-    },
     {
       "key": "a3617472f5f55b7e42025665",
       "url": "https://theahl.com/news/ahl-hall-of-fame-90th-anniversary-class",
@@ -20012,6 +19992,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-05T18:15:36.144465Z"
+    },
+    {
+      "key": "3cad7982bda0e5e5bfbd72ca",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
+      "fingerprint": "bc9b5f97c7cb00b6",
+      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T18:45:38.617801Z"
+    },
+    {
+      "key": "a96a24529c37b0f68daef058",
+      "url": "https://www.dailyfaceoff.com/players/news/conor-garland/3791",
+      "fingerprint": "7601f0a51850e906",
+      "title_norm": "conor garland (cbj) — garland (upper-body) has been activated off ir but is not expected to return vs. nashville on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T18:45:39.680951Z"
+    },
+    {
+      "key": "e63607f303bf497d4ecc603b",
+      "url": "https://www.dailyfaceoff.com/players/news/ross-colton/27086",
+      "fingerprint": "a1c81aed7829f4b6",
+      "title_norm": "ross colton (nsh) — colton (illness) will play vs. columbus on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T18:45:40.061672Z"
+    },
+    {
+      "key": "f3f8380652f590598af51696",
+      "url": "https://www.dailyfaceoff.com/players/news/jack-drury/27584",
+      "fingerprint": "f88fee10be06e566",
+      "title_norm": "jack drury (nsh) — drury (illness) will play vs. columbus on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-05T18:45:40.069283Z"
     }
   ],
   "known_sources": [
