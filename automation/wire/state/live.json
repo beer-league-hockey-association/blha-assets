@@ -1,78 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T16:15:42.828569Z",
+  "updated_at": "2026-12-05T16:30:44.068338Z",
   "seen": [
-    {
-      "key": "29997376f22f5d4d4ccdd7a9",
-      "url": "https://www.dailyfaceoff.com/players/news/nick-suzuki/2789",
-      "fingerprint": "2fbbe42d1afbc027",
-      "title_norm": "nick suzuki (mtl) — suzuki (upper-body) will return vs. utah on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T16:15:48.849828Z"
-    },
-    {
-      "key": "a1cd2f736758cd8a6307d922",
-      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
-      "fingerprint": "c1795919e6604438",
-      "title_norm": "evgeni malkin (pit) — malkin (lower-body) will return to the lineup vs. boston on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T16:15:49.177373Z"
-    },
-    {
-      "key": "e486eebfec710d852d64d586",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-checking-on-the-rookies",
-      "fingerprint": "fb2d5e34f0766a33",
-      "title_norm": "nhl power rankings: checking on the rookies",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T16:15:49.555770Z"
-    },
-    {
-      "key": "164b47dc216fbd00ce1d7ea5",
-      "url": "https://www.dailyfaceoff.com/players/news/john-gibson/1870",
-      "fingerprint": "aea3213b4f652692",
-      "title_norm": "john gibson (det) — gibson is day-to-day with a lower-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-05T16:30:41.034972Z"
-    },
-    {
-      "key": "96d15e275ff976c0f58c28e4",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-captain-nick-suzuki-returning-to-lineup-vs-mammoth",
-      "fingerprint": "ddbea9be8438484b",
-      "title_norm": "canadiens captain nick suzuki returning to lineup vs. mammoth",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T16:30:41.370289Z"
-    },
-    {
-      "key": "ca5a6452aa0e7403ccb84bdd",
-      "url": "https://www.sportsnet.ca/nhl/article/to-the-relief-of-the-senators-and-his-psyche-samuel-ersson-is-back",
-      "fingerprint": "b9bec88c9fa61101",
-      "title_norm": "to the relief of the senators and his psyche, samuel ersson is back",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T16:30:41.710681Z"
-    },
-    {
-      "key": "c492568b04863c6f0ffb6585",
-      "url": "https://audioboom.com/posts/8973698",
-      "fingerprint": "1096a25f7d348929",
-      "title_norm": "week 6 mailbag; catton for real?",
-      "channel": "media",
-      "source_id": "pod_nhl_fantasy_on_ice",
-      "tier": 2,
-      "seen_at": "2026-11-05T16:30:41.984531Z"
-    },
     {
       "key": "5ce0168086e53b10c035f356",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-5-2026",
