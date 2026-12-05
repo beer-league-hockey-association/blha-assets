@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T12:15:34.617368Z",
+  "updated_at": "2026-12-05T12:45:31.559677Z",
   "seen": [
-    {
-      "key": "cc2ce9d657a7afd0f64b5654",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-ridly-greig-day-to-day-with-lower-body-injury",
-      "fingerprint": "057091c3af311f82",
-      "title_norm": "senators' ridly greig day-to-day with lower-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T12:30:47.025925Z"
-    },
     {
       "key": "82dd2f337201dc861780b0f5",
       "url": "https://www.nhl.com/news/sharks-hold-players-only-meeting-after-kings-loss",
