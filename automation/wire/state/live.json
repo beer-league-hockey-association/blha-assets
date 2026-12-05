@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T21:15:42.199071Z",
+  "updated_at": "2026-12-05T21:30:39.044599Z",
   "seen": [
-    {
-      "key": "40bc4006deb75144a5e90a29",
-      "url": "https://www.sportsnet.ca/nhl/article/five-early-front-runners-for-nhl-rookie-of-the-year",
-      "fingerprint": "a23709a134a8f523",
-      "title_norm": "five early frontrunners for nhl rookie of the year",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-05T21:30:38.771176Z"
-    },
     {
       "key": "9bacb2c2a09e95ece178b422",
       "url": "https://www.dailyfaceoff.com/players/news/taylor-hall/537",
