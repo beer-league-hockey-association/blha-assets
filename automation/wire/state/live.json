@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-05T18:00:42.250253Z",
+  "updated_at": "2026-12-05T18:15:36.224474Z",
   "seen": [
     {
       "key": "5578e0b362e3f4ff1beab0a2",
@@ -20022,6 +20022,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-05T18:00:42.134982Z"
+    },
+    {
+      "key": "1f5116a751ac027877bad3a8",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/54263ad6-4b08-49df-b3cc-b840b17598b4",
+      "fingerprint": "c79b6941ae47178a",
+      "title_norm": "nhl on sportsnet: red wings vs. bruins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-05T18:15:36.144465Z"
     }
   ],
   "known_sources": [
