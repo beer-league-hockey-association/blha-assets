@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T23:15:37.986763Z",
+  "updated_at": "2026-12-06T23:30:37.519273Z",
   "seen": [
     {
       "key": "6b8d7f68d30f5c144218df47",
@@ -20062,6 +20062,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T23:15:37.938902Z"
+    },
+    {
+      "key": "b5fc60b68862677753578af9",
+      "url": "https://www.dailyfaceoff.com/players/news/warren-foegele/3911",
+      "fingerprint": "1f5b3df57cd60b65",
+      "title_norm": "warren foegele (ott) — foegele is out indefinitely with a fractured jaw.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T23:30:37.421427Z"
     }
   ],
   "known_sources": [
