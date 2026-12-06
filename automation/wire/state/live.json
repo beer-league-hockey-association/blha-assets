@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T13:15:37.999477Z",
+  "updated_at": "2026-12-06T13:45:39.404307Z",
   "seen": [
     {
       "key": "400f795d8a20ef5247a6c96b",
@@ -20172,6 +20172,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T07:45:36.661269Z"
+    },
+    {
+      "key": "d46897811ddb8b950d451386",
+      "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-how-red-wings-mishandled-edvinsson-situation",
+      "fingerprint": "6ca1a32adb71d592",
+      "title_norm": "sunday overreactions: how red wings mishandled edvinsson situation",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T13:45:39.346420Z"
     }
   ],
   "known_sources": [
