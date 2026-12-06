@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T05:45:39.923695Z",
+  "updated_at": "2026-12-06T06:00:43.714482Z",
   "seen": [
     {
       "key": "f6a56cda2446eecdbf55e824",
@@ -20172,6 +20172,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T05:15:40.257968Z"
+    },
+    {
+      "key": "9614477fd90a209b0915cedd",
+      "url": "https://www.nhl.com/news/utah-mammoth-los-angeles-kings-game-recap-december-5-2026",
+      "fingerprint": "bfa74cbd5affa91e",
+      "title_norm": "kings cruise past mammoth for 7th win in past 9 games",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-06T06:00:43.211206Z"
+    },
+    {
+      "key": "46c04d211f1c1c034b6081ba",
+      "url": "https://www.nhl.com/news/dallas-stars-vancouver-canucks-game-recap-december-5-2026",
+      "fingerprint": "830c262021640768",
+      "title_norm": "rantanen has 3 points, stars defeat canucks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-06T06:00:43.414727Z"
+    },
+    {
+      "key": "580a3c461307d44090c7cc80",
+      "url": "https://www.sportsnet.ca/nhl/article/rantanen-stars-hand-canucks-seventh-straight-loss",
+      "fingerprint": "06108bb51112ce09",
+      "title_norm": "rantanen, stars hand canucks seventh straight loss",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T06:00:43.666473Z"
     }
   ],
   "known_sources": [
