@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T02:45:32.520171Z",
+  "updated_at": "2026-12-06T03:00:57.010101Z",
   "seen": [
-    {
-      "key": "ae5618a120cdea9dbc42eb1d",
-      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-oilers-mcdavid-scores-spectacular-shorthanded-goal-vs-ducks",
-      "fingerprint": "e6b6a00448c06eb0",
-      "title_norm": "gotta see it: oilers' mcdavid scores spectacular shorthanded goal vs. ducks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-06T02:45:33.957758Z"
-    },
-    {
-      "key": "18d895bbb229da9e0274f50e",
-      "url": "https://www.nhl.com/news/boston-bruins-pittsburgh-penguins-game-recap-november-5-2026",
-      "fingerprint": "6a791f04e6d41259",
-      "title_norm": "zacha scores 2, bruins top pens for 3rd win in row",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T03:00:42.613639Z"
-    },
-    {
-      "key": "07374e539f8fabb4546d3ec0",
-      "url": "https://www.nhl.com/news/philadelphia-flyers-new-york-rangers-game-recap-november-5-2026",
-      "fingerprint": "9fc6224d5f3f35e5",
-      "title_norm": "rangers score twice late in third period, rally past flyers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T03:00:42.848924Z"
-    },
     {
       "key": "e326a4984059b67e81069308",
       "url": "https://www.nhl.com/news/carolina-hurricanes-new-york-islanders-game-recap-november-5-2026",
@@ -20242,6 +20212,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-06T02:45:32.433260Z"
+    },
+    {
+      "key": "bc4ae21a20df2e21e978d5b4",
+      "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-closing-the-simon-edvinsson-file",
+      "fingerprint": "c7a18e889d3bbfc4",
+      "title_norm": "saturday headlines: closing the simon edvinsson file",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T03:00:56.837084Z"
+    },
+    {
+      "key": "5ce805737e80a97e2a7bd4e6",
+      "url": "https://www.sportsnet.ca/nhl/article/ullmark-nets-shutout-as-senators-beat-lightning",
+      "fingerprint": "3c768d6ec2073722",
+      "title_norm": "ullmark nets shutout as senators beat lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T03:00:56.970092Z"
     }
   ],
   "known_sources": [
