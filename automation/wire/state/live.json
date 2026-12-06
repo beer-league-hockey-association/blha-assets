@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T06:00:43.714482Z",
+  "updated_at": "2026-12-06T06:30:43.164657Z",
   "seen": [
-    {
-      "key": "f6a56cda2446eecdbf55e824",
-      "url": "https://www.nhl.com/news/oilers-connor-mcdavid-continues-torrid-pace-despite-hit-from-ducks-drew-helleson",
-      "fingerprint": "5495c2eeb6bc0118",
-      "title_norm": "mcdavid continues torrid pace following 'dangerous' hit",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T06:30:39.936340Z"
-    },
     {
       "key": "f98b50e6f001bb64303e0295",
       "url": "https://www.sportsnet.ca/nhl/article/stamkos-scores-ot-winner-as-predators-top-avalanche",
