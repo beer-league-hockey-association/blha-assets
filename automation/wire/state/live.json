@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T04:15:35.800397Z",
+  "updated_at": "2026-12-06T05:15:40.321982Z",
   "seen": [
-    {
-      "key": "14578efbb782fd6803052500",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-show-character-in-comeback-win-over-mammoth",
-      "fingerprint": "acf90334ca584bbc",
-      "title_norm": "canadiens show character in comeback win over mammoth",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-06T05:15:29.582237Z"
-    },
-    {
-      "key": "b3032f0a6de3ec3de7a2c613",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-take-step-back-in-lopsided-loss-to-jets",
-      "fingerprint": "7e03bfa4f2079b1d",
-      "title_norm": "canucks take step back in lopsided loss to jets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-06T05:15:29.799892Z"
-    },
     {
       "key": "fb90cc5b3ce867e60a7eaac9",
       "url": "https://www.nhl.com/news/nashville-predators-colorado-avalanche-game-recap-november-5-2026",
@@ -20192,6 +20172,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T04:15:35.760808Z"
+    },
+    {
+      "key": "8139c382c968924beb00f7ff",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-left-conflicted-after-ot-loss-to-nhl-best-hurricanes",
+      "fingerprint": "9f3f7e87b5044fca",
+      "title_norm": "maple leafs left conflicted after ot loss to nhl-best hurricanes",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T05:15:40.257968Z"
     }
   ],
   "known_sources": [
