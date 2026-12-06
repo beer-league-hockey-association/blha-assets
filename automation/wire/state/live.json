@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T03:00:57.010101Z",
+  "updated_at": "2026-12-06T03:15:36.839542Z",
   "seen": [
     {
       "key": "e326a4984059b67e81069308",
@@ -20232,6 +20232,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T03:00:56.970092Z"
+    },
+    {
+      "key": "dc2d00a2f4d0a53bc78c6481",
+      "url": "https://www.nhl.com/news/winnipeg-jets-vegas-golden-knights-game-recap-december-5-2026",
+      "fingerprint": "39d57f81fabebc62",
+      "title_norm": "golden knights rally past jets with 2 goals in 3rd",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-06T03:15:35.948542Z"
+    },
+    {
+      "key": "e8092ab5be92d76095ed0b7b",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-ottawa-senators-game-recap-december-5-2026",
+      "fingerprint": "0a7030d0a650aca0",
+      "title_norm": "ullmark makes 27 saves, senators shut out lightning",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-06T03:15:36.184054Z"
+    },
+    {
+      "key": "60189554cb60e70e5cb38073",
+      "url": "https://www.dailyfaceoff.com/players/news/kevin-korchinski/31513",
+      "fingerprint": "1f84d0d2e66317b9",
+      "title_norm": "kevin korchinski (chi) — korchinski (undisclosed) is expected to be out a while.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T03:15:36.360915Z"
+    },
+    {
+      "key": "e300833c6ff7253e4a9a5bc7",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/ff40db70-59e6-4182-9b91-d0680680a79d",
+      "fingerprint": "fce47ab50b95419f",
+      "title_norm": "saturday night hockey on sportsnet: stars vs. canucks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T03:15:36.780117Z"
     }
   ],
   "known_sources": [
