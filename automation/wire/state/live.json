@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T03:30:51.813166Z",
+  "updated_at": "2026-12-06T04:00:46.956517Z",
   "seen": [
-    {
-      "key": "b208cbeedb786846d9f38c52",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-tampa-bay-lightning-game-recap-november-5-2026",
-      "fingerprint": "e7650899e72a6dc2",
-      "title_norm": "mikheyev, lightning remain undefeated at home",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T03:45:37.162471Z"
-    },
-    {
-      "key": "7e9f947e85d60fec7d7c6583",
-      "url": "https://www.nhl.com/news/utah-mammoth-montreal-canadiens-game-recap-november-5-2026",
-      "fingerprint": "1f57a9359d6863ba",
-      "title_norm": "suzuki has three points in return, canadiens rally for ot win against mammoth",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T03:45:37.404524Z"
-    },
     {
       "key": "dce9af064c6d528c5cfeb2bb",
       "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-november-5-2026",
@@ -20202,6 +20182,26 @@
       "source_id": "pod_rotowire_hockey",
       "tier": 2,
       "seen_at": "2026-12-06T03:30:51.796433Z"
+    },
+    {
+      "key": "f17f8df946fdf1a29a16e3df",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-minnesota-wild-game-recap-december-5-2026",
+      "fingerprint": "ffc1efa25705c13a",
+      "title_norm": "brink scores go-ahead goal, wild defeat flyers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-06T04:00:46.358088Z"
+    },
+    {
+      "key": "70fd8ee297b6d0edf9e72906",
+      "url": "https://www.sportsnet.ca/nhl/article/bobby-brink-breaks-3rd-period-tie-nhl-leading-wild-beat-flyers",
+      "fingerprint": "cef7f3a53ba59670",
+      "title_norm": "bobby brink breaks 3rd-period tie, nhl-leading wild beat flyers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T04:00:46.904095Z"
     }
   ],
   "known_sources": [
