@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T00:15:46.346513Z",
+  "updated_at": "2026-12-06T00:45:37.364293Z",
   "seen": [
-    {
-      "key": "30b3c95ce3a43e30c1b8b8df",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-emergency-goaltender-brett-epp-to-serve-as-backup-vs-ducks",
-      "fingerprint": "7fd6590b9d6ffb47",
-      "title_norm": "oilers' emergency goaltender brett epp to serve as backup vs. ducks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-06T00:30:36.311322Z"
-    },
     {
       "key": "74b3e7618e3eb63739bcb8f1",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-podkolzin-receives-game-misconduct-vs-ducks",
@@ -20222,6 +20212,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T00:15:46.273256Z"
+    },
+    {
+      "key": "d09e600a1ac782d3392b1aa5",
+      "url": "https://www.dailyfaceoff.com/players/news/yakov-trenin/3775",
+      "fingerprint": "4104c450f146e945",
+      "title_norm": "yakov trenin (min) — trenin (lower-body) is out vs. philadelphia on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T00:45:37.250558Z"
     }
   ],
   "known_sources": [
