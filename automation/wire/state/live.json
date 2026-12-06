@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T19:45:41.539646Z",
+  "updated_at": "2026-12-06T20:00:41.164097Z",
   "seen": [
     {
       "key": "b9c6803fe31084c23edcaeea",
@@ -20032,6 +20032,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T19:45:41.490140Z"
+    },
+    {
+      "key": "38c42b71b6eeb47ca598c692",
+      "url": "https://www.dailyfaceoff.com/players/news/mason-marchment/2855",
+      "fingerprint": "be4c42aa32b9f070",
+      "title_norm": "mason marchment (sjs) — marchment (undisclosed) is listed as a scratch on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T20:00:40.846581Z"
+    },
+    {
+      "key": "324038d6f3e90df09393c015",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/1b7b1b21-2dd5-497b-a8fd-1b34ac9ddceb",
+      "fingerprint": "b129f916782d80b2",
+      "title_norm": "nhl on sportsnet: sharks vs. penguins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T20:00:41.117838Z"
     }
   ],
   "known_sources": [
