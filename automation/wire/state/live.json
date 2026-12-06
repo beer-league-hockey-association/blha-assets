@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T16:15:32.213153Z",
+  "updated_at": "2026-12-06T16:30:43.330950Z",
   "seen": [
-    {
-      "key": "3fa187b684e60bec05ce52e0",
-      "url": "https://www.dailyfaceoff.com/players/news/jiri-kulich/36381",
-      "fingerprint": "7b43d768370118e4",
-      "title_norm": "jiri kulich (buf) — kulich (concussion) is expected to return vs. columbus on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-06T16:30:41.408649Z"
-    },
-    {
-      "key": "e92a9c568756106de927b53c",
-      "url": "https://www.dailyfaceoff.com/players/news/john-gibson/1870",
-      "fingerprint": "535dcef2048f8977",
-      "title_norm": "john gibson (det) — gibson (lower-body) returned to practice on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-06T16:30:41.833885Z"
-    },
     {
       "key": "95067a15b93cfc1762bedb2f",
       "url": "https://www.dailyfaceoff.com/players/news/filip-gustavsson/4565",
