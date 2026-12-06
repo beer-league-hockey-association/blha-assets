@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T14:15:37.825955Z",
+  "updated_at": "2026-12-06T14:45:34.762114Z",
   "seen": [
     {
       "key": "78e390450a730e55467634ce",
@@ -20192,6 +20192,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T14:15:37.784299Z"
+    },
+    {
+      "key": "d8ad3de5fed68ac1f8660de0",
+      "url": "https://theahl.com/news/bruins-find-footing-after-offseason-of-upheaval",
+      "fingerprint": "dbf634dca74d0015",
+      "title_norm": "bruins find footing after offseason of upheaval",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-06T14:45:34.672155Z"
     }
   ],
   "known_sources": [
