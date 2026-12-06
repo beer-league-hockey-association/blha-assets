@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T00:45:37.364293Z",
+  "updated_at": "2026-12-06T01:45:34.925484Z",
   "seen": [
     {
       "key": "74b3e7618e3eb63739bcb8f1",
@@ -20222,6 +20222,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-06T00:45:37.250558Z"
+    },
+    {
+      "key": "601b36ce4b58cc076ef185fe",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-warren-foegele-exits-vs-lightning-with-upper-body-injury",
+      "fingerprint": "d1f61856237d2892",
+      "title_norm": "senators' warren foegele exits vs. lightning with upper-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T01:45:34.617093Z"
+    },
+    {
+      "key": "0acd72b27a8d5a2ec6c87154",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/3e557fb1-e9a2-42a5-b13b-de37d2b86621",
+      "fingerprint": "e13b9d99b31f7860",
+      "title_norm": "saturday night hockey on sportsnet: senators vs. lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T01:45:34.845374Z"
     }
   ],
   "known_sources": [
