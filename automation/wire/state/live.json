@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T06:30:43.164657Z",
+  "updated_at": "2026-12-06T07:45:36.711753Z",
   "seen": [
     {
       "key": "f98b50e6f001bb64303e0295",
@@ -20192,6 +20192,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T06:00:43.666473Z"
+    },
+    {
+      "key": "bc4d5f790d325a3abb2b010a",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-winless-skid-continues-after-another-slow-start-its-an-issue",
+      "fingerprint": "50bfe1d454006f5a",
+      "title_norm": "canucks' winless skid continues after another slow start: 'it's an issue'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T07:45:36.661269Z"
     }
   ],
   "known_sources": [
