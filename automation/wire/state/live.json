@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T00:00:48.509988Z",
+  "updated_at": "2026-12-06T00:15:46.346513Z",
   "seen": [
     {
       "key": "30b3c95ce3a43e30c1b8b8df",
@@ -20202,6 +20202,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T00:00:48.469394Z"
+    },
+    {
+      "key": "d7dae29d903cd69f546cd342",
+      "url": "https://www.dailyfaceoff.com/players/news/isak-rosen/34670",
+      "fingerprint": "5fe18aa16ab8d22f",
+      "title_norm": "isak rosen (wpg) — rosen (undisclosed) will return vs. vegas on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T00:15:46.003653Z"
+    },
+    {
+      "key": "75efcbc7f06db8eb3880b3be",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-mckenna-to-miss-first-game-of-season-vs-hurricanes",
+      "fingerprint": "51154877892ca210",
+      "title_norm": "maple leafs' mckenna to miss first game of season vs. hurricanes",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T00:15:46.273256Z"
     }
   ],
   "known_sources": [
