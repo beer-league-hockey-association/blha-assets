@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T16:00:42.896137Z",
+  "updated_at": "2026-12-06T16:15:32.213153Z",
   "seen": [
-    {
-      "key": "5d8c8316daff3e85780077d9",
-      "url": "https://www.dailyfaceoff.com/players/news/tyler-kleven/30802",
-      "fingerprint": "62dd29a773b07455",
-      "title_norm": "tyler kleven (ott) — kleven (illness) returned to practice on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-06T16:00:43.881375Z"
-    },
-    {
-      "key": "6328e9ce8ddc66e8def7283c",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-demidov-progressing-in-recovery-no-timeline-for-return",
-      "fingerprint": "e0c2dd331578dccb",
-      "title_norm": "canadiens' demidov progressing in recovery, no timeline for return",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-06T16:00:44.203221Z"
-    },
     {
       "key": "3fa187b684e60bec05ce52e0",
       "url": "https://www.dailyfaceoff.com/players/news/jiri-kulich/36381",
