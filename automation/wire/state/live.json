@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T17:15:45.168189Z",
+  "updated_at": "2026-12-06T17:30:33.969108Z",
   "seen": [
     {
       "key": "2e7e2f3c4e324d9593fb31fc",
@@ -20092,6 +20092,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-06T17:15:45.102787Z"
+    },
+    {
+      "key": "30252a8510ae0936c94392c9",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
+      "fingerprint": "677248ed642a6349",
+      "title_norm": "ryan pulock (nyi) — pulock (shoulder) was a full participant in sunday's practice but will not play on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T17:30:33.622283Z"
+    },
+    {
+      "key": "39569cd5d919ebcd8deef37f",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "695cf8a2807c8619",
+      "title_norm": "patrick kane (chi) — kane (lower-body) remains day-to-day; will not play on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T17:30:33.871118Z"
     }
   ],
   "known_sources": [
