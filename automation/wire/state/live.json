@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T13:45:39.404307Z",
+  "updated_at": "2026-12-06T14:00:42.226518Z",
   "seen": [
     {
       "key": "400f795d8a20ef5247a6c96b",
@@ -20182,6 +20182,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T13:45:39.346420Z"
+    },
+    {
+      "key": "fd239067f0aa2c8ceb5c5dab",
+      "url": "https://www.dailyfaceoff.com/players/news/warren-foegele/3911",
+      "fingerprint": "da865faf4abb6ddf",
+      "title_norm": "warren foegele (ott) — foegele left saturday's game with an upper-body injury and is questionable to play sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T14:00:42.116450Z"
     }
   ],
   "known_sources": [
