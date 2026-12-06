@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T18:15:31.302072Z",
+  "updated_at": "2026-12-06T18:45:43.421923Z",
   "seen": [
-    {
-      "key": "6fe1fac1ea2ce125180e00ea",
-      "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
-      "fingerprint": "290f34b4e98a3e6e",
-      "title_norm": "miro heiskanen (dal) — heiskanen (upper body) is doubtful for saturday vs. san jose.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-06T18:45:36.284394Z"
-    },
     {
       "key": "ad9348d9b49ac3974c2e496e",
       "url": "https://rss.com/podcasts/prospects2pros/3215792",
