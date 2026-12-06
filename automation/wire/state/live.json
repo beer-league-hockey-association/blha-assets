@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T18:45:43.421923Z",
+  "updated_at": "2026-12-06T19:15:40.889728Z",
   "seen": [
-    {
-      "key": "ad9348d9b49ac3974c2e496e",
-      "url": "https://rss.com/podcasts/prospects2pros/3215792",
-      "fingerprint": "da3da6eb6628de34",
-      "title_norm": "prospects2pros constitution review 26-27",
-      "channel": "media",
-      "source_id": "pod_prospects2pros",
-      "tier": 2,
-      "seen_at": "2026-11-06T19:15:35.592812Z"
-    },
     {
       "key": "b830251a38a59b02c580b740",
       "url": "https://www.nhl.com/news/toronto-maple-leafs-john-tavares-playing-status-update-november-6-2026",
@@ -20052,6 +20042,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-06T18:15:31.229953Z"
+    },
+    {
+      "key": "ad9348d9b49ac3974c2e496e",
+      "url": "https://rss.com/podcasts/prospects2pros/3215792",
+      "fingerprint": "da3da6eb6628de34",
+      "title_norm": "prospects2pros constitution review 26-27",
+      "channel": "media",
+      "source_id": "pod_prospects2pros",
+      "tier": 2,
+      "seen_at": "2026-12-06T19:15:40.877220Z"
     }
   ],
   "known_sources": [
