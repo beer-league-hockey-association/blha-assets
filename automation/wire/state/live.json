@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T20:45:32.181059Z",
+  "updated_at": "2026-12-06T21:00:51.678489Z",
   "seen": [
-    {
-      "key": "034a4c02f14d01fac853eab1",
-      "url": "https://www.sportsnet.ca/nhl/article/remarkable-gretzky-gives-mcdavid-flowers-amid-historically-hot-start",
-      "fingerprint": "ee554fa0736f3b29",
-      "title_norm": "'remarkable': gretzky gives mcdavid flowers amid historically hot start",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-06T20:45:33.946836Z"
-    },
     {
       "key": "f5ef0321135b064cb27b1803",
       "url": "https://www.nhl.com/news/anaheim-ducks-cutter-gauthier-making-history-with-goal-power-play-streaks",
