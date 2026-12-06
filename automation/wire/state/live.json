@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T17:45:42.303894Z",
+  "updated_at": "2026-12-06T18:15:31.302072Z",
   "seen": [
     {
       "key": "6fe1fac1ea2ce125180e00ea",
@@ -20042,6 +20042,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-06T17:30:33.871118Z"
+    },
+    {
+      "key": "476ed93ca7eca37d504539a3",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-greene/31310",
+      "fingerprint": "160e9ae4666892ed",
+      "title_norm": "ryan greene (chi) — greene (illness) will not play sunday vs. the oilers.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T18:15:30.959859Z"
+    },
+    {
+      "key": "4d9bf5bfa853d7353a181614",
+      "url": "https://www.dailyfaceoff.com/players/news/hendrix-lapierre/29894",
+      "fingerprint": "5907a2500a7b9a04",
+      "title_norm": "hendrix lapierre (pit) — lapierre (undisclosed) will not play sunday vs. the sharks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T18:15:31.229953Z"
     }
   ],
   "known_sources": [
