@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T21:00:51.678489Z",
+  "updated_at": "2026-12-06T21:15:36.766341Z",
   "seen": [
     {
       "key": "f5ef0321135b064cb27b1803",
@@ -20032,6 +20032,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T20:00:41.117838Z"
+    },
+    {
+      "key": "68620311f3c54dd15ab8e5fa",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-buchnevich/2673",
+      "fingerprint": "726422c731d68e38",
+      "title_norm": "pavel buchnevich (stl) — buchnevich (upper-body) will remain out sunday vs. the predators.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T21:15:36.642636Z"
     }
   ],
   "known_sources": [
