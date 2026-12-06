@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T20:00:41.164097Z",
+  "updated_at": "2026-12-06T20:45:32.181059Z",
   "seen": [
-    {
-      "key": "b9c6803fe31084c23edcaeea",
-      "url": "https://www.nhl.com/news/minnesota-wild-brock-faber-knows-skull-injury-could-have-been-a-lot-worse",
-      "fingerprint": "25f95f5f3e9b1747",
-      "title_norm": "faber knows injury 'could have been a lot worse'",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T20:30:46.658481Z"
-    },
     {
       "key": "034a4c02f14d01fac853eab1",
       "url": "https://www.sportsnet.ca/nhl/article/remarkable-gretzky-gives-mcdavid-flowers-amid-historically-hot-start",
