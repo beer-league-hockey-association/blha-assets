@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T21:30:34.903463Z",
+  "updated_at": "2026-12-06T22:45:40.714924Z",
   "seen": [
     {
       "key": "6b8d7f68d30f5c144218df47",
@@ -20032,6 +20032,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-06T21:15:36.642636Z"
+    },
+    {
+      "key": "4bc4e20a2dea7e6116a65406",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-warren-foegele-has-fractured-jaw-will-be-out-for-extended-period",
+      "fingerprint": "d1ef887e1ffc541b",
+      "title_norm": "senators' warren foegele has fractured jaw, will be out for 'extended period'",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T22:45:40.642975Z"
     }
   ],
   "known_sources": [
