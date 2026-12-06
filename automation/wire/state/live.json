@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T17:00:41.981143Z",
+  "updated_at": "2026-12-06T17:15:45.168189Z",
   "seen": [
-    {
-      "key": "99f313505dbd44975ed36c35",
-      "url": "https://www.dailyfaceoff.com/players/news/conor-timmins/2797",
-      "fingerprint": "cc106b767f4a5dcf",
-      "title_norm": "conor timmins (buf) — timmins (lower-body) will make his season debut vs. columbus on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-06T17:00:44.930920Z"
-    },
-    {
-      "key": "4df62edef4b5bc5661b7626e",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-6-2026",
-      "fingerprint": "023958098193dd18",
-      "title_norm": "on tap: kaprizov looks to continue goal binge for wild",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T17:15:40.071923Z"
-    },
-    {
-      "key": "2c2e6c52688b076e264e6844",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-leaders-for-2026-27-season",
-      "fingerprint": "9a035d93f0a94880",
-      "title_norm": "xhekaj sets hardest shot resulting in goal of season",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T17:15:41.684404Z"
-    },
-    {
-      "key": "a0414e2fae1c3050ba38d38b",
-      "url": "https://www.nhl.com/news/2027-nhl-draft-notebook-swiss-prospect-jonah-neuenschwander-blooming-from-young-age",
-      "fingerprint": "6ec00606c804790d",
-      "title_norm": "draft notebook: swiss center blooms from age 15 debut",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T17:15:42.035986Z"
-    },
-    {
-      "key": "4520a73e1a1ecb154e603f97",
-      "url": "https://www.nhl.com/news/alex-ovechkin-hosts-children-impacted-by-cancer-at-washington-capitals-facility",
-      "fingerprint": "c005a62ae5eb2890",
-      "title_norm": "ovechkin opens 'office' to kids impacted by cancer",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T17:15:42.051872Z"
-    },
     {
       "key": "2e7e2f3c4e324d9593fb31fc",
       "url": "https://www.dailyfaceoff.com/players/news/john-tavares/1016",
@@ -20112,6 +20062,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-06T16:00:42.803569Z"
+    },
+    {
+      "key": "ba7578327b80ea727361267f",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-6-2026",
+      "fingerprint": "cfffc54b61896ead",
+      "title_norm": "status report: greer returns for ducks tonight",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-06T17:15:44.542370Z"
+    },
+    {
+      "key": "6ab5328994d62397f57a7e3a",
+      "url": "https://www.nhl.com/news/avalanche-scott-wedgewood-captivates-5th-graders-at-nhl-store-reading-event",
+      "fingerprint": "5f3f8c41c4478924",
+      "title_norm": "wedgewood captivates kids at nhl store reading event",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-06T17:15:44.840414Z"
+    },
+    {
+      "key": "02ff0a8fffbc55cad967d2f2",
+      "url": "https://www.nhl.com/news/topic/short-shifts/alex-ovechkin-nhl-teams-farewell-tour",
+      "fingerprint": "8534f339e4b2384a",
+      "title_norm": "teams bid farewell to ovi during final season",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-06T17:15:45.102787Z"
     }
   ],
   "known_sources": [
