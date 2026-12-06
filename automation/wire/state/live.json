@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T04:00:46.956517Z",
+  "updated_at": "2026-12-06T04:15:35.800397Z",
   "seen": [
-    {
-      "key": "dce9af064c6d528c5cfeb2bb",
-      "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-november-5-2026",
-      "fingerprint": "9c45440cd22cbb45",
-      "title_norm": "sennecke has three points, ducks withstand late rally from oilers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T04:15:34.434974Z"
-    },
-    {
-      "key": "8fa0aee5e5cd0bcee416b3be",
-      "url": "https://www.sportsnet.ca/nhl/article/mintyukov-sennecke-each-score-twice-as-ducks-hand-oilers-second-straight-loss",
-      "fingerprint": "83e67e14e84140a5",
-      "title_norm": "mintyukov, sennecke each score twice as ducks hand oilers second straight loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-06T04:15:34.750793Z"
-    },
     {
       "key": "14578efbb782fd6803052500",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-show-character-in-comeback-win-over-mammoth",
@@ -20202,6 +20182,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T04:00:46.904095Z"
+    },
+    {
+      "key": "ba043173ba445eba22babd28",
+      "url": "https://www.sportsnet.ca/nhl/article/kadri-lifts-avalanche-past-rangers-for-seventh-straight-win",
+      "fingerprint": "882b7dcfbd6629b7",
+      "title_norm": "kadri lifts avalanche past rangers for seventh straight win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T04:15:35.760808Z"
     }
   ],
   "known_sources": [
