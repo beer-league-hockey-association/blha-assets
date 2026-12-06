@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T15:30:37.889872Z",
+  "updated_at": "2026-12-06T15:45:36.229571Z",
   "seen": [
-    {
-      "key": "7f175c0b1f556c8da3001a5c",
-      "url": "https://theahl.com/news/hammers-sign-fabbri-stranges-to-tryouts",
-      "fingerprint": "cdd597bc01abc420",
-      "title_norm": "hammers sign fabbri, stranges to tryouts",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-06T15:44:55.656146Z"
-    },
     {
       "key": "5d8c8316daff3e85780077d9",
       "url": "https://www.dailyfaceoff.com/players/news/tyler-kleven/30802",
