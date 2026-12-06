@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T23:30:37.519273Z",
+  "updated_at": "2026-12-06T23:45:37.024893Z",
   "seen": [
     {
       "key": "6b8d7f68d30f5c144218df47",
@@ -20072,6 +20072,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-06T23:30:37.421427Z"
+    },
+    {
+      "key": "9f4908ab153cf2d959fef5b9",
+      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
+      "fingerprint": "5eb1db6aa14b6834",
+      "title_norm": "ivan demidov (mtl) — demidov (undisclosed) will not play on sunday; he's considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T23:45:36.453331Z"
+    },
+    {
+      "key": "4934ef0ba8d06745da46eb00",
+      "url": "https://www.dailyfaceoff.com/players/news/zachary-bolduc/31240",
+      "fingerprint": "12583cb5b3ae4a6f",
+      "title_norm": "zack bolduc (mtl) — bolduc (undisclosed) is expected to remain sidelined for another week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T23:45:36.936902Z"
     }
   ],
   "known_sources": [
