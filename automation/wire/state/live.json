@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T22:45:40.714924Z",
+  "updated_at": "2026-12-06T23:15:37.986763Z",
   "seen": [
     {
       "key": "6b8d7f68d30f5c144218df47",
@@ -20042,6 +20042,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T22:45:40.642975Z"
+    },
+    {
+      "key": "1b9576266b5cbac1dbd37852",
+      "url": "https://www.nhl.com/news/san-jose-sharks-pittsburgh-penguins-game-recap-december-6-2026",
+      "fingerprint": "021b6f0bb091a963",
+      "title_norm": "crosby's 2nd goal lifts pens past sharks in ot",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-06T23:15:37.669590Z"
+    },
+    {
+      "key": "a6558db0c48b33e32c9f1d29",
+      "url": "https://www.sportsnet.ca/nhl/article/crosby-scores-twice-including-ot-winner-as-penguins-beat-sharks",
+      "fingerprint": "ac4d9e4ba7c8b86b",
+      "title_norm": "crosby scores twice, including ot winner as penguins beat sharks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T23:15:37.938902Z"
     }
   ],
   "known_sources": [
