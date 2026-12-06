@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T01:45:34.925484Z",
+  "updated_at": "2026-12-06T02:15:38.241475Z",
   "seen": [
-    {
-      "key": "74b3e7618e3eb63739bcb8f1",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-podkolzin-receives-game-misconduct-vs-ducks",
-      "fingerprint": "c80020a20d7fea90",
-      "title_norm": "oilers' podkolzin receives game misconduct vs. ducks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-06T02:00:51.514318Z"
-    },
     {
       "key": "88d6329a7e177a874fcf7022",
       "url": "https://www.sportsnet.ca/nhl/article/bouchard-becomes-fastest-defenceman-in-oilers-history-to-hit-10-goals",
@@ -20242,6 +20232,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T01:45:34.845374Z"
+    },
+    {
+      "key": "8028cb1b43abc1f4d031a1bd",
+      "url": "https://www.sportsnet.ca/nhl/article/carbery-ejection-unlikely-headline-of-substantial-flames-loss",
+      "fingerprint": "aceff7cb16fa808d",
+      "title_norm": "carbery ejection unlikely headline of substantial flames loss",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-06T02:15:38.158053Z"
     }
   ],
   "known_sources": [
