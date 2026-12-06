@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T21:15:36.766341Z",
+  "updated_at": "2026-12-06T21:30:34.903463Z",
   "seen": [
-    {
-      "key": "f5ef0321135b064cb27b1803",
-      "url": "https://www.nhl.com/news/anaheim-ducks-cutter-gauthier-making-history-with-goal-power-play-streaks",
-      "fingerprint": "0c38d61ac85b4f43",
-      "title_norm": "gauthier making history with goal, power-play streaks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-06T21:15:41.052768Z"
-    },
     {
       "key": "6b8d7f68d30f5c144218df47",
       "url": "https://www.sportsnet.ca/nhl/article/canucks-pettersson-rediscovering-his-game-in-healthier-environment",
