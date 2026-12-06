@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T02:15:38.241475Z",
+  "updated_at": "2026-12-06T02:45:32.520171Z",
   "seen": [
-    {
-      "key": "88d6329a7e177a874fcf7022",
-      "url": "https://www.sportsnet.ca/nhl/article/bouchard-becomes-fastest-defenceman-in-oilers-history-to-hit-10-goals",
-      "fingerprint": "70c723c33b488971",
-      "title_norm": "bouchard becomes fastest defenceman in oilers history to hit 10 goals",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-06T02:30:41.527033Z"
-    },
     {
       "key": "ae5618a120cdea9dbc42eb1d",
       "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-oilers-mcdavid-scores-spectacular-shorthanded-goal-vs-ducks",
@@ -20242,6 +20232,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-06T02:15:38.158053Z"
+    },
+    {
+      "key": "2af2b4ff920e11eb32e6e7f7",
+      "url": "https://www.dailyfaceoff.com/players/news/jake-debrusk/2490",
+      "fingerprint": "8b4b8f50a6b162ef",
+      "title_norm": "jake debrusk (van) — debrusk (lower-body) is out vs. dallas on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-06T02:45:32.433260Z"
     }
   ],
   "known_sources": [
