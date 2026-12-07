@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T17:15:51.709401Z",
+  "updated_at": "2026-12-07T17:30:41.327458Z",
   "seen": [
-    {
-      "key": "fb416b721608d1873a75bd82",
-      "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
-      "fingerprint": "54b6d501a1e1d8d4",
-      "title_norm": "miro heiskanen (dal) — heiskanen (upper-body) will remain out vs. san jose on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T17:30:37.004437Z"
-    },
     {
       "key": "f02d94b31af8314e11885af7",
       "url": "https://www.dailyfaceoff.com/players/news/mason-mctavish/30834",
@@ -20182,6 +20172,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T17:15:51.655693Z"
+    },
+    {
+      "key": "3a26a7f491866608baef6ae7",
+      "url": "https://www.hockeycanada.ca/en-ca/news/roster-set-for-world-juniors-2027-wjc",
+      "fingerprint": "de0490b5a52863c2",
+      "title_norm": "ahl'ers cootes, desnoyers, martin named to canadian wjc team",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-07T17:30:41.042635Z"
+    },
+    {
+      "key": "e3df1206af0e12cb05ca6526",
+      "url": "https://www.dailyfaceoff.com/players/news/william-wallinder/33029",
+      "fingerprint": "d8220347fc648752",
+      "title_norm": "william wallinder (det) — wallinder (upper-body) is cleared to return vs. new jersey on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T17:30:41.245091Z"
     }
   ],
   "known_sources": [
