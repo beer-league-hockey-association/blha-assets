@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T23:00:40.432523Z",
+  "updated_at": "2026-12-07T23:45:34.054465Z",
   "seen": [
-    {
-      "key": "3c2216d4f21d6bfb496fd1ef",
-      "url": "https://www.dailyfaceoff.com/players/news/ridly-greig/30383",
-      "fingerprint": "1062d7652fc5f482",
-      "title_norm": "ridly greig (ott) — greig (undisclosed) will be out vs. utah on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T23:45:34.017419Z"
-    },
     {
       "key": "124f14142478a8095e9b6af8",
       "url": "https://www.dailyfaceoff.com/players/news/nate-schmidt/2093",
@@ -20192,6 +20182,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T22:00:51.049951Z"
+    },
+    {
+      "key": "c8d5e204a684786d3461151a",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fox/27251",
+      "fingerprint": "6d461e704b33dd7d",
+      "title_norm": "adam fox (nyr) — fox (upper-body) is on the ice for warmups and expected to play vs. the devils.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T23:45:33.768747Z"
+    },
+    {
+      "key": "1b8b2f39453134dc024393de",
+      "url": "https://www.nytimes.com/athletic/7845289/2026/12/07/blues-dvorsky-jiricek-steen-springfield",
+      "fingerprint": "08cc29ef86112075",
+      "title_norm": "dvorský, jiříček 'need to get back to playing' in springfield",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-07T23:45:33.970903Z"
     }
   ],
   "known_sources": [
