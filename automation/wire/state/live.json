@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T10:30:47.617976Z",
+  "updated_at": "2026-12-07T14:30:55.958464Z",
   "seen": [
-    {
-      "key": "89e167547056f69cca149b97",
-      "url": "https://www.sportsnet.ca/ice-hockey-world-championship/article/iihf-issues-statement-on-russian-and-belarusian-participation-in-tournaments",
-      "fingerprint": "5f0e10cf6e179bf3",
-      "title_norm": "iihf issues statement on russian and belarusian participation in tournaments",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T14:30:37.219974Z"
-    },
     {
       "key": "edb060f0ef85a71e6e4a0b0d",
       "url": "https://www.nhl.com/news/mark-jankowski-has-taken-advantage-of-big-opportunity-with-carolina-hurricanes",
