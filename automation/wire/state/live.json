@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T01:15:36.539604Z",
+  "updated_at": "2026-12-07T01:30:37.489108Z",
   "seen": [
     {
       "key": "3a2d4c784e3163f87c3ff73f",
@@ -20052,6 +20052,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-06T23:45:36.936902Z"
+    },
+    {
+      "key": "29ce4eb4fd0253874ea56ae5",
+      "url": "https://www.nhl.com/news/nashville-predators-st-louis-blues-game-recap-december-6-2026",
+      "fingerprint": "1515a8d575521305",
+      "title_norm": "barron scores in ot, blues recover against predators",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T01:30:37.403427Z"
     }
   ],
   "known_sources": [
