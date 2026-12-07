@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T20:00:42.162883Z",
+  "updated_at": "2026-12-07T20:30:40.577366Z",
   "seen": [
-    {
-      "key": "1db237a0712bccf136344199",
-      "url": "https://www.nhl.com/news/florida-panthers-washington-capitals-game-recap-november-7-2026",
-      "fingerprint": "5ed06690ae36b0fd",
-      "title_norm": "capitals rally with three straight, hold off panthers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-07T20:30:40.401694Z"
-    },
     {
       "key": "75fd5aa419041bfc50375a64",
       "url": "https://theahl.com/news/shine-griffins-back-to-their-winning-ways",
