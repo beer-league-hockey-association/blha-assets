@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T17:30:41.327458Z",
+  "updated_at": "2026-12-07T17:45:35.141644Z",
   "seen": [
     {
       "key": "f02d94b31af8314e11885af7",
@@ -20192,6 +20192,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-07T17:30:41.245091Z"
+    },
+    {
+      "key": "682a408015a57aa9ff0bbc35",
+      "url": "https://www.dailyfaceoff.com/players/news/conor-garland/3791",
+      "fingerprint": "0efe040fd3d4aa6f",
+      "title_norm": "conor garland (cbj) — garland will return to the blue jackets lineup on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T17:45:35.076525Z"
     }
   ],
   "known_sources": [
