@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T20:45:42.658207Z",
+  "updated_at": "2026-12-07T21:00:42.262870Z",
   "seen": [
-    {
-      "key": "c7d6fee03e1252e514e16256",
-      "url": "https://www.nhl.com/news/st-louis-blues-nashville-predators-game-recap-november-7-2026",
-      "fingerprint": "1e92a17d1fae926a",
-      "title_norm": "stamkos lifts predators past blues for 4th straight win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-07T21:00:37.440714Z"
-    },
     {
       "key": "0466e023284a40a98b670253",
       "url": "https://www.dailyfaceoff.com/players/news/alberts-smits/38784",
