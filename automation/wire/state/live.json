@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T18:30:42.049671Z",
+  "updated_at": "2026-12-07T18:45:39.104272Z",
   "seen": [
     {
       "key": "10b350bd858a974ea0ac0962",
@@ -20172,6 +20172,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T18:30:41.977471Z"
+    },
+    {
+      "key": "031d62c4a70f7437eb468b50",
+      "url": "https://www.dailyfaceoff.com/players/news/radek-faksa/1989",
+      "fingerprint": "b02ca2a1cf142be1",
+      "title_norm": "radek faksa (dal) — faksa (lower-body) is considered month-to-month.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T18:45:39.015970Z"
     }
   ],
   "known_sources": [
