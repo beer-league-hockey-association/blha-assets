@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-06T23:45:37.024893Z",
+  "updated_at": "2026-12-07T01:00:46.280631Z",
   "seen": [
-    {
-      "key": "6b8d7f68d30f5c144218df47",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-pettersson-rediscovering-his-game-in-healthier-environment",
-      "fingerprint": "636f7fb3c35f233b",
-      "title_norm": "canucks' pettersson rediscovering his game in healthier environment",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T00:57:04.916578Z"
-    },
     {
       "key": "811caf04041d268836d1e688",
       "url": "https://www.nhl.com/news/carey-price-inspired-by-montreal-canadiens-legends-on-way-to-hockey-hall-of-fame",
