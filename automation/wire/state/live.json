@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T15:01:02.055511Z",
+  "updated_at": "2026-12-07T15:15:52.019921Z",
   "seen": [
-    {
-      "key": "a834fbbe747f52a5bac5dcd8",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
-      "fingerprint": "ab6a4b9a7137a713",
-      "title_norm": "sean monahan (cbj) — monahan (lower-body) left friday's game vs. buffalo and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T15:15:37.772921Z"
-    },
-    {
-      "key": "ddfb31dfc12e2228c2464870",
-      "url": "https://www.dailyfaceoff.com/players/news/james-hagens/37375",
-      "fingerprint": "7336268292708fb6",
-      "title_norm": "james hagens (bos) — hagens (undisclosed) has been placed on ir retroactive to november 5th.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T15:15:38.077768Z"
-    },
-    {
-      "key": "ea1676bdcee2a4883f8b7a00",
-      "url": "https://www.dailyfaceoff.com/players/news/dmitri-voronkov/31266",
-      "fingerprint": "eab29818186b4638",
-      "title_norm": "dmitri voronkov (cbj) — voronkov (upper-body) left friday's game vs. buffalo and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T15:15:38.365731Z"
-    },
     {
       "key": "1f9368c6cb6b3fd0e763db63",
       "url": "https://www.dailyfaceoff.com/players/news/anton-lundell/33026",
