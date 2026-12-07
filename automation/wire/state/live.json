@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T05:00:45.867316Z",
+  "updated_at": "2026-12-07T05:15:39.976498Z",
   "seen": [
     {
       "key": "9ef6d26cdb27f5e60e0151ea",
@@ -20062,6 +20062,86 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T05:00:45.806470Z"
+    },
+    {
+      "key": "45453eaa6cd408faa23be244",
+      "url": "https://www.nhl.com/news/nhl-chat-room-dylan-holloway-talks-blues-former-oilers-teammate-connor-mcdavid",
+      "fingerprint": "980601969105fe32",
+      "title_norm": "blues' holloway talks life on road, time with mcdavid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T05:15:39.041118Z"
+    },
+    {
+      "key": "0e3a7c80dada5343b58c9976",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-7-2026",
+      "fingerprint": "4dd761c91faa388e",
+      "title_norm": "on tap: devils at rangers seeking 8th straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T05:15:39.304864Z"
+    },
+    {
+      "key": "3193996bfc0a644a5a357ff7",
+      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-december-7-2026",
+      "fingerprint": "ad32fddfeef119a8",
+      "title_norm": "nhl nationally televised games for week of dec. 7",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T05:15:39.613184Z"
+    },
+    {
+      "key": "3627a22396e3e6a83ff8d994",
+      "url": "https://www.nhl.com/news/kent-johnson-bouncing-back-for-columbus-blue-jackets",
+      "fingerprint": "42a858aa54cd7514",
+      "title_norm": "johnson bouncing back with 'more edge' for jackets",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T05:15:39.622173Z"
+    },
+    {
+      "key": "121a65f7a16d85f453edb88e",
+      "url": "https://www.nhl.com/news/gavin-mckenna-watch-1st-pick-questionable-when-toronto-maple-leafs-visit-dallas-stars",
+      "fingerprint": "1ed6b7d3161a0edb",
+      "title_norm": "mckenna watch: no. 1 pick questionable against stars",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T05:15:39.631635Z"
+    },
+    {
+      "key": "147068d7b2dcc6c50d018b4d",
+      "url": "https://www.nhl.com/news/cale-makar-matthew-schaefer-outlook-on-more-accomplished-career",
+      "fingerprint": "d52c3ac10f466de3",
+      "title_norm": "state your case: makar vs. schaefer career outlook",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T05:15:39.640800Z"
+    },
+    {
+      "key": "1c2952c40e48b5b058ba9f19",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-inexplicable-scoring-woes-continue-in-loss-to-senators",
+      "fingerprint": "029b1de0f5939923",
+      "title_norm": "canadiens' inexplicable scoring woes continue in loss to senators",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T05:15:39.688842Z"
+    },
+    {
+      "key": "78df06e0e3317a3df7568f8b",
+      "url": "https://www.sportsnet.ca/nhl/article/malott-breaks-late-tie-in-the-ducks-comeback-victory-over-the-jets",
+      "fingerprint": "e99f00ac9956fa94",
+      "title_norm": "malott breaks late tie in the ducks' comeback victory over the jets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T05:15:39.714390Z"
     }
   ],
   "known_sources": [
