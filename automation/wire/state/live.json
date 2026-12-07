@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T19:00:47.361655Z",
+  "updated_at": "2026-12-07T19:34:54.536384Z",
   "seen": [
-    {
-      "key": "be21d0820b08a9f20c386eee",
-      "url": "https://www.sportsnet.ca/nhl/article/zach-hyman-devon-levi-return-to-oilers-lineup-vs-canucks",
-      "fingerprint": "a3cfcfd5821eda47",
-      "title_norm": "zach hyman, devon levi return to oilers lineup vs. canucks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T19:15:35.938752Z"
-    },
-    {
-      "key": "27a6ac2e684de114f4e2896b",
-      "url": "https://www.sportsnet.ca/nhl/article/panthers-vilmanis-exits-vs-capitals-after-hit-from-behind-by-wilson",
-      "fingerprint": "8a6ac29ac88034e5",
-      "title_norm": "panthers' vilmanis exits vs. capitals after hit from behind by wilson",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T19:15:36.287055Z"
-    },
-    {
-      "key": "627731888a36600a1bca8609",
-      "url": "https://www.sportsnet.ca/cfl/article/blue-bombers-qb-zach-collaros-active-for-east-final-vs-alouettes",
-      "fingerprint": "46644700d962bb53",
-      "title_norm": "blue bombers qb zach collaros active for east final vs. alouettes",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T19:30:36.386833Z"
-    },
     {
       "key": "a19e13bfb9349228579c5585",
       "url": "https://www.sportsnet.ca/nhl/article/james-reimer-placed-on-unconditional-waivers",
@@ -20182,6 +20152,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T19:00:47.243083Z"
+    },
+    {
+      "key": "4096f16ac118c74bba7880a5",
+      "url": "https://www.dailyfaceoff.com/players/news/noah-hanifin/2473",
+      "fingerprint": "ed3750c9c603694f",
+      "title_norm": "noah hanifin (vgk) — hanifin (undisclosed) is expected to return vs. montreal on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T19:34:53.716284Z"
+    },
+    {
+      "key": "710c785a689ac68221d75d8e",
+      "url": "https://www.dailyfaceoff.com/players/news/conor-garland/3791",
+      "fingerprint": "2480762c72e224c0",
+      "title_norm": "conor garland (cbj) — garland (upper-body) will return to the blue jackets lineup vs. tampa bay on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T19:34:54.203369Z"
+    },
+    {
+      "key": "2b2f1112bef1b0a02edcacfa",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-claim-andreas-englund-off-waivers-from-red-wings",
+      "fingerprint": "8d682fc9c2df6221",
+      "title_norm": "flames claim andreas englund off waivers from red wings",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T19:34:54.242083Z"
+    },
+    {
+      "key": "b170ac2027853475e41135ba",
+      "url": "https://www.sportsnet.ca/nhl/article/stars-radek-faksa-out-months-with-injury",
+      "fingerprint": "f77d051533846f69",
+      "title_norm": "stars' radek faksa out months with injury",
+      "channel": "breaking-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T19:34:54.508854Z"
     }
   ],
   "known_sources": [
