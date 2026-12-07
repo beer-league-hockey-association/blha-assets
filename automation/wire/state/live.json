@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T18:15:45.509446Z",
+  "updated_at": "2026-12-07T18:30:42.049671Z",
   "seen": [
-    {
-      "key": "82633921abead35b79e539ff",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-jordan-staal-playing-status-global-series-vs-seattle-kraken",
-      "fingerprint": "27928331bd7c5d12",
-      "title_norm": "staal 'would like to try' to return at global series",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-07T18:30:37.779395Z"
-    },
-    {
-      "key": "7fad12854117db6d40b7d6eb",
-      "url": "https://www.dailyfaceoff.com/players/news/tristan-jarry/2626",
-      "fingerprint": "0e684aa080a664ff",
-      "title_norm": "tristan jarry (edm) — jarry (illness) is healthy and will back up vs. vancouver on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T18:30:38.112190Z"
-    },
     {
       "key": "10b350bd858a974ea0ac0962",
       "url": "https://www.dailyfaceoff.com/players/news/sandis-vilmanis/36428",
@@ -20172,6 +20152,26 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-07T18:15:45.414822Z"
+    },
+    {
+      "key": "1bdd1169bd5a3d54c146f2ac",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-greene/31310",
+      "fingerprint": "3403dc18fc66410e",
+      "title_norm": "ryan greene (chi) — greene (illness) will travel on chicago's upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T18:30:41.554132Z"
+    },
+    {
+      "key": "8709edb3e23c7eace5f109cc",
+      "url": "https://www.sportsnet.ca/nhl/article/scouts-like-what-they-see-in-canadiens-d-man-reinbacher",
+      "fingerprint": "672d03ed088fc788",
+      "title_norm": "scouts like what they see in canadiens d-man reinbacher",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T18:30:41.977471Z"
     }
   ],
   "known_sources": [
