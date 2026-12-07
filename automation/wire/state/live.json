@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T18:00:56.744535Z",
+  "updated_at": "2026-12-07T18:15:45.509446Z",
   "seen": [
     {
       "key": "82633921abead35b79e539ff",
@@ -20142,6 +20142,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-07T17:45:35.076525Z"
+    },
+    {
+      "key": "696fe7387fde43f728e6dc44",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "53170893b7e1f429",
+      "title_norm": "patrick kane (chi) — kane (lower-body) will not travel on chicago's upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T18:15:44.721848Z"
+    },
+    {
+      "key": "1c115d51940570c26d5bb739",
+      "url": "https://www.nhl.com/news/topic/3-stars/montour-j-hughes-hutson-named-nhl-3-stars-of-week-december-7-2026",
+      "fingerprint": "0aea12edf1056c0a",
+      "title_norm": "montour, j. hughes, c. hutson named 3 stars of week",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T18:15:45.118501Z"
+    },
+    {
+      "key": "64d17d04a8898b0752cd592c",
+      "url": "https://theahl.com/news/bourgault-ahl-player-week",
+      "fingerprint": "2ca53823a1f5924c",
+      "title_norm": "senators' bourgault named ahl player of the week",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-07T18:15:45.414822Z"
     }
   ],
   "known_sources": [
