@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T21:30:39.637896Z",
+  "updated_at": "2026-12-07T22:00:51.106438Z",
   "seen": [
     {
       "key": "0466e023284a40a98b670253",
@@ -20202,6 +20202,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T21:30:39.609133Z"
+    },
+    {
+      "key": "69a98004448bfb5c431d4c06",
+      "url": "https://www.sportsnet.ca/nhl/article/mckenna-returns-to-ice-as-alfredsson-helps-maple-leafs-fine-tune-offence",
+      "fingerprint": "fd7474ced8bcca83",
+      "title_norm": "mckenna returns to ice as alfredsson helps maple leafs fine-tune offence",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T22:00:50.798119Z"
+    },
+    {
+      "key": "051e2d72b8ee328522988d3e",
+      "url": "https://www.sportsnet.ca/world-juniors/article/canadian-world-junior-roster-takeaways-college-teammates-could-pair-up-on-defence",
+      "fingerprint": "9b449ec22772bbb0",
+      "title_norm": "canadian world junior roster takeaways: college teammates could pair up on defence",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T22:00:51.049951Z"
     }
   ],
   "known_sources": [
