@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T15:30:40.008088Z",
+  "updated_at": "2026-12-07T15:45:33.894448Z",
   "seen": [
     {
       "key": "5a9e17fec86e0f3966095634",
@@ -20042,6 +20042,26 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-07T10:30:47.583470Z"
+    },
+    {
+      "key": "623675d8ee0841ced730fa43",
+      "url": "https://www.dailyfaceoff.com/players/news/joshua-norris/28056",
+      "fingerprint": "3d6ccd173992d8a8",
+      "title_norm": "josh norris (buf) — norris (illness) left sunday's game vs. seattle and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T15:45:33.463415Z"
+    },
+    {
+      "key": "e7fc87ce5c7adc2ee2b7e613",
+      "url": "https://www.dailyfaceoff.com/players/news/emil-lilleberg/37940",
+      "fingerprint": "cb4f18853c2b0c71",
+      "title_norm": "emil lilleberg (tbl) — lilleberg will miss the next 6-8 weeks with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T15:45:33.846021Z"
     }
   ],
   "known_sources": [
