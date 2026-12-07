@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T05:15:39.976498Z",
+  "updated_at": "2026-12-07T05:30:44.078541Z",
   "seen": [
-    {
-      "key": "9ef6d26cdb27f5e60e0151ea",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-7-2026",
-      "fingerprint": "54a50918a2d15cc4",
-      "title_norm": "on tap: canes try to stay hot before global series",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-07T05:30:34.772700Z"
-    },
-    {
-      "key": "ccddc3c81fa05402af84c810",
-      "url": "https://www.nhl.com/news/carey-price-set-huge-example-on-and-off-ice-en-route-to-hockey-hall-of-fame-says-pk-subban",
-      "fingerprint": "052c52920a93c3a3",
-      "title_norm": "price set huge example on way to hall: subban",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-07T05:30:35.314668Z"
-    },
-    {
-      "key": "7bd3e2cdc94a7658ea103fd3",
-      "url": "https://www.nhl.com/news/chl-notebook-top-players-at-quarter-mark-of-season",
-      "fingerprint": "a01b7521db4d42a1",
-      "title_norm": "chl notebook: top players at quarter mark of season",
-      "channel": "prospect-wire",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-07T05:30:35.574164Z"
-    },
     {
       "key": "35c1388d1b15b6008cb13990",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Fantasy-Hockey-Waiver-Wire-Week-7--Best-Adds--Streams--Drops--Cross-the-Streams-e3ruidk",
@@ -20142,6 +20112,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T05:15:39.714390Z"
+    },
+    {
+      "key": "2b61cc688999bca8c1a68b0a",
+      "url": "https://www.dailyfaceoff.com/players/news/tim-washe/32021",
+      "fingerprint": "2977f879943abd8a",
+      "title_norm": "tim washe (ana) — washe left sunday's game vs. winnipeg with a lower-body injury and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T05:30:43.988096Z"
     }
   ],
   "known_sources": [
