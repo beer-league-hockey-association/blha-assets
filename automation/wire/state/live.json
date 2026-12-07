@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T21:00:42.262870Z",
+  "updated_at": "2026-12-07T21:30:39.637896Z",
   "seen": [
     {
       "key": "0466e023284a40a98b670253",
@@ -20182,6 +20182,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T20:45:42.603497Z"
+    },
+    {
+      "key": "37076eb5aa236a4ed1ab1767",
+      "url": "https://www.nhl.com/news/colorado-avalanche-new-york-islanders-game-recap-december-7-2026",
+      "fingerprint": "0570c6ff7fe0bdd5",
+      "title_norm": "avs top isles in shootout, push win streak to 8",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T21:30:39.199932Z"
+    },
+    {
+      "key": "45758d4e0eab85685979eb13",
+      "url": "https://www.sportsnet.ca/nhl/article/nabokov-wins-nhl-debut-as-avalanche-top-islanders-in-shootout",
+      "fingerprint": "3dc5473cea86baec",
+      "title_norm": "nabokov wins nhl debut as avalanche top islanders in shootout",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T21:30:39.609133Z"
     }
   ],
   "known_sources": [
