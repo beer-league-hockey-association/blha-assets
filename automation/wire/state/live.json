@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T03:00:44.094013Z",
+  "updated_at": "2026-12-07T03:15:35.225087Z",
   "seen": [
-    {
-      "key": "132316646387661feb047793",
-      "url": "https://www.sportsnet.ca/nhl/article/norris-scores-twice-as-sabres-beat-blue-jackets",
-      "fingerprint": "2d7254dcfb5e3f86",
-      "title_norm": "norris scores twice as sabres beat blue jackets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T03:15:31.746530Z"
-    },
     {
       "key": "bc8e9510a7db9e277ea4c576",
       "url": "https://www.nhl.com/news/san-jose-sharks-minnesota-wild-game-recap-november-6-2026",
@@ -20052,6 +20042,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-07T03:00:43.994855Z"
+    },
+    {
+      "key": "61db0b6faf7f3403839491c8",
+      "url": "https://www.nhl.com/news/ottawa-senators-montreal-canadiens-game-recap-december-6-2026",
+      "fingerprint": "0378411fb6e9433a",
+      "title_norm": "halliday breaks tie in third period, senators rally past canadiens",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T03:15:34.799013Z"
+    },
+    {
+      "key": "c5ffbd5a0c3db729185c9654",
+      "url": "https://www.sportsnet.ca/nhl/article/draisaitl-scores-nhl-leading-28th-goal-in-oilers-win-over-blackhawks",
+      "fingerprint": "dc8b0830323e5ae5",
+      "title_norm": "draisaitl scores nhl-leading 28th goal in oilers' win over blackhawks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T03:15:34.997793Z"
+    },
+    {
+      "key": "73a10348aeeb192d12626597",
+      "url": "https://www.sportsnet.ca/nhl/article/cozens-halliday-score-late-as-senators-rally-to-beat-canadiens",
+      "fingerprint": "9343d47ed762bf6c",
+      "title_norm": "cozens, halliday score late as senators rally to beat canadiens",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T03:15:35.180806Z"
     }
   ],
   "known_sources": [
