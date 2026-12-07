@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T18:45:39.104272Z",
+  "updated_at": "2026-12-07T19:00:47.361655Z",
   "seen": [
-    {
-      "key": "10b350bd858a974ea0ac0962",
-      "url": "https://www.dailyfaceoff.com/players/news/sandis-vilmanis/36428",
-      "fingerprint": "77a15546c6ed606d",
-      "title_norm": "sandis vilmanis (fla) — vilmanis (undisclosed) left saturday's game vs. washington and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T19:00:36.135101Z"
-    },
     {
       "key": "be21d0820b08a9f20c386eee",
       "url": "https://www.sportsnet.ca/nhl/article/zach-hyman-devon-levi-return-to-oilers-lineup-vs-canucks",
@@ -20182,6 +20172,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-07T18:45:39.015970Z"
+    },
+    {
+      "key": "abffdd606fc9e0e08c90d8ce",
+      "url": "https://www.sportsnet.ca/nhl/article/things-we-think-we-know-isaac-howard-still-searching-for-right-fit-in-oilers-lineup",
+      "fingerprint": "a82c53480a225118",
+      "title_norm": "things we (think we) know: isaac howard still searching for right fit in oilers lineup",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T19:00:47.243083Z"
     }
   ],
   "known_sources": [
