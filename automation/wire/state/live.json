@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T15:45:33.894448Z",
+  "updated_at": "2026-12-07T16:00:43.259905Z",
   "seen": [
-    {
-      "key": "5a9e17fec86e0f3966095634",
-      "url": "https://www.dailyfaceoff.com/players/news/joshua-morrissey/2144",
-      "fingerprint": "89b0ebeb43d36407",
-      "title_norm": "josh morrissey (wpg) — morrissey (upper-body) is a full participant in winnipeg's practice on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T16:00:35.854970Z"
-    },
-    {
-      "key": "2ab00ad587021df4f14f0cf9",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-7-2026",
-      "fingerprint": "6febb250c0916a3a",
-      "title_norm": "status report: heiskanen doubtful for stars tonight",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-07T16:00:36.025499Z"
-    },
-    {
-      "key": "1bf89ca6f1c2a3c5fe554a75",
-      "url": "https://www.dailyfaceoff.com/players/news/matias-maccelli/30063",
-      "fingerprint": "2383fc2a6f69fb8f",
-      "title_norm": "matias maccelli (nyi) — maccelli (lower-body) practiced in full on saturday but will not return vs. new jersey.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T16:00:36.240701Z"
-    },
     {
       "key": "9060683a456376a3a47eb33c",
       "url": "https://www.dailyfaceoff.com/players/news/john-tavares/1016",
@@ -20062,6 +20032,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-07T15:45:33.846021Z"
+    },
+    {
+      "key": "0497e741cad32952f8637e95",
+      "url": "https://www.sportsnet.ca/nhl/article/why-penguins-legend-evgeni-malkin-could-be-motivated-for-trade",
+      "fingerprint": "5edc33f42c75cd1e",
+      "title_norm": "why penguins legend evgeni malkin could be motivated for trade",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:00:42.309668Z"
+    },
+    {
+      "key": "a7b5dec2e89b95ffb9b2dfdb",
+      "url": "https://www.sportsnet.ca/nhl/article/nhls-top-12-rfas-of-2027-latest-rumours-reports",
+      "fingerprint": "b3ff8000a7c22135",
+      "title_norm": "nhl's top 12 rfas of 2027: latest rumours, reports",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:00:42.950895Z"
+    },
+    {
+      "key": "515cef35a33a4d5da336fc2f",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-assign-aatu-raty-to-marlies",
+      "fingerprint": "0a0f9bf31627f9d3",
+      "title_norm": "maple leafs assign aatu raty to marlies",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:00:43.235892Z"
     }
   ],
   "known_sources": [
