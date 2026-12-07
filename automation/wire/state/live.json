@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T17:00:48.127216Z",
+  "updated_at": "2026-12-07T17:15:51.709401Z",
   "seen": [
-    {
-      "key": "fc6ce4cfd4f5b0095db049a3",
-      "url": "https://www.dailyfaceoff.com/players/news/james-hagens/37375",
-      "fingerprint": "83283f2633389555",
-      "title_norm": "james hagens (bos) — hagens (undisclosed) is considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T17:15:31.926297Z"
-    },
-    {
-      "key": "1fe23772e10a9ef16fdf0b69",
-      "url": "https://www.sportsnet.ca/nhl/video/feel-like-myself-again-maple-leafs-matthews-on-his-current-physical-level",
-      "fingerprint": "53b3d44d72526e3d",
-      "title_norm": "'feel like myself again': maple leafs' matthews on his current physical level",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T17:15:32.183223Z"
-    },
     {
       "key": "fb416b721608d1873a75bd82",
       "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
@@ -20192,6 +20172,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T17:00:47.650866Z"
+    },
+    {
+      "key": "5511a17f6c5bfcd94d024976",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-make-good-bet-by-giving-ullmark-rest-day",
+      "fingerprint": "2b80e9a0e6379f4c",
+      "title_norm": "senators make good bet by giving ullmark rest day",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T17:15:51.655693Z"
     }
   ],
   "known_sources": [
