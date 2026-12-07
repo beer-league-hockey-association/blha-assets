@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T16:15:36.472282Z",
+  "updated_at": "2026-12-07T16:30:53.856646Z",
   "seen": [
-    {
-      "key": "5bdb2b931260f79afe629f9c",
-      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
-      "fingerprint": "a1c3c10b89ee40a3",
-      "title_norm": "jack roslovic (tor) — roslovic (undisclosed) will play vs. montreal on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T16:30:37.039572Z"
-    },
-    {
-      "key": "d960140389329ecd1524a549",
-      "url": "https://www.dailyfaceoff.com/players/news/john-tavares/1016",
-      "fingerprint": "d302a57bf9c463ae",
-      "title_norm": "john tavares (tor) — tavares (lower-body) will return vs. montreal on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T16:30:37.228657Z"
-    },
-    {
-      "key": "cfb59e4984b559cf4802d24e",
-      "url": "https://www.dailyfaceoff.com/players/news/elias-salomonsson/36380",
-      "fingerprint": "aadb3d0f472501e5",
-      "title_norm": "elias salomonsson (wpg) — salomonsson (illness) missed practice on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T16:30:37.474715Z"
-    },
-    {
-      "key": "3f928f8ec0e303fc88f8e179",
-      "url": "https://www.dailyfaceoff.com/players/news/ridly-greig/30383",
-      "fingerprint": "fc85139b1815afb2",
-      "title_norm": "ridly greig (ott) — greig (undisclosed) will be a game-time decision vs. utah on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T16:30:37.491191Z"
-    },
     {
       "key": "88f2018e53d6e76d66c6a810",
       "url": "https://www.dailyfaceoff.com/players/news/jordan-staal/1246",
@@ -20062,6 +20022,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-07T16:15:36.357463Z"
+    },
+    {
+      "key": "1d88bfcd9ea80cef39678839",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-call-up-star-prospect-braeden-cootes-place-zeev-buium-on-ir",
+      "fingerprint": "3d48d8f6a48671b9",
+      "title_norm": "canucks call up star prospect braeden cootes, place zeev buium on ir",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:30:53.468097Z"
+    },
+    {
+      "key": "57f411d337b5331f2b71c008",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/canada-2027-world-junior-championship-roster",
+      "fingerprint": "7ed9de5ecc7a5a7b",
+      "title_norm": "dupont, zhilkin headline canada's roster for 2027 wjc",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T16:30:53.628502Z"
+    },
+    {
+      "key": "54884e6c3b68221d65a37889",
+      "url": "https://www.sportsnet.ca/nhl/article/happy-to-be-in-detroit-edvinsson-talks-trade-request-signing-saga",
+      "fingerprint": "68ce0311fc27fa76",
+      "title_norm": "'happy to be in detroit': edvinsson talks trade request, signing saga",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:30:53.830834Z"
     }
   ],
   "known_sources": [
