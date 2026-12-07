@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T19:34:54.536384Z",
+  "updated_at": "2026-12-07T19:45:43.633467Z",
   "seen": [
-    {
-      "key": "a19e13bfb9349228579c5585",
-      "url": "https://www.sportsnet.ca/nhl/article/james-reimer-placed-on-unconditional-waivers",
-      "fingerprint": "fd4041e88906f427",
-      "title_norm": "james reimer placed on unconditional waivers by rangers",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T19:45:29.279519Z"
-    },
     {
       "key": "1db237a0712bccf136344199",
       "url": "https://www.nhl.com/news/florida-panthers-washington-capitals-game-recap-november-7-2026",
