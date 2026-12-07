@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T19:45:43.633467Z",
+  "updated_at": "2026-12-07T20:00:42.162883Z",
   "seen": [
     {
       "key": "1db237a0712bccf136344199",
@@ -20182,6 +20182,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T19:34:54.508854Z"
+    },
+    {
+      "key": "123323c74cd9ac81413bbaa3",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-plan-buyout-for-defenceman-ilya-lyubushkin",
+      "fingerprint": "b2acc1c3aec9b8ed",
+      "title_norm": "jets plan buyout for defenceman ilya lyubushkin",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T20:00:42.110431Z"
     }
   ],
   "known_sources": [
