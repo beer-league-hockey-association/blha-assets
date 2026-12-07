@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T01:30:37.489108Z",
+  "updated_at": "2026-12-07T02:30:39.582770Z",
   "seen": [
-    {
-      "key": "3a2d4c784e3163f87c3ff73f",
-      "url": "https://www.sportsnet.ca/nhl/article/blue-jackets-sean-monahan-exits-vs-sabres-with-lower-body-injury",
-      "fingerprint": "32d5de52bbbb219f",
-      "title_norm": "blue jackets' sean monahan exits vs. sabres with lower-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T02:30:38.697793Z"
-    },
     {
       "key": "a9fa33536606c4fb924ae65f",
       "url": "https://www.nhl.com/news/columbus-blue-jackets-buffalo-sabres-game-recap-november-6-2026",
