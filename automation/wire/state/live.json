@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T16:00:43.259905Z",
+  "updated_at": "2026-12-07T16:15:36.472282Z",
   "seen": [
-    {
-      "key": "9060683a456376a3a47eb33c",
-      "url": "https://www.dailyfaceoff.com/players/news/john-tavares/1016",
-      "fingerprint": "13bf71bf3921c941",
-      "title_norm": "john tavares (tor) — tavares (lower-body) has been activated from ir on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T16:15:34.014999Z"
-    },
     {
       "key": "5bdb2b931260f79afe629f9c",
       "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
@@ -20062,6 +20052,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T16:00:43.235892Z"
+    },
+    {
+      "key": "6eebf950a1af64300c3aba7c",
+      "url": "https://www.dailyfaceoff.com/players/news/ze-ev-buium/33153",
+      "fingerprint": "4d39af89a09f7972",
+      "title_norm": "zeev buium (van) — buium (lower-body) has been placed on ir retroactive to november 30th.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:15:36.357463Z"
     }
   ],
   "known_sources": [
