@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T16:45:50.909029Z",
+  "updated_at": "2026-12-07T17:00:48.127216Z",
   "seen": [
-    {
-      "key": "5f7d2b9edb8d146d9e79dd61",
-      "url": "https://www.dailyfaceoff.com/players/news/mason-mctavish/30834",
-      "fingerprint": "7b8a89261878f87b",
-      "title_norm": "mason mctavish (stl) — mctavish (undisclosed) is a game-time decision vs. nashville on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T17:00:46.897709Z"
-    },
     {
       "key": "fc6ce4cfd4f5b0095db049a3",
       "url": "https://www.dailyfaceoff.com/players/news/james-hagens/37375",
@@ -20132,6 +20122,76 @@
       "source_id": "pod_nhl_fantasy_on_ice",
       "tier": 2,
       "seen_at": "2026-12-07T16:45:50.602855Z"
+    },
+    {
+      "key": "fb96c18165ca21fffc6a0cb8",
+      "url": "https://www.dailyfaceoff.com/players/news/oliver-ekman-larsson/1172",
+      "fingerprint": "834522825ef23460",
+      "title_norm": "oliver ekman-larsson (tor) — ekman-larsson (maintenance) missed practice on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T17:00:46.108681Z"
+    },
+    {
+      "key": "fb4cbc55d2ad957115f6197a",
+      "url": "https://www.dailyfaceoff.com/players/news/jake-mccabe/2349",
+      "fingerprint": "70553f70270e3eba",
+      "title_norm": "jake mccabe (tor) — mccabe (maintenance) missed practice on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T17:00:46.433617Z"
+    },
+    {
+      "key": "bb75f27069aa3f5c5b0ca11e",
+      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
+      "fingerprint": "c8ed89507cf78281",
+      "title_norm": "david pastrnak (bos) — pastrnak (maintenance) missed practice on monday but is expected to play vs. florida on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T17:00:46.772081Z"
+    },
+    {
+      "key": "676681d56c8c97ff0e3948b5",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fox/27251",
+      "fingerprint": "91b55beae01a57f3",
+      "title_norm": "adam fox (nyr) — fox (upper-body) will be a game-time decision vs. new jersey on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T17:00:46.785117Z"
+    },
+    {
+      "key": "67b2e8e740208ce6113c52f2",
+      "url": "https://www.nhl.com/news/simon-edvinsson-back-with-detroit-red-wings-intends-to-play-with-a-lot-of-heart",
+      "fingerprint": "da2235dd4f792aa6",
+      "title_norm": "edvinsson ready to focus on hockey after contract saga",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T17:00:47.128223Z"
+    },
+    {
+      "key": "722815fb42ff64287c7acf99",
+      "url": "https://www.nhl.com/news/rookie-watch-cole-hutson-tj-hughes-trending-up-with-washington-colorado",
+      "fingerprint": "77d62e902e62cc46",
+      "title_norm": "rookie watch: c.hutson, t.j. hughes trending up",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T17:00:47.368832Z"
+    },
+    {
+      "key": "220854d05f021660f3a804d1",
+      "url": "https://www.sportsnet.ca/nhl/article/golden-boy-jack-hughes-putting-it-all-together-for-playoff-hungry-devils",
+      "fingerprint": "d05b1ee4e18a9ad3",
+      "title_norm": "golden boy jack hughes putting it all together for playoff-hungry devils",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T17:00:47.650866Z"
     }
   ],
   "known_sources": [
