@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T20:30:40.577366Z",
+  "updated_at": "2026-12-07T20:45:42.658207Z",
   "seen": [
-    {
-      "key": "75fd5aa419041bfc50375a64",
-      "url": "https://theahl.com/news/shine-griffins-back-to-their-winning-ways",
-      "fingerprint": "f35320fe24a91cc8",
-      "title_norm": "shine, griffins back to their winning ways",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-07T20:45:32.012242Z"
-    },
     {
       "key": "c7d6fee03e1252e514e16256",
       "url": "https://www.nhl.com/news/st-louis-blues-nashville-predators-game-recap-november-7-2026",
@@ -20182,6 +20172,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T20:00:42.110431Z"
+    },
+    {
+      "key": "8f8514fda20bcdeb6401a30e",
+      "url": "https://www.dailyfaceoff.com/players/news/rasmus-sandin/4806",
+      "fingerprint": "4a4d47c78347d3cf",
+      "title_norm": "rasmus sandin (wsh) — sandin (acl surgery) will return and make his season debut in vancouver on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T20:45:42.568390Z"
+    },
+    {
+      "key": "30647aa186b8b17b840bd657",
+      "url": "https://www.sportsnet.ca/nhl/article/christmas-comes-early-for-canucks-cootes-with-call-up-world-juniors-roster",
+      "fingerprint": "a2dbc065cdf9947b",
+      "title_norm": "christmas comes early for canucks' cootes with call-up, world juniors roster",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T20:45:42.603497Z"
     }
   ],
   "known_sources": [
