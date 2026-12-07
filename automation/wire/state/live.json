@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T05:30:44.078541Z",
+  "updated_at": "2026-12-07T10:30:47.617976Z",
   "seen": [
-    {
-      "key": "35c1388d1b15b6008cb13990",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Fantasy-Hockey-Waiver-Wire-Week-7--Best-Adds--Streams--Drops--Cross-the-Streams-e3ruidk",
-      "fingerprint": "26530704ca2bdb75",
-      "title_norm": "fantasy hockey waiver wire week 7 | best adds, streams & drops | cross the streams",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-07T10:15:33.659772Z"
-    },
     {
       "key": "89e167547056f69cca149b97",
       "url": "https://www.sportsnet.ca/ice-hockey-world-championship/article/iihf-issues-statement-on-russian-and-belarusian-participation-in-tournaments",
@@ -20122,6 +20112,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-07T05:30:43.988096Z"
+    },
+    {
+      "key": "1a39d8913e662ca857bde952",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-11-e3tn4fl",
+      "fingerprint": "86f86307dc0ebb7d",
+      "title_norm": "puzzling players: what do we do with these guys? | fantasy hockey week 11",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-07T10:30:47.583470Z"
     }
   ],
   "known_sources": [
