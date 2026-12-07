@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T17:45:35.141644Z",
+  "updated_at": "2026-12-07T18:00:56.744535Z",
   "seen": [
-    {
-      "key": "f02d94b31af8314e11885af7",
-      "url": "https://www.dailyfaceoff.com/players/news/mason-mctavish/30834",
-      "fingerprint": "508d36057bf03d97",
-      "title_norm": "mason mctavish (stl) — mctavish (undisclosed) will play vs. nashville on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T17:45:37.013521Z"
-    },
-    {
-      "key": "ce2abe4ed52c11ed8c063fc6",
-      "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-vinni-lettieri-is-fighting-to-survive-in-the-nhl",
-      "fingerprint": "ff95501a507523f8",
-      "title_norm": "quick shifts: vinni lettieri is fighting to survive in the nhl",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T17:45:37.391880Z"
-    },
-    {
-      "key": "83f0da8496a9ae1a42a082d1",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/718a4f2b-faff-477d-a25a-e0717cafcbdc",
-      "fingerprint": "6ee802d7c744ae7f",
-      "title_norm": "nhl on sportsnet: panthers vs. capitals",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T17:45:37.684437Z"
-    },
-    {
-      "key": "b99dcd82c9a53b03154805fd",
-      "url": "https://www.dailyfaceoff.com/players/news/zach-hyman/2468",
-      "fingerprint": "1aa8c0d81b161b2b",
-      "title_norm": "zach hyman (edm) — hyman (concussion) is expected to return vs. vancouver on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T18:00:33.513808Z"
-    },
-    {
-      "key": "23964ca77b36f2975847974d",
-      "url": "https://www.dailyfaceoff.com/players/news/devon-levi/33010",
-      "fingerprint": "62fa925b227a71b6",
-      "title_norm": "devon levi (edm) — levi (undisclosed) is expected to start vs. vancouver on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T18:00:34.421507Z"
-    },
-    {
-      "key": "d13b0156b71f5602b8243dcb",
-      "url": "https://www.dailyfaceoff.com/players/news/alex-turcotte-30420/30420",
-      "fingerprint": "efad3341a7ac3683",
-      "title_norm": "alex turcotte (lak) — turcotte (undisclosed) is expected to return vs. pittsburgh on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T18:00:34.924347Z"
-    },
     {
       "key": "82633921abead35b79e539ff",
       "url": "https://www.nhl.com/news/carolina-hurricanes-jordan-staal-playing-status-global-series-vs-seattle-kraken",
