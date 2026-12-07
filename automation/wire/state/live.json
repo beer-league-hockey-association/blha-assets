@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T04:30:36.557732Z",
+  "updated_at": "2026-12-07T05:00:45.867316Z",
   "seen": [
-    {
-      "key": "2492b75ce2082827601444ec",
-      "url": "https://www.sportsnet.ca/nhl/article/i-feel-like-i-belong-zayne-parekh-coming-into-his-own-with-flames",
-      "fingerprint": "bb1cfb2c42bd1cff",
-      "title_norm": "'i feel like i belong': zayne parekh coming into his own with flames",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-07T04:45:39.904091Z"
-    },
     {
       "key": "9ef6d26cdb27f5e60e0151ea",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-7-2026",
@@ -20062,6 +20052,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T04:15:32.084661Z"
+    },
+    {
+      "key": "1410212798d5dff0eeee9ce5",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-depth-key-to-another-comeback-victory",
+      "fingerprint": "4c3d0ec47dbb5cff",
+      "title_norm": "oilers' depth key to another comeback victory",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T05:00:45.806470Z"
     }
   ],
   "known_sources": [
