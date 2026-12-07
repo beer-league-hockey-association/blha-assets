@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T04:00:41.468376Z",
+  "updated_at": "2026-12-07T04:15:32.109407Z",
   "seen": [
     {
       "key": "9eede4d191e0035be097cf74",
@@ -20072,6 +20072,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-07T04:00:41.383153Z"
+    },
+    {
+      "key": "a731b26bf0360b663b5bc028",
+      "url": "https://www.nhl.com/news/winnipeg-jets-anaheim-ducks-game-recap-december-6-2026",
+      "fingerprint": "50d5bb51ddeee36f",
+      "title_norm": "malott's goal with 41 seconds left caps ducks rally",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T04:15:31.658764Z"
+    },
+    {
+      "key": "451934564b195011f26ef652",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-barron-nets-ot-winner-as-blues-outlast-predators",
+      "fingerprint": "a06c232ac3ca3f41",
+      "title_norm": "nhl roundup: barron nets ot winner as blues outlast predators",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-07T04:15:32.084661Z"
     }
   ],
   "known_sources": [
