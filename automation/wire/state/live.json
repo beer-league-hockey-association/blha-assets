@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T03:15:35.225087Z",
+  "updated_at": "2026-12-07T04:00:41.468376Z",
   "seen": [
-    {
-      "key": "bc8e9510a7db9e277ea4c576",
-      "url": "https://www.nhl.com/news/san-jose-sharks-minnesota-wild-game-recap-november-6-2026",
-      "fingerprint": "4d307d304bcb7699",
-      "title_norm": "kaprizov scores again, adds three assists in wild win against sharks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-07T04:00:39.108705Z"
-    },
     {
       "key": "9eede4d191e0035be097cf74",
       "url": "https://www.sportsnet.ca/nhl/article/flames-allow-four-unanswered-goals-in-loss-to-ducks",
@@ -20072,6 +20062,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T03:15:35.180806Z"
+    },
+    {
+      "key": "da701f88ceedda8fb82fddb6",
+      "url": "https://www.nhl.com/news/buffalo-sabres-seattle-kraken-game-recap-december-6-2026",
+      "fingerprint": "be63a49e30e5c408",
+      "title_norm": "winterton gets first multigoal game, kraken defeat sabres",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-07T04:00:41.383153Z"
     }
   ],
   "known_sources": [
