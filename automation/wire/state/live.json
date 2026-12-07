@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T22:00:51.106438Z",
+  "updated_at": "2026-12-07T22:15:39.651838Z",
   "seen": [
-    {
-      "key": "0466e023284a40a98b670253",
-      "url": "https://www.dailyfaceoff.com/players/news/alberts-smits/38784",
-      "fingerprint": "1ce8a9928ac77515",
-      "title_norm": "alberts smits (nyr) — smits (upper-body) is a late scratch vs. seattle.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T22:11:54.288406Z"
-    },
     {
       "key": "d8d5d47bc8c97d1a376ef6c1",
       "url": "https://www.sportsnet.ca/nhl/article/jets-josh-morrissey-sheds-non-contact-jersey-at-practice",
