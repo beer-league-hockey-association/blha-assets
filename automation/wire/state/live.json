@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T16:30:53.856646Z",
+  "updated_at": "2026-12-07T16:45:50.909029Z",
   "seen": [
-    {
-      "key": "88f2018e53d6e76d66c6a810",
-      "url": "https://www.dailyfaceoff.com/players/news/jordan-staal/1246",
-      "fingerprint": "f533c398f9773c08",
-      "title_norm": "jordan staal (car) — staal (calf tear) returned to carolina's practice as an extra on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T16:45:32.683734Z"
-    },
     {
       "key": "5f7d2b9edb8d146d9e79dd61",
       "url": "https://www.dailyfaceoff.com/players/news/mason-mctavish/30834",
@@ -20052,6 +20042,96 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-07T16:30:53.830834Z"
+    },
+    {
+      "key": "b9fae87ecb4b5adcecbc7952",
+      "url": "https://www.dailyfaceoff.com/players/news/gavin-mckenna/37717",
+      "fingerprint": "80a24acf28693bb4",
+      "title_norm": "gavin mckenna (tor) — mckenna (upper-body) returned to practice on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:45:49.459423Z"
+    },
+    {
+      "key": "7168dbe3565e964ab63cadac",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fox/27251",
+      "fingerprint": "0cba4fbe1fd1a1fc",
+      "title_norm": "adam fox (nyr) — fox (upper-body) is expected to return vs. new jersey on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:45:49.683651Z"
+    },
+    {
+      "key": "e6047ae7e68daea497d28931",
+      "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
+      "fingerprint": "adf150833ce2ed7a",
+      "title_norm": "victor hedman (tbl) — hedman (undisclosed) will return vs. columbus on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:45:50.241518Z"
+    },
+    {
+      "key": "dbc67b2541cea40eb2437ee8",
+      "url": "https://www.dailyfaceoff.com/players/news/erik-cernak/2749",
+      "fingerprint": "f8a1102f10e4e855",
+      "title_norm": "erik cernak (tbl) — cernak (illness) is hopeful to return vs. boston on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:45:50.274253Z"
+    },
+    {
+      "key": "e06dfe5a033ac4d8ab4b8ad6",
+      "url": "https://www.dailyfaceoff.com/players/news/dan-vladar/3831",
+      "fingerprint": "2a7417ecad6fd9b8",
+      "title_norm": "dan vladar (phi) — vladar (lower-body) is out for the next 3-4 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:45:50.282537Z"
+    },
+    {
+      "key": "e87f0fe9adb3a3da349a651f",
+      "url": "https://www.dailyfaceoff.com/players/news/sam-o-reilly/36872",
+      "fingerprint": "ab91d4044c0b079e",
+      "title_norm": "sam o'reilly (tbl) — o'reilly (undisclosed) is hopeful to resume skating on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:45:50.292974Z"
+    },
+    {
+      "key": "87498eb3bd8f51f2610145c6",
+      "url": "https://www.dailyfaceoff.com/players/news/brett-pesce/2541",
+      "fingerprint": "c2f8f90452d811c7",
+      "title_norm": "brett pesce (njd) — pesce (throat) is out vs. new york on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:45:50.301543Z"
+    },
+    {
+      "key": "ed3309c2a569bbb9ae323970",
+      "url": "https://www.dailyfaceoff.com/players/news/kevin-korchinski/31513",
+      "fingerprint": "94156bf3b7f6fd04",
+      "title_norm": "kevin korchinski (chi) — korchinski (upper-body) has been placed on ir retroactive to december 4th.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-07T16:45:50.312715Z"
+    },
+    {
+      "key": "3e6725c4037fece2f2158b9e",
+      "url": "https://audioboom.com/posts/8989586",
+      "fingerprint": "5febcdd1ca96cd3d",
+      "title_norm": "week 11 pickups; edvinsson staying in detroit",
+      "channel": "media",
+      "source_id": "pod_nhl_fantasy_on_ice",
+      "tier": 2,
+      "seen_at": "2026-12-07T16:45:50.602855Z"
     }
   ],
   "known_sources": [
