@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T14:30:55.958464Z",
+  "updated_at": "2026-12-07T15:01:02.055511Z",
   "seen": [
-    {
-      "key": "edb060f0ef85a71e6e4a0b0d",
-      "url": "https://www.nhl.com/news/mark-jankowski-has-taken-advantage-of-big-opportunity-with-carolina-hurricanes",
-      "fingerprint": "e08fe9041a75c8c7",
-      "title_norm": "jankowski 'huge part' of canes ahead of global series",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-07T15:00:42.744204Z"
-    },
     {
       "key": "a834fbbe747f52a5bac5dcd8",
       "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
