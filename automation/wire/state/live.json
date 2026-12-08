@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T19:30:43.633864Z",
+  "updated_at": "2026-12-08T19:45:35.874082Z",
   "seen": [
     {
       "key": "87e2851b4668483b1de12e63",
@@ -19982,6 +19982,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-08T19:00:46.978625Z"
+    },
+    {
+      "key": "cb3b0265f406efb670ca8727",
+      "url": "https://www.sportsnet.ca/nhl/article/golden-knights-stone-hanifin-and-dowd-expected-to-return-vs-canadiens",
+      "fingerprint": "06e9a57b088f6461",
+      "title_norm": "golden knights' stone, hanifin and dowd expected to return vs. canadiens",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-08T19:45:35.829194Z"
     }
   ],
   "known_sources": [
