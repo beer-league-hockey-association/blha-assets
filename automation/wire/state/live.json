@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T13:30:36.439457Z",
+  "updated_at": "2026-12-08T14:45:39.574637Z",
   "seen": [
     {
       "key": "7ea566e779b9682449303d7c",
@@ -19982,6 +19982,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-08T09:45:40.746828Z"
+    },
+    {
+      "key": "891bf098a7b43340ffa29948",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-8-2026",
+      "fingerprint": "7de1fe9cbfdac7ba",
+      "title_norm": "status report: kane out at least 2 more games for hawks",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-08T14:45:39.457087Z"
     }
   ],
   "known_sources": [
