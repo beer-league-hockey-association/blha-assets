@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T16:15:36.507162Z",
+  "updated_at": "2026-12-08T16:30:51.909390Z",
   "seen": [
-    {
-      "key": "9cfaa17a289d8dfb34499f0a",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-defenceman-kevin-bahl-to-undergo-season-ending-achilles-surgery",
-      "fingerprint": "503f0d6edc2f27ab",
-      "title_norm": "flames defenceman kevin bahl to undergo season-ending achilles surgery",
-      "channel": "breaking-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T16:30:35.705580Z"
-    },
     {
       "key": "33a1241cba0b7518350475ca",
       "url": "https://www.sportsnet.ca/nhl/article/capitals-wilson-wont-face-supplemental-discipline-for-hit-on-vilmanis",
@@ -19942,6 +19932,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T16:15:36.470008Z"
+    },
+    {
+      "key": "ba4a47e18a742eadb860cd29",
+      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
+      "fingerprint": "c72e74a394c94a1d",
+      "title_norm": "ivan demidov (mtl) — demidov (undisclosed) is a game-time decision vs. vegas on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T16:30:51.083226Z"
+    },
+    {
+      "key": "ff0725f92b2aecb9e5f46e5a",
+      "url": "https://www.dailyfaceoff.com/players/news/kaiden-guhle/32947",
+      "fingerprint": "fd23f36a0bb9a0a0",
+      "title_norm": "kaiden guhle (mtl) — guhle (lower-body) is a game-time decision vs. vegas on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T16:30:51.360292Z"
+    },
+    {
+      "key": "5daf265759f3d3caf9857f47",
+      "url": "https://www.dailyfaceoff.com/players/news/vladislav-namestnikov/1865",
+      "fingerprint": "e332d252e621d10e",
+      "title_norm": "vladislav namestnikov (wpg) — namestnikov (undisclosed) will return vs. philadelphia on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T16:30:51.830046Z"
     }
   ],
   "known_sources": [
