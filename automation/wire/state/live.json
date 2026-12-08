@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T08:00:46.823288Z",
+  "updated_at": "2026-12-08T09:30:44.749823Z",
   "seen": [
-    {
-      "key": "708d2e67d88a4c1d6ec2e07e",
-      "url": "https://www.nhl.com/news/utah-mammoth-ottawa-senators-game-recap-november-7-2026",
-      "fingerprint": "d3786196987e9dfc",
-      "title_norm": "cousins breaks tie late, lifts senators past mammoth",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T09:30:36.407395Z"
-    },
     {
       "key": "39b5a9e2b24eaaffb4a762e8",
       "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-will-blackhawks-rebuild-ever-turn-a-corner",
