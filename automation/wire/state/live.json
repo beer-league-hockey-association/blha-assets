@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T01:15:37.408784Z",
+  "updated_at": "2026-12-08T01:45:38.127008Z",
   "seen": [
-    {
-      "key": "3acbb023190466b037ac4354",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-morgan-rielly-exits-vs-canadiens-with-lower-body-injury",
-      "fingerprint": "cad7caa8013e3a66",
-      "title_norm": "maple leafs' morgan rielly exits vs. canadiens with lower-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T01:45:30.189833Z"
-    },
     {
       "key": "3b23c8dd4ce52861e7695b52",
       "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-penguins-blackhawks-could-be-active-on-trade-market",
@@ -20132,6 +20122,26 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-07T23:45:33.970903Z"
+    },
+    {
+      "key": "ff5214bc95fb9d4a9eda13ce",
+      "url": "https://www.nhl.com/news/ilya-nabokov-makes-27-saves-for-colorado-avalanche-in-nhl-debut",
+      "fingerprint": "d044c35f28fbea3c",
+      "title_norm": "nabokov stands out in debut with avalanche",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-08T01:45:37.613912Z"
+    },
+    {
+      "key": "f02bc33944654b4f283d0664",
+      "url": "https://watch.sportsnet.ca/event/Washington_Vancouver_231277",
+      "fingerprint": "24fe427c0ebbe8fb",
+      "title_norm": "monday night hockey on sportsnet+: canucks vs. capitals",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-08T01:45:38.063291Z"
     }
   ],
   "known_sources": [
