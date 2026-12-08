@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T20:30:42.194255Z",
+  "updated_at": "2026-12-08T21:15:45.005190Z",
   "seen": [
-    {
-      "key": "409329779d63cec1086cf303",
-      "url": "https://www.sportsnet.ca/nhl/video/brady-tkachuk-drops-mitts-with-bruins-zadorov-after-opening-draw",
-      "fingerprint": "55ae5ead5a64a8c3",
-      "title_norm": "brady tkachuk drops mitts with bruins' zadorov after opening draw",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T21:15:37.351439Z"
-    },
     {
       "key": "3da6fd625a7d31b9ae02a172",
       "url": "https://www.nhl.com/news/florida-panthers-boston-bruins-game-recap-november-8-2026",
@@ -20002,6 +19992,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T20:00:45.712636Z"
+    },
+    {
+      "key": "e6e9932c01671a32575eb4d4",
+      "url": "https://www.dailyfaceoff.com/players/news/bobby-mcmann/32922",
+      "fingerprint": "e5ac44629493b4dc",
+      "title_norm": "bobby mcmann (sea) — mcmann (upper-body) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T21:15:44.909535Z"
     }
   ],
   "known_sources": [
