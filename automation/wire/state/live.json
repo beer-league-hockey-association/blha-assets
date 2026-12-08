@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T17:30:44.290280Z",
+  "updated_at": "2026-12-08T17:45:37.471414Z",
   "seen": [
-    {
-      "key": "0e61c0912922bc9f4dbb44ec",
-      "url": "https://www.dailyfaceoff.com/players/news/anton-lundell/33026",
-      "fingerprint": "4c7df148c2b2d73b",
-      "title_norm": "anton lundell (fla) — lundell (undisclosed) is taking warm-ups and is expected to play on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T17:45:36.271133Z"
-    },
     {
       "key": "55a91625dc20c4f2bbbe63f7",
       "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
@@ -20002,6 +19992,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-08T17:30:44.235021Z"
+    },
+    {
+      "key": "a465fef282ad8b13a300323b",
+      "url": "https://www.dailyfaceoff.com/players/news/joshua-norris/28056",
+      "fingerprint": "b9dd47da19472e43",
+      "title_norm": "josh norris (buf) — norris (illness) will miss both of buffalo's practices ahead of their contest on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T17:45:37.337976Z"
     }
   ],
   "known_sources": [
