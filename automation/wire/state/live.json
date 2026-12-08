@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T04:00:44.644519Z",
+  "updated_at": "2026-12-08T04:30:37.165705Z",
   "seen": [
-    {
-      "key": "c914a9674c030f2023a553a4",
-      "url": "https://www.nhl.com/news/san-jose-sharks-dallas-stars-game-recap-november-7-2026",
-      "fingerprint": "2c6f9eaf2c60ef88",
-      "title_norm": "harley has 3 points, stars hand sharks 5th straight loss",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T04:15:37.584231Z"
-    },
-    {
-      "key": "b6455a22f54a9359d0d9fecd",
-      "url": "https://www.nhl.com/news/tampa-bay-lightning-minnesota-wild-game-recap-november-7-2026",
-      "fingerprint": "2fe6677beff3b06a",
-      "title_norm": "kucherov scores in ot, bolts rally past wild",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T04:30:36.191275Z"
-    },
-    {
-      "key": "fa0d623c99b20d428c772d06",
-      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-bedard-calls-blowout-loss-to-hurricanes-embarrassing",
-      "fingerprint": "d30eb10c24670da8",
-      "title_norm": "blackhawks' bedard calls blowout loss to hurricanes 'embarrassing'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T04:30:36.608110Z"
-    },
     {
       "key": "f8b0d20401ddf39a241918ca",
       "url": "https://www.sportsnet.ca/nhl/article/fowler-channels-prices-poise-as-canadiens-hold-off-maple-leafs",
