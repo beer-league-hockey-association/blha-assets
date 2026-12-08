@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T22:15:34.833649Z",
+  "updated_at": "2026-12-08T22:30:52.536160Z",
   "seen": [
-    {
-      "key": "5fd94213196b9f2c6924103c",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-morgan-rielly-chris-tanev-out-vs-devils",
-      "fingerprint": "b99ae5d1086a0a6e",
-      "title_norm": "maple leafs' morgan rielly, chris tanev out vs. devils",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T22:30:36.021081Z"
-    },
     {
       "key": "e880e140baa08d3735ca35fe",
       "url": "https://www.dailyfaceoff.com/players/news/ville-koivunen/34677",
