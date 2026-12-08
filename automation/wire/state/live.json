@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T05:00:48.902969Z",
+  "updated_at": "2026-12-08T05:15:44.932382Z",
   "seen": [
-    {
-      "key": "ecb345746873cf5c5dff0eb7",
-      "url": "https://www.nhl.com/news/detroit-red-wings-colorado-avalanche-game-recap-november-7-2026",
-      "fingerprint": "b0e2e23cd91a8973",
-      "title_norm": "necas has 4 points, blackwood, avs blank red wings",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T05:15:34.150708Z"
-    },
-    {
-      "key": "451a738f0eca31680c9052b3",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-hurt-by-turnovers-in-loss-to-canadiens",
-      "fingerprint": "f31e68b0675b29f5",
-      "title_norm": "maple leafs hurt by turnovers in loss to canadiens",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T05:15:34.489647Z"
-    },
-    {
-      "key": "9c6b5b5fc3b462a0048b4064",
-      "url": "https://www.sportsnet.ca/nhl/article/crosby-takes-sole-possession-of-6th-on-scoring-list-in-penguins-win-over-kings",
-      "fingerprint": "c24bd7e232b1e79b",
-      "title_norm": "crosby takes sole possession of 6th on scoring list in penguins' win over kings",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T05:15:34.819873Z"
-    },
     {
       "key": "2b3f6d24047469195489f4e8",
       "url": "https://www.nhl.com/news/pittsburgh-penguins-los-angeles-kings-game-recap-november-7-2026",
@@ -20032,6 +20002,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-08T05:00:48.818139Z"
+    },
+    {
+      "key": "71e56ff4ae6d516d81b90603",
+      "url": "https://www.nhl.com/news/roman-kantserov-switch-to-center-adding-up-to-big-numbers-for-chicago-blackhawks",
+      "fingerprint": "6cf5632538f621c7",
+      "title_norm": "kantserov's switch to center paying off for hawks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-08T05:15:44.582683Z"
+    },
+    {
+      "key": "f00715bb87e0490af4c36e2f",
+      "url": "https://www.nhl.com/news/topic/winter-classic/road-to-the-winter-classic-premieres-wednesday-on-tnt-sn1",
+      "fingerprint": "b0c8d62f20ee99f9",
+      "title_norm": "'road to winter classic' premieres wednesday",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-08T05:15:44.851459Z"
     }
   ],
   "known_sources": [
