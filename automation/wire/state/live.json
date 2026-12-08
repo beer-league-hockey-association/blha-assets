@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T17:15:40.745436Z",
+  "updated_at": "2026-12-08T17:30:44.290280Z",
   "seen": [
-    {
-      "key": "9b426a525d7a09a085131cd7",
-      "url": "https://www.dailyfaceoff.com/players/news/linus-ullmark/2534",
-      "fingerprint": "bb79b701516f5e3b",
-      "title_norm": "linus ullmark (ott) — ullmark (lower body) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T17:30:40.900476Z"
-    },
     {
       "key": "0e61c0912922bc9f4dbb44ec",
       "url": "https://www.dailyfaceoff.com/players/news/anton-lundell/33026",
@@ -20002,6 +19992,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-08T17:15:40.654784Z"
+    },
+    {
+      "key": "c53a36abaff26fbfcd5df14e",
+      "url": "https://www.dailyfaceoff.com/players/news/evan-rodrigues/2620",
+      "fingerprint": "7062d9f2507cbc68",
+      "title_norm": "evan rodrigues (njd) — rodrigues (illness) missed practice on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T17:30:44.235021Z"
     }
   ],
   "known_sources": [
