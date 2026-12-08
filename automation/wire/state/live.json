@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T18:31:01.028170Z",
+  "updated_at": "2026-12-08T18:45:49.695829Z",
   "seen": [
     {
       "key": "2aad3cb69b5f751a568b26bf",
@@ -19942,6 +19942,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T18:31:00.989284Z"
+    },
+    {
+      "key": "ea3f8be26f391e98c8655537",
+      "url": "https://www.dailyfaceoff.com/players/news/nick-schmaltz/2678",
+      "fingerprint": "2558a8294072ecb3",
+      "title_norm": "nick schmaltz (uta) — schmaltz (lower-body) returned to practice in a full contact jersey on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T18:45:48.902196Z"
+    },
+    {
+      "key": "4121f2141ea34db4c14b9da8",
+      "url": "https://www.nhl.com/news/red-wings-simon-edvinsson-could-make-season-debut-wednesday",
+      "fingerprint": "6868c3a580db50b8",
+      "title_norm": "edvinsson could make season debut for wings tomorrow",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-08T18:45:49.201167Z"
+    },
+    {
+      "key": "ec868203f92e972c1377ad33",
+      "url": "https://www.dailyfaceoff.com/players/news/nic-dowd/2607",
+      "fingerprint": "18dac7f48aa9ca5b",
+      "title_norm": "nic dowd (vgk) — dowd (lower-body) is expected to return in montreal on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T18:45:49.633363Z"
     }
   ],
   "known_sources": [
