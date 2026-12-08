@@ -1,88 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T15:45:38.601388Z",
+  "updated_at": "2026-12-08T16:15:36.507162Z",
   "seen": [
-    {
-      "key": "c75f60e6a902813e79c7e4e3",
-      "url": "https://www.dailyfaceoff.com/players/news/anton-lundell/33026",
-      "fingerprint": "8256bacc5134e040",
-      "title_norm": "anton lundell (fla) — lundell (undisclosed) will be a game-time decision on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T16:00:39.414295Z"
-    },
-    {
-      "key": "ecd9c41b79edc68dbed89750",
-      "url": "https://www.nhl.com/news/class-of-26-savors-humbling-hockey-hall-of-fame-ring-ceremony",
-      "fingerprint": "68aa032fc7077995",
-      "title_norm": "class of '26 savors 'humbling' hall ring ceremony",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T16:00:39.735208Z"
-    },
-    {
-      "key": "88d812fa42d662b3a072ef66",
-      "url": "https://www.dailyfaceoff.com/players/news/kevin-bahl/27807",
-      "fingerprint": "09ecc2afb5faed25",
-      "title_norm": "kevin bahl (cgy) — bahl (achilles) has been placed on ir and will have season-ending surgery.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T16:00:39.989759Z"
-    },
-    {
-      "key": "d214f53ba439f73ca1d42d44",
-      "url": "https://www.dailyfaceoff.com/players/news/morgan-rielly/1935",
-      "fingerprint": "714bb0e201367516",
-      "title_norm": "morgan rielly (tor) — rielly (lower body) exited saturday's game and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T16:15:32.385755Z"
-    },
-    {
-      "key": "1c4c9ee3eed4dfd363fd7530",
-      "url": "https://www.dailyfaceoff.com/players/news/joshua-morrissey/2144",
-      "fingerprint": "b5b931da24c4de09",
-      "title_norm": "josh morrissey (wpg) — morrissey (upper body) will remain out of the lineup on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T16:15:32.643093Z"
-    },
-    {
-      "key": "0b0c7815ea26ed193953bd1e",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-8-2026",
-      "fingerprint": "dedcc4333470bf47",
-      "title_norm": "status report: bahl to have surgery, out for season",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T16:15:33.024887Z"
-    },
-    {
-      "key": "4b010355c224ca3dccf307b0",
-      "url": "https://www.nhl.com/news/topic/short-shifts/joe-vanella-talks-islanders-fandom-during-the-traitors",
-      "fingerprint": "e37b4037900934d7",
-      "title_norm": "vanella talks islanders fandom during 'the traitors'",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T16:15:33.183946Z"
-    },
-    {
-      "key": "f160b4525a6128dea52a12fe",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-devin-cooley-to-start-vs-flyers-brayden-pachal-recalled-from-ahl",
-      "fingerprint": "0a0776d68c4eb24a",
-      "title_norm": "flames' devin cooley to start vs. flyers, brayden pachal recalled from ahl",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T16:15:33.240289Z"
-    },
     {
       "key": "9cfaa17a289d8dfb34499f0a",
       "url": "https://www.sportsnet.ca/nhl/article/flames-defenceman-kevin-bahl-to-undergo-season-ending-achilles-surgery",
@@ -20012,6 +19932,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-08T15:45:38.536343Z"
+    },
+    {
+      "key": "056c60e803bde5eacb433a30",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-place-mckenna-on-ir-ekman-larsson-day-to-day",
+      "fingerprint": "62cb64f6f69461ec",
+      "title_norm": "maple leafs place mckenna on ir, ekman-larsson day-to-day",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-08T16:15:36.470008Z"
     }
   ],
   "known_sources": [
