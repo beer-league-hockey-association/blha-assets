@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T07:15:46.558684Z",
+  "updated_at": "2026-12-08T08:00:46.823288Z",
   "seen": [
-    {
-      "key": "4dec3a0401f7099ebe25dc06",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-match-effort-by-high-powered-oilers-but-crumble-in-third-period",
-      "fingerprint": "3fa1e31c1e8e0ba4",
-      "title_norm": "canucks match effort by high-powered oilers but crumble in third period",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T08:00:41.105941Z"
-    },
     {
       "key": "708d2e67d88a4c1d6ec2e07e",
       "url": "https://www.nhl.com/news/utah-mammoth-ottawa-senators-game-recap-november-7-2026",
