@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T17:01:01.383913Z",
+  "updated_at": "2026-12-08T17:15:40.745436Z",
   "seen": [
     {
       "key": "9b426a525d7a09a085131cd7",
@@ -19982,6 +19982,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-08T17:01:01.319173Z"
+    },
+    {
+      "key": "1f5b0cc642891d321f958684",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-buchnevich/2673",
+      "fingerprint": "03caa88db23a3255",
+      "title_norm": "pavel buchnevich (stl) — buchnevich (upper-body) will return vs. colorado on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T17:15:40.401877Z"
+    },
+    {
+      "key": "2122dbf78ccec73e5b912cfe",
+      "url": "https://www.nhl.com/news/coaches-room-devils-hurricanes-oilers-adept-at-working-every-inch-of-ice",
+      "fingerprint": "83b3fdfde82bacf3",
+      "title_norm": "coaches room: devils, canes, oilers work every inch",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-08T17:15:40.654784Z"
     }
   ],
   "known_sources": [
