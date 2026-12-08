@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T19:45:35.874082Z",
+  "updated_at": "2026-12-08T20:00:45.843607Z",
   "seen": [
     {
       "key": "87e2851b4668483b1de12e63",
@@ -19992,6 +19992,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T19:45:35.829194Z"
+    },
+    {
+      "key": "5aea66015ae0816dc78f3ac2",
+      "url": "https://www.dailyfaceoff.com/players/news/mason-marchment/2855",
+      "fingerprint": "63be64a7ed9283cc",
+      "title_norm": "mason marchment (sjs) — marchment (undisclosed) will remain out on tuesday and is questionable to return vs. los angeles on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T20:00:45.201071Z"
+    },
+    {
+      "key": "9493cccbbc75d78e64933d20",
+      "url": "https://www.sportsnet.ca/nhl/article/ducks-a-j-greer-sets-table-for-senators-dylan-cozens-rematch",
+      "fingerprint": "586fcc50b5e96a1a",
+      "title_norm": "ducks' a.j. greer sets table for senators' dylan cozens rematch",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-08T20:00:45.712636Z"
     }
   ],
   "known_sources": [
