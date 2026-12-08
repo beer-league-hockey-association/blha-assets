@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T01:45:38.127008Z",
+  "updated_at": "2026-12-08T02:45:34.982966Z",
   "seen": [
-    {
-      "key": "3b23c8dd4ce52861e7695b52",
-      "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-penguins-blackhawks-could-be-active-on-trade-market",
-      "fingerprint": "ff855965dfb6add0",
-      "title_norm": "saturday headlines: penguins, blackhawks could be active on trade market",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T02:30:38.631623Z"
-    },
-    {
-      "key": "2bf24f19cb958db784bb7d04",
-      "url": "https://www.sportsnet.ca/nhl/article/trade-noise-getting-louder-around-blues-binnington",
-      "fingerprint": "d005b19382ba7361",
-      "title_norm": "trade noise getting louder around blues' binnington",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T02:30:38.866259Z"
-    },
-    {
-      "key": "20f9e78ae3db34c05c1e8bb9",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-expect-hage-zharovsky-to-join-team-at-end-of-season",
-      "fingerprint": "19db2fd825350ce1",
-      "title_norm": "canadiens expect hage, zharovsky to join team at end of season",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T02:30:40.434967Z"
-    },
-    {
-      "key": "93ad70ac62e90c6a1d85cf68",
-      "url": "https://www.sportsnet.ca/nhl/article/agent-for-blackhawks-byram-explains-absence",
-      "fingerprint": "b686737afe82b94d",
-      "title_norm": "agent for blackhawks' byram explains absence",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T02:30:40.443778Z"
-    },
     {
       "key": "02d29aa6df64de5429a5ce3a",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/8a5fe348-82f8-4f90-a538-3249bbf54541",
