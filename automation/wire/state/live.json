@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T04:45:32.806875Z",
+  "updated_at": "2026-12-08T05:00:48.902969Z",
   "seen": [
     {
       "key": "ecb345746873cf5c5dff0eb7",
@@ -19992,6 +19992,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T03:30:45.716354Z"
+    },
+    {
+      "key": "00e647355f587b7d0fef2b0e",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-7-2026",
+      "fingerprint": "14ec9c46ff72a862",
+      "title_norm": "status report: hedman back for lightning tonight",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-08T05:00:48.033497Z"
+    },
+    {
+      "key": "9fc62b0b68c659772b03480d",
+      "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-recap-december-7-2026",
+      "fingerprint": "9c1e410214a8e4d7",
+      "title_norm": "hutson scores again in capitals win against canucks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-08T05:00:48.317808Z"
+    },
+    {
+      "key": "a2460bab2dd53030cd313965",
+      "url": "https://www.dailyfaceoff.com/players/news/cody-glass/2785",
+      "fingerprint": "26d81b2f6889bf49",
+      "title_norm": "cody glass (njd) — glass (lower-body) left monday's game vs. new york and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T05:00:48.587280Z"
+    },
+    {
+      "key": "be48b872460510b80be59119",
+      "url": "https://www.dailyfaceoff.com/players/news/eeli-tolvanen/2787",
+      "fingerprint": "57432f99645a9898",
+      "title_norm": "eeli tolvanen (nyr) — tolvanen left monday's game vs. new jersey with a lower-body injury and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T05:00:48.818139Z"
     }
   ],
   "known_sources": [
