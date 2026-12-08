@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T16:30:51.909390Z",
+  "updated_at": "2026-12-08T16:45:47.446356Z",
   "seen": [
-    {
-      "key": "33a1241cba0b7518350475ca",
-      "url": "https://www.sportsnet.ca/nhl/article/capitals-wilson-wont-face-supplemental-discipline-for-hit-on-vilmanis",
-      "fingerprint": "d1b3646015c010ee",
-      "title_norm": "capitals' wilson won't face supplemental discipline for hit on vilmanis",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T16:45:35.732402Z"
-    },
-    {
-      "key": "78c55d734b231df8e193dd91",
-      "url": "https://www.sportsnet.ca/nhl/article/report-leafs-call-up-d-cole-mcward-send-f-vinni-lettieri-to-ahl",
-      "fingerprint": "5f4aff8cc09085ed",
-      "title_norm": "report: leafs call up d cole mcward, send f vinni lettieri to ahl",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T16:45:35.930656Z"
-    },
     {
       "key": "9b426a525d7a09a085131cd7",
       "url": "https://www.dailyfaceoff.com/players/news/linus-ullmark/2534",
@@ -19962,6 +19942,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-08T16:30:51.830046Z"
+    },
+    {
+      "key": "426acb952312a9957b060823",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-demidov-guhle-game-time-decisions-against-golden-knights",
+      "fingerprint": "b52bd2fe2b663c04",
+      "title_norm": "canadiens' demidov, guhle game-time decisions against golden knights",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-08T16:45:47.421956Z"
     }
   ],
   "known_sources": [
