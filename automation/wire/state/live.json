@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T04:30:37.165705Z",
+  "updated_at": "2026-12-08T04:45:32.806875Z",
   "seen": [
-    {
-      "key": "f8b0d20401ddf39a241918ca",
-      "url": "https://www.sportsnet.ca/nhl/article/fowler-channels-prices-poise-as-canadiens-hold-off-maple-leafs",
-      "fingerprint": "dc5788d339f06686",
-      "title_norm": "fowler channels price's poise as canadiens hold off maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T04:45:31.761177Z"
-    },
     {
       "key": "ecb345746873cf5c5dff0eb7",
       "url": "https://www.nhl.com/news/detroit-red-wings-colorado-avalanche-game-recap-november-7-2026",
