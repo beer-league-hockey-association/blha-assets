@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-07T23:45:34.054465Z",
+  "updated_at": "2026-12-08T00:00:45.468514Z",
   "seen": [
-    {
-      "key": "124f14142478a8095e9b6af8",
-      "url": "https://www.dailyfaceoff.com/players/news/nate-schmidt/2093",
-      "fingerprint": "93bcb7c9c5743e3b",
-      "title_norm": "nate schmidt (uta) — schmidt (upper-body) is out vs. ottawa and considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-07T23:45:34.246394Z"
-    },
-    {
-      "key": "7e98b238136ab97ca369feb4",
-      "url": "https://www.dailyfaceoff.com/players/news/nick-foligno/1081",
-      "fingerprint": "bb39fdfdfb41093c",
-      "title_norm": "nick foligno (min) — foligno (upper-body) will return vs. tampa bay on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T00:00:37.254258Z"
-    },
     {
       "key": "2544aaa91268a6f91d92d47d",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-john-tavares-returns-to-lineup-vs-canadiens",
