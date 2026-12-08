@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T21:30:45.022263Z",
+  "updated_at": "2026-12-08T21:45:35.895074Z",
   "seen": [
-    {
-      "key": "2b6733ecab5cc58072299a09",
-      "url": "https://www.sportsnet.ca/nhl/article/bruins-beat-panthers-as-teams-combine-for-126-penalty-minutes",
-      "fingerprint": "7ebc42329c0bd77e",
-      "title_norm": "bruins beat panthers as teams combine for 126 penalty minutes",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T21:45:32.604910Z"
-    },
     {
       "key": "e31710ee8a8c72dd01a39a70",
       "url": "https://www.dailyfaceoff.com/players/news/anthony-mantha/2151",
@@ -19992,6 +19982,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-08T21:15:44.909535Z"
+    },
+    {
+      "key": "b4426c4bcfab39aec1a6a7e4",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-notebook-hiller-seeing-progress-from-nylander-mckenna-remains-sidelined",
+      "fingerprint": "da7c3e2018ad306a",
+      "title_norm": "maple leafs notebook: hiller seeing progress from nylander, mckenna remains sidelined",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-08T21:45:35.829239Z"
     }
   ],
   "known_sources": [
