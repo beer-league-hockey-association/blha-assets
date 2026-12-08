@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T14:45:39.574637Z",
+  "updated_at": "2026-12-08T15:00:51.119753Z",
   "seen": [
     {
       "key": "7ea566e779b9682449303d7c",
@@ -19992,6 +19992,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-08T14:45:39.457087Z"
+    },
+    {
+      "key": "c5fe20228c8d0ad67b79ea2c",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-recall-d-carter-yakemchuk-from-ahl",
+      "fingerprint": "81665de3fc366469",
+      "title_norm": "senators recall d carter yakemchuk from ahl",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-08T15:00:50.995129Z"
     }
   ],
   "known_sources": [
