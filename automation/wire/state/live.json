@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T15:00:51.119753Z",
+  "updated_at": "2026-12-08T15:45:38.601388Z",
   "seen": [
-    {
-      "key": "7ea566e779b9682449303d7c",
-      "url": "https://www.dailyfaceoff.com/players/news/kevin-bahl/27807",
-      "fingerprint": "1e045f23b1a2b2bb",
-      "title_norm": "kevin bahl (cgy) — bahl (lower body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T15:45:34.667896Z"
-    },
     {
       "key": "c75f60e6a902813e79c7e4e3",
       "url": "https://www.dailyfaceoff.com/players/news/anton-lundell/33026",
@@ -20002,6 +19992,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T15:00:50.995129Z"
+    },
+    {
+      "key": "e3cd4484d26e1f8f5b83b405",
+      "url": "https://www.dailyfaceoff.com/players/news/oliver-ekman-larsson/1172",
+      "fingerprint": "d2762373f70bbd95",
+      "title_norm": "oliver ekman-larsson (tor) — ekman-larsson is day-to-day with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T15:45:38.282161Z"
+    },
+    {
+      "key": "200e08759fc1a357c7b85dc5",
+      "url": "https://www.dailyfaceoff.com/players/news/gavin-mckenna/37717",
+      "fingerprint": "4b5100a98b5eaf42",
+      "title_norm": "gavin mckenna (tor) — mckenna (upper-body) has been placed on ir retroactive to december 3rd.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T15:45:38.536343Z"
     }
   ],
   "known_sources": [
