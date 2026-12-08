@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T22:30:52.536160Z",
+  "updated_at": "2026-12-08T23:15:37.898961Z",
   "seen": [
-    {
-      "key": "e880e140baa08d3735ca35fe",
-      "url": "https://www.dailyfaceoff.com/players/news/ville-koivunen/34677",
-      "fingerprint": "1db99094937f6a7e",
-      "title_norm": "ville koivunen (pit) — koivunen (lower body) is day-to-day and will not play on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T23:15:32.739761Z"
-    },
     {
       "key": "0f96bc549f9fdbd4c7b89d2d",
       "url": "https://www.nhl.com/news/vegas-golden-knights-buffalo-sabres-game-recap-november-8-2026",
