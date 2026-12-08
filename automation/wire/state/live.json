@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T06:00:46.449838Z",
+  "updated_at": "2026-12-08T06:30:39.936100Z",
   "seen": [
-    {
-      "key": "d41548f4219c6306e113fa8f",
-      "url": "https://www.nhl.com/news/vancouver-canucks-edmonton-oilers-game-recap-november-7-2026",
-      "fingerprint": "1a56c1fa6de6f2dd",
-      "title_norm": "draisaitl scores twice, oilers hold off canucks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T06:15:39.088968Z"
-    },
-    {
-      "key": "a7020d36bbb7ce7767fc2610",
-      "url": "https://www.nhl.com/news/blackhawks-players-only-meeting-after-loss-to-hurricanes",
-      "fingerprint": "53568f91fd5bfbd9",
-      "title_norm": "blackhawks hold players-only meeting after loss",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T06:30:38.340799Z"
-    },
     {
       "key": "87cf3fe414422e125e48b9d8",
       "url": "https://www.sportsnet.ca/nhl/video/is-mcdavid-on-pace-to-break-gretzkys-single-season-points-record",
