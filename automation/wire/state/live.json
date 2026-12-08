@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T02:45:34.982966Z",
+  "updated_at": "2026-12-08T03:00:38.033448Z",
   "seen": [
-    {
-      "key": "02d29aa6df64de5429a5ce3a",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/8a5fe348-82f8-4f90-a538-3249bbf54541",
-      "fingerprint": "e7c384465ead1691",
-      "title_norm": "saturday night hockey on sportsnet: canucks vs. oilers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-08T03:00:37.312807Z"
-    },
     {
       "key": "8e5937bfc8d8fe1c4389b304",
       "url": "https://www.nhl.com/news/montreal-canadiens-toronto-maple-leafs-game-recap-november-7-2026",
