@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T00:15:42.054347Z",
+  "updated_at": "2026-12-08T01:15:37.408784Z",
   "seen": [
-    {
-      "key": "08cb2aa58e4839567c3799ed",
-      "url": "https://www.nhl.com/news/new-york-rangers-seattle-kraken-game-recap-november-7-2026",
-      "fingerprint": "de8c00b5304b501e",
-      "title_norm": "korpisalo makes 25 saves in debut for rangers, who hold off kraken",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T01:15:30.266898Z"
-    },
     {
       "key": "3acbb023190466b037ac4354",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-morgan-rielly-exits-vs-canadiens-with-lower-body-injury",
