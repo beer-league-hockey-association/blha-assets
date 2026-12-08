@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T05:30:34.004331Z",
+  "updated_at": "2026-12-08T05:45:46.218898Z",
   "seen": [
-    {
-      "key": "2b3f6d24047469195489f4e8",
-      "url": "https://www.nhl.com/news/pittsburgh-penguins-los-angeles-kings-game-recap-november-7-2026",
-      "fingerprint": "ff6866ce6d19e7ad",
-      "title_norm": "crosby, novak each scores 2, penguins top kings",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T05:30:38.672382Z"
-    },
     {
       "key": "7d8c497612a8708a616b9078",
       "url": "https://www.nhl.com/news/oilers-ryan-nugent-hopkins-injured-after-being-struck-in-head-by-puck",
