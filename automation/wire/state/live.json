@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T18:01:00.302949Z",
+  "updated_at": "2026-12-08T18:15:41.122779Z",
   "seen": [
-    {
-      "key": "b2e957db8d6d68222f0c3fd0",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
-      "fingerprint": "b818a7a8c4d95985",
-      "title_norm": "sean monahan (cbj) — monahan (lower body) is expected to play on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T18:15:33.439464Z"
-    },
-    {
-      "key": "f07e87e49764e773f27fba9b",
-      "url": "https://www.nhl.com/news/islanders-logan-stanley-fined-maximum-for-slashing",
-      "fingerprint": "3b9ec404269b53a4",
-      "title_norm": "stanley fined maximum for slashing in islanders game",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T18:15:33.675306Z"
-    },
-    {
-      "key": "a0d6b4edd8d7b85bbb7b2eee",
-      "url": "https://www.dailyfaceoff.com/players/news/denton-mateychuk/31514",
-      "fingerprint": "137d83f6d515fc37",
-      "title_norm": "denton mateychuk (cbj) — mateychuk (upper body) left practice early and will be reevaluated.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T18:15:34.084043Z"
-    },
-    {
-      "key": "bec767132d6d4c9eb846d3be",
-      "url": "https://www.dailyfaceoff.com/players/news/ivan-provorov/2478",
-      "fingerprint": "04298e579192dd88",
-      "title_norm": "ivan provorov (cbj) — voronkov (upper body) is expected to play on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T18:15:34.431282Z"
-    },
     {
       "key": "2aad3cb69b5f751a568b26bf",
       "url": "https://www.buffalohockeybeat.com/sabres-prospect-jake-richard-excelling-in-first-weeks-with-rochester-amerks",
@@ -19942,6 +19902,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T18:01:00.267937Z"
+    },
+    {
+      "key": "d8031aeaf54151761084e9c1",
+      "url": "https://www.dailyfaceoff.com/players/news/mark-stone/1779",
+      "fingerprint": "90ef0ee8f6bcdf96",
+      "title_norm": "mark stone (vgk) — stone (upper-body) will return in montreal on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T18:15:40.599340Z"
+    },
+    {
+      "key": "35ae961ddc1632937d7d696c",
+      "url": "https://www.dailyfaceoff.com/players/news/brett-pesce/2541",
+      "fingerprint": "6b696dd2b31fc00b",
+      "title_norm": "brett pesce (njd) — pesce is considered week-to-week with a fractured throat.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T18:15:40.848635Z"
+    },
+    {
+      "key": "3dde8bc04a4d35e81d4edc98",
+      "url": "https://www.dailyfaceoff.com/players/news/cody-glass/2785",
+      "fingerprint": "0226f2bf34b60165",
+      "title_norm": "cody glass (njd) — glass (lower-body) is out vs. detroit on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T18:15:41.022564Z"
     }
   ],
   "known_sources": [
