@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T21:15:45.005190Z",
+  "updated_at": "2026-12-08T21:30:45.022263Z",
   "seen": [
-    {
-      "key": "3da6fd625a7d31b9ae02a172",
-      "url": "https://www.nhl.com/news/florida-panthers-boston-bruins-game-recap-november-8-2026",
-      "fingerprint": "cf653cb0aeafaf76",
-      "title_norm": "swayman makes 40 saves, bruins defeat panthers for fourth straight win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T21:30:36.767866Z"
-    },
     {
       "key": "2b6733ecab5cc58072299a09",
       "url": "https://www.sportsnet.ca/nhl/article/bruins-beat-panthers-as-teams-combine-for-126-penalty-minutes",
