@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T16:45:47.446356Z",
+  "updated_at": "2026-12-08T17:01:01.383913Z",
   "seen": [
     {
       "key": "9b426a525d7a09a085131cd7",
@@ -19952,6 +19952,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T16:45:47.421956Z"
+    },
+    {
+      "key": "5b5813b05776d59a7d90d3c9",
+      "url": "https://www.dailyfaceoff.com/players/news/danila-yurov/36363",
+      "fingerprint": "6b8effdcf7d2f3d4",
+      "title_norm": "danila yurov (min) — yurov (upper-body) is hopeful to return over the weekend.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T17:01:00.771465Z"
+    },
+    {
+      "key": "6c05b07bf90c6b986b38b8be",
+      "url": "https://www.dailyfaceoff.com/players/news/noel-acciari/2589",
+      "fingerprint": "2152df8190ef989b",
+      "title_norm": "noel acciari (phi) — acciari (undisclosed) will return vs. winnipeg on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T17:01:01.075015Z"
+    },
+    {
+      "key": "83d6ef08aeb221f8857fd223",
+      "url": "https://www.dailyfaceoff.com/players/news/hendrix-lapierre/29894",
+      "fingerprint": "b8e992b81a4739d2",
+      "title_norm": "hendrix lapierre (pit) — lapierre (undisclosed) will be a game-time decision vs. chicago on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T17:01:01.319173Z"
     }
   ],
   "known_sources": [
