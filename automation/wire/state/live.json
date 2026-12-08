@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T18:45:49.695829Z",
+  "updated_at": "2026-12-08T19:00:47.054381Z",
   "seen": [
     {
       "key": "2aad3cb69b5f751a568b26bf",
@@ -19972,6 +19972,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-08T18:45:49.633363Z"
+    },
+    {
+      "key": "121618e998b14b244f6f12b0",
+      "url": "https://www.dailyfaceoff.com/players/news/yakov-trenin/3775",
+      "fingerprint": "1439a7346f46aea5",
+      "title_norm": "yakov trenin (min) — trenin (lower-body) was placed on ir on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T19:00:46.660377Z"
+    },
+    {
+      "key": "cdeb8a8ee4c27b58e02f0f54",
+      "url": "https://www.dailyfaceoff.com/players/news/eeli-tolvanen/2787",
+      "fingerprint": "d431342615ff70d3",
+      "title_norm": "eeli tolvanen (nyr) — tolvanen (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T19:00:46.978625Z"
     }
   ],
   "known_sources": [
