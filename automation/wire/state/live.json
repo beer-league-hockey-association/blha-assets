@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T05:15:44.932382Z",
+  "updated_at": "2026-12-08T05:30:34.004331Z",
   "seen": [
     {
       "key": "2b3f6d24047469195489f4e8",
@@ -20022,6 +20022,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-08T05:15:44.851459Z"
+    },
+    {
+      "key": "f9b5704f514355647f66c68d",
+      "url": "https://www.sportsnet.ca/nhl/article/rookie-cole-hutson-extends-point-streak-as-capitals-down-struggling-canucks",
+      "fingerprint": "24ead1da5b3d921c",
+      "title_norm": "rookie cole hutson extends point streak as capitals down struggling canucks",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-08T05:30:33.724846Z"
+    },
+    {
+      "key": "d16f1564559a7b09488c807c",
+      "url": "https://www.sportsnet.ca/nhl/article/devils-crush-rangers-with-nine-goal-outburst",
+      "fingerprint": "e39724fd4bb11ae1",
+      "title_norm": "devils crush rangers behind nine-goal outburst",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-08T05:30:33.971595Z"
     }
   ],
   "known_sources": [
