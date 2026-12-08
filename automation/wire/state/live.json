@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T05:45:46.218898Z",
+  "updated_at": "2026-12-08T06:00:46.449838Z",
   "seen": [
-    {
-      "key": "7d8c497612a8708a616b9078",
-      "url": "https://www.nhl.com/news/oilers-ryan-nugent-hopkins-injured-after-being-struck-in-head-by-puck",
-      "fingerprint": "d72e3666e680afb5",
-      "title_norm": "nugent-hopkins leaves game, struck in head by puck",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-08T06:00:42.293729Z"
-    },
     {
       "key": "d41548f4219c6306e113fa8f",
       "url": "https://www.nhl.com/news/vancouver-canucks-edmonton-oilers-game-recap-november-7-2026",
