@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T09:30:44.749823Z",
+  "updated_at": "2026-12-08T09:45:40.827016Z",
   "seen": [
     {
       "key": "39b5a9e2b24eaaffb4a762e8",
@@ -19982,6 +19982,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T07:15:46.514498Z"
+    },
+    {
+      "key": "5f64314e8804f91e8a70c8bf",
+      "url": "https://www.nhl.com/news/columbus-blue-jackets-tampa-bay-lightning-game-recap-december-7-2026",
+      "fingerprint": "8120a3f407830c8c",
+      "title_norm": "greaves stops 35, jackets top lightning in shootout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-08T09:45:40.746828Z"
     }
   ],
   "known_sources": [
