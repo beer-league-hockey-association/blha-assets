@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T21:45:35.895074Z",
+  "updated_at": "2026-12-08T22:00:54.248549Z",
   "seen": [
-    {
-      "key": "e31710ee8a8c72dd01a39a70",
-      "url": "https://www.dailyfaceoff.com/players/news/anthony-mantha/2151",
-      "fingerprint": "8059838b9caa39c8",
-      "title_norm": "anthony mantha (njd) — mantha (throat) will not play on sunday and will \"miss some time.\"",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T22:00:38.333099Z"
-    },
-    {
-      "key": "34f34af675d77cbb6e4e3bea",
-      "url": "https://www.dailyfaceoff.com/players/news/morgan-rielly/1935",
-      "fingerprint": "dff450795e53b340",
-      "title_norm": "morgan rielly (tor) — rielly (lower body) will not play on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T22:00:38.721453Z"
-    },
-    {
-      "key": "9b0c012ad6f034ec0a5a4355",
-      "url": "https://www.dailyfaceoff.com/players/news/cale-makar/2788",
-      "fingerprint": "8435004154f49405",
-      "title_norm": "cale makar (col) — makar (undisclosed) left practice early as a precaution.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T22:00:39.077376Z"
-    },
-    {
-      "key": "4e3d7a3670dd4f4db0bdec5d",
-      "url": "https://www.dailyfaceoff.com/players/news/chris-tanev/1494",
-      "fingerprint": "3770d5b24ed2a545",
-      "title_norm": "chris tanev (tor) — tanev (planned maintenance) will not play on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-08T22:00:39.112172Z"
-    },
     {
       "key": "5fd94213196b9f2c6924103c",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-morgan-rielly-chris-tanev-out-vs-devils",
