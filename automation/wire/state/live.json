@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T22:00:54.248549Z",
+  "updated_at": "2026-12-08T22:15:34.833649Z",
   "seen": [
     {
       "key": "5fd94213196b9f2c6924103c",
@@ -19952,6 +19952,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-08T21:45:35.829239Z"
+    },
+    {
+      "key": "f9144ec2539e6c84e0a02796",
+      "url": "https://www.dailyfaceoff.com/players/news/andrei-svechnikov/4787",
+      "fingerprint": "852ac224654c89b7",
+      "title_norm": "andrei svechnikov (car) — svechnikov (lower-body) will return vs. new york on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-08T22:15:34.748817Z"
     }
   ],
   "known_sources": [
