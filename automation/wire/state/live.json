@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T02:15:41.977524Z",
+  "updated_at": "2026-12-09T02:45:49.343681Z",
   "seen": [
-    {
-      "key": "595f907209df77ce6db42e65",
-      "url": "https://www.sportsnet.ca/nhl/article/scheifeles-winner-with-1-6-seconds-remaining-lifts-jets-over-lightning",
-      "fingerprint": "921e60c30a15ab6e",
-      "title_norm": "scheifele's winner with 1.6 seconds remaining lifts jets over lightning",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T02:45:31.783871Z"
-    },
-    {
-      "key": "a557b0fbc8da4b1d39898515",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-colton-sissons-leaves-with-injury-vs-devils",
-      "fingerprint": "b024972c96291a69",
-      "title_norm": "maple leafs' colton sissons leaves with injury vs. devils",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T02:45:32.073240Z"
-    },
     {
       "key": "321f6cbba8e73e024c11ea33",
       "url": "https://www.sportsnet.ca/nhl/article/devils-say-connor-hellebuyck-wont-play-in-return-to-winnipeg-vs-jets",
