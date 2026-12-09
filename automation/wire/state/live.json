@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T00:45:42.192964Z",
+  "updated_at": "2026-12-09T01:00:45.066613Z",
   "seen": [
     {
       "key": "0650bedd5a0e19b411454275",
@@ -19932,6 +19932,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-09T00:45:42.031388Z"
+    },
+    {
+      "key": "19aebc1b700d5299650d92fa",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/59f18637-3331-46d9-be75-96f37b2bcbe2",
+      "fingerprint": "8382bbfd400bc89c",
+      "title_norm": "oilers on sportsnet: edmonton vs. minnesota",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T01:00:44.679799Z"
+    },
+    {
+      "key": "3d8caa901f106a7b24de6795",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/7c49be6c-7ce7-4bd8-ac3c-e1be05ca4536",
+      "fingerprint": "273b925271b913d3",
+      "title_norm": "flames on sportsnet: calgary vs. nashville",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T01:00:44.996062Z"
     }
   ],
   "known_sources": [
