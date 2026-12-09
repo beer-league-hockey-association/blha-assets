@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T05:00:45.923465Z",
+  "updated_at": "2026-12-09T05:15:40.132193Z",
   "seen": [
-    {
-      "key": "b8e6a744889d459751178ac0",
-      "url": "https://www.nhl.com/news/rookie-watch-ducks-judd-caulfield-flyers-oliver-bonk-earning-trust",
-      "fingerprint": "1de31a068105fa92",
-      "title_norm": "rookie watch: caulfield earning trust with ducks",
-      "channel": "prospect-wire",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T05:15:31.481586Z"
-    },
-    {
-      "key": "0b8615d931f2919bfa267130",
-      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-november-9-2026",
-      "fingerprint": "9a5925b428f3107a",
-      "title_norm": "nhl nationally televised games for week of nov. 9",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T05:15:31.675938Z"
-    },
-    {
-      "key": "4b598de87f80ffe1d96e131d",
-      "url": "https://www.sportsnet.ca/nhl/article/farabees-complete-game-continues-to-shine-as-flames-rally-past-flyers",
-      "fingerprint": "1eb5f9a6e0a85631",
-      "title_norm": "farabee's complete game continues to shine as flames rally past flyers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T05:15:31.898765Z"
-    },
     {
       "key": "832826576d65363fbffe317b",
       "url": "https://www.sportsnet.ca/nhl/article/injuries-continue-to-pile-up-as-maple-leafs-fall-to-devils",
@@ -19982,6 +19952,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-09T04:30:39.386861Z"
+    },
+    {
+      "key": "5fdcbe36e9f0765f2911ed5a",
+      "url": "https://www.nhl.com/news/detroit-red-wings-seek-normalcy-following-larkin-edvinsson-drama",
+      "fingerprint": "2f603b2d1e9abcd3",
+      "title_norm": "wings seek normalcy after larkin, edvinsson drama",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T05:15:39.822950Z"
+    },
+    {
+      "key": "6c247f565be0008c8d90f962",
+      "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-top-seasons-by-players-over-40",
+      "fingerprint": "ca2670ef5bf2e0f7",
+      "title_norm": "rosen: best seasons by nhl players after turning 40",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T05:15:40.060794Z"
     }
   ],
   "known_sources": [
