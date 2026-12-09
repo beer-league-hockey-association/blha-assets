@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T17:15:49.330027Z",
+  "updated_at": "2026-12-09T17:30:40.099306Z",
   "seen": [
     {
       "key": "4b030046a08178887756b28f",
@@ -20002,6 +20002,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-09T17:15:49.237716Z"
+    },
+    {
+      "key": "6a75ca00bceff0e6a312e162",
+      "url": "https://www.dailyfaceoff.com/players/news/erik-cernak/2749",
+      "fingerprint": "b16735219ea19311",
+      "title_norm": "erik cernak (tbl) — cernak (illness) is expected to return vs. boston on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T17:30:39.998713Z"
     }
   ],
   "known_sources": [
