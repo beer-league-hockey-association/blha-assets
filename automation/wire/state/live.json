@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T22:15:34.653531Z",
+  "updated_at": "2026-12-09T22:30:46.187080Z",
   "seen": [
     {
       "key": "2d8c6b88eddc2f153099c6e9",
@@ -19942,6 +19942,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T22:15:34.619488Z"
+    },
+    {
+      "key": "1232dad0c6a0ad6adf6f1455",
+      "url": "https://www.sportsnet.ca/nhl/article/shanahan-not-going-to-let-anyone-or-anything-ruin-his-time-in-toronto",
+      "fingerprint": "3640421f9b33e07c",
+      "title_norm": "shanahan 'not going to let anyone or anything ruin' his time in toronto",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T22:30:46.135938Z"
     }
   ],
   "known_sources": [
