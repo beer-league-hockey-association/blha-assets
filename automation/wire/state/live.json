@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T02:45:49.343681Z",
+  "updated_at": "2026-12-09T03:01:02.732636Z",
   "seen": [
     {
       "key": "321f6cbba8e73e024c11ea33",
@@ -19912,6 +19912,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T01:30:54.726171Z"
+    },
+    {
+      "key": "005b744b72b8d77cee887ef5",
+      "url": "https://www.nhl.com/news/anaheim-ducks-ottawa-senators-game-recap-december-8-2026",
+      "fingerprint": "416b2ff568eaea5a",
+      "title_norm": "senators score five straight, pull away from ducks for 3rd win in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T03:01:02.535450Z"
+    },
+    {
+      "key": "1ad7099103b739a53b35546f",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-winnipeg-jets-game-recap-december-8-2026",
+      "fingerprint": "185ecd2cc2e3e1d9",
+      "title_norm": "scheifele, koepke each has two points, jets edge flyers to snap five-game skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T03:01:02.692866Z"
     }
   ],
   "known_sources": [
