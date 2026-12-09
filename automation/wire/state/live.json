@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T05:30:37.896814Z",
+  "updated_at": "2026-12-09T05:45:50.095043Z",
   "seen": [
-    {
-      "key": "832826576d65363fbffe317b",
-      "url": "https://www.sportsnet.ca/nhl/article/injuries-continue-to-pile-up-as-maple-leafs-fall-to-devils",
-      "fingerprint": "8e1a15ea98987d3a",
-      "title_norm": "injuries continue to pile up as maple leafs fall to devils",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T05:30:39.260838Z"
-    },
-    {
-      "key": "ee410961bc4ae8347c125d4f",
-      "url": "https://www.nhl.com/news/winnipeg-jets-feeling-good-after-a-tough-stretch-with-new-jersey-devils-due",
-      "fingerprint": "9e84fcb63065a7f1",
-      "title_norm": "jets 'feeling good' after a tough stretch with devils due",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T05:45:35.085026Z"
-    },
     {
       "key": "dfa732f06604e22325b7dbc0",
       "url": "https://www.nhl.com/news/philadelphia-flyers-calgary-flames-game-recap-november-8-2026",
@@ -19982,6 +19962,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T05:30:37.848440Z"
+    },
+    {
+      "key": "5e6d360cde88cd0768b2b4b8",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-fire-on-all-cylinders-in-dominant-win-over-wild",
+      "fingerprint": "9aacde3f409f0303",
+      "title_norm": "oilers fire on all cylinders in dominant win over wild",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T05:45:49.479604Z"
+    },
+    {
+      "key": "e061ab1b1212157cbd9bce5f",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-gift-win-to-golden-knights-with-self-inflicted-mistakes",
+      "fingerprint": "28b376ae53042029",
+      "title_norm": "canadiens gift win to golden knights with self-inflicted mistakes",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T05:45:49.728925Z"
+    },
+    {
+      "key": "47181607b5736cd76524bd47",
+      "url": "https://www.sportsnet.ca/nhl/article/backlund-farabee-ignite-flames-to-win-over-predators",
+      "fingerprint": "8b874813a65b42ee",
+      "title_norm": "backlund, farabee ignite flames to win over predators",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T05:45:50.036535Z"
     }
   ],
   "known_sources": [
