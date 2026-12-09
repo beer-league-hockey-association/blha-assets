@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T17:45:40.295750Z",
+  "updated_at": "2026-12-09T18:15:45.565836Z",
   "seen": [
-    {
-      "key": "b12a20335094c09ac650d26f",
-      "url": "https://www.dailyfaceoff.com/players/news/conor-garland/3791",
-      "fingerprint": "2028e2e41e3c44f7",
-      "title_norm": "conor garland (cbj) — garland (upper-body) is out vs. florida on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-09T18:00:47.959249Z"
-    },
-    {
-      "key": "b08c29366d266abf0a854b31",
-      "url": "https://theahl.com/news/griffins-shine-ahl-player-week",
-      "fingerprint": "9f6da20d8925dcb3",
-      "title_norm": "griffins' shine named ahl player of the week",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-09T18:00:48.218896Z"
-    },
     {
       "key": "9786a0e2f394f4fceca07ee2",
       "url": "https://www.nhl.com/news/topic/3-stars/gauthier-j-hughes-saros-named-nhl-3-stars-of-week-november-9-2026",
@@ -20012,6 +19992,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T17:45:40.244223Z"
+    },
+    {
+      "key": "b573df184da9ae56786bbe57",
+      "url": "https://www.nhl.com/news/nhl-in-asl-available-for-winter-classic-colorado-avalanche-utah-mammoth",
+      "fingerprint": "8803378cdfce668e",
+      "title_norm": "winter classic to again have nhl in asl telecast",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T18:15:45.371038Z"
+    },
+    {
+      "key": "c6b6806865ac7dd8d3d23a7e",
+      "url": "https://www.sportsnet.ca/nhl/article/10-reasons-behind-senators-storybook-surge",
+      "fingerprint": "05bf5726cff4c371",
+      "title_norm": "10 reasons behind senators' storybook surge",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T18:15:45.537388Z"
     }
   ],
   "known_sources": [
