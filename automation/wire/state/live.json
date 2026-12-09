@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T05:45:50.095043Z",
+  "updated_at": "2026-12-09T06:00:42.768401Z",
   "seen": [
     {
       "key": "dfa732f06604e22325b7dbc0",
@@ -19992,6 +19992,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T05:45:50.036535Z"
+    },
+    {
+      "key": "eeeb2ccb19c4690f04284f2c",
+      "url": "https://www.sportsnet.ca/nhl/article/backlund-leads-by-example-as-flames-right-ship-with-win-over-predators",
+      "fingerprint": "56a3b018c43a82f3",
+      "title_norm": "backlund leads by example as flames right ship with win over predators",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T06:00:42.726054Z"
     }
   ],
   "known_sources": [
