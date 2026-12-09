@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T17:00:43.675681Z",
+  "updated_at": "2026-12-09T17:15:49.330027Z",
   "seen": [
-    {
-      "key": "dc74af86365aa2050fffb8b2",
-      "url": "https://www.nhl.com/news/topic/global-series/global-series-finland-blog-berkly-catton",
-      "fingerprint": "71ea5b42230cb427",
-      "title_norm": "global series finland blog: berkly catton",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T17:15:39.515354Z"
-    },
-    {
-      "key": "350084aa12d6385d11dffd49",
-      "url": "https://www.dailyfaceoff.com/players/news/joshua-morrissey/2144",
-      "fingerprint": "ec58f2fd2d6a81ab",
-      "title_norm": "josh morrissey (wpg) — morrissey (upper-body) practiced in a regular jersey on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-09T17:15:39.829506Z"
-    },
-    {
-      "key": "688ac27fdee3ad003cae57fc",
-      "url": "https://www.nhl.com/news/new-jersey-devils-hellebuyck-will-not-start-against-winnipeg-jets",
-      "fingerprint": "117893d729deb02b",
-      "title_norm": "hellebuyck will not start for devils in winnipeg return",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T17:15:40.276804Z"
-    },
-    {
-      "key": "94574ac93acd6446950ade13",
-      "url": "https://www.nhl.com/news/gavin-mckenna-watch-connor-mcdavid-edmonton-oilers-await-toronto-maple-leafs-for-rematch",
-      "fingerprint": "0081a041841f2647",
-      "title_norm": "mckenna watch: mcdavid, oilers rematch await leafs",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T17:15:40.534954Z"
-    },
-    {
-      "key": "8764167b03da5bdf02eabbf7",
-      "url": "https://www.nhl.com/news/hockey-hall-of-fame-inductees-entertain-fans",
-      "fingerprint": "b7bfa9e8ff02b698",
-      "title_norm": "hockey hall of fame entertains at fan forum",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T17:15:40.552534Z"
-    },
-    {
-      "key": "3763828e9d8731a7817021f5",
-      "url": "https://www.dailyfaceoff.com/players/news/alberts-smits/38784",
-      "fingerprint": "e84645e3a01446d3",
-      "title_norm": "alberts smits (nyr) — smits is week-to-week with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-09T17:15:40.834112Z"
-    },
     {
       "key": "4b030046a08178887756b28f",
       "url": "https://www.dailyfaceoff.com/players/news/sean-durzi/27104",
@@ -20052,6 +19992,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-09T17:00:43.598044Z"
+    },
+    {
+      "key": "cacd666a31afe853ab55736b",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-9-2026",
+      "fingerprint": "0b86c6f7bff52d45",
+      "title_norm": "on tap: devils host wings, seek 9th straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T17:15:49.237716Z"
     }
   ],
   "known_sources": [
