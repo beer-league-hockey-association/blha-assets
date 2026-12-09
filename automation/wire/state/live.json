@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T03:01:02.732636Z",
+  "updated_at": "2026-12-09T03:15:42.255984Z",
   "seen": [
-    {
-      "key": "321f6cbba8e73e024c11ea33",
-      "url": "https://www.sportsnet.ca/nhl/article/devils-say-connor-hellebuyck-wont-play-in-return-to-winnipeg-vs-jets",
-      "fingerprint": "45278328d4ce65a9",
-      "title_norm": "devils say connor hellebuyck won't play vs. jets in return to winnipeg",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T03:15:36.043585Z"
-    },
-    {
-      "key": "755e60b3f645c7147091b24e",
-      "url": "https://www.nhl.com/news/new-jersey-devils-toronto-maple-leafs-game-recap-november-8-2026",
-      "fingerprint": "0446af01af3666c1",
-      "title_norm": "hellebuyck makes 23 saves, devils shut out maple leafs to win fifth straight",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T03:15:36.341847Z"
-    },
-    {
-      "key": "4be964cdca01f8cc9514373d",
-      "url": "https://www.sportsnet.ca/nhl/article/devils-beat-maple-leafs-as-hellebuyck-posts-shutout",
-      "fingerprint": "70dc899d68fc0057",
-      "title_norm": "devils beat maple leafs as hellebuyck posts shutout",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T03:15:36.619276Z"
-    },
     {
       "key": "1a34ff3fbfddcc07b528891d",
       "url": "https://www.sportsnet.ca/nhl/article/matt-coronato-scores-in-overtime-as-flames-beat-flyers",
@@ -19932,6 +19902,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-09T03:01:02.692866Z"
+    },
+    {
+      "key": "fe7fa97386bf6c5a19dba759",
+      "url": "https://www.sportsnet.ca/nhl/article/brady-tkachuk-has-third-hat-trick-panthers-roll-past-bruins",
+      "fingerprint": "9ea8a345828069ec",
+      "title_norm": "brady tkachuk has third hat trick, panthers roll past bruins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T03:15:42.041059Z"
+    },
+    {
+      "key": "91d23616cd3109fd6259087d",
+      "url": "https://www.nhl.com/news/vegas-golden-knights-montreal-canadiens-game-recap-december-8-2026",
+      "fingerprint": "d2845dc8c5aa7151",
+      "title_norm": "stone returns with goal, assist for golden knights in win against canadiens",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T03:15:42.213579Z"
     }
   ],
   "known_sources": [
