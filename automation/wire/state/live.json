@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T00:15:52.072108Z",
+  "updated_at": "2026-12-09T00:30:46.899206Z",
   "seen": [
-    {
-      "key": "589a175b8c696cb5f6a809fe",
-      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
-      "fingerprint": "d53fc336c9106151",
-      "title_norm": "jack roslovic (tor) — roslovic (lower body) is out day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-09T00:30:35.164144Z"
-    },
-    {
-      "key": "6c15bc194ba4ec242e6942c7",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-roslovic-scratched-from-lineup-vs-devils-lettieri-in",
-      "fingerprint": "0081493728d3ee23",
-      "title_norm": "maple leafs' roslovic scratched from lineup vs. devils, lettieri in",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T00:30:35.618684Z"
-    },
     {
       "key": "c5eaf32e19dd466c4021595c",
       "url": "https://www.sportsnet.ca/nhl/video/hockey-hall-of-fame-class-of-26-inductees-receive-jackets",
