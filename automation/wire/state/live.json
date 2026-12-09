@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T22:45:37.116790Z",
+  "updated_at": "2026-12-09T23:00:55.352912Z",
   "seen": [
-    {
-      "key": "a5c625be02efd30650a83264",
-      "url": "https://www.sportsnet.ca/nhl/video/kypreos-devils-statement-on-hellebuyck-insults-our-intelligence",
-      "fingerprint": "042fed84d80d65ea",
-      "title_norm": "kypreos: devils' statement on hellebuyck 'insults our intelligence'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T23:00:44.012882Z"
-    },
     {
       "key": "62dddaf0c61e039cba6f617a",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-waiver-wire-pickups-2026-2027-season",
@@ -19942,6 +19932,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T22:30:46.135938Z"
+    },
+    {
+      "key": "b5887a2e8067e15ca0f11815",
+      "url": "https://www.dailyfaceoff.com/players/news/mason-marchment/2855",
+      "fingerprint": "9c220d7e19a6f25c",
+      "title_norm": "mason marchment (sjs) — marchment (lower-body) is a game-time decision in los angeles on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T23:00:54.257573Z"
+    },
+    {
+      "key": "160c12e60ebccd4d178845db",
+      "url": "https://www.nhl.com/news/road-to-the-nhl-winter-classic-colorado-utah-episode-1-premieres-december-9-2026",
+      "fingerprint": "ac772c9a15ee17c9",
+      "title_norm": "'road to the winter classic' premieres in u.s., canada",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T23:00:54.603155Z"
+    },
+    {
+      "key": "2c2e6c52688b076e264e6844",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-leaders-for-2026-27-season",
+      "fingerprint": "958b9d07acb4c348",
+      "title_norm": "edge: stamkos has fastest skating speed of season",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T23:00:54.962247Z"
+    },
+    {
+      "key": "d4242450bc5d6b3bb27255a2",
+      "url": "https://www.sportsnet.ca/nhl/article/red-wings-edvinsson-to-make-season-debut-vs-devils",
+      "fingerprint": "9f9c0f8a9f932031",
+      "title_norm": "red wings' edvinsson to make season debut vs. devils",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T23:00:55.325077Z"
     }
   ],
   "known_sources": [
