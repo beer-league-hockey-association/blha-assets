@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T06:15:48.217213Z",
+  "updated_at": "2026-12-09T10:00:55.501730Z",
   "seen": [
-    {
-      "key": "dfa732f06604e22325b7dbc0",
-      "url": "https://www.nhl.com/news/philadelphia-flyers-calgary-flames-game-recap-november-8-2026",
-      "fingerprint": "eede80a88126d905",
-      "title_norm": "coronato scores in ot, flames rally past flyers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T09:47:11.079565Z"
-    },
     {
       "key": "a31997eda0ea0fa67ae7125b",
       "url": "https://www.sportsnet.ca/nhl/article/cutter-gauthier-posts-third-hat-trick-this-month-ducks-beat-penguins",
