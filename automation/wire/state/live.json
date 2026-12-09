@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T04:15:56.855292Z",
+  "updated_at": "2026-12-09T04:30:39.516241Z",
   "seen": [
     {
       "key": "287da1b26d8e73c2bf03ae4a",
@@ -19972,6 +19972,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-09T04:15:56.784088Z"
+    },
+    {
+      "key": "1f6207952072f08a455a850b",
+      "url": "https://www.dailyfaceoff.com/players/news/mackie-samoskevich/31226",
+      "fingerprint": "a4920ae1d2af0f64",
+      "title_norm": "mackie samoskevich (sea) — samoskevich left tuesday's game vs. san jose with an upper-body injury and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T04:30:39.131345Z"
+    },
+    {
+      "key": "06e1fd696c048876990e8a52",
+      "url": "https://www.nhl.com/news/colorado-avalanche-st-louis-blues-game-recap-december-8-2026",
+      "fingerprint": "b0205b9bed250a37",
+      "title_norm": "snuggerud, blues end avalanche's winning streak at 8",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T04:30:39.386861Z"
     }
   ],
   "known_sources": [
