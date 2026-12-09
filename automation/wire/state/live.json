@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T05:15:40.132193Z",
+  "updated_at": "2026-12-09T05:30:37.896814Z",
   "seen": [
     {
       "key": "832826576d65363fbffe317b",
@@ -19972,6 +19972,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-09T05:15:40.060794Z"
+    },
+    {
+      "key": "d772aeca5ed5ab8ab222117e",
+      "url": "https://www.sportsnet.ca/nhl/article/scheifele-koepke-help-jets-snap-five-game-skid-with-win-over-slumping-flyers",
+      "fingerprint": "9af0a12f42ff6444",
+      "title_norm": "daws steps up with 37 saves as jets snap five-game skid with win over flyers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T05:30:37.848440Z"
     }
   ],
   "known_sources": [
