@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T04:30:39.516241Z",
+  "updated_at": "2026-12-09T05:00:45.923465Z",
   "seen": [
-    {
-      "key": "287da1b26d8e73c2bf03ae4a",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-brayden-yager-savours-first-nhl-goal-dream-come-true",
-      "fingerprint": "99e68ae0269cd634",
-      "title_norm": "jets' brayden yager savours first nhl goal: 'dream come true",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T05:00:45.546731Z"
-    },
     {
       "key": "b8e6a744889d459751178ac0",
       "url": "https://www.nhl.com/news/rookie-watch-ducks-judd-caulfield-flyers-oliver-bonk-earning-trust",
