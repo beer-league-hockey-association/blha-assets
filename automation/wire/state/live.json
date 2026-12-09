@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T00:30:46.899206Z",
+  "updated_at": "2026-12-09T00:45:42.192964Z",
   "seen": [
-    {
-      "key": "c5eaf32e19dd466c4021595c",
-      "url": "https://www.sportsnet.ca/nhl/video/hockey-hall-of-fame-class-of-26-inductees-receive-jackets",
-      "fingerprint": "ffcffda600f16ac2",
-      "title_norm": "hockey hall of fame class of '26 inductees receive jackets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T00:45:33.957342Z"
-    },
     {
       "key": "0650bedd5a0e19b411454275",
       "url": "https://www.sportsnet.ca/nhl/article/lightnings-brayden-point-exits-early-vs-jets",
@@ -19932,6 +19922,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-09T00:15:51.939167Z"
+    },
+    {
+      "key": "e165b07823f16a9f1736271b",
+      "url": "https://www.dailyfaceoff.com/players/news/mavrik-bourque/29958",
+      "fingerprint": "12230309d4d08050",
+      "title_norm": "mavrik bourque (nsh) — bourque (upper-body) will not play tuesday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T00:45:42.031388Z"
     }
   ],
   "known_sources": [
