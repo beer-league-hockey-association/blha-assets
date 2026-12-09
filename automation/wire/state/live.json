@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T04:00:45.915527Z",
+  "updated_at": "2026-12-09T04:15:56.855292Z",
   "seen": [
-    {
-      "key": "566140d68d4c092e4f975956",
-      "url": "https://www.nhl.com/news/hockey-hall-of-fame-class-talks-peskiest-opponents",
-      "fingerprint": "a963861577941b09",
-      "title_norm": "hockey hall of fame class talks peskiest opponents",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T04:15:32.466629Z"
-    },
-    {
-      "key": "2c11862de246f37d2f819c8f",
-      "url": "https://www.nhl.com/news/pittsburgh-penguins-anaheim-ducks-game-recap-november-8-2026",
-      "fingerprint": "106ddb90f8484222",
-      "title_norm": "gauthier scores third hat trick in five games, ducks defeat penguins",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T04:15:32.767142Z"
-    },
-    {
-      "key": "3b6dfa11efe20ca80486ff47",
-      "url": "https://www.sportsnet.ca/nhl/video/im-disappointed-but-i-understand-hellbuyck-on-not-starting-in-winnipeg",
-      "fingerprint": "594d484c5fb50c66",
-      "title_norm": "'i'm disappointed but i understand': hellebuyck on not starting in winnipeg",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T04:15:33.036750Z"
-    },
     {
       "key": "287da1b26d8e73c2bf03ae4a",
       "url": "https://www.sportsnet.ca/nhl/article/jets-brayden-yager-savours-first-nhl-goal-dream-come-true",
@@ -19982,6 +19952,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T04:00:45.858445Z"
+    },
+    {
+      "key": "88fdc540e36cd13222823bf7",
+      "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
+      "fingerprint": "b4b45ba165ecf375",
+      "title_norm": "mcdavid, oilers ease past wild for 5th win in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T04:15:56.463590Z"
+    },
+    {
+      "key": "ff3ff368fa538852799994e6",
+      "url": "https://www.nhl.com/news/nashville-predators-calgary-flames-game-recap-december-8-2026",
+      "fingerprint": "de86738a2b6e4093",
+      "title_norm": "coronato breaks tie in third, flames win high-scoring game with predators",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T04:15:56.784088Z"
     }
   ],
   "known_sources": [
