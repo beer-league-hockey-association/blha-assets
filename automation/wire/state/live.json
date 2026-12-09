@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T06:00:42.768401Z",
+  "updated_at": "2026-12-09T06:15:48.217213Z",
   "seen": [
     {
       "key": "dfa732f06604e22325b7dbc0",
@@ -20002,6 +20002,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T06:00:42.726054Z"
+    },
+    {
+      "key": "6428708b7fe0b1ffd8bbf482",
+      "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-recap-december-8-2026",
+      "fingerprint": "150907b668eeb5c5",
+      "title_norm": "smith's ot goal caps sharks rally past kraken",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T06:15:48.136347Z"
     }
   ],
   "known_sources": [
