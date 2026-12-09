@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T01:15:32.920196Z",
+  "updated_at": "2026-12-09T01:30:54.771248Z",
   "seen": [
-    {
-      "key": "0650bedd5a0e19b411454275",
-      "url": "https://www.sportsnet.ca/nhl/article/lightnings-brayden-point-exits-early-vs-jets",
-      "fingerprint": "045da5879a4b052c",
-      "title_norm": "lightning's brayden point exits early vs. jets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T01:30:33.265830Z"
-    },
     {
       "key": "781894ee2395d08e8d9b35b5",
       "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-scheifele-slaps-home-buzzer-beating-winner-vs-lightning",
@@ -19962,6 +19952,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-09T01:15:32.846954Z"
+    },
+    {
+      "key": "8d006c226d263fdad6a235bb",
+      "url": "https://www.sportsnet.ca/nhl/article/how-lekkerimaki-is-emerging-as-bright-spot-in-dismal-canucks-season",
+      "fingerprint": "e9f3cfbb89fdb027",
+      "title_norm": "how lekkerimaki is emerging as bright spot in dismal canucks season",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T01:30:54.726171Z"
     }
   ],
   "known_sources": [
