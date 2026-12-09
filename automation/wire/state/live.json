@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T20:00:40.663816Z",
+  "updated_at": "2026-12-09T20:15:40.939808Z",
   "seen": [
-    {
-      "key": "54346a702c45b323574a7ec5",
-      "url": "https://www.dailyfaceoff.com/players/news/dylan-guenther/34613",
-      "fingerprint": "ed8a70e33501abdf",
-      "title_norm": "dylan guenther (uta) — guenther (maintenance) missed practice on monday and is questionable for wednesday vs. vegas.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-09T20:15:37.910128Z"
-    },
-    {
-      "key": "18382e78fc8d3fa3aa9dcda1",
-      "url": "https://dobberprospects.com/2026/11/09/november-whl-report-prospects-leading-the-way",
-      "fingerprint": "0623811d06002d77",
-      "title_norm": "november whl report: prospects leading the way",
-      "channel": "prospect-wire",
-      "source_id": "dobber_prospects",
-      "tier": 2,
-      "seen_at": "2026-11-09T20:15:38.344176Z"
-    },
     {
       "key": "c6b221c4fda1d04a23aa7c64",
       "url": "https://www.sportsnet.ca/nhl/video/seravalli-discusses-devils-decision-to-sit-hellebuyck-vs-jets",
@@ -19942,6 +19922,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T19:15:51.879328Z"
+    },
+    {
+      "key": "d8b324bd8a034f917769dd8e",
+      "url": "https://www.dailyfaceoff.com/players/news/mavrik-bourque/29958",
+      "fingerprint": "fe82511a07a90627",
+      "title_norm": "mavrik bourque (nsh) — bourque (upper body) returned to practice on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T20:15:40.826539Z"
     }
   ],
   "known_sources": [
