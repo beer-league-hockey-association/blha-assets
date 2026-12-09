@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T20:30:42.961187Z",
+  "updated_at": "2026-12-09T20:45:39.604448Z",
   "seen": [
     {
       "key": "c9a54e590e7fa121d059b005",
@@ -19922,6 +19922,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-09T20:15:40.826539Z"
+    },
+    {
+      "key": "604dc4f850b0f50f451f0bd6",
+      "url": "https://www.sportsnet.ca/nhl/article/why-jason-robertson-is-thriving-through-contract-uncertainty",
+      "fingerprint": "4e5deb573175d67f",
+      "title_norm": "why jason robertson is thriving through contract uncertainty",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T20:45:39.475375Z"
     }
   ],
   "known_sources": [
