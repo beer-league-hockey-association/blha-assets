@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T15:30:57.002596Z",
+  "updated_at": "2026-12-09T15:45:41.413600Z",
   "seen": [
     {
       "key": "f7172fdcc83b25650727eed5",
@@ -19982,6 +19982,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T15:30:56.917300Z"
+    },
+    {
+      "key": "2e72c392a97e63f785829107",
+      "url": "https://www.dailyfaceoff.com/players/news/william-carrier/2704",
+      "fingerprint": "2a595410a379f67f",
+      "title_norm": "william carrier (car) — carrier (undisclosed) left tuesday's game vs. new york and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T15:45:41.306515Z"
     }
   ],
   "known_sources": [
