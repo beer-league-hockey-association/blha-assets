@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T19:00:47.215902Z",
+  "updated_at": "2026-12-09T19:15:51.914844Z",
   "seen": [
-    {
-      "key": "1f9f71955a428d15c1160b19",
-      "url": "https://www.dailyfaceoff.com/players/news/alexander-wennberg/2145",
-      "fingerprint": "79a08c45fb7cd68d",
-      "title_norm": "alexander wennberg (sjs) — wennberg (upper-body) will return vs. new york on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-09T19:15:39.126237Z"
-    },
     {
       "key": "50d21a121176bf6c307b50a8",
       "url": "https://www.dailyfaceoff.com/players/news/logan-mailloux/30862",
@@ -19982,6 +19972,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T19:00:47.156142Z"
+    },
+    {
+      "key": "5470a19e99270c7364504d4e",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-seeking-answers-for-demidov-discomfort",
+      "fingerprint": "6c8201b8e84ed772",
+      "title_norm": "canadiens seeking answers for demidov 'discomfort'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T19:15:51.879328Z"
     }
   ],
   "known_sources": [
