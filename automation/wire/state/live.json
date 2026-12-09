@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T10:00:55.501730Z",
+  "updated_at": "2026-12-09T10:30:47.081831Z",
   "seen": [
-    {
-      "key": "a31997eda0ea0fa67ae7125b",
-      "url": "https://www.sportsnet.ca/nhl/article/cutter-gauthier-posts-third-hat-trick-this-month-ducks-beat-penguins",
-      "fingerprint": "0b0781ac7f905bc5",
-      "title_norm": "nhl roundup: gauthier posts third hat trick this month, ducks beat penguins",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T10:15:38.572317Z"
-    },
-    {
-      "key": "45238d1da54e0315a01b466f",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-7-e3s1pm5",
-      "fingerprint": "e39bc8ac254d2e21",
-      "title_norm": "puzzling players: what do we do with these guys? | fantasy hockey week 7",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-09T10:15:38.821954Z"
-    },
     {
       "key": "7410970eb00b23828e028d6e",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-arber-xhekaj-finding-comfort-zone-in-depth-role",
