@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-08T23:45:47.031837Z",
+  "updated_at": "2026-12-09T00:00:47.277769Z",
   "seen": [
-    {
-      "key": "90d2972d51ed0435cfebe95c",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/be609dce-f9ec-438f-961f-a16ce9ed7109",
-      "fingerprint": "d1996fe5a647c724",
-      "title_norm": "flames on sportsnet: calgary vs. philadelphia",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T00:00:46.870961Z"
-    },
     {
       "key": "7cb722ecd11d23770028fb95",
       "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
@@ -19962,6 +19952,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-08T23:45:46.737139Z"
+    },
+    {
+      "key": "dd34bea71e0083992c311f95",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-ivan-demidov-out-vs-golden-knights-kaiden-guhle-in",
+      "fingerprint": "74cfa76ad67d54ae",
+      "title_norm": "canadiens' ivan demidov out vs. golden knights, kaiden guhle in",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T00:00:46.883864Z"
+    },
+    {
+      "key": "ec427bee095aabb13cc24f44",
+      "url": "https://www.sportsnet.ca/nhl/article/flyers-goalie-dan-vladar-out-2-4-weeks-martone-day-to-day-with-illness",
+      "fingerprint": "b772f4b80133aad5",
+      "title_norm": "flyers goalie dan vladar out 2-4 weeks, martone day-to-day with illness",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T00:00:47.222238Z"
     }
   ],
   "known_sources": [
