@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T10:30:47.081831Z",
+  "updated_at": "2026-12-09T13:30:45.082900Z",
   "seen": [
-    {
-      "key": "7410970eb00b23828e028d6e",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-arber-xhekaj-finding-comfort-zone-in-depth-role",
-      "fingerprint": "81adaa9fa2595689",
-      "title_norm": "canadiens' arber xhekaj finding comfort zone in depth role",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T13:15:36.459059Z"
-    },
     {
       "key": "05b7db31e797e87711becba0",
       "url": "https://www.flohockey.tv/collections/6752010-continue-watching/video",
