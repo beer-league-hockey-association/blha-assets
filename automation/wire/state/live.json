@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T16:00:57.850589Z",
+  "updated_at": "2026-12-09T16:15:41.577612Z",
   "seen": [
-    {
-      "key": "f7172fdcc83b25650727eed5",
-      "url": "https://audioboom.com/posts/8974947",
-      "fingerprint": "38a3934223ab7b89",
-      "title_norm": "week 7 pickups; gauthier for rocket?",
-      "channel": "media",
-      "source_id": "pod_nhl_fantasy_on_ice",
-      "tier": 2,
-      "seen_at": "2026-11-09T16:15:39.393496Z"
-    },
     {
       "key": "9494b91ce1f2185f239b13d0",
       "url": "https://www.dailyfaceoff.com/players/news/jonathan-marchessault2/2399",
@@ -20012,6 +20002,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-09T16:00:57.792046Z"
+    },
+    {
+      "key": "79c73e2e1f6a0d2189c45a79",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-9-2026",
+      "fingerprint": "9cc4be4cc81b6d97",
+      "title_norm": "status report: marchment questionable for sharks tonight",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T16:15:40.504073Z"
+    },
+    {
+      "key": "3dd743547fd4c19900514b13",
+      "url": "https://www.nytimes.com/athletic/7846306/2026/12/09/red-wings-prospects-bear-james-kiiskinen",
+      "fingerprint": "1e1016e95cf2ba89",
+      "title_norm": "top red wings prospects stepping up in grand rapids",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-09T16:15:40.942387Z"
+    },
+    {
+      "key": "d1a3b27effe7c59f05514dd1",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-pitlick/1649",
+      "fingerprint": "fc74151a387a940e",
+      "title_norm": "tyler pitlick (min) — pitlick has been reassigned to iowa (ahl).",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T16:15:41.201295Z"
+    },
+    {
+      "key": "5e6338695dc5c46354bf372b",
+      "url": "https://www.sportsnet.ca/nhl/article/what-happens-when-nhlers-get-asked-to-play-beer-league",
+      "fingerprint": "7fa8602b4093b0e2",
+      "title_norm": "what happens when nhlers get asked to play beer league?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T16:15:41.519293Z"
     }
   ],
   "known_sources": [
