@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T14:30:47.018218Z",
+  "updated_at": "2026-12-09T15:30:57.002596Z",
   "seen": [
-    {
-      "key": "05b7db31e797e87711becba0",
-      "url": "https://www.flohockey.tv/collections/6752010-continue-watching/video",
-      "fingerprint": "9f50b1796daefad1",
-      "title_norm": "how are 19-year-old chl prospects doing in the ahl?",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-09T15:30:36.903422Z"
-    },
     {
       "key": "f7172fdcc83b25650727eed5",
       "url": "https://audioboom.com/posts/8974947",
@@ -19982,6 +19972,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T14:30:46.946817Z"
+    },
+    {
+      "key": "be67b959611c2de20bd011e8",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-loan-forward-isaac-howard-to-ahl-bakersfield",
+      "fingerprint": "5aa617a575dc36d8",
+      "title_norm": "oilers loan forward isaac howard to ahl bakersfield",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T15:30:56.917300Z"
     }
   ],
   "known_sources": [
