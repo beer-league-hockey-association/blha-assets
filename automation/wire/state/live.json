@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T21:15:49.382471Z",
+  "updated_at": "2026-12-09T22:01:00.250595Z",
   "seen": [
     {
       "key": "2d8c6b88eddc2f153099c6e9",
@@ -19922,6 +19922,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-09T21:15:49.250876Z"
+    },
+    {
+      "key": "6006f6928f0629b361c5eefd",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-place-pastrnak-on-injured-reserve-call-up-steeves-on-emergency-basis",
+      "fingerprint": "0bb04b4dfaab3cc4",
+      "title_norm": "bruins place pastrnak on injured reserve, call up steeves on emergency basis",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T22:01:00.195610Z"
     }
   ],
   "known_sources": [
