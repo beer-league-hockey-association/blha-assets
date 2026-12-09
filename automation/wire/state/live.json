@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T03:30:41.488495Z",
+  "updated_at": "2026-12-09T04:00:45.915527Z",
   "seen": [
     {
       "key": "566140d68d4c092e4f975956",
@@ -19972,6 +19972,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T03:30:41.214257Z"
+    },
+    {
+      "key": "300bcd50c2f3aecd1e2918c3",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-cruise-past-wild-in-battle-of-wests-top-teams",
+      "fingerprint": "0f3902bf5c710bbb",
+      "title_norm": "oilers cruise past wild in battle of west's top teams",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T04:00:45.858445Z"
     }
   ],
   "known_sources": [
