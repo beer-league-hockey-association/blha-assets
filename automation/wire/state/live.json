@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T21:00:53.506476Z",
+  "updated_at": "2026-12-09T21:15:49.382471Z",
   "seen": [
-    {
-      "key": "4f9f93dc50350b90f540ffdb",
-      "url": "https://www.nhl.com/news/connor-hellebuyck-not-starting-against-jets-in-winnipeg-a-disappointment-scott-arniel-says",
-      "fingerprint": "779a9135ab033f40",
-      "title_norm": "arniel says hellebuyck 'just gave up on' jets",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T21:15:34.971308Z"
-    },
     {
       "key": "2d8c6b88eddc2f153099c6e9",
       "url": "https://www.dailyfaceoff.com/players/news/josh-manson/2400",
@@ -19922,6 +19912,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T20:45:39.475375Z"
+    },
+    {
+      "key": "9e45f9b991c275218a67fae4",
+      "url": "https://www.dailyfaceoff.com/players/news/tim-washe/32021",
+      "fingerprint": "4cc8673c3da4831f",
+      "title_norm": "tim washe (ana) — washe (hamstring/laceration) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T21:15:49.250876Z"
     }
   ],
   "known_sources": [
