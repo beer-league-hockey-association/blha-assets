@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T15:45:41.413600Z",
+  "updated_at": "2026-12-09T16:00:57.850589Z",
   "seen": [
     {
       "key": "f7172fdcc83b25650727eed5",
@@ -19992,6 +19992,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-09T15:45:41.306515Z"
+    },
+    {
+      "key": "199b4232c7b0f5df91ec4aa9",
+      "url": "https://www.dailyfaceoff.com/players/news/scott-wedgewood/1873",
+      "fingerprint": "4ef67526348297be",
+      "title_norm": "scott wedgewood (col) — wedgewood (lower-body) is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T16:00:57.438598Z"
+    },
+    {
+      "key": "1b3b376fe4e2d63e6cdbd694",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-pelech/2449",
+      "fingerprint": "13a8b7fb9f65ac45",
+      "title_norm": "adam pelech (nyi) — pelech (personal) missed practice on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T16:00:57.792046Z"
     }
   ],
   "known_sources": [
