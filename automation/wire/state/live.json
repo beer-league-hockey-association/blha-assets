@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T19:15:51.914844Z",
+  "updated_at": "2026-12-09T19:30:43.563503Z",
   "seen": [
-    {
-      "key": "50d21a121176bf6c307b50a8",
-      "url": "https://www.dailyfaceoff.com/players/news/logan-mailloux/30862",
-      "fingerprint": "7646b66dc03ed7ac",
-      "title_norm": "logan mailloux (stl) — mailloux (hand) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-09T19:30:39.671894Z"
-    },
-    {
-      "key": "c744e2664e97796c5897d0f3",
-      "url": "https://www.sportsnet.ca/nhl/article/arniel-blasts-devils-decision-not-to-play-hellebuyck-vs-jets-goalie-gave-up-on-us",
-      "fingerprint": "ef2a8c7d2ce9cbe3",
-      "title_norm": "arniel criticizes devils' decision not to play hellebuyck vs. jets: goalie 'gave up on us'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T19:30:39.954227Z"
-    },
     {
       "key": "c66f60f9775ef82bae491062",
       "url": "https://www.sportsnet.ca/nhl/article/spotlight-on-flames-defenceman-nemec-after-bahl-injury",
