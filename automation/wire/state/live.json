@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T20:15:40.939808Z",
+  "updated_at": "2026-12-09T20:30:42.961187Z",
   "seen": [
-    {
-      "key": "c6b221c4fda1d04a23aa7c64",
-      "url": "https://www.sportsnet.ca/nhl/video/seravalli-discusses-devils-decision-to-sit-hellebuyck-vs-jets",
-      "fingerprint": "49a983333d7bfba7",
-      "title_norm": "seravalli discusses devils' decision to sit hellebuyck vs. jets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T20:30:36.986816Z"
-    },
     {
       "key": "c9a54e590e7fa121d059b005",
       "url": "https://www.dailyfaceoff.com/players/news/kevin-fiala/2455",
