@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T16:45:48.438072Z",
+  "updated_at": "2026-12-09T17:00:43.675681Z",
   "seen": [
     {
       "key": "dc74af86365aa2050fffb8b2",
@@ -20022,6 +20022,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T16:15:41.519293Z"
+    },
+    {
+      "key": "ca16b68082c7093e2cf1b107",
+      "url": "https://www.sportsnet.ca/nhl/article/oh-brother-matthew-and-brady-tkachuk-on-a-tear-for-surging-panthers",
+      "fingerprint": "2d2c952825896d54",
+      "title_norm": "oh, brother: matthew and brady tkachuk on a tear for surging panthers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T17:00:43.100402Z"
+    },
+    {
+      "key": "be37f8cfb1f5beb1a4beb52a",
+      "url": "https://www.dailyfaceoff.com/players/news/evan-rodrigues/2620",
+      "fingerprint": "7347cdf42da776af",
+      "title_norm": "evan rodrigues (njd) — rodrigues (illness) will be out vs. detroit on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T17:00:43.348240Z"
+    },
+    {
+      "key": "157bf34c93c9fc6c4733d586",
+      "url": "https://www.dailyfaceoff.com/players/news/cody-glass/2785",
+      "fingerprint": "07aea2ab199874f8",
+      "title_norm": "cody glass (njd) — glass will be out week-to-week with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T17:00:43.598044Z"
     }
   ],
   "known_sources": [
