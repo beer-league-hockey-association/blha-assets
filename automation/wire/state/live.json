@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T03:15:42.255984Z",
+  "updated_at": "2026-12-09T03:30:41.488495Z",
   "seen": [
-    {
-      "key": "1a34ff3fbfddcc07b528891d",
-      "url": "https://www.sportsnet.ca/nhl/article/matt-coronato-scores-in-overtime-as-flames-beat-flyers",
-      "fingerprint": "e018af257c450722",
-      "title_norm": "matt coronato scores in overtime as flames beat flyers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T03:30:34.781101Z"
-    },
     {
       "key": "566140d68d4c092e4f975956",
       "url": "https://www.nhl.com/news/hockey-hall-of-fame-class-talks-peskiest-opponents",
@@ -19922,6 +19912,66 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-09T03:15:42.213579Z"
+    },
+    {
+      "key": "8a4292eb6c2188c4ec535d42",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
+      "fingerprint": "f408559213924038",
+      "title_norm": "edge stats: cole hutson's case for calder trophy",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T03:30:40.555006Z"
+    },
+    {
+      "key": "8ba21739d5474be808ad0fae",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-pittsburgh-penguins-game-recap-december-8-2026",
+      "fingerprint": "f34a9a0cc2d26681",
+      "title_norm": "calvert scores first two nhl goals, penguins recover to defeat blackhawks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T03:30:40.784823Z"
+    },
+    {
+      "key": "47534a4024c9d8361152e50a",
+      "url": "https://www.nhl.com/news/new-york-rangers-carolina-hurricanes-game-recap-december-8-2026",
+      "fingerprint": "16c8f47989a7856b",
+      "title_norm": "aho has three points, hurricanes shut out rangers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-09T03:30:41.140519Z"
+    },
+    {
+      "key": "2104c45c4498abbc9c4c8162",
+      "url": "https://www.sportsnet.ca/nhl/video/mcdavid-turns-on-the-jets-for-slick-breakaway-finish-to-inflate-oilers-lead",
+      "fingerprint": "da8ea19fe95de0b7",
+      "title_norm": "mcdavid turns on the jets for slick breakaway finish to inflate oilers' lead",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T03:30:41.187423Z"
+    },
+    {
+      "key": "635ac6d31fef0365ae930fc9",
+      "url": "https://www.sportsnet.ca/nhl/article/cozens-carries-senators-to-big-win-over-ducks-after-greer-comments",
+      "fingerprint": "a4b0f2157d033c9c",
+      "title_norm": "cozens carries senators to big win over ducks after greer comments",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T03:30:41.198101Z"
+    },
+    {
+      "key": "2f644d90f62b5804f538a13f",
+      "url": "https://www.sportsnet.ca/nhl/article/larkin-scores-first-with-canadiens-but-slump-continues-with-loss-to-vegas",
+      "fingerprint": "533fc9c2bd4e73b4",
+      "title_norm": "larkin scores first with canadiens, but slump continues with loss to vegas",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T03:30:41.214257Z"
     }
   ],
   "known_sources": [
