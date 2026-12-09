@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T19:30:43.563503Z",
+  "updated_at": "2026-12-09T20:00:40.663816Z",
   "seen": [
-    {
-      "key": "c66f60f9775ef82bae491062",
-      "url": "https://www.sportsnet.ca/nhl/article/spotlight-on-flames-defenceman-nemec-after-bahl-injury",
-      "fingerprint": "61eab720bd98c6ba",
-      "title_norm": "spotlight on flames defenceman nemec after bahl injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T19:45:40.611786Z"
-    },
-    {
-      "key": "ea9e26be11cc15204894fd74",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-chytil-willander-remain-out-with-injuries",
-      "fingerprint": "52e38bc5f5ba0a32",
-      "title_norm": "canucks' chytil, willander remain out with injuries",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-09T19:45:41.018599Z"
-    },
     {
       "key": "54346a702c45b323574a7ec5",
       "url": "https://www.dailyfaceoff.com/players/news/dylan-guenther/34613",
