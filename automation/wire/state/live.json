@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T18:45:46.227958Z",
+  "updated_at": "2026-12-09T19:00:47.215902Z",
   "seen": [
-    {
-      "key": "bd35bf468ed200a4593aa48f",
-      "url": "https://www.nhl.com/news/topic/global-series/global-series-finland-blog-jesperi-kotkaniemi-november-9-2026",
-      "fingerprint": "65c829e2a2e63465",
-      "title_norm": "global series finland blog: jesperi kotkaniemi",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T19:00:46.370002Z"
-    },
-    {
-      "key": "45f0c8df35cbb7c1b6258a77",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cutter-gauthier-anaheim-ducks-goal-scoring-2026-27",
-      "fingerprint": "68add50569fe9b58",
-      "title_norm": "edge stats: gauthier enters 'rocket' trophy race",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-09T19:00:46.639118Z"
-    },
     {
       "key": "1f9f71955a428d15c1160b19",
       "url": "https://www.dailyfaceoff.com/players/news/alexander-wennberg/2145",
@@ -19972,6 +19952,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T18:15:45.537388Z"
+    },
+    {
+      "key": "b011f438ef65ef49d4da420f",
+      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
+      "fingerprint": "243dcd8c32ea52ab",
+      "title_norm": "ivan demidov (mtl) — demidov's (undisclosed) return on thursday vs. anaheim is up in the air.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T19:00:46.540438Z"
+    },
+    {
+      "key": "93ef4843bb66d5fbe03a4101",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
+      "fingerprint": "d4d19dfdc5446ae7",
+      "title_norm": "mike matheson (mtl) — matheson (lower-body) has a chance to return vs. anaheim on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-09T19:00:46.789234Z"
+    },
+    {
+      "key": "a173ff0efaf94a7633fcd0fd",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-prospect-reschny-cant-wait-to-get-to-edmonton-for-world-juniors",
+      "fingerprint": "6d9f8e530fd8d053",
+      "title_norm": "flames prospect reschny 'can't wait' to get to edmonton for world juniors",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-09T19:00:47.156142Z"
     }
   ],
   "known_sources": [
