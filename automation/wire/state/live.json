@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-09T23:00:55.352912Z",
+  "updated_at": "2026-12-10T00:00:45.906835Z",
   "seen": [
     {
       "key": "62dddaf0c61e039cba6f617a",
@@ -19972,6 +19972,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-09T23:00:55.325077Z"
+    },
+    {
+      "key": "30e17eda778b964e3ca04747",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/237f0d77-d989-4ed4-bb23-fc4eb6e23e7f",
+      "fingerprint": "4e58324a68ef24ca",
+      "title_norm": "nhl on sportsnet: red wings' edvinsson makes season debut vs. devils",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T00:00:45.879396Z"
     }
   ],
   "known_sources": [
