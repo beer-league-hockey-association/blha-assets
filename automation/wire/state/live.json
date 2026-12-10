@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T06:45:46.038848Z",
+  "updated_at": "2026-12-10T07:00:44.453283Z",
   "seen": [
     {
       "key": "08db619f8b2c39c64f351784",
@@ -19922,6 +19922,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-10T06:15:47.769145Z"
+    },
+    {
+      "key": "26858921ab7e36b625d7dfcd",
+      "url": "https://www.sportsnet.ca/nhl/article/sharks-celebrini-rips-kings-anderson-for-hit-on-smith",
+      "fingerprint": "697db1cd0f2f8b3e",
+      "title_norm": "sharks' celebrini rips kings' anderson for hit on smith",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T07:00:44.395015Z"
     }
   ],
   "known_sources": [
