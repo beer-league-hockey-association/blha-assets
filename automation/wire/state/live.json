@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T23:00:41.296980Z",
+  "updated_at": "2026-12-10T23:15:41.961472Z",
   "seen": [
-    {
-      "key": "b77d82fc3792ec9cc97c63bd",
-      "url": "https://www.nhl.com/news/2026-nhl-global-series-finland-great-opportunity-for-jani-nyman-seattle-kraken",
-      "fingerprint": "bd56eaadc1b2ed6f",
-      "title_norm": "global series finland 'great opportunity' for nyman",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-10T23:15:35.793489Z"
-    },
     {
       "key": "b61502ca413d3a32887124a2",
       "url": "https://www.sportsnet.ca/nhl/article/wild-could-keep-unsigned-quinn-hughes-past-trade-deadline-gm-says",
