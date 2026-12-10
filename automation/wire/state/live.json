@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T16:00:46.530213Z",
+  "updated_at": "2026-12-10T16:30:41.368848Z",
   "seen": [
-    {
-      "key": "ba0b40ac5888b6647fa40624",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-josh-morrissey-to-return-vs-devils",
-      "fingerprint": "8bf9b23d9544f863",
-      "title_norm": "jets' josh morrissey to return vs. devils",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T16:30:40.967745Z"
-    },
-    {
-      "key": "922deee886e418e290939e4a",
-      "url": "https://www.dailyfaceoff.com/players/news/linus-ullmark/2534",
-      "fingerprint": "6751bf0fc3a9288a",
-      "title_norm": "linus ullmark (ott) — ullmark (lower-body) will remain out vs. washington on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T16:30:41.345387Z"
-    },
     {
       "key": "e5bea9cd10a8a67a70958e7a",
       "url": "https://www.dailyfaceoff.com/players/news/samuel-honzek/37733",
@@ -19872,6 +19852,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-10T16:00:46.456346Z"
+    },
+    {
+      "key": "42b5b4ed9d734b6ebda13e9d",
+      "url": "https://www.dailyfaceoff.com/players/news/david-reinbacher/37747",
+      "fingerprint": "3e6177a47afcf768",
+      "title_norm": "david reinbacher (mtl) — reinbacher (illness) will be out vs. anaheim on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T16:30:40.890222Z"
+    },
+    {
+      "key": "d335dbda207bc9acbf368cdb",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
+      "fingerprint": "d1c94c603deee234",
+      "title_norm": "mike matheson (mtl) — matheson (lower-body) will draw back into the lineup vs. anaheim on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T16:30:41.260910Z"
     }
   ],
   "known_sources": [
