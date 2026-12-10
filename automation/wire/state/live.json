@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T18:00:55.811760Z",
+  "updated_at": "2026-12-10T18:15:47.998450Z",
   "seen": [
     {
       "key": "7503133fcaf6206d90f2a65f",
@@ -19822,6 +19822,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T17:46:08.665860Z"
+    },
+    {
+      "key": "73d8c6b455f04d478f0860f9",
+      "url": "https://www.dailyfaceoff.com/players/news/eeli-tolvanen/2787",
+      "fingerprint": "c2382c5d79149751",
+      "title_norm": "eeli tolvanen (nyr) — tolvanen will miss the next 3-4 months with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T18:15:47.926836Z"
     }
   ],
   "known_sources": [
