@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T03:45:41.947894Z",
+  "updated_at": "2026-12-10T04:00:51.120449Z",
   "seen": [
-    {
-      "key": "a0a09958ab640f31fcdd3599",
-      "url": "https://www.nhl.com/news/hockey-hall-of-fame-2026-inductees-walk-the-red-carpet",
-      "fingerprint": "315024f4cecdfbe8",
-      "title_norm": "stories flow about class of 2026 before hall induction",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-10T04:00:36.714926Z"
-    },
     {
       "key": "78f13e0269c36d6388b2ea17",
       "url": "https://www.nhl.com/news/new-york-rangers-edmonton-oilers-game-recap-november-9-2026",
