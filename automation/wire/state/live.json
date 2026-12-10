@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T20:45:50.539391Z",
+  "updated_at": "2026-12-10T22:00:55.231562Z",
   "seen": [
-    {
-      "key": "71f98ee0572d07fdc1c69e54",
-      "url": "https://www.dailyfaceoff.com/players/news/trevor-van-riemsdyk/2383",
-      "fingerprint": "02e51a83aa275088",
-      "title_norm": "trevor van riemsdyk (pit) — van riemsdyk (lower-body) was a full participant in practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T22:00:40.919356Z"
-    },
-    {
-      "key": "96a5a600e5aea3ca9f867a5b",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-quarter-mark-report-few-bright-spots-in-dark-days-of-rebuild",
-      "fingerprint": "d6230b290a94f2c3",
-      "title_norm": "canucks quarter-mark report: few bright spots in dark days of rebuild",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T22:00:41.476481Z"
-    },
     {
       "key": "f5b4c3f8f5bb8c97ebaa5458",
       "url": "https://www.sportsnet.ca/nhl/article/nhl-to-explore-replay-assist-technology-for-officials",
