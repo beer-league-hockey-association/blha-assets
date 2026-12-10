@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T10:15:34.934660Z",
+  "updated_at": "2026-12-10T13:15:39.285338Z",
   "seen": [
     {
       "key": "7a643fa72b0a5adc8d585324",
@@ -19942,6 +19942,16 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-10T10:15:34.838976Z"
+    },
+    {
+      "key": "66ee5e3594b1e621471e1230",
+      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/a-hell-of-a-run",
+      "fingerprint": "6f08614c1deb1558",
+      "title_norm": "32 thoughts podcast: what's up with the maple leafs?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T13:15:39.226803Z"
     }
   ],
   "known_sources": [
