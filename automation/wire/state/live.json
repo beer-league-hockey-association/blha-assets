@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T16:30:41.368848Z",
+  "updated_at": "2026-12-10T16:45:43.662430Z",
   "seen": [
-    {
-      "key": "e5bea9cd10a8a67a70958e7a",
-      "url": "https://www.dailyfaceoff.com/players/news/samuel-honzek/37733",
-      "fingerprint": "cfb959947f97cd52",
-      "title_norm": "samuel honzek (cgy) — honzek (lower-body) was a full participant in practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T16:45:39.180453Z"
-    },
-    {
-      "key": "c97b1693065c936681a99045",
-      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
-      "fingerprint": "70ebfcab128888c5",
-      "title_norm": "jack roslovic (tor) — roslovic (lower-body) will be a game-time decision vs. colorado on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T16:45:39.449775Z"
-    },
-    {
-      "key": "4e8ebeee297f4ec4795af105",
-      "url": "https://www.sportsnet.ca/nhl/article/analyzing-whats-behind-alex-ovechkins-slow-start",
-      "fingerprint": "14d5a020a44f4837",
-      "title_norm": "analyzing what's behind alex ovechkin's slow start",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T16:45:39.833952Z"
-    },
-    {
-      "key": "7773f4f920365e22adc363d4",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-mccarron/2156",
-      "fingerprint": "0a238a6739c3f0b1",
-      "title_norm": "michael mccarron (min) — mccarron (undisclosed) will be a game-time decision vs. montreal on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T16:45:40.131970Z"
-    },
-    {
-      "key": "1724dd0c2bfac43cf82d5ebf",
-      "url": "https://www.dailyfaceoff.com/players/news/jared-spurgeon/1557",
-      "fingerprint": "0c368d2a7a9e34fe",
-      "title_norm": "jared spurgeon (min) — spurgeon (undisclosed) will be activated off ir and return in montreal on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T16:45:40.145647Z"
-    },
     {
       "key": "1a57c1cadd3f5df9f2a6c0b4",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-tanev-says-he-wants-to-play-more",
@@ -19872,6 +19822,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-10T16:30:41.260910Z"
+    },
+    {
+      "key": "46e2f6ca5501d61f50260a40",
+      "url": "https://www.dailyfaceoff.com/players/news/tyson-kozak/32822",
+      "fingerprint": "3d9aa6de4009b55b",
+      "title_norm": "tyson kozak (buf) — kozak (undisclosed) is an option vs. edmonton on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T16:45:42.638025Z"
+    },
+    {
+      "key": "78e78ceddde4c45046049405",
+      "url": "https://www.dailyfaceoff.com/players/news/mackie-samoskevich/31226",
+      "fingerprint": "4952131932cf5ddb",
+      "title_norm": "mackie samoskevich (sea) — samoskevich is out week-to-week with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T16:45:42.911692Z"
+    },
+    {
+      "key": "545ba563750561c023493107",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-mike-matheson-to-return-vs-ducks",
+      "fingerprint": "0291e587f9cb4646",
+      "title_norm": "canadiens' mike matheson to return vs. ducks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T16:45:43.182091Z"
+    },
+    {
+      "key": "cb76f6f538f7d13985fbb228",
+      "url": "https://www.dailyfaceoff.com/players/news/jonas-brodin/1740",
+      "fingerprint": "b18586d95cb17eda",
+      "title_norm": "jonas brodin (min) — brodin (lower-body) is out vs. columbus on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T16:45:43.568265Z"
     }
   ],
   "known_sources": [
