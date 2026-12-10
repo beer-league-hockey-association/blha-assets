@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T19:45:38.821712Z",
+  "updated_at": "2026-12-10T20:00:44.837461Z",
   "seen": [
-    {
-      "key": "962a697a90bdcab09efcb8ad",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-nhlpa-to-discuss-salary-cap-options-in-new-year",
-      "fingerprint": "acb7f8f67979fb16",
-      "title_norm": "nhl, nhlpa to discuss salary-cap options in new year",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T20:00:41.128021Z"
-    },
     {
       "key": "7e594619ae0a24ef84e89579",
       "url": "https://www.nhl.com/news/nhl-commissioner-gary-bettman-talks-possibility-of-russia-playing-in-next-world-cup-of-hockey",
