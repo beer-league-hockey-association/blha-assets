@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T03:15:47.956263Z",
+  "updated_at": "2026-12-10T03:30:43.445167Z",
   "seen": [
     {
       "key": "3afa3d137882b5171ca2fd73",
@@ -19972,6 +19972,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-10T03:00:41.934482Z"
+    },
+    {
+      "key": "29dd2c3bf2533d651796de10",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-dallas-stars-game-recap-december-9-2026",
+      "fingerprint": "cb77121708b0011d",
+      "title_norm": "oettinger gets nhl-leading 6th shutout for stars",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-10T03:30:43.323537Z"
     }
   ],
   "known_sources": [
