@@ -1,88 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T17:00:52.456695Z",
+  "updated_at": "2026-12-10T17:30:49.128139Z",
   "seen": [
-    {
-      "key": "49ef02f84aa4d8f1a540b17f",
-      "url": "https://www.dailyfaceoff.com/players/news/marco-kasper/36364",
-      "fingerprint": "83a79151c3658287",
-      "title_norm": "marco kasper (det) — kasper (upper-body) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T17:15:41.494243Z"
-    },
-    {
-      "key": "189aea19ecc02c0032ceed0b",
-      "url": "https://www.dailyfaceoff.com/players/news/cale-makar/2788",
-      "fingerprint": "3db8c404a6831729",
-      "title_norm": "cale makar (col) — makar (undisclosed) is expected to play vs. toronto on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T17:15:41.762225Z"
-    },
-    {
-      "key": "671863efc339c9c908557a32",
-      "url": "https://www.nhl.com/news/nikolaj-ehlers-global-series-finland-excited-to-see-family-represent-carolina-hurricanes",
-      "fingerprint": "f40c66388b4f7bea",
-      "title_norm": "global series finland 'easier' trip for ehlers family",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-10T17:15:42.002082Z"
-    },
-    {
-      "key": "909143757497da3628a77f57",
-      "url": "https://www.nhl.com/news/nhl-expands-media-rights-agreement-with-rtl-deutschland-for-free-to-air-coverage",
-      "fingerprint": "50987586a54f107d",
-      "title_norm": "nhl expands media rights deal with rtl deutschland",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-10T17:15:42.250115Z"
-    },
-    {
-      "key": "c83dc4e4d912c8751c3fc9b5",
-      "url": "https://www.dailyfaceoff.com/players/news/mason-appleton/4582",
-      "fingerprint": "81cdbe259f5d12d6",
-      "title_norm": "mason appleton (det) — appleton (undisclosed) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T17:15:42.620637Z"
-    },
-    {
-      "key": "2071a829be27beafc1d573b2",
-      "url": "https://www.nhl.com/news/2026-hockey-hall-of-fame-induction-speech-highlights",
-      "fingerprint": "5b2d0f8a72fc8ac3",
-      "title_norm": "2026 hall of fame induction speech highlights",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-10T17:30:45.742937Z"
-    },
-    {
-      "key": "685df0b51bfcd144775d7177",
-      "url": "https://www.dailyfaceoff.com/players/news/aleksander-barkov/2132",
-      "fingerprint": "7e4333a3dfdfa992",
-      "title_norm": "aleksander barkov (fla) — barkov (lower-body) is within two weeks of returning to the lineup.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T17:30:46.005545Z"
-    },
-    {
-      "key": "b815b2bad765e4947606c11a",
-      "url": "https://www.dailyfaceoff.com/players/news/brad-marchand/124",
-      "fingerprint": "99d9d818d97b1507",
-      "title_norm": "brad marchand (fla) — marchand (leg) is expected back within the next two weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T17:30:46.226881Z"
-    },
     {
       "key": "61bb1e6db968ba39d023b008",
       "url": "https://www.dailyfaceoff.com/players/news/alex-lyon/2873",
@@ -19872,6 +19792,76 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T17:00:52.396947Z"
+    },
+    {
+      "key": "81cf72dab5a51c2abddf430a",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
+      "fingerprint": "95b024bdfc789282",
+      "title_norm": "elias pettersson (van) — pettersson (upper-body) will participate in morning skate on thursday but remain out vs. nashville.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T17:30:47.691971Z"
+    },
+    {
+      "key": "8a9a09d22a0c41fa2b9f8b73",
+      "url": "https://www.dailyfaceoff.com/players/news/joshua-norris/28056",
+      "fingerprint": "78486484132df613",
+      "title_norm": "josh norris (buf) — norris (illness) will remain out vs. edmonton on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T17:30:47.952554Z"
+    },
+    {
+      "key": "3b0162f6f37ac11bd395ccf6",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-10-2026",
+      "fingerprint": "05f8e6ee552bca20",
+      "title_norm": "on tap: marchand, panthers host crosby, penguins",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-10T17:30:48.231292Z"
+    },
+    {
+      "key": "03db529416ba8b246cf9b6e4",
+      "url": "https://www.dailyfaceoff.com/players/news/brendan-gallagher/1791",
+      "fingerprint": "fb3931996a4ddcf9",
+      "title_norm": "brendan gallagher (van) — gallagher (lower-body) will partake in morning skate on thursday but will not return vs. nashville.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T17:30:48.515446Z"
+    },
+    {
+      "key": "28085f1a091fc132d3fdc997",
+      "url": "https://www.dailyfaceoff.com/players/news/william-borgen/4680",
+      "fingerprint": "c32865eea0b9e96c",
+      "title_norm": "will borgen (bos) — borgen (illness) is out vs. tampa bay on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T17:30:48.528849Z"
+    },
+    {
+      "key": "0e4b1d1c1ef93f4d54408212",
+      "url": "https://www.dailyfaceoff.com/players/news/tanner-jeannot/4695",
+      "fingerprint": "009967c7a30727a6",
+      "title_norm": "tanner jeannot (bos) — jeannot (illness) will be out vs. tampa bay on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T17:30:48.543305Z"
+    },
+    {
+      "key": "fb2ab4e30d9d159e46c94d1a",
+      "url": "https://audioboom.com/posts/8991245",
+      "fingerprint": "156556bea5a91eb2",
+      "title_norm": "devils' dominance; week 11 mailbag",
+      "channel": "media",
+      "source_id": "pod_nhl_fantasy_on_ice",
+      "tier": 2,
+      "seen_at": "2026-12-10T17:30:48.839713Z"
     }
   ],
   "known_sources": [
