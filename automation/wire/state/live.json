@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T20:00:44.837461Z",
+  "updated_at": "2026-12-10T20:15:46.018656Z",
   "seen": [
-    {
-      "key": "7e594619ae0a24ef84e89579",
-      "url": "https://www.nhl.com/news/nhl-commissioner-gary-bettman-talks-possibility-of-russia-playing-in-next-world-cup-of-hockey",
-      "fingerprint": "9e0da52c0dd29c8c",
-      "title_norm": "bettman: russia playing in next world cup still tbd",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-10T20:15:34.275292Z"
-    },
     {
       "key": "a419e1af486ca3fc805a0682",
       "url": "https://www.dailyfaceoff.com/players/news/noah-hanifin/2473",
@@ -19832,6 +19822,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-10T19:45:38.701817Z"
+    },
+    {
+      "key": "2dd09e0f2941889cbab1c63e",
+      "url": "https://www.dailyfaceoff.com/players/news/nicholas-robertson/29254",
+      "fingerprint": "c88456ba80936c29",
+      "title_norm": "nicholas robertson (pit) — robertson (lower-body) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T20:15:45.913623Z"
     }
   ],
   "known_sources": [
