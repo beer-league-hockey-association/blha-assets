@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T05:45:35.638791Z",
+  "updated_at": "2026-12-10T06:00:48.007706Z",
   "seen": [
     {
       "key": "bb992eba6057f8d74de24511",
@@ -19912,6 +19912,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T05:45:35.605130Z"
+    },
+    {
+      "key": "3aac77bf594dca0958787d6f",
+      "url": "https://www.nhl.com/news/san-jose-sharks-los-angeles-kings-game-recap-december-9-2026",
+      "fingerprint": "08aa64ca0bfe4c4c",
+      "title_norm": "byfield, laferriere each scores twice in kings win against sharks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-10T06:00:47.635298Z"
+    },
+    {
+      "key": "e6735adb0e672e0926e2e2d1",
+      "url": "https://www.sportsnet.ca/nhl/article/byfield-laferriere-have-3-point-games-to-power-kings-past-sharks",
+      "fingerprint": "a3b61e2227faca50",
+      "title_norm": "byfield, laferriere have 3-point games to power kings past sharks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T06:00:47.969294Z"
     }
   ],
   "known_sources": [
