@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T17:30:49.128139Z",
+  "updated_at": "2026-12-10T17:46:08.783063Z",
   "seen": [
-    {
-      "key": "61bb1e6db968ba39d023b008",
-      "url": "https://www.dailyfaceoff.com/players/news/alex-lyon/2873",
-      "fingerprint": "f8aee909a2c76841",
-      "title_norm": "alex lyon (buf) — lyon (upper-body) will travel with buffalo on their upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T17:45:39.948245Z"
-    },
-    {
-      "key": "c876654cccdc10dad3ae6f45",
-      "url": "https://www.dailyfaceoff.com/players/news/logan-mailloux/30862",
-      "fingerprint": "b07a45dc9f2fd5aa",
-      "title_norm": "logan mailloux (stl) — mailloux (hand) will make his season debut vs. detroit on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T17:45:40.255144Z"
-    },
     {
       "key": "d45435ddadc11e7220a58622",
       "url": "https://www.dailyfaceoff.com/players/news/colton-dach/32903",
@@ -19862,6 +19842,36 @@
       "source_id": "pod_nhl_fantasy_on_ice",
       "tier": 2,
       "seen_at": "2026-12-10T17:30:48.839713Z"
+    },
+    {
+      "key": "68c413024c69785b271a0bb0",
+      "url": "https://www.dailyfaceoff.com/players/news/jared-mccann/2488",
+      "fingerprint": "d67e6edbb1ee1999",
+      "title_norm": "jared mccann (sea) — mccann (lower-body) returned to practice in a non-contact jersey on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T17:46:07.873141Z"
+    },
+    {
+      "key": "74b7dd6eff8e3834712e14c2",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-gm-says-defenceman-zeev-buium-played-several-games-with-broken-leg",
+      "fingerprint": "89de6d6eb619f661",
+      "title_norm": "canucks gm says defenceman zeev buium played several games with broken leg",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T17:46:08.228160Z"
+    },
+    {
+      "key": "cda3a748100bee02ca8f4418",
+      "url": "https://www.sportsnet.ca/nhl/article/devils-are-nhls-hottest-team-not-just-because-of-connor-hellebuyck",
+      "fingerprint": "938598e2210b4440",
+      "title_norm": "devils are nhl's hottest team, not just because of connor hellebuyck",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T17:46:08.665860Z"
     }
   ],
   "known_sources": [
