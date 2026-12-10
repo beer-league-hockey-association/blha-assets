@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T19:00:45.104298Z",
+  "updated_at": "2026-12-10T19:15:37.443664Z",
   "seen": [
     {
       "key": "82bf733ff9f9d33ded4aa665",
@@ -19822,6 +19822,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-10T18:45:37.032818Z"
+    },
+    {
+      "key": "ddc9aa728d833e6503ab26ad",
+      "url": "https://www.dailyfaceoff.com/players/news/troy-terry/4645",
+      "fingerprint": "3fd7dea9146dd575",
+      "title_norm": "troy terry (ana) — terry is out week-to-week with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T19:15:36.906599Z"
+    },
+    {
+      "key": "955d7e37dc43ca8b3ac34507",
+      "url": "https://www.sportsnet.ca/nhl/article/rookie-viggo-bjorck-embracing-whirlwind-while-helping-fuel-jets",
+      "fingerprint": "26843955a966e9f7",
+      "title_norm": "rookie viggo bjorck embracing 'whirlwind' while helping fuel jets",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T19:15:37.382557Z"
     }
   ],
   "known_sources": [
