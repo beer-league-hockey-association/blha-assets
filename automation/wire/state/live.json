@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T06:30:52.415845Z",
+  "updated_at": "2026-12-10T06:45:46.038848Z",
   "seen": [
-    {
-      "key": "f6c14e5e2980c9e41e4133e6",
-      "url": "https://www.sportsnet.ca/nhl/article/stenberg-leads-sharks-past-islanders-in-shootout-to-stop-5-game-skid",
-      "fingerprint": "9c876744138928ed",
-      "title_norm": "stenberg leads sharks past islanders in shootout to stop 5-game skid",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T06:45:31.221126Z"
-    },
     {
       "key": "08db619f8b2c39c64f351784",
       "url": "https://www.sportsnet.ca/nhl/article/slow-start-dooms-canucks-in-loss-to-flyers",
