@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T01:15:41.070064Z",
+  "updated_at": "2026-12-10T02:31:00.237075Z",
   "seen": [
     {
       "key": "f726f24cb834aa405c919fe3",
@@ -19972,6 +19972,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-10T01:15:40.939831Z"
+    },
+    {
+      "key": "4cd57c080fc5a8b76e7bd441",
+      "url": "https://www.dailyfaceoff.com/players/news/mason-marchment/2855",
+      "fingerprint": "280e90f1716f5913",
+      "title_norm": "mason marchment (sjs) — marchment (lower-body) returns to the sharks lineup on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T02:31:00.171069Z"
     }
   ],
   "known_sources": [
