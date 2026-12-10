@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T20:15:46.018656Z",
+  "updated_at": "2026-12-10T20:30:44.188832Z",
   "seen": [
-    {
-      "key": "a419e1af486ca3fc805a0682",
-      "url": "https://www.dailyfaceoff.com/players/news/noah-hanifin/2473",
-      "fingerprint": "95c9e3559c356f8b",
-      "title_norm": "noah hanifin (vgk) — hanifin (undisclosed) is considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T20:30:39.780003Z"
-    },
-    {
-      "key": "e2b3fbd5bcfa400354cf196c",
-      "url": "https://www.sportsnet.ca/nhl/article/barkov-marchand-could-return-to-florida-lineup-within-two-weeks-maurice",
-      "fingerprint": "3793ca445e06da36",
-      "title_norm": "barkov, marchand could return to florida lineup 'within two weeks': maurice",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T20:30:40.740694Z"
-    },
     {
       "key": "ebd9a28670ddcafb6a1783af",
       "url": "https://www.nhl.com/news/topic/global-series/chance-to-be-in-native-finland-with-carolina-hurricanes-a-bonus-for-juuso-valimaki",
