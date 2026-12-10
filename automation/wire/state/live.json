@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T18:15:47.998450Z",
+  "updated_at": "2026-12-10T18:45:37.080405Z",
   "seen": [
-    {
-      "key": "7503133fcaf6206d90f2a65f",
-      "url": "https://www.dailyfaceoff.com/players/news/mats-zuccarello/1065",
-      "fingerprint": "49fb129fa7b321eb",
-      "title_norm": "mats zuccarello (lak) — zuccarello (upper-body) will return vs. nashville on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T18:45:35.203173Z"
-    },
-    {
-      "key": "7c39fb3465d8dbebce4b0a51",
-      "url": "https://www.sportsnet.ca/nhl/video/devils-hellebuyck-understands-respects-decision-to-sit-vs-jets",
-      "fingerprint": "785047fa8e9a33a5",
-      "title_norm": "devils' hellebuyck understands, respects decision to sit vs. jets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T18:45:35.521819Z"
-    },
     {
       "key": "ac698906860064cec23e9de6",
       "url": "https://theahl.com/news/road-to-the-hall-for-new-inductees-wound-through-ahl",
@@ -19832,6 +19812,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-10T18:15:47.926836Z"
+    },
+    {
+      "key": "069e01939e6ddbd82c080fb9",
+      "url": "https://www.dailyfaceoff.com/players/news/porter-martone/37366",
+      "fingerprint": "a046347da183f504",
+      "title_norm": "porter martone (phi) — martone (illness) has a chance to return vs. calgary on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T18:45:36.559628Z"
+    },
+    {
+      "key": "5d99fead0ce96b08b81dcb02",
+      "url": "https://www.dailyfaceoff.com/players/news/nate-schmidt/2093",
+      "fingerprint": "9c9a76677c1b3ba4",
+      "title_norm": "nate schmidt (uta) — schmidt (upper-body) is expected to return vs. st. louis on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T18:45:36.791764Z"
+    },
+    {
+      "key": "6ad70f19ad2603c5f2746960",
+      "url": "https://www.dailyfaceoff.com/players/news/jamie-drysdale/29756",
+      "fingerprint": "5b018398e2ce80b3",
+      "title_norm": "jamie drysdale (phi) — drysdale (maintenance) missed practice on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T18:45:37.032818Z"
     }
   ],
   "known_sources": [
