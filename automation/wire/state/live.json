@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T03:00:42.031761Z",
+  "updated_at": "2026-12-10T03:15:47.956263Z",
   "seen": [
-    {
-      "key": "7747c0b8d6961763209b0ac2",
-      "url": "https://www.sportsnet.ca/nhl/article/price-leads-2026-induction-class-into-hockey-hall-of-fame",
-      "fingerprint": "5bf710dd68dab55d",
-      "title_norm": "price leads 2026 induction class into hockey hall of fame",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T03:15:34.222295Z"
-    },
     {
       "key": "3afa3d137882b5171ca2fd73",
       "url": "https://www.sportsnet.ca/nhl/video/jets-disappointed-as-devils-choose-to-sit-hellebuyck-in-return",
