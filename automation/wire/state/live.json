@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T06:15:47.891451Z",
+  "updated_at": "2026-12-10T06:30:52.415845Z",
   "seen": [
-    {
-      "key": "bb992eba6057f8d74de24511",
-      "url": "https://www.nhl.com/news/new-york-islanders-san-jose-sharks-game-recap-november-9-2026",
-      "fingerprint": "1789fd658877194c",
-      "title_norm": "sharks win 8-round shootout to end 5-game slide",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-10T06:30:38.703074Z"
-    },
     {
       "key": "f6c14e5e2980c9e41e4133e6",
       "url": "https://www.sportsnet.ca/nhl/article/stenberg-leads-sharks-past-islanders-in-shootout-to-stop-5-game-skid",
