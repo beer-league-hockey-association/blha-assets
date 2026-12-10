@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T19:15:37.443664Z",
+  "updated_at": "2026-12-10T19:30:42.918310Z",
   "seen": [
-    {
-      "key": "82bf733ff9f9d33ded4aa665",
-      "url": "https://www.dailyfaceoff.com/players/news/parker-wotherspoon/3836",
-      "fingerprint": "fe88681027d75f79",
-      "title_norm": "parker wotherspoon (vgk) — wotherspoon (lower-body) was a full participant in practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T19:15:39.972053Z"
-    },
-    {
-      "key": "3fa77280f8139cc68b1a09cd",
-      "url": "https://www.dailyfaceoff.com/players/news/erik-b-1988-gustafsson/2550",
-      "fingerprint": "57d4eac145c343d8",
-      "title_norm": "erik gustafsson (lak) — gustafsson (undisclosed) missed tuesday's morning skate.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T19:15:40.195534Z"
-    },
-    {
-      "key": "ede1635809b1ce98a31c8cb7",
-      "url": "https://www.sportsnet.ca/nhl/article/hellebuyck-explains-why-he-wanted-to-leave-winnipeg",
-      "fingerprint": "9bf7bf09200fafe6",
-      "title_norm": "hellebuyck explains why he wanted to leave winnipeg",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T19:15:40.494116Z"
-    },
-    {
-      "key": "6e6a089f47e7d0a9156a0d2f",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-claim-cameron-crotty-off-waivers-from-wild",
-      "fingerprint": "21ffc211165ca06e",
-      "title_norm": "canucks claim cameron crotty off waivers from wild",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T19:30:36.180456Z"
-    },
     {
       "key": "962a697a90bdcab09efcb8ad",
       "url": "https://www.sportsnet.ca/nhl/article/nhl-nhlpa-to-discuss-salary-cap-options-in-new-year",
@@ -19842,6 +19802,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T19:15:37.382557Z"
+    },
+    {
+      "key": "8a03957567c65c053f8c030e",
+      "url": "https://www.dailyfaceoff.com/players/news/scott-wedgewood/1873",
+      "fingerprint": "b7b69fa9570048a0",
+      "title_norm": "scott wedgewood (col) — wedgewood (lower-body) is not likely to be an option on saturday vs. washington.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T19:30:41.924335Z"
+    },
+    {
+      "key": "7b89c6247497fb4969d989f3",
+      "url": "https://www.dailyfaceoff.com/players/news/fyodor-svechkov/34353",
+      "fingerprint": "95f1816168fe85e5",
+      "title_norm": "fedor svechkov (col) — svechkov (undisclosed) is expected to be available on saturday vs. washington.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T19:30:42.284022Z"
+    },
+    {
+      "key": "62a3d25ba049d7ce92c32dbb",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-notebook-players-feeling-good-about-finding-a-groove",
+      "fingerprint": "51629552fd1536b4",
+      "title_norm": "oilers notebook: players feeling good about finding a groove",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T19:30:42.853737Z"
     }
   ],
   "known_sources": [
