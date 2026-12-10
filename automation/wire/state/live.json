@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T00:00:45.906835Z",
+  "updated_at": "2026-12-10T01:15:41.070064Z",
   "seen": [
-    {
-      "key": "62dddaf0c61e039cba6f617a",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-waiver-wire-pickups-2026-2027-season",
-      "fingerprint": "de6f679acbfcdfa6",
-      "title_norm": "fantasy top 10 pickups for this week; new podcast",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-10T01:00:45.714857Z"
-    },
-    {
-      "key": "573dc2fe298c76c9fe050881",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/8e440888-dc8d-42bb-9a06-0892c0c45405",
-      "fingerprint": "f996ba09b46dcf51",
-      "title_norm": "monday night hockey on sportsnet: oilers vs. rangers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T01:00:46.096954Z"
-    },
     {
       "key": "f726f24cb834aa405c919fe3",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/3d4e23b2-2e22-4d27-8824-9bce640cd8ba",
@@ -19982,6 +19962,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T00:00:45.879396Z"
+    },
+    {
+      "key": "387298e37e4798aaf8bf5316",
+      "url": "https://www.nhl.com/news/pwhl-notebook-fourth-season-opens-with-vegas-vanguards-win",
+      "fingerprint": "f660bd42bf3897fa",
+      "title_norm": "pwhl notebook: fourth season opens with vegas win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-10T01:15:40.939831Z"
     }
   ],
   "known_sources": [
