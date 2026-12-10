@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T20:30:44.188832Z",
+  "updated_at": "2026-12-10T20:45:50.539391Z",
   "seen": [
-    {
-      "key": "ebd9a28670ddcafb6a1783af",
-      "url": "https://www.nhl.com/news/topic/global-series/chance-to-be-in-native-finland-with-carolina-hurricanes-a-bonus-for-juuso-valimaki",
-      "fingerprint": "cea5a3af15418b6b",
-      "title_norm": "being in finland with canes 'a bonus' for valimaki",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-10T20:45:38.188386Z"
-    },
-    {
-      "key": "326d2d836f5c100ec7ee9d84",
-      "url": "https://www.dailyfaceoff.com/players/news/erik-b-1988-gustafsson/2550",
-      "fingerprint": "eb713613e4b05319",
-      "title_norm": "erik gustafsson (lak) — gustafsson (undisclosed) is out vs. nashville and considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T20:45:38.626622Z"
-    },
     {
       "key": "71f98ee0572d07fdc1c69e54",
       "url": "https://www.dailyfaceoff.com/players/news/trevor-van-riemsdyk/2383",
@@ -19812,6 +19792,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-10T20:15:45.913623Z"
+    },
+    {
+      "key": "30c03f50bdadd231320a6019",
+      "url": "https://www.sportsnet.ca/nhl/article/finleys-nhl-debut-is-the-islanders-latest-glimpse-of-could-be-the-future",
+      "fingerprint": "93d3ed9ea24c946b",
+      "title_norm": "finley's nhl debut is the islanders' latest glimpse of could be the future",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T20:45:50.498587Z"
     }
   ],
   "known_sources": [
