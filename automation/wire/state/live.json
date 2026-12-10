@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T07:30:47.403882Z",
+  "updated_at": "2026-12-10T09:00:46.512033Z",
   "seen": [
     {
       "key": "7a643fa72b0a5adc8d585324",
@@ -19922,6 +19922,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T07:00:44.395015Z"
+    },
+    {
+      "key": "678958391d22159d154987b6",
+      "url": "https://www.sportsnet.ca/nhl/article/hischier-records-hat-trick-as-devils-rout-red-wings-for-ninth-straight-win",
+      "fingerprint": "097c463355e1b3dd",
+      "title_norm": "hischier records hat trick as devils rout red wings for ninth straight win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T09:00:46.453469Z"
     }
   ],
   "known_sources": [
