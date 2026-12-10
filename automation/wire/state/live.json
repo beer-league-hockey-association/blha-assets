@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T05:30:40.852166Z",
+  "updated_at": "2026-12-10T05:45:35.638791Z",
   "seen": [
-    {
-      "key": "ec760f594a642a82ce0ef027",
-      "url": "https://www.nhl.com/news/philadelphia-flyers-vancouver-canucks-game-recap-november-9-2026",
-      "fingerprint": "2d0a9b7dd42548dd",
-      "title_norm": "woll, flyers hold off canucks, snap three-game skid",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-10T05:45:28.654095Z"
-    },
-    {
-      "key": "e976a0a940c06bb5f6c82f86",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-fall-to-flyers-as-late-rally-comes-up-short-in-sixth-straight-loss",
-      "fingerprint": "eb2ec50844724a98",
-      "title_norm": "canucks fall to flyers as late rally comes up short in sixth straight loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T05:45:28.869629Z"
-    },
-    {
-      "key": "2964b90656e0a12e79f10711",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-jake-evans-being-evaluated-after-suffering-injury-during-practice",
-      "fingerprint": "eb6675ac094fd33d",
-      "title_norm": "canadiens' jake evans being evaluated after suffering injury during practice",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T05:45:29.099394Z"
-    },
     {
       "key": "bb992eba6057f8d74de24511",
       "url": "https://www.nhl.com/news/new-york-islanders-san-jose-sharks-game-recap-november-9-2026",
@@ -19932,6 +19902,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-10T05:15:35.557516Z"
+    },
+    {
+      "key": "b8f38c9124c7d6dc03ad0410",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-scoring-woes-continue-in-shutout-loss-to-stars",
+      "fingerprint": "742b6ba2c6a66ddd",
+      "title_norm": "maple leafs' scoring woes continue in shutout loss to stars",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-10T05:45:35.605130Z"
     }
   ],
   "known_sources": [
