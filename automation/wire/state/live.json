@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T18:45:37.080405Z",
+  "updated_at": "2026-12-10T19:00:45.104298Z",
   "seen": [
-    {
-      "key": "ac698906860064cec23e9de6",
-      "url": "https://theahl.com/news/road-to-the-hall-for-new-inductees-wound-through-ahl",
-      "fingerprint": "82c3d1df69a0228b",
-      "title_norm": "road to the hall for new inductees wound through ahl",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-10T19:00:42.378413Z"
-    },
-    {
-      "key": "72ffe771584378a3bd82a8c8",
-      "url": "https://www.dailyfaceoff.com/players/news/troy-terry/4645",
-      "fingerprint": "a46e0311d81417d0",
-      "title_norm": "troy terry (ana) — terry (hip) has a chance to return vs. nashville on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-10T19:00:42.632647Z"
-    },
     {
       "key": "82bf733ff9f9d33ded4aa665",
       "url": "https://www.dailyfaceoff.com/players/news/parker-wotherspoon/3836",
