@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T04:31:02.113090Z",
+  "updated_at": "2026-12-10T05:15:35.663131Z",
   "seen": [
     {
       "key": "4c50537ba3258124baf93043",
@@ -19922,6 +19922,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-10T03:30:43.323537Z"
+    },
+    {
+      "key": "18777fa080a15e7b3953be84",
+      "url": "https://www.nhl.com/news/simon-edvinsson-looks-sharp-in-return-despite-red-wings-loss-to-devils",
+      "fingerprint": "98b3e3e038e6851a",
+      "title_norm": "edvinsson looks sharp in return despite red wings loss",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-10T05:15:35.207618Z"
+    },
+    {
+      "key": "03b78cdaa456a9c3a28ec712",
+      "url": "https://www.nhl.com/news/brothers-aliaksei-and-ilya-protas-living-dream-as-washington-capitals-teammates",
+      "fingerprint": "5ae56c1f7c5f08de",
+      "title_norm": "protas brothers living dream as capitals teammates",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-10T05:15:35.391049Z"
+    },
+    {
+      "key": "9f294a0fa6614887885ee7c0",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/ahl-notebook-braeden-cootes-caleb-desnoyers-set-to-represent-canada-at-world-juniors",
+      "fingerprint": "afc29206e69fc54d",
+      "title_norm": "ahl notebook: cootes, desnoyers set for world juniors",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-10T05:15:35.557516Z"
     }
   ],
   "known_sources": [
