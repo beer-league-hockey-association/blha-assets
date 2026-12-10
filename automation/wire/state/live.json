@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T14:45:46.474446Z",
+  "updated_at": "2026-12-10T15:15:42.568181Z",
   "seen": [
     {
       "key": "32d8863f82034fea6722f515",
@@ -19942,6 +19942,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T13:15:39.226803Z"
+    },
+    {
+      "key": "0354f6e23887b9a7f24c90a5",
+      "url": "https://www.dailyfaceoff.com/players/news/lars-eller/840",
+      "fingerprint": "9e133526b0d46367",
+      "title_norm": "lars eller (fla) — eller (undisclosed) is not on the ice for morning skate on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T15:15:42.479649Z"
     }
   ],
   "known_sources": [
