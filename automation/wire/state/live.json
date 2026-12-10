@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T06:00:48.007706Z",
+  "updated_at": "2026-12-10T06:15:47.891451Z",
   "seen": [
     {
       "key": "bb992eba6057f8d74de24511",
@@ -19932,6 +19932,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T06:00:47.969294Z"
+    },
+    {
+      "key": "98de7e8ba3abf7548668dd1d",
+      "url": "https://www.nhl.com/news/rick-bowness-progressing-from-health-issue-won-t-coach-blue-jackets-on-thursday",
+      "fingerprint": "fada6ab44e507db4",
+      "title_norm": "bowness progressing, won't coach jackets tonight",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-10T06:15:47.769145Z"
     }
   ],
   "known_sources": [
