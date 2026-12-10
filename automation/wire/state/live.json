@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T02:31:00.237075Z",
+  "updated_at": "2026-12-10T03:00:42.031761Z",
   "seen": [
-    {
-      "key": "f726f24cb834aa405c919fe3",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/3d4e23b2-2e22-4d27-8824-9bce640cd8ba",
-      "fingerprint": "2948f7d2ed8ec279",
-      "title_norm": "monday night hockey on sportsnet: canucks vs. flyers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T03:00:39.779429Z"
-    },
     {
       "key": "7747c0b8d6961763209b0ac2",
       "url": "https://www.sportsnet.ca/nhl/article/price-leads-2026-induction-class-into-hockey-hall-of-fame",
@@ -19982,6 +19972,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-10T02:31:00.171069Z"
+    },
+    {
+      "key": "a6386ea91356002133485ad9",
+      "url": "https://www.nhl.com/news/detroit-red-wings-new-jersey-devils-game-recap-december-9-2026",
+      "fingerprint": "8e6ceae7cf788e64",
+      "title_norm": "hischier has hat trick, devils cruise past red wings for ninth straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-10T03:00:41.934482Z"
     }
   ],
   "known_sources": [
