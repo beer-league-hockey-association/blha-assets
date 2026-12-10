@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T07:00:44.453283Z",
+  "updated_at": "2026-12-10T07:30:47.403882Z",
   "seen": [
-    {
-      "key": "08db619f8b2c39c64f351784",
-      "url": "https://www.sportsnet.ca/nhl/article/slow-start-dooms-canucks-in-loss-to-flyers",
-      "fingerprint": "737abc894debfa24",
-      "title_norm": "slow start dooms canucks in loss to flyers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-10T07:15:35.380818Z"
-    },
     {
       "key": "7a643fa72b0a5adc8d585324",
       "url": "https://www.sportsnet.ca/nhl/article/evander-kane-signs-with-khls-sibir-novosibirsk",
