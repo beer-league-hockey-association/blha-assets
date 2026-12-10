@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T19:30:42.918310Z",
+  "updated_at": "2026-12-10T19:45:38.821712Z",
   "seen": [
     {
       "key": "962a697a90bdcab09efcb8ad",
@@ -19832,6 +19832,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T19:30:42.853737Z"
+    },
+    {
+      "key": "bafc5a0ef92cc654b5dc14ea",
+      "url": "https://www.dailyfaceoff.com/players/news/mavrik-bourque/29958",
+      "fingerprint": "7c785a2890638807",
+      "title_norm": "mavrik bourque (nsh) — bourque (upper-body) will be a game-time decision in vancouver on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-10T19:45:38.701817Z"
     }
   ],
   "known_sources": [
