@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T09:00:46.512033Z",
+  "updated_at": "2026-12-10T10:15:34.934660Z",
   "seen": [
     {
       "key": "7a643fa72b0a5adc8d585324",
@@ -19932,6 +19932,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-10T09:00:46.453469Z"
+    },
+    {
+      "key": "f98c4aebf6feaca3f9f2b386",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Trade-Talks-Week-11--Jet-Greaves-Holiday--Slip-Away-Holloway--and-More-e3tu38j",
+      "fingerprint": "83aa05a4e0ec7629",
+      "title_norm": "trade talks week 11 | jet greaves holiday, slip away holloway, and more",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-10T10:15:34.838976Z"
     }
   ],
   "known_sources": [
