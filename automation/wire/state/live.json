@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T19:45:36.995156Z",
+  "updated_at": "2026-12-11T20:00:40.340677Z",
   "seen": [
     {
       "key": "27d66eb7e85d180596e61645",
@@ -19732,6 +19732,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T19:15:50.527786Z"
+    },
+    {
+      "key": "a97319795544ce647f724c64",
+      "url": "https://www.nhl.com/news/maple-leafs-gavin-mckenna-could-return-against-golden-knights",
+      "fingerprint": "377759c59f7c286d",
+      "title_norm": "mckenna 'hopefully ready' to return for leafs tomorrow",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T20:00:40.266615Z"
     }
   ],
   "known_sources": [
