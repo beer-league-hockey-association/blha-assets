@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T17:15:37.946046Z",
+  "updated_at": "2026-12-11T17:30:46.846950Z",
   "seen": [
     {
       "key": "46271c20cb2ec5aed7e93749",
@@ -19692,6 +19692,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-11T17:15:37.844672Z"
+    },
+    {
+      "key": "f11013d57aa1c10d87713df3",
+      "url": "https://www.dailyfaceoff.com/players/news/anthony-mantha/2151",
+      "fingerprint": "e5c6e3371e861a1d",
+      "title_norm": "anthony mantha (njd) — mantha (throat) will return in boston on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T17:30:46.491928Z"
+    },
+    {
+      "key": "0a7e95b7361c301d791ce390",
+      "url": "https://www.dailyfaceoff.com/players/news/amadeus-lombardi/31074",
+      "fingerprint": "bda9fbdbdaab01d7",
+      "title_norm": "amadeus lombardi (njd) — lombardi (concussion) will return in boston on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T17:30:46.760371Z"
     }
   ],
   "known_sources": [
