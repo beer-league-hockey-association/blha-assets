@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T20:45:35.982599Z",
+  "updated_at": "2026-12-11T21:01:01.892802Z",
   "seen": [
-    {
-      "key": "27d66eb7e85d180596e61645",
-      "url": "https://www.dailyfaceoff.com/players/news/drew-doughty/744",
-      "fingerprint": "590a7e9f82972380",
-      "title_norm": "drew doughty (lak) — doughty (lower-body) missed practice on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T21:00:44.330314Z"
-    },
-    {
-      "key": "dcce52a71f26f0b987a59b7f",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-caufield-questions-late-slashing-call-maybe-they-should-have-to-answer",
-      "fingerprint": "ca7f2f43763eee36",
-      "title_norm": "canadiens' caufield questions late slashing call: 'maybe they should have to answer'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T21:00:44.911622Z"
-    },
     {
       "key": "309e564345585abf14d3825e",
       "url": "https://www.nhl.com/news/matvei-michkov-happy-with-philadelphia-flyers-amid-reports",
@@ -19782,6 +19762,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T20:45:35.901536Z"
+    },
+    {
+      "key": "b68968fabeb93cd690d3bc8b",
+      "url": "https://www.dailyfaceoff.com/players/news/gavin-mckenna/37717",
+      "fingerprint": "875a2cb719ac31ab",
+      "title_norm": "gavin mckenna (tor) — mckenna (upper-body) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T21:01:01.562861Z"
+    },
+    {
+      "key": "f7a7305df1bf0dde5c79ed40",
+      "url": "https://www.nhl.com/news/nhl-details-international-development-committee",
+      "fingerprint": "704bb0ce9b466010",
+      "title_norm": "nhl details international development committee",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T21:01:01.811284Z"
     }
   ],
   "known_sources": [
