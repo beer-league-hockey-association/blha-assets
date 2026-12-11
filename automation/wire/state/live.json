@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T22:00:49.153539Z",
+  "updated_at": "2026-12-11T22:15:36.465024Z",
   "seen": [
-    {
-      "key": "635e18ab78a930e24f93c324",
-      "url": "https://www.sportsnet.ca/nhl/article/cant-help-it-nathan-mackinnons-competitive-fire-still-raging-for-avalanche",
-      "fingerprint": "cec304ab4dc07ef5",
-      "title_norm": "'can't help it': nathan mackinnon's competitive fire still raging for avalanche",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T22:00:52.445763Z"
-    },
     {
       "key": "0e166d076e1e3ad21e044581",
       "url": "https://www.nhl.com/news/connor-bedard-says-blackhawks-have-100-percent-belief-in-jeff-blashill-as-coach",
@@ -19782,6 +19772,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T22:00:49.091095Z"
+    },
+    {
+      "key": "c6213d761f0cd10c2013ff22",
+      "url": "https://www.dailyfaceoff.com/players/news/robert-thomas/2810",
+      "fingerprint": "e5b35b4ddffe4fc6",
+      "title_norm": "robert thomas (stl) — thomas (lower-body) is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T22:15:35.967477Z"
+    },
+    {
+      "key": "cc61476df52cc8715ad6ec4f",
+      "url": "https://www.sportsnet.ca/nhl/article/hopefully-ready-to-go-mckenna-nears-return-as-maple-leafs-seek-boost",
+      "fingerprint": "54fe0cf5892e4f6e",
+      "title_norm": "gavin mckenna nears return as maple leafs seek offensive boost",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T22:15:36.157094Z"
+    },
+    {
+      "key": "ad7b8fad83981bf57035e48d",
+      "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-december-11-2026",
+      "fingerprint": "6fd270cd1b9a0eda",
+      "title_norm": "mackinnon returns to practice with avalanche",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T22:15:36.337372Z"
     }
   ],
   "known_sources": [
