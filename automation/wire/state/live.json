@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T19:00:43.406782Z",
+  "updated_at": "2026-12-11T19:15:50.568102Z",
   "seen": [
-    {
-      "key": "2483a2b85b79f6c29d7b9b5e",
-      "url": "https://www.dailyfaceoff.com/players/news/troy-terry/4645",
-      "fingerprint": "a149ffa34aad84b5",
-      "title_norm": "troy terry (ana) — terry (hip) will make his season debut on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T19:15:34.650129Z"
-    },
     {
       "key": "9357258c8577bd4fd127ec51",
       "url": "https://www.nhl.com/news/winnipeg-jets-hope-win-over-new-jersey-devils-brings-closure-to-connor-hellebuyck-saga",
@@ -19732,6 +19722,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-11T19:00:43.330797Z"
+    },
+    {
+      "key": "7d1f4b5af3c84e7710fdadea",
+      "url": "https://www.dailyfaceoff.com/players/news/danila-yurov/36363",
+      "fingerprint": "ca8a2b54fc9e2728",
+      "title_norm": "danila yurov (min) — yurov (upper-body) will return vs. winnipeg on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T19:15:49.951617Z"
+    },
+    {
+      "key": "61449b5352371538c886c3e0",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "1ed07edf1eb26761",
+      "title_norm": "patrick kane (chi) — kane (lower-body) has a chance to return on saturday vs. utah.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T19:15:50.239313Z"
+    },
+    {
+      "key": "c45a143f0d12cee5224f83a5",
+      "url": "https://www.sportsnet.ca/nhl/article/nhls-bog-meetings-mark-first-step-in-bettmans-transition-of-power",
+      "fingerprint": "bb567359b177fc16",
+      "title_norm": "nhl's bog meetings mark first step in bettman's transition of power",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T19:15:50.527786Z"
     }
   ],
   "known_sources": [
