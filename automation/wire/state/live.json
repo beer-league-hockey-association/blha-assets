@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T20:15:36.582141Z",
+  "updated_at": "2026-12-11T20:45:35.982599Z",
   "seen": [
     {
       "key": "27d66eb7e85d180596e61645",
@@ -19762,6 +19762,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T20:15:36.551765Z"
+    },
+    {
+      "key": "97cb9b271896c49f81c54e45",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
+      "fingerprint": "197e6f1ea270c8af",
+      "title_norm": "jordan kyrou (wsh) — kyrou (upper-body) returned to practice in a full-contact jersey on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T20:45:35.608071Z"
+    },
+    {
+      "key": "6e9696078d209232562e1715",
+      "url": "https://www.sportsnet.ca/nhl/article/four-thoughts-on-connor-mcdavids-brain-solving-slumping-scorers-and-more",
+      "fingerprint": "c39612c2086840d1",
+      "title_norm": "four thoughts: on connor mcdavid's brain, solving slumping scorers and more",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T20:45:35.901536Z"
     }
   ],
   "known_sources": [
