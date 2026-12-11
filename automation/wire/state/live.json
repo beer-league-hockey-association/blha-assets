@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T16:15:38.007574Z",
+  "updated_at": "2026-12-11T16:30:43.874160Z",
   "seen": [
     {
       "key": "b760ace44334be10812bb00b",
@@ -19712,6 +19712,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-11T16:15:37.910510Z"
+    },
+    {
+      "key": "975c315f56f9da7d6dd56c2e",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gavin-mckenna-practising-in-regular-jersey",
+      "fingerprint": "f6555d0f1cfb97e4",
+      "title_norm": "maple leafs' gavin mckenna practising in regular jersey",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T16:30:43.062813Z"
+    },
+    {
+      "key": "d83aa301808ea0bb32722f7e",
+      "url": "https://www.dailyfaceoff.com/players/news/alexandre-texier/4759",
+      "fingerprint": "cad3dca817f61a8e",
+      "title_norm": "alexandre texier (mtl) — texier (illness) missed practice on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T16:30:43.330205Z"
+    },
+    {
+      "key": "ce8c789475462eea33a9082a",
+      "url": "https://www.dailyfaceoff.com/players/news/william-carrier/2704",
+      "fingerprint": "b6c1402a00ab6994",
+      "title_norm": "william carrier (car) — carrier (undisclosed) will play vs. the islanders on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T16:30:43.536732Z"
+    },
+    {
+      "key": "2e4574a6fcc1e27b198a12b9",
+      "url": "https://www.sportsnet.ca/nhl/article/friday-four-what-players-outside-the-nhl-could-make-an-impact-this-season",
+      "fingerprint": "1da90f43ce7743db",
+      "title_norm": "friday four: which players outside the nhl could make an impact this season?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T16:30:43.811601Z"
     }
   ],
   "known_sources": [
