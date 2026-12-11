@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T05:00:54.677890Z",
+  "updated_at": "2026-12-11T05:15:38.036979Z",
   "seen": [
-    {
-      "key": "f6c2ca63a1f91e7294f57853",
-      "url": "https://www.nhl.com/news/topic/global-series/carolina-hurricanes-seattle-kraken-global-series-finland-perfect-time-for-taylor-hall-1000th-game",
-      "fingerprint": "e289eeffbf8781bb",
-      "title_norm": "hurricanes' hall goes global for 1,000th nhl game",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T05:15:30.560630Z"
-    },
-    {
-      "key": "817104deebaaac7a02a9a3d6",
-      "url": "https://www.sportsnet.ca/nhl/article/new-look-kadri-line-builds-momentum-in-avalanches-win-over-maple-leafs",
-      "fingerprint": "812a32f4f3f303f7",
-      "title_norm": "new-look kadri line builds momentum in avalanche's win over maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T05:15:30.831349Z"
-    },
     {
       "key": "55de24253b73e0168240fbad",
       "url": "https://www.sportsnet.ca/nhl/article/price-tribute-should-leave-lasting-impression-on-young-canadiens",
@@ -19772,6 +19752,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T05:00:54.640078Z"
+    },
+    {
+      "key": "a4f104984e4f0396299d7a04",
+      "url": "https://www.nhl.com/news/st-louis-blues-utah-mammoth-game-recap-december-10-2026",
+      "fingerprint": "1cc94900ac4060df",
+      "title_norm": "schmaltz scores in return, mammoth edge blues",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T05:15:37.310944Z"
+    },
+    {
+      "key": "7b8e3c7364b7ac794c9e42ee",
+      "url": "https://www.nhl.com/news/nashville-predators-vancouver-canucks-game-recap-december-10-2026",
+      "fingerprint": "ec640dfe429e59c9",
+      "title_norm": "o'reilly has 3 points, preds defeat skidding canucks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T05:15:37.688629Z"
+    },
+    {
+      "key": "1d07016d0ab4f169ebe6e711",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-caufield-searching-for-himself-as-goal-drought-continues",
+      "fingerprint": "09794fdec6de20a9",
+      "title_norm": "canadiens' caufield searching for himself as goal drought continues",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T05:15:37.974319Z"
     }
   ],
   "known_sources": [
