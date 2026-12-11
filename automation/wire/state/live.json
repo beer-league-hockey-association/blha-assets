@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T18:45:47.356757Z",
+  "updated_at": "2026-12-11T19:00:43.406782Z",
   "seen": [
-    {
-      "key": "c7dcd6d6e9884b816725df3d",
-      "url": "https://www.dailyfaceoff.com/players/news/ian-moore/31897",
-      "fingerprint": "c3b2a3420fc51749",
-      "title_norm": "ian moore (ana) — moore (lower body) could return by the end of the week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T19:00:40.873085Z"
-    },
-    {
-      "key": "9f79d238ed22eceb9a261773",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-have-problems-but-arent-this-bad",
-      "fingerprint": "888f76afe69819b8",
-      "title_norm": "maple leafs have problems, but aren't this bad",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T19:00:41.131596Z"
-    },
     {
       "key": "2483a2b85b79f6c29d7b9b5e",
       "url": "https://www.dailyfaceoff.com/players/news/troy-terry/4645",
@@ -19732,6 +19712,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-11T18:15:41.688714Z"
+    },
+    {
+      "key": "911ba35a03d77d69bc8e5853",
+      "url": "https://www.dailyfaceoff.com/players/news/lian-bichsel/36369",
+      "fingerprint": "22cc68be53be739f",
+      "title_norm": "lian bichsel (dal) — bichsel (lower-body) has a chance to return around christmas.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T19:00:42.848479Z"
+    },
+    {
+      "key": "fdcb82b9826bc5dfc350f863",
+      "url": "https://www.dailyfaceoff.com/players/news/trevor-van-riemsdyk/2383",
+      "fingerprint": "620fb8ad44e970e7",
+      "title_norm": "trevor van riemsdyk (pit) — van reimsdyk (upper-body) missed practice on friday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T19:00:43.330797Z"
     }
   ],
   "known_sources": [
