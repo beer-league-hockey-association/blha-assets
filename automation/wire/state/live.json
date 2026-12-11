@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T20:00:40.340677Z",
+  "updated_at": "2026-12-11T20:15:36.582141Z",
   "seen": [
     {
       "key": "27d66eb7e85d180596e61645",
@@ -19742,6 +19742,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-11T20:00:40.266615Z"
+    },
+    {
+      "key": "49c0753d5ce663c12fb29491",
+      "url": "https://www.dailyfaceoff.com/players/news/quentin-musty/35083",
+      "fingerprint": "275fb3423e8b0cd5",
+      "title_norm": "quentin musty (sjs) — musty (upper-body) will remain out week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T20:15:36.296413Z"
+    },
+    {
+      "key": "e5fb87386fdb7636895dc4b5",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-calling-up-top-prospect-ben-danford",
+      "fingerprint": "5c0a881569162f8a",
+      "title_norm": "maple leafs calling up top prospect ben danford",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T20:15:36.551765Z"
     }
   ],
   "known_sources": [
