@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T22:15:36.465024Z",
+  "updated_at": "2026-12-11T22:30:56.228919Z",
   "seen": [
-    {
-      "key": "0e166d076e1e3ad21e044581",
-      "url": "https://www.nhl.com/news/connor-bedard-says-blackhawks-have-100-percent-belief-in-jeff-blashill-as-coach",
-      "fingerprint": "30ebf037cd40df62",
-      "title_norm": "bedard: blackhawks believe in coach '100 percent'",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T22:21:37.042154Z"
-    },
     {
       "key": "a7df2e3f1a27e3a690eac2c8",
       "url": "https://www.dailyfaceoff.com/players/news/anthony-mantha/2151",
