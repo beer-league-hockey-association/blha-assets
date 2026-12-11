@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T04:15:36.964118Z",
+  "updated_at": "2026-12-11T04:30:45.946249Z",
   "seen": [
-    {
-      "key": "81b523035fb91178605b011b",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-fans-give-carey-price-a-heros-welcome-as-goalie-enters-ring-of-honour",
-      "fingerprint": "cf0c209b51256b06",
-      "title_norm": "canadiens fans give carey price a hero's welcome as goalie enters ring of honour",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T04:30:32.666720Z"
-    },
-    {
-      "key": "1704d7aa84658ddc70c22cc7",
-      "url": "https://www.sportsnet.ca/nhl/video/youve-given-me-a-home-price-thanks-canadiens-fans-after-hall-of-fame-nod",
-      "fingerprint": "4bc8a6641aae6d75",
-      "title_norm": "'you've given me a home': price thanks canadiens fans after hall of fame nod",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T04:30:32.866056Z"
-    },
     {
       "key": "f6c2ca63a1f91e7294f57853",
       "url": "https://www.nhl.com/news/topic/global-series/carolina-hurricanes-seattle-kraken-global-series-finland-perfect-time-for-taylor-hall-1000th-game",
@@ -19732,6 +19712,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T03:30:43.692768Z"
+    },
+    {
+      "key": "1443f811c5d54475c64cc40a",
+      "url": "https://www.dailyfaceoff.com/players/news/robert-thomas/2810",
+      "fingerprint": "df4475b0cd0c0d7e",
+      "title_norm": "robert thomas (stl) — thomas left thursday's game vs. utah with a lower-body injury and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T04:30:45.473420Z"
+    },
+    {
+      "key": "8435b64768c489a0a14ae51b",
+      "url": "https://www.nhl.com/news/buffalo-sabres-trade-ryan-mcleod-to-new-york-rangers-for-braden-schneider",
+      "fingerprint": "ebdc56dfe2f7dd4d",
+      "title_norm": "mcleod traded to rangers by sabres for schneider",
+      "channel": "nhl-transactions",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T04:30:45.477327Z"
+    },
+    {
+      "key": "031d5686afeb457b7a53fcc1",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-10-2026",
+      "fingerprint": "a22f346568f52020",
+      "title_norm": "status report: matheson back, demidov still out for habs",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T04:30:45.824209Z"
     }
   ],
   "known_sources": [
