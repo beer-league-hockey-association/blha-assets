@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T15:45:41.731367Z",
+  "updated_at": "2026-12-11T16:00:52.204962Z",
   "seen": [
     {
       "key": "fcde38a94184b0af8ea7f5bd",
@@ -19692,6 +19692,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-11T15:30:42.884756Z"
+    },
+    {
+      "key": "7636f3311fbcb688844b9706",
+      "url": "https://www.dailyfaceoff.com/players/news/gavin-mckenna/37717",
+      "fingerprint": "08870c01b0a5802e",
+      "title_norm": "gavin mckenna (tor) — mckenna (upper-body) returned to practice in a regular jersey on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T16:00:51.261681Z"
+    },
+    {
+      "key": "416dfa373e27eacf829c5a09",
+      "url": "https://apnews.com/article/islanders-future-quinn-finley-5f899402c2af559afc1bd87bc2ceae52",
+      "fingerprint": "bf9b0ab1b499ee31",
+      "title_norm": "finley's nhl debut is islanders' latest glimpse of their future",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-11T16:00:52.081770Z"
     }
   ],
   "known_sources": [
