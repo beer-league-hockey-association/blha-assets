@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T22:30:56.228919Z",
+  "updated_at": "2026-12-11T23:00:52.421176Z",
   "seen": [
-    {
-      "key": "a7df2e3f1a27e3a690eac2c8",
-      "url": "https://www.dailyfaceoff.com/players/news/anthony-mantha/2151",
-      "fingerprint": "cf283b17b402c0cc",
-      "title_norm": "anthony mantha (njd) — mantha (throat) has been placed on ltir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T22:45:37.354316Z"
-    },
     {
       "key": "44624cf6c856e6f211cd15fd",
       "url": "https://www.sportsnet.ca/nhl/article/blackhawks-gm-kyle-davidson-defends-coach-jeff-blashill-amid-slow-start",
