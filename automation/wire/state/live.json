@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T12:45:39.312702Z",
+  "updated_at": "2026-12-11T13:15:45.825247Z",
   "seen": [
-    {
-      "key": "bd1ab0dcee7cdb19dc5c9249",
-      "url": "https://dobberprospects.com/2026/11/11/november-qmjhl-report-undrafted-late-bloomers",
-      "fingerprint": "286bf6fb2fd699b9",
-      "title_norm": "november qmjhl report: undrafted, late bloomers",
-      "channel": "prospect-wire",
-      "source_id": "dobber_prospects",
-      "tier": 2,
-      "seen_at": "2026-11-11T13:15:33.853334Z"
-    },
     {
       "key": "b810fde5fcf4eba0ec0c9c97",
       "url": "https://www.dailyfaceoff.com/players/news/johnathan-kovacevic/28131",
@@ -19722,6 +19712,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T09:00:47.450829Z"
+    },
+    {
+      "key": "ebff4fa877f36cd675b0ffbd",
+      "url": "https://dobberprospects.com/2026/12/11/december-whl-report-drafted-prospects-leading-the-way",
+      "fingerprint": "3da4c1c7db923ae8",
+      "title_norm": "december whl report: drafted prospects leading the way",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-11T13:15:45.795779Z"
     }
   ],
   "known_sources": [
