@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T23:00:52.421176Z",
+  "updated_at": "2026-12-11T23:30:43.268884Z",
   "seen": [
-    {
-      "key": "44624cf6c856e6f211cd15fd",
-      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-gm-kyle-davidson-defends-coach-jeff-blashill-amid-slow-start",
-      "fingerprint": "174691578b61c82a",
-      "title_norm": "blackhawks gm kyle davidson defends coach jeff blashill amid slow start",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T23:30:38.289652Z"
-    },
     {
       "key": "979a27c114c88d75016552c9",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/af64a8ee-76cb-448e-83a9-f231b14faf82",
