@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T06:00:46.593130Z",
+  "updated_at": "2026-12-11T06:15:38.347750Z",
   "seen": [
-    {
-      "key": "088a2709e6f356450addcd51",
-      "url": "https://www.nhl.com/news/nashville-predators-los-angeles-kings-game-recap-november-10-2026",
-      "fingerprint": "8c4cb12e2d55dad6",
-      "title_norm": "forsberg scores twice, preds stay hot in shutout",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T06:15:35.921849Z"
-    },
     {
       "key": "615d6f58ed4fc872e7126a0d",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-fall-to-wild-in-ot-as-kaprizov-scores-winner",
