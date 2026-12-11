@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T16:00:52.204962Z",
+  "updated_at": "2026-12-11T16:15:38.007574Z",
   "seen": [
-    {
-      "key": "fcde38a94184b0af8ea7f5bd",
-      "url": "https://www.dailyfaceoff.com/players/news/louis-crevier/29897",
-      "fingerprint": "6fe8b2a622bbf753",
-      "title_norm": "louis crevier (buf) — crevier (undisclosed) will be a game-time decision vs. tampa bay on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T16:05:17.275443Z"
-    },
-    {
-      "key": "e8f5d368e185d9e4f94901e2",
-      "url": "https://www.sportsnet.ca/nhl/article/briere-says-flyers-have-no-plan-to-trade-michkov",
-      "fingerprint": "31704c357b9be2bb",
-      "title_norm": "briere says flyers have no plan to trade michkov",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T16:05:17.547891Z"
-    },
     {
       "key": "b760ace44334be10812bb00b",
       "url": "https://www.dailyfaceoff.com/players/news/zack-macewen/4489",
@@ -19712,6 +19692,26 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-11T16:00:52.081770Z"
+    },
+    {
+      "key": "1ea1e6499c82572a25523a33",
+      "url": "https://www.dailyfaceoff.com/players/news/oliver-ekman-larsson/1172",
+      "fingerprint": "a5cd1026afb747ba",
+      "title_norm": "oliver ekman-larsson (tor) — ekman-larsson (upper-body) returned to practice in a non-contact jersey on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T16:15:37.735961Z"
+    },
+    {
+      "key": "27c9b75f64daa52dc9f29b3c",
+      "url": "https://www.dailyfaceoff.com/players/news/jesper-bratt/2845",
+      "fingerprint": "2c3adc6f74696e7f",
+      "title_norm": "jesper bratt (njd) — bratt (upper-body) returned to practice on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T16:15:37.910510Z"
     }
   ],
   "known_sources": [
