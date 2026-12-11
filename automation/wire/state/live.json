@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T16:30:43.874160Z",
+  "updated_at": "2026-12-11T17:00:43.007190Z",
   "seen": [
-    {
-      "key": "b760ace44334be10812bb00b",
-      "url": "https://www.dailyfaceoff.com/players/news/zack-macewen/4489",
-      "fingerprint": "07b849fc2fbc3028",
-      "title_norm": "zack macewen (tor) — macewen (undisclosed) missed practice on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T16:46:39.946447Z"
-    },
     {
       "key": "b1b2742c4899acce83067daf",
       "url": "https://www.dailyfaceoff.com/players/news/bowen-byram/28523",
@@ -19752,6 +19742,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T16:30:43.811601Z"
+    },
+    {
+      "key": "3f8320402b82ef54004efe65",
+      "url": "https://www.dailyfaceoff.com/players/news/alex-iafallo/2888",
+      "fingerprint": "fa405cd530ce990b",
+      "title_norm": "alex iafallo (wpg) — iafallo (lower-body) was a full participant in friday's practice.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T17:00:42.914329Z"
     }
   ],
   "known_sources": [
