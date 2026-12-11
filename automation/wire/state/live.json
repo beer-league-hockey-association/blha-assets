@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T02:00:48.609875Z",
+  "updated_at": "2026-12-11T02:30:43.585787Z",
   "seen": [
-    {
-      "key": "7fc683ff98939db35c24ecd5",
-      "url": "https://www.sportsnet.ca/nhl/video/maple-leafs-roslovic-goes-five-hole-for-pretty-goal-vs-avalanche",
-      "fingerprint": "1f0bfab156181e33",
-      "title_norm": "maple leafs' roslovic goes five-hole for pretty goal vs. avalanche",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T02:30:40.462055Z"
-    },
     {
       "key": "66605694b5a27143a312fced",
       "url": "https://www.nhl.com/news/connor-hellebuyck-says-concerns-for-family-uncertain-career-path-led-to-winnipeg-jets-trade",
@@ -19702,6 +19692,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-11T02:00:48.526508Z"
+    },
+    {
+      "key": "6060844fdc9f8920649f56cf",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-bouchard-joins-nhl-elite-with-50th-point-of-season",
+      "fingerprint": "7e04c8882292f48b",
+      "title_norm": "oilers' bouchard joins nhl elite with 50th point of season",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T02:30:43.530008Z"
     }
   ],
   "known_sources": [
