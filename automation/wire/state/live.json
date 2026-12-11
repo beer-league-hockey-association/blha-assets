@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T15:15:42.355951Z",
+  "updated_at": "2026-12-11T15:30:43.010752Z",
   "seen": [
     {
       "key": "5122fc38e35f298fc8bc3c82",
@@ -19702,6 +19702,16 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-11T13:15:45.795779Z"
+    },
+    {
+      "key": "fb35dd1a62c5d7a577775e8d",
+      "url": "https://www.dailyfaceoff.com/players/news/tomas-hertl/2125",
+      "fingerprint": "51207a53eb63609d",
+      "title_norm": "tomas hertl (vgk) — hertl (upper-body) left thursday's game vs. ottawa and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T15:30:42.884756Z"
     }
   ],
   "known_sources": [
