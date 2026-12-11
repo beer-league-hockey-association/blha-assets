@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T01:00:41.973729Z",
+  "updated_at": "2026-12-11T01:30:42.213569Z",
   "seen": [
-    {
-      "key": "daf7600ef14824b4a9cee780",
-      "url": "https://www.sportsnet.ca/nhl/video/jets-mercer-spins-in-fires-home-perfect-shot-in-first-game-vs-devils",
-      "fingerprint": "a6b535b26f6f196f",
-      "title_norm": "jets' mercer spins in fires home perfect shot in first game vs. devils",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T01:30:36.923854Z"
-    },
     {
       "key": "085571308207fdfc3b19d5c3",
       "url": "https://www.sportsnet.ca/nhl/video/greig-caps-slick-senators-passing-play-with-backhand-finish",
