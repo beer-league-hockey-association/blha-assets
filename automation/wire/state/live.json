@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T06:30:43.009320Z",
+  "updated_at": "2026-12-11T06:45:39.533917Z",
   "seen": [
     {
       "key": "f72baf70a1b61dfdea3f22b3",
@@ -19732,6 +19732,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-11T06:00:46.558521Z"
+    },
+    {
+      "key": "19e1c478ba1f3de77f044004",
+      "url": "https://www.sportsnet.ca/nhl/article/rebuilding-canucks-fighting-for-positivity-as-losing-skid-hits-nine-games",
+      "fingerprint": "ce577efc6711b3ab",
+      "title_norm": "rebuilding canucks fighting for positivity as losing skid hits nine games",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T06:45:39.469489Z"
     }
   ],
   "known_sources": [
