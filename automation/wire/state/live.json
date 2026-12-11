@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T17:30:46.846950Z",
+  "updated_at": "2026-12-11T17:45:41.659209Z",
   "seen": [
-    {
-      "key": "46271c20cb2ec5aed7e93749",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
-      "fingerprint": "83d5326fd6de7206",
-      "title_norm": "mike matheson (mtl) — matheson (lower-body) will travel with montreal on their upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T17:45:39.086592Z"
-    },
-    {
-      "key": "ef12aa1306b54a3ea150b519",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-cousins-out-at-least-one-week-after-hit-from-capitals-chychrun",
-      "fingerprint": "d610919e0f6d8599",
-      "title_norm": "senators' cousins out at least one week after hit from capitals' chychrun",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T17:45:39.805408Z"
-    },
     {
       "key": "f9185d65196f7e7e3725f5b1",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-11-2026",
@@ -19712,6 +19692,56 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-11T17:30:46.760371Z"
+    },
+    {
+      "key": "b81c6d3ad715f801877f0cde",
+      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
+      "fingerprint": "d135ed4b562298d4",
+      "title_norm": "nikita kucherov (tbl) — kucherov (upper-body) returned to practice on friday but did not take part in line rushes.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T17:45:40.295883Z"
+    },
+    {
+      "key": "84516e0b258bf8b438565efc",
+      "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
+      "fingerprint": "a071b50627bea4c0",
+      "title_norm": "anthony cirelli (tbl) — cirelli (undisclosed) was a full participant in practice on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T17:45:40.543890Z"
+    },
+    {
+      "key": "53a6e1f0848bff1568eec937",
+      "url": "https://www.dailyfaceoff.com/players/news/gavin-mckenna/37717",
+      "fingerprint": "05ac7ed5816dee2b",
+      "title_norm": "gavin mckenna (tor) — mckenna (upper-body) is hopeful to return vs. vegas on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T17:45:40.820644Z"
+    },
+    {
+      "key": "aa0be8a75eaeebc0af4f70c0",
+      "url": "https://www.dailyfaceoff.com/players/news/evan-rodrigues/2620",
+      "fingerprint": "6b1c7f8f7035d8de",
+      "title_norm": "evan rodrigues (njd) — rodrigues (lower-body) will remain out vs. boston on saturday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T17:45:40.878526Z"
+    },
+    {
+      "key": "c2e184fdb770443e7d997d19",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-guhle-still-being-evaluated-wont-travel-to-columbus",
+      "fingerprint": "87234d80e3f046bf",
+      "title_norm": "canadiens' guhle still being evaluated, won't travel to columbus",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T17:45:41.329773Z"
     }
   ],
   "known_sources": [
