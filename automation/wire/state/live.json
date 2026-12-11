@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-10T23:45:35.877511Z",
+  "updated_at": "2026-12-11T00:15:43.338398Z",
   "seen": [
-    {
-      "key": "b61502ca413d3a32887124a2",
-      "url": "https://www.sportsnet.ca/nhl/article/wild-could-keep-unsigned-quinn-hughes-past-trade-deadline-gm-says",
-      "fingerprint": "09584828cdfc26cf",
-      "title_norm": "wild could keep unsigned quinn hughes past trade deadline, gm says",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T00:00:43.662081Z"
-    },
-    {
-      "key": "79b99c94da42c90d6b2f8b35",
-      "url": "https://www.dailyfaceoff.com/players/news/jake-evans/4708",
-      "fingerprint": "8868a950f0e7ecd2",
-      "title_norm": "jake evans (mtl) — evans (hand) will play tuesday vs. the wild.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T00:00:44.011846Z"
-    },
-    {
-      "key": "705e7b7de54ba2c64f3fc10d",
-      "url": "https://www.sportsnet.ca/nhl/article/hellebuyck-sends-mixed-message-to-jets-fans-seeking-closure",
-      "fingerprint": "72673790d76984b4",
-      "title_norm": "hellebuyck sends mixed message to jets fans seeking closure",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T00:00:44.579145Z"
-    },
-    {
-      "key": "7cb264f7892bea048fd65dc1",
-      "url": "https://www.nhl.com/news/hockey-hall-of-fame-candidates-for-2027-class",
-      "fingerprint": "6f1c974168005723",
-      "title_norm": "pavelski, brind'amour among hof candidates next year",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T00:15:36.041454Z"
-    },
-    {
-      "key": "aa12fbe6b9071e2e496c819d",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-mccarron/2156",
-      "fingerprint": "2b567ab2015abf14",
-      "title_norm": "michael mccarron (min) — mccarron (upper-body) will be in the wild lineup on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T00:15:36.330462Z"
-    },
     {
       "key": "9f19bddf75a47bf0f4aacd93",
       "url": "https://www.sportsnet.ca/nhl/article/jets-fans-give-hellebuyck-chilly-reception-in-return-to-winnipeg",
@@ -19772,6 +19722,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-10T23:45:35.771356Z"
+    },
+    {
+      "key": "ed5f38785084086f0b57a48d",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/15b764fd-b395-4406-a8c0-53d446648f11",
+      "fingerprint": "063b6ef5dfec984e",
+      "title_norm": "flames on sportsnet: calgary vs. new york islanders",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T00:15:43.304862Z"
     }
   ],
   "known_sources": [
