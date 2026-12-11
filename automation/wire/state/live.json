@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T01:45:44.206874Z",
+  "updated_at": "2026-12-11T02:00:48.609875Z",
   "seen": [
-    {
-      "key": "085571308207fdfc3b19d5c3",
-      "url": "https://www.sportsnet.ca/nhl/video/greig-caps-slick-senators-passing-play-with-backhand-finish",
-      "fingerprint": "53fa7860b376dc61",
-      "title_norm": "greig caps slick senators passing play with backhand finish",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T02:00:38.878845Z"
-    },
     {
       "key": "7fc683ff98939db35c24ecd5",
       "url": "https://www.sportsnet.ca/nhl/video/maple-leafs-roslovic-goes-five-hole-for-pretty-goal-vs-avalanche",
@@ -19702,6 +19692,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T01:45:44.185790Z"
+    },
+    {
+      "key": "6cbe6bbb9ea518c99b779aeb",
+      "url": "https://www.dailyfaceoff.com/players/news/kailer-yamamoto/2796",
+      "fingerprint": "e7b45be88d17efa2",
+      "title_norm": "kailer yamamoto (uta) — yamamoto (undisclosed) will return to the mammoth lineup on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T02:00:48.526508Z"
     }
   ],
   "known_sources": [
