@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T02:30:43.585787Z",
+  "updated_at": "2026-12-11T02:45:39.327471Z",
   "seen": [
     {
       "key": "66605694b5a27143a312fced",
@@ -19702,6 +19702,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T02:30:43.530008Z"
+    },
+    {
+      "key": "658856a99929623ecf34f6b6",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-kaiden-guhle-exits-vs-ducks-with-upper-body-injury",
+      "fingerprint": "89aa2a6556faa5d9",
+      "title_norm": "canadiens' kaiden guhle exits vs. ducks with upper-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T02:45:39.273041Z"
     }
   ],
   "known_sources": [
