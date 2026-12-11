@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T21:30:39.853869Z",
+  "updated_at": "2026-12-11T21:45:37.660414Z",
   "seen": [
     {
       "key": "635e18ab78a930e24f93c324",
@@ -19762,6 +19762,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-11T21:15:36.242968Z"
+    },
+    {
+      "key": "75b000bb715d3afa2847895b",
+      "url": "https://www.nhl.com/news/nhl-board-of-governors-excited-for-challenges-ahead-growth-of-league",
+      "fingerprint": "f6a3039544e810d4",
+      "title_norm": "bog excited for challenges ahead, plans for growth",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T21:45:37.549865Z"
     }
   ],
   "known_sources": [
