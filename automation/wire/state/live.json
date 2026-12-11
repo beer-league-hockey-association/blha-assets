@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T04:30:45.946249Z",
+  "updated_at": "2026-12-11T04:45:36.073729Z",
   "seen": [
     {
       "key": "f6c2ca63a1f91e7294f57853",
@@ -19742,6 +19742,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-11T04:30:45.824209Z"
+    },
+    {
+      "key": "4aa4ef6f77e31f4cab9e6f35",
+      "url": "https://www.sportsnet.ca/nhl/article/farabee-comes-close-to-making-flames-history-in-win-over-islanders",
+      "fingerprint": "9054bab2b122ea16",
+      "title_norm": "farabee comes close to making flames history in win over islanders",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T04:45:36.031156Z"
     }
   ],
   "known_sources": [
