@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T02:45:39.327471Z",
+  "updated_at": "2026-12-11T03:00:42.351964Z",
   "seen": [
-    {
-      "key": "66605694b5a27143a312fced",
-      "url": "https://www.nhl.com/news/connor-hellebuyck-says-concerns-for-family-uncertain-career-path-led-to-winnipeg-jets-trade",
-      "fingerprint": "006e79fe7369a06b",
-      "title_norm": "hellebuyck explains why he asked out of winnipeg",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T02:55:50.211432Z"
-    },
     {
       "key": "454c17de088d29c9110c9ec9",
       "url": "https://www.nhl.com/news/washington-capitals-ottawa-senators-game-recap-november-10-2026",
@@ -19712,6 +19702,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T02:45:39.273041Z"
+    },
+    {
+      "key": "63345c4d211fbdab0458fd96",
+      "url": "https://www.nhl.com/news/vegas-golden-knights-ottawa-senators-game-recap-december-10-2026",
+      "fingerprint": "81e2ed654648f3e1",
+      "title_norm": "burakovsky gets first goal with senators in win against golden knights",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T03:00:42.015309Z"
+    },
+    {
+      "key": "018ffcd8fe4207626704060c",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-recap-december-10-2026",
+      "fingerprint": "1cd5c73f6ba328af",
+      "title_norm": "connor has three points, jets top slumping blackhawks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T03:00:42.231417Z"
     }
   ],
   "known_sources": [
