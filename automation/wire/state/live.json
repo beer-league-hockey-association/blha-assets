@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T14:30:43.824214Z",
+  "updated_at": "2026-12-11T15:15:42.355951Z",
   "seen": [
-    {
-      "key": "674279444c92584c5d9abeef",
-      "url": "https://www.nhl.com/news/nhl-helps-erase-debt-in-recognition-of-veterans-day",
-      "fingerprint": "4ba9365438ea9d15",
-      "title_norm": "nhl, buffalo, vegas erase $1.5m of debt for veterans",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T15:03:00.306189Z"
-    },
     {
       "key": "5122fc38e35f298fc8bc3c82",
       "url": "https://www.dailyfaceoff.com/players/news/brock-faber/30792",
