@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T05:45:45.013148Z",
+  "updated_at": "2026-12-11T06:00:46.593130Z",
   "seen": [
     {
       "key": "088a2709e6f356450addcd51",
@@ -19762,6 +19762,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T05:15:37.974319Z"
+    },
+    {
+      "key": "640056e73c009c291e187bf7",
+      "url": "https://www.nhl.com/news/washington-capitals-seattle-kraken-game-recap-december-10-2026",
+      "fingerprint": "7b97b96b9fecaabf",
+      "title_norm": "jenner, hutson each scores twice, capitals cruise past kraken",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T06:00:46.558521Z"
     }
   ],
   "known_sources": [
