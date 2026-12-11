@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T03:15:40.317211Z",
+  "updated_at": "2026-12-11T03:30:44.078630Z",
   "seen": [
-    {
-      "key": "14ec33b331d94728c1e450d3",
-      "url": "https://www.sportsnet.ca/nhl/article/mercer-scores-twice-as-jets-beat-hellebuyck-less-devils",
-      "fingerprint": "47da73962dbdc5fe",
-      "title_norm": "mercer scores twice as jets beat hellebuyck-less devils",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T03:30:39.418466Z"
-    },
-    {
-      "key": "0818915ef5f6c069f0ccfed4",
-      "url": "https://www.sportsnet.ca/nhl/video/mercer-on-volume-of-jets-crowd-vs-devils-i-was-pumped-to-hear-it",
-      "fingerprint": "da41a5ffcdc3ba54",
-      "title_norm": "mercer on volume of jets' crowd vs. devils: 'i was pumped to hear it'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T03:30:39.671660Z"
-    },
     {
       "key": "6d99b68e49242421b6495001",
       "url": "https://www.nhl.com/news/florida-panthers-columbus-blue-jackets-game-recap-november-10-2026",
@@ -19732,6 +19712,76 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T03:15:39.821603Z"
+    },
+    {
+      "key": "42af7c064225eaac7bf821c1",
+      "url": "https://www.nhl.com/news/minnesota-wild-columbus-blue-jackets-game-recap-december-10-2026",
+      "fingerprint": "08780ce3c2142457",
+      "title_norm": "coyle gets 3 points, blue jackets defeat wild",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T03:30:42.764096Z"
+    },
+    {
+      "key": "a975729e81514ec247c1c1ea",
+      "url": "https://www.nhl.com/news/boston-bruins-tampa-bay-lightning-game-recap-december-10-2026",
+      "fingerprint": "38ea83c0f06ad78e",
+      "title_norm": "geekie, peterka help bruins pull away from bolts",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T03:30:43.098002Z"
+    },
+    {
+      "key": "2bdda5c6df652cd3d3baec3a",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/bcb26881-f7a1-4711-953b-fde2647e55e1",
+      "fingerprint": "0b595aff5a9d04e2",
+      "title_norm": "canucks on sportsnet: vancouver vs. nashville",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T03:30:43.455043Z"
+    },
+    {
+      "key": "784e108fad02cce837f3b061",
+      "url": "https://www.sportsnet.ca/nhl/article/mcdavid-scores-twice-as-oilers-beat-sabres-for-6th-straight-win",
+      "fingerprint": "4a39facf54a84c89",
+      "title_norm": "mcdavid scores twice as oilers beat sabres for 6th straight win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T03:30:43.468204Z"
+    },
+    {
+      "key": "44833607b90049371acda219",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-score-top-golden-knights-extend-win-streak-to-four",
+      "fingerprint": "e36c9d0c79773621",
+      "title_norm": "senators score top golden knights, extend win streak to four",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T03:30:43.481950Z"
+    },
+    {
+      "key": "b9c782bdd547c19ef83f0302",
+      "url": "https://www.sportsnet.ca/nhl/article/blues-thomas-exits-vs-mammoth-with-lower-body-injury",
+      "fingerprint": "065eca1debe9a4fe",
+      "title_norm": "blues' thomas exits vs. mammoth with lower-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T03:30:43.686307Z"
+    },
+    {
+      "key": "50b8e9be03a0a21d6b659246",
+      "url": "https://www.sportsnet.ca/nhl/article/sabres-trade-ryan-mcleod-to-rangers-for-braden-schneider",
+      "fingerprint": "9ac6a38d7525b496",
+      "title_norm": "sabres trade ryan mcleod to rangers for braden schneider",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T03:30:43.692768Z"
     }
   ],
   "known_sources": [
