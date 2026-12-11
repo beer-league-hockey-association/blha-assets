@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T17:45:41.659209Z",
+  "updated_at": "2026-12-11T18:00:43.351664Z",
   "seen": [
-    {
-      "key": "f9185d65196f7e7e3725f5b1",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-11-2026",
-      "fingerprint": "e23be4b018fd3762",
-      "title_norm": "status report: point placed on ir by lightning",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T17:59:49.827799Z"
-    },
     {
       "key": "0501be06d744622a538a6afa",
       "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
@@ -19742,6 +19732,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T17:45:41.329773Z"
+    },
+    {
+      "key": "4569c2207782829b71187164",
+      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
+      "fingerprint": "0c6a8a4b4b1a843b",
+      "title_norm": "ivan demidov (mtl) — demidov (undisclosed) will remain out vs. columbus on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T18:00:43.235534Z"
     }
   ],
   "known_sources": [
