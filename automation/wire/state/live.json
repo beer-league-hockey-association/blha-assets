@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T00:30:38.210073Z",
+  "updated_at": "2026-12-11T00:45:45.198627Z",
   "seen": [
-    {
-      "key": "d62c78c9d1d55256ec2a72e5",
-      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-canadiens-fans-give-price-four-minute-ovation-in-return-to-montreal",
-      "fingerprint": "31e4ef61ecf234d5",
-      "title_norm": "gotta see it: canadiens fans give price four minute ovation in return to montreal",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T00:45:35.542358Z"
-    },
-    {
-      "key": "4b25f8c29a819f44dd43bf8c",
-      "url": "https://www.sportsnet.ca/nhl/video/raddysh-wires-a-rocket-up-high-for-first-goal-with-maple-leafs",
-      "fingerprint": "672e0881256fb38b",
-      "title_norm": "raddysh wires a rocket up high for first goal with maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T00:45:35.778221Z"
-    },
     {
       "key": "daf7600ef14824b4a9cee780",
       "url": "https://www.sportsnet.ca/nhl/video/jets-mercer-spins-in-fires-home-perfect-shot-in-first-game-vs-devils",
@@ -19662,6 +19642,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T00:30:38.175478Z"
+    },
+    {
+      "key": "1fe46aac21ffcb02075b4c5b",
+      "url": "https://www.dailyfaceoff.com/players/news/nick-schmaltz/2678",
+      "fingerprint": "58ed490d2286ff07",
+      "title_norm": "nick schmaltz (uta) — schmaltz (lower-body) has been activated from ir and is expected to play on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T00:45:43.944960Z"
+    },
+    {
+      "key": "37d6cfd44be265503260b430",
+      "url": "https://www.dailyfaceoff.com/players/news/john-marino/25570",
+      "fingerprint": "cc8537d1a1a8ad7e",
+      "title_norm": "john marino (uta) — marino (upper-body) has been activated from ir and is expected to play on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-11T00:45:45.138061Z"
     }
   ],
   "known_sources": [
