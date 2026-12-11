@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T03:00:42.351964Z",
+  "updated_at": "2026-12-11T03:15:40.317211Z",
   "seen": [
-    {
-      "key": "454c17de088d29c9110c9ec9",
-      "url": "https://www.nhl.com/news/washington-capitals-ottawa-senators-game-recap-november-10-2026",
-      "fingerprint": "4864ec7199ea8382",
-      "title_norm": "hutson scores in ot, capitals rally past senators",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T03:15:34.655389Z"
-    },
-    {
-      "key": "2b8ff505edf314a281e8700c",
-      "url": "https://www.nhl.com/news/colorado-avalanche-toronto-maple-leafs-game-recap-november-10-2026",
-      "fingerprint": "da84f1a56f8bd56d",
-      "title_norm": "landeskog scores twice, avalanche pull away from maple leafs in third period",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T03:15:34.944716Z"
-    },
-    {
-      "key": "b64e50ac81a7e93cf60dac70",
-      "url": "https://www.sportsnet.ca/nhl/video/senators-cousins-heads-to-locker-room-after-seismic-hit-from-chychrun",
-      "fingerprint": "7005daae523f1772",
-      "title_norm": "senators' cousins heads to locker room after seismic hit from chychrun",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T03:15:35.305260Z"
-    },
     {
       "key": "14ec33b331d94728c1e450d3",
       "url": "https://www.sportsnet.ca/nhl/article/mercer-scores-twice-as-jets-beat-hellebuyck-less-devils",
@@ -19722,6 +19692,46 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-11T03:00:42.231417Z"
+    },
+    {
+      "key": "1c5987b499f48655e53f5768",
+      "url": "https://www.nhl.com/news/pittsburgh-penguins-florida-panthers-game-recap-december-10-2026",
+      "fingerprint": "2d72ade41783a57e",
+      "title_norm": "verhaeghe scores late, panthers shut out penguins",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T03:15:39.114701Z"
+    },
+    {
+      "key": "cff9b4095a5b6558e6642394",
+      "url": "https://www.nhl.com/news/anaheim-ducks-montreal-canadiens-game-recap-december-10-2026",
+      "fingerprint": "ff0d6aba078b7665",
+      "title_norm": "sennecke scores in ot, ducks edge canadiens",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T03:15:39.490628Z"
+    },
+    {
+      "key": "c2c6b09025166783b01b397f",
+      "url": "https://www.sportsnet.ca/nhl/article/wolf-makes-38-saves-as-flames-defeat-islanders",
+      "fingerprint": "a0b0c6c78f530e01",
+      "title_norm": "wolf makes 38 saves as flames defeat islanders",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T03:15:39.806961Z"
+    },
+    {
+      "key": "57ab157e8352a8f72fc0e592",
+      "url": "https://www.sportsnet.ca/nhl/article/panthers-marchand-says-crosby-recruitment-started-a-long-time-ago",
+      "fingerprint": "b6430b265877d424",
+      "title_norm": "panthers' marchand says crosby recruitment 'started a long time ago'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T03:15:39.821603Z"
     }
   ],
   "known_sources": [
