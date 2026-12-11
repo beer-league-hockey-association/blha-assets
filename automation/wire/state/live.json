@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T10:30:45.567448Z",
+  "updated_at": "2026-12-11T12:45:39.312702Z",
   "seen": [
-    {
-      "key": "5d6c7dedff87b68e538962ed",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-woes-continue-in-another-home-loss",
-      "fingerprint": "2ce856e67aee5d8c",
-      "title_norm": "maple leafs' woes continue in another home loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-11T12:45:32.163921Z"
-    },
     {
       "key": "bd1ab0dcee7cdb19dc5c9249",
       "url": "https://dobberprospects.com/2026/11/11/november-qmjhl-report-undrafted-late-bloomers",
