@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T18:15:41.827165Z",
+  "updated_at": "2026-12-11T18:30:43.077250Z",
   "seen": [
-    {
-      "key": "0501be06d744622a538a6afa",
-      "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
-      "fingerprint": "7494db5715f9fbe2",
-      "title_norm": "miro heiskanen (dal) — heiskanen (upper-body) will remain out vs. winnipeg on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T18:30:35.324429Z"
-    },
     {
       "key": "e18fe6485243bce517b24015",
       "url": "https://www.dailyfaceoff.com/players/news/rasmus-ristolainen/2140",
