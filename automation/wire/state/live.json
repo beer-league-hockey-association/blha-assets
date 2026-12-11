@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T13:15:45.825247Z",
+  "updated_at": "2026-12-11T14:30:43.824214Z",
   "seen": [
-    {
-      "key": "b810fde5fcf4eba0ec0c9c97",
-      "url": "https://www.dailyfaceoff.com/players/news/johnathan-kovacevic/28131",
-      "fingerprint": "85702234d5156b3b",
-      "title_norm": "johnathan kovacevic (njd) — kovacevic (undisclosed) left tuesday's game and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T14:17:02.780880Z"
-    },
     {
       "key": "674279444c92584c5d9abeef",
       "url": "https://www.nhl.com/news/nhl-helps-erase-debt-in-recognition-of-veterans-day",
