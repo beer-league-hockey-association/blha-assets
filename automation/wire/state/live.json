@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T19:15:50.568102Z",
+  "updated_at": "2026-12-11T19:45:36.995156Z",
   "seen": [
-    {
-      "key": "9357258c8577bd4fd127ec51",
-      "url": "https://www.nhl.com/news/winnipeg-jets-hope-win-over-new-jersey-devils-brings-closure-to-connor-hellebuyck-saga",
-      "fingerprint": "d4df0e0ff7b6255b",
-      "title_norm": "jets hope win brings closure to hellebuyck saga",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-11T19:30:39.491663Z"
-    },
-    {
-      "key": "4f53f03fea0bf28a58538fab",
-      "url": "https://www.dailyfaceoff.com/players/news/dylan-guenther/34613",
-      "fingerprint": "77c109dd0e5a17f8",
-      "title_norm": "dylan guenther (uta) — guenther (maintenance) will be a game-time decision in vegas on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-11T19:45:32.370513Z"
-    },
     {
       "key": "27d66eb7e85d180596e61645",
       "url": "https://www.dailyfaceoff.com/players/news/drew-doughty/744",
