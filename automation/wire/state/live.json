@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T00:45:45.198627Z",
+  "updated_at": "2026-12-11T01:00:41.973729Z",
   "seen": [
     {
       "key": "daf7600ef14824b4a9cee780",
@@ -19662,6 +19662,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-11T00:45:45.138061Z"
+    },
+    {
+      "key": "c321dff1c4adfe59e363d233",
+      "url": "https://www.sportsnet.ca/nhl/article/forbes-nhl-valuations-growing-faster-than-other-sports",
+      "fingerprint": "86c428af6db21ebe",
+      "title_norm": "forbes: nhl valuations growing faster than other sports",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T01:00:41.617054Z"
+    },
+    {
+      "key": "d3cc02a439b8f01bd03e701e",
+      "url": "https://www.sportsnet.ca/nhl/article/mcdavid-scores-spectacular-20th-goal-23-seconds-into-game-vs-sabres",
+      "fingerprint": "98c53641c36f27d3",
+      "title_norm": "mcdavid scores spectacular 20th goal 23 seconds into game vs. sabres",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T01:00:41.927278Z"
     }
   ],
   "known_sources": [
