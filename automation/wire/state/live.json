@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T01:30:42.213569Z",
+  "updated_at": "2026-12-11T01:45:44.206874Z",
   "seen": [
     {
       "key": "085571308207fdfc3b19d5c3",
@@ -19672,6 +19672,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T01:00:41.927278Z"
+    },
+    {
+      "key": "5d5208ac62339810acd4c807",
+      "url": "https://www.nhl.com/news/nhl-to-continue-exploring-potential-expansion-with-no-guarantees",
+      "fingerprint": "9102ec163f1ffc19",
+      "title_norm": "nhl to keep exploring expansion with no guarantees",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-11T01:45:43.572816Z"
+    },
+    {
+      "key": "ad18bcddc71f016c3fac55da",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-raises-expansion-fee-makes-no-decision-on-33rd-team",
+      "fingerprint": "af58d0830e693968",
+      "title_norm": "nhl raises expansion fee, makes no decision on 33rd team",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T01:45:43.820361Z"
+    },
+    {
+      "key": "bcc46f6b0da6d477cd694b4f",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-zadorov-ruled-out-vs-lightning-with-upper-body-injury",
+      "fingerprint": "7a6bed12003d09c4",
+      "title_norm": "bruins' zadorov ruled out vs. lightning with upper-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T01:45:44.185790Z"
     }
   ],
   "known_sources": [
