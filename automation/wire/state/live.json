@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T07:00:45.497299Z",
+  "updated_at": "2026-12-11T09:00:47.492140Z",
   "seen": [
     {
       "key": "f62c7a2e6c24ed86b6627944",
@@ -19742,6 +19742,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T07:00:45.355102Z"
+    },
+    {
+      "key": "5fa82ef34d449e80052312a0",
+      "url": "https://www.sportsnet.ca/nhl/article/connor-has-three-points-jets-beat-blackhawks",
+      "fingerprint": "cc3faed59565fcf7",
+      "title_norm": "connor has three points, jets beat blackhawks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T09:00:47.450829Z"
     }
   ],
   "known_sources": [
