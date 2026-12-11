@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T04:45:36.073729Z",
+  "updated_at": "2026-12-11T05:00:54.677890Z",
   "seen": [
     {
       "key": "f6c2ca63a1f91e7294f57853",
@@ -19752,6 +19752,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-11T04:45:36.031156Z"
+    },
+    {
+      "key": "625ae383190e43d97699eb64",
+      "url": "https://www.sportsnet.ca/nhl/article/mcdavid-dominates-as-oilers-put-together-rare-road-win-in-buffalo",
+      "fingerprint": "10564aab03ee2b9c",
+      "title_norm": "mcdavid dominates as oilers put together rare road win in buffalo",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T05:00:54.332631Z"
+    },
+    {
+      "key": "956bdff6c432108b7c048938",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-trounced-by-predators-in-ninth-straight-loss",
+      "fingerprint": "57ec26a1acbfa7b5",
+      "title_norm": "canucks trounced by predators in ninth straight loss",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-11T05:00:54.640078Z"
     }
   ],
   "known_sources": [
