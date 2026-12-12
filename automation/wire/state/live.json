@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T17:15:35.859303Z",
+  "updated_at": "2026-12-12T17:30:40.817034Z",
   "seen": [
-    {
-      "key": "3095e9ab8018a1330abed479",
-      "url": "https://www.nhl.com/news/topic/short-shifts/goal-of-season-nashville-predators-nils-hoglander",
-      "fingerprint": "2e1291c151117d85",
-      "title_norm": "watch: hoglander with goal-of-year candidate",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T17:15:42.750973Z"
-    },
-    {
-      "key": "e72f82dd3275ca85878ddfd3",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-12-2026",
-      "fingerprint": "3149a4dca419c824",
-      "title_norm": "status report: ullmark to return for senators tonight",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T17:30:36.390493Z"
-    },
     {
       "key": "4d1bea6e8a95265fb371d413",
       "url": "https://www.sportsnet.ca/nhl/article/breaking-down-the-many-layers-of-the-quinn-hughes-situation-with-the-wild",
@@ -19682,6 +19662,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T17:15:35.770807Z"
+    },
+    {
+      "key": "8a6c266d5b5cff0d3f4a55c4",
+      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
+      "fingerprint": "e0f49a8b72199a13",
+      "title_norm": "david pastrnak (bos) — pastrnak (lower body) will miss the next couple of games but is not expected to be out long-term.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T17:30:40.485218Z"
+    },
+    {
+      "key": "d04affdf60656eb0135878ea",
+      "url": "https://www.dailyfaceoff.com/players/news/garnet-hathaway/2561",
+      "fingerprint": "c76a3cc1d770fe44",
+      "title_norm": "garnet hathaway (fla) — hathaway (lower body) will return on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T17:30:40.724727Z"
     }
   ],
   "known_sources": [
