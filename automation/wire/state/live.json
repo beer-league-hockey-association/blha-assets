@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T19:15:36.399636Z",
+  "updated_at": "2026-12-12T19:30:37.252419Z",
   "seen": [
     {
       "key": "7775c0ec3571cbc85eacae5b",
@@ -19722,6 +19722,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T19:15:36.309552Z"
+    },
+    {
+      "key": "fccb4ab4e367ea9d303c8056",
+      "url": "https://www.dailyfaceoff.com/players/news/tomas-hertl/2125",
+      "fingerprint": "de9d3c51785a53d6",
+      "title_norm": "tomas hertl (vgk) — hertl (upper body) is expected to play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T19:30:37.150011Z"
     }
   ],
   "known_sources": [
