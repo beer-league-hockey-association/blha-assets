@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T15:45:53.236702Z",
+  "updated_at": "2026-12-12T16:15:35.795071Z",
   "seen": [
     {
       "key": "1ff503af0eef8b4d64d8d6d7",
@@ -19702,6 +19702,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-12T15:45:53.160131Z"
+    },
+    {
+      "key": "975ccfafb7e65816887b90d3",
+      "url": "https://www.dailyfaceoff.com/players/news/zachary-bolduc/31240",
+      "fingerprint": "69b5dcadc976ae2b",
+      "title_norm": "zack bolduc (mtl) — bolduc (undisclosed) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T16:15:35.465282Z"
+    },
+    {
+      "key": "f3447c11764f3547954ca97b",
+      "url": "https://www.dailyfaceoff.com/players/news/kaiden-guhle/32947",
+      "fingerprint": "8e034a4e394b706b",
+      "title_norm": "kaiden guhle (mtl) — guhle (upper body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T16:15:35.725496Z"
     }
   ],
   "known_sources": [
