@@ -1,78 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T16:30:38.287854Z",
+  "updated_at": "2026-12-12T17:00:45.986500Z",
   "seen": [
-    {
-      "key": "1dc8684e5f0e311d049a8f08",
-      "url": "https://www.dailyfaceoff.com/players/news/zack-macewen/4489",
-      "fingerprint": "56806a4760bde551",
-      "title_norm": "zack macewen (tor) — macewen (wrist) will be a game-time decision vs. minnesota on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T16:45:46.163030Z"
-    },
-    {
-      "key": "7e086644eaf555ea13eaa0a9",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-facing-fears-ahead-of-friday-the-13th",
-      "fingerprint": "f8d2a2f50d1c0bde",
-      "title_norm": "nhl power rankings: facing fears ahead of friday the 13th",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T16:45:46.530827Z"
-    },
-    {
-      "key": "747e5a72f10ade1141de0896",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
-      "fingerprint": "098bf11a5b877f06",
-      "title_norm": "mike matheson (mtl) — matheson (lower-body) will return in boston on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T17:00:44.857220Z"
-    },
-    {
-      "key": "52c46fb230dd7a5ba4c53811",
-      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
-      "fingerprint": "07a40959829d46c8",
-      "title_norm": "patrick kane (chi) — kane (upper-body) will be a game-time decision vs. buffalo on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T17:00:45.265964Z"
-    },
-    {
-      "key": "502451435d95764843564473",
-      "url": "https://www.dailyfaceoff.com/players/news/johnathan-kovacevic/28131",
-      "fingerprint": "ae97809a742aa48a",
-      "title_norm": "johnathan kovacevic (njd) — kovacevic (undisclosed) is out vs. washington and expected to miss some time.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T17:00:45.574282Z"
-    },
-    {
-      "key": "ff8262c4a639d21f9ef7b791",
-      "url": "https://www.dailyfaceoff.com/players/news/brett-pesce/2541",
-      "fingerprint": "2e88d4b103f25ab1",
-      "title_norm": "brett pesce (njd) — pesce (illness) is out vs. washington on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T17:00:45.585684Z"
-    },
-    {
-      "key": "74921f377b51ccf8917b33e7",
-      "url": "https://audioboom.com/posts/8976420",
-      "fingerprint": "cbf8ac52fd2cdeb1",
-      "title_norm": "week 7 mailbag; fiala, barzal nearing return",
-      "channel": "media",
-      "source_id": "pod_nhl_fantasy_on_ice",
-      "tier": 2,
-      "seen_at": "2026-11-12T17:00:45.983563Z"
-    },
     {
       "key": "3095e9ab8018a1330abed479",
       "url": "https://www.nhl.com/news/topic/short-shifts/goal-of-season-nashville-predators-nils-hoglander",
@@ -19712,6 +19642,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T16:30:38.250356Z"
+    },
+    {
+      "key": "1495dbb055fab7a76ac3bf38",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "dceb006fcc1617d2",
+      "title_norm": "patrick kane (chi) — kane (lower body) will remain out on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T17:00:45.242630Z"
+    },
+    {
+      "key": "a9b528ee10784e8c25eaa67b",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-mckenna-expected-to-return-to-lineup-after-two-game-absence",
+      "fingerprint": "e379b98627155e3e",
+      "title_norm": "maple leafs' mckenna expected to return to lineup after two-game absence",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T17:00:45.953631Z"
     }
   ],
   "known_sources": [
