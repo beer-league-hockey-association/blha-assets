@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T16:15:35.795071Z",
+  "updated_at": "2026-12-12T16:30:38.287854Z",
   "seen": [
-    {
-      "key": "1ff503af0eef8b4d64d8d6d7",
-      "url": "https://www.dailyfaceoff.com/players/news/sandis-vilmanis/36428",
-      "fingerprint": "fe55a7340f3c8bcf",
-      "title_norm": "sandis vilmanis (fla) — vilmanis (undisclosed) will return vs. detroit on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T16:15:36.945736Z"
-    },
-    {
-      "key": "b62524708b7715c39be3b96e",
-      "url": "https://www.dailyfaceoff.com/players/news/chris-tanev/1494",
-      "fingerprint": "255c09e7993e8064",
-      "title_norm": "chris tanev (tor) — tanev is out vs. minnesota due to planned maintenance.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T16:15:37.262916Z"
-    },
-    {
-      "key": "7d895e827d6e4c9869176122",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-chris-tanev-out-cole-mcward-in-against-wild",
-      "fingerprint": "39ed9cb58e28c96e",
-      "title_norm": "maple leafs' chris tanev out, cole mcward in against wild",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T16:15:38.016618Z"
-    },
-    {
-      "key": "d63a046d4239634636ef9e43",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-linus-ullmark-to-start-vs-avalanche",
-      "fingerprint": "8d3f0d1356ff2de2",
-      "title_norm": "senators' linus ullmark to start vs. avalanche",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T16:30:35.996879Z"
-    },
     {
       "key": "1dc8684e5f0e311d049a8f08",
       "url": "https://www.dailyfaceoff.com/players/news/zack-macewen/4489",
@@ -19722,6 +19682,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T16:15:35.725496Z"
+    },
+    {
+      "key": "7e2c19df3dcb54910c874d4b",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
+      "fingerprint": "c372a8b01ea2990c",
+      "title_norm": "tyler bertuzzi (chi) — bertuzzi (undisclosed) will be a game-time decision on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T16:30:37.663510Z"
+    },
+    {
+      "key": "0ce15ffe71026b0ddd385d59",
+      "url": "https://www.dailyfaceoff.com/players/news/gavin-mckenna/37717",
+      "fingerprint": "32c18e9520ded1a6",
+      "title_norm": "gavin mckenna (tor) — mckenna (upper body) is expected to return on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T16:30:37.938477Z"
+    },
+    {
+      "key": "23200b6d3cb20d77b7899426",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-place-kaiden-guhle-on-ir-activate-zack-bolduc",
+      "fingerprint": "fa2406289db0c3ce",
+      "title_norm": "canadiens place kaiden guhle on ir, activate zack bolduc",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T16:30:38.250356Z"
     }
   ],
   "known_sources": [
