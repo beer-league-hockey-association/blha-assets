@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T10:15:32.926849Z",
+  "updated_at": "2026-12-12T11:15:45.724658Z",
   "seen": [
-    {
-      "key": "250e4fdee29a424fbe48862d",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Trade-Talks-Week-7--Time-to-Buy-Brandt-Clarke--Is-Auston-Matthews-Top-5-e3s8b0m",
-      "fingerprint": "483378c23978d170",
-      "title_norm": "trade talks week 7 | time to buy brandt clarke, is auston matthews top 5?",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-12T11:15:33.793463Z"
-    },
     {
       "key": "56eaf0354002ccbe8fc32bf5",
       "url": "https://www.nhl.com/news/seattle-kraken-nikke-kokko-embracing-nhl-global-series-finland-homecoming",
