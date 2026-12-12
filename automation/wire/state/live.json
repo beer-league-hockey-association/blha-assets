@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T14:45:44.705340Z",
+  "updated_at": "2026-12-12T15:15:45.035819Z",
   "seen": [
-    {
-      "key": "261d71a71cf99db97d00020a",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-12-2026",
-      "fingerprint": "6ee3a2e5baaab9ba",
-      "title_norm": "on tap: hurricanes, kraken on global stage",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T15:00:44.779079Z"
-    },
-    {
-      "key": "dadbf2b050229cf663c7bedd",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-quarter-mark-report-card-toronto-needs-improvement",
-      "fingerprint": "6c00b2f840d15dfc",
-      "title_norm": "maple leafs quarter-mark report card: toronto needs improvement",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T15:00:45.214143Z"
-    },
-    {
-      "key": "36e40e59dc0488c52c58bc12",
-      "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-how-the-maple-leafs-top-prospects-are-developing",
-      "fingerprint": "c11fd77048b91b1c",
-      "title_norm": "scout's analysis: how the maple leafs' top prospects are developing",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T15:00:45.674158Z"
-    },
     {
       "key": "fb3ea46ff5829bde0d26dda6",
       "url": "https://www.dailyfaceoff.com/players/news/colton-sissons/2030",
@@ -19722,6 +19692,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T13:30:39.448317Z"
+    },
+    {
+      "key": "43a874593556c839716be858",
+      "url": "https://www.dailyfaceoff.com/players/news/nikita-zadorov/2147",
+      "fingerprint": "30a1fa262dafcee4",
+      "title_norm": "nikita zadorov (bos) — zadorov (right forearm fracture) underwent surgery and will be re-evaluated in two months.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T15:15:44.969070Z"
     }
   ],
   "known_sources": [
