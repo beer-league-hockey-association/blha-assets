@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T06:15:39.333343Z",
+  "updated_at": "2026-12-12T06:30:41.550943Z",
   "seen": [
     {
       "key": "744af7151171cd60717b75e4",
@@ -19732,6 +19732,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-12T05:45:33.090026Z"
+    },
+    {
+      "key": "3379a96179b2efa9b110d26c",
+      "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026",
+      "fingerprint": "76a4b89d5f5d84b7",
+      "title_norm": "celebrini, stenberg stay hot, sharks top kings",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T06:30:41.448851Z"
     }
   ],
   "known_sources": [
