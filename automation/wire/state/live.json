@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T21:15:38.726854Z",
+  "updated_at": "2026-12-12T21:30:46.609550Z",
   "seen": [
-    {
-      "key": "01fb68698fd9852b74a3fe82",
-      "url": "https://www.sportsnet.ca/nhl/article/mammoths-logan-cooley-will-remain-sidelined-against-st-louis",
-      "fingerprint": "f516656bbc911022",
-      "title_norm": "report: mammoth's logan cooley will remain sidelined against st. louis",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T21:15:51.205470Z"
-    },
     {
       "key": "d59404c3067aff27f9abcb09",
       "url": "https://www.sportsnet.ca/nhl/article/amid-the-storm-canucks-sedins-not-shying-away-from-blowback",
@@ -19762,6 +19752,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T21:15:38.116373Z"
+    },
+    {
+      "key": "b2da3202133a191028d1ecac",
+      "url": "https://www.sportsnet.ca/nhl/article/were-missing-him-petterssons-expected-return-welcomed-by-canucks",
+      "fingerprint": "ef41790a6c41d307",
+      "title_norm": "'obviously missing him': pettersson's expected return welcomed by canucks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T21:30:46.539736Z"
     }
   ],
   "known_sources": [
