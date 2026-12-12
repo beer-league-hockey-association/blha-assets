@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T15:30:49.112115Z",
+  "updated_at": "2026-12-12T15:45:53.236702Z",
   "seen": [
-    {
-      "key": "c3d4f212ac8d38469ffe265c",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-recall-brendan-brisson-from-ahl-place-colton-sissons-on-ir",
-      "fingerprint": "376771379414fba3",
-      "title_norm": "maple leafs recall brendan brisson from ahl, place colton sissons on ir",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T15:45:50.975572Z"
-    },
     {
       "key": "1ff503af0eef8b4d64d8d6d7",
       "url": "https://www.dailyfaceoff.com/players/news/sandis-vilmanis/36428",
@@ -19702,6 +19692,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T15:30:49.036652Z"
+    },
+    {
+      "key": "6b276e16770f9c440bcb441d",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-12-2026",
+      "fingerprint": "0237db42e6f35317",
+      "title_norm": "status report: zadorov out at least 2 months for bruins",
+      "channel": "breaking-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T15:45:53.160131Z"
     }
   ],
   "known_sources": [
