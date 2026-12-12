@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T20:30:39.041656Z",
+  "updated_at": "2026-12-12T20:45:35.888844Z",
   "seen": [
     {
       "key": "562e0e734386f56629d8520d",
@@ -19722,6 +19722,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T20:30:39.013007Z"
+    },
+    {
+      "key": "65c5e372843d4929ff72f15e",
+      "url": "https://www.dailyfaceoff.com/players/news/yakov-trenin/3775",
+      "fingerprint": "639dd3d248257839",
+      "title_norm": "yakov trenin (min) — trenin (lower body) requires surgery and will miss 10-12 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T20:45:35.479548Z"
+    },
+    {
+      "key": "c2aa333111fc99f2659348c2",
+      "url": "https://www.dailyfaceoff.com/players/news/jonas-brodin/1740",
+      "fingerprint": "106d20e71f1f986c",
+      "title_norm": "jonas brodin (min) — brodin (lower body) is expected to return on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T20:45:35.796770Z"
     }
   ],
   "known_sources": [
