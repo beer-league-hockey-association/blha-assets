@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T22:00:46.826373Z",
+  "updated_at": "2026-12-12T22:15:36.182346Z",
   "seen": [
-    {
-      "key": "e084e821e4f81ff3aecaa3d1",
-      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
-      "fingerprint": "9ece37d8e708d7c6",
-      "title_norm": "patrick kane (chi) — kane (upper-body) has been activated from ir and is expected to return vs. buffalo.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T22:15:33.582680Z"
-    },
     {
       "key": "e6cf23c53a7966c8367bf6a4",
       "url": "https://www.nhl.com/news/henrik-daniel-sedin-disappointed-by-vancouver-canucks-tough-start",
@@ -19752,6 +19742,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T21:30:46.539736Z"
+    },
+    {
+      "key": "4a0aed752c27d6753a24b5f2",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-find-confidence-in-win-over-blue-jackets-that-must-be-maintained",
+      "fingerprint": "d29e00f4a6568f3c",
+      "title_norm": "canadiens find confidence in win over blue jackets that must be maintained",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T22:15:36.111654Z"
     }
   ],
   "known_sources": [
