@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T09:15:45.030464Z",
+  "updated_at": "2026-12-12T10:15:32.926849Z",
   "seen": [
     {
       "key": "250e4fdee29a424fbe48862d",
@@ -19742,6 +19742,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T09:15:44.998361Z"
+    },
+    {
+      "key": "30f97f729a846e49e8f7a9a8",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-12-Waiver-Wire-Time-to-FEAST---Top-Adds--Drops--Streaming-Targets-e3u2t3m",
+      "fingerprint": "067ffbfe915ea725",
+      "title_norm": "week 12 waiver wire: time to feast! | top adds, drops & streaming targets",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-12T10:15:32.897557Z"
     }
   ],
   "known_sources": [
