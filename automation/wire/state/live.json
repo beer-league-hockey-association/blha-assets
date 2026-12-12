@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T18:00:37.173325Z",
+  "updated_at": "2026-12-12T18:15:34.858144Z",
   "seen": [
-    {
-      "key": "a7b50bd2ecdfa0faf02a1035",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-quarter-mark-report-card-edmonton-off-to-very-promising-start",
-      "fingerprint": "009b4a2c5357537e",
-      "title_norm": "oilers quarter-mark report card: edmonton off to very promising start",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T18:00:57.149005Z"
-    },
-    {
-      "key": "7cc5471f09b840d914f2b1dc",
-      "url": "https://www.sportsnet.ca/nhl/article/sedins-unhappy-with-canucks-results-weighing-options-amid-dismal-season",
-      "fingerprint": "7f30d06de04ccd2f",
-      "title_norm": "sedins unhappy with canucks' results, weighing options amid dismal season",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T18:00:57.563901Z"
-    },
     {
       "key": "34b490e54061fb704c143512",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-decide-to-sit-tanev-vs-wild-because-of-load-management-plan",
