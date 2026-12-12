@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T02:15:42.170449Z",
+  "updated_at": "2026-12-12T02:45:44.420673Z",
   "seen": [
     {
       "key": "62b84b597a089db751bd0204",
@@ -19742,6 +19742,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T00:00:40.532319Z"
+    },
+    {
+      "key": "b43b59ac08fa0acdbcbe2116",
+      "url": "https://www.dailyfaceoff.com/players/news/quinton-byfield/29855",
+      "fingerprint": "cc9f7f20dae1ae7b",
+      "title_norm": "quinton byfield (lak) — byfield (undisclosed) will not play friday in san jose.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T02:45:44.292804Z"
     }
   ],
   "known_sources": [
