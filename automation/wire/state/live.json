@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T03:15:43.800740Z",
+  "updated_at": "2026-12-12T03:30:47.422894Z",
   "seen": [
     {
       "key": "888d7be968a1fae9b602eefa",
@@ -19782,6 +19782,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T03:15:43.745995Z"
+    },
+    {
+      "key": "85132e6730964ff95003c42f",
+      "url": "https://www.sportsnet.ca/nhl/article/cuylle-scores-second-goal-of-game-in-ot-to-lift-rangers-past-red-wings",
+      "fingerprint": "eca566a9a8edd2c9",
+      "title_norm": "cuylle scores second goal of game in ot to lift rangers past red wings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T03:30:47.388735Z"
     }
   ],
   "known_sources": [
