@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T20:15:39.977794Z",
+  "updated_at": "2026-12-12T20:30:39.041656Z",
   "seen": [
     {
       "key": "562e0e734386f56629d8520d",
@@ -19712,6 +19712,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T20:15:39.254688Z"
+    },
+    {
+      "key": "1a34ff3b86c4cc794f002890",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/f889fc26-019c-4d20-a407-f26775768f34",
+      "fingerprint": "efdcd9176d2505b7",
+      "title_norm": "jets on sportsnet: winnipeg vs. minnesota",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T20:30:39.013007Z"
     }
   ],
   "known_sources": [
