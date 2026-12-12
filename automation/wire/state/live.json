@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T22:15:36.182346Z",
+  "updated_at": "2026-12-12T23:00:40.981626Z",
   "seen": [
-    {
-      "key": "e6cf23c53a7966c8367bf6a4",
-      "url": "https://www.nhl.com/news/henrik-daniel-sedin-disappointed-by-vancouver-canucks-tough-start",
-      "fingerprint": "272c1190e13b5493",
-      "title_norm": "sedins say they're losing sleep over canucks' start",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T22:45:34.400302Z"
-    },
     {
       "key": "d0d16108d72e719049d9b30a",
       "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
@@ -19752,6 +19742,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T22:15:36.111654Z"
+    },
+    {
+      "key": "f3ca94fa2e87b0059587787f",
+      "url": "https://www.nhl.com/news/rick-bowness-to-resume-coaching-columbus-blue-jackets-after-health-issue",
+      "fingerprint": "f80a7f55e4587f09",
+      "title_norm": "blue jackets coach bowness returning tomorrow",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T23:00:40.857844Z"
     }
   ],
   "known_sources": [
