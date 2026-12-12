@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T02:45:44.420673Z",
+  "updated_at": "2026-12-12T03:00:43.885790Z",
   "seen": [
     {
       "key": "62b84b597a089db751bd0204",
@@ -19752,6 +19752,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T02:45:44.292804Z"
+    },
+    {
+      "key": "f0b183fc888d248a09477ac1",
+      "url": "https://www.nhl.com/news/calgary-flames-philadelphia-flyers-game-recap-december-11-2026",
+      "fingerprint": "ce9c2d6d7333a377",
+      "title_norm": "foerster gets natural hat trick, flyers blank flames to end five-game skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T03:00:43.805211Z"
     }
   ],
   "known_sources": [
