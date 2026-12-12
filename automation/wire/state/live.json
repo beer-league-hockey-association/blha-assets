@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T18:30:43.796780Z",
+  "updated_at": "2026-12-12T18:45:38.099697Z",
   "seen": [
-    {
-      "key": "34b490e54061fb704c143512",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-decide-to-sit-tanev-vs-wild-because-of-load-management-plan",
-      "fingerprint": "ac185aa52bebd776",
-      "title_norm": "maple leafs decide to sit tanev vs. wild because of load-management plan",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T18:45:37.847929Z"
-    },
     {
       "key": "cc79615bf94ef022dd270312",
       "url": "https://www.dailyfaceoff.com/players/news/kevin-fiala/2455",
@@ -19702,6 +19692,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T18:30:43.699825Z"
+    },
+    {
+      "key": "385897f3f72f82549d201904",
+      "url": "https://theahl.com/news/flyers-acquire-portillo-from-kings",
+      "fingerprint": "b632b4bfa4debc21",
+      "title_norm": "flyers acquire portillo from kings",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-12T18:45:37.221690Z"
+    },
+    {
+      "key": "1cbe1876417bc61e87d50862",
+      "url": "https://www.sportsnet.ca/nhl/article/braden-schneider-to-make-sabres-debut-with-against-ducks",
+      "fingerprint": "bf600e6161bafceb",
+      "title_norm": "braden schneider to make sabres debut against ducks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T18:45:37.650751Z"
+    },
+    {
+      "key": "e9d1d0e746f09ca52f00453f",
+      "url": "https://www.sportsnet.ca/nhl/article/flyers-kings-swap-players-picks-in-minor-trade",
+      "fingerprint": "5ab6e4f775841890",
+      "title_norm": "flyers, kings swap players, picks in minor trade",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T18:45:38.046296Z"
     }
   ],
   "known_sources": [
