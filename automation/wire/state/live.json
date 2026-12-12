@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T06:45:35.702149Z",
+  "updated_at": "2026-12-12T09:15:45.030464Z",
   "seen": [
     {
       "key": "250e4fdee29a424fbe48862d",
@@ -19732,6 +19732,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T06:45:35.673301Z"
+    },
+    {
+      "key": "3224c217fcb7fbc1c77c93e9",
+      "url": "https://www.sportsnet.ca/nhl/article/aho-scores-56-seconds-into-ot-to-give-hurricanes-win-over-islanders",
+      "fingerprint": "d33d847318832817",
+      "title_norm": "aho scores 56 seconds into ot to give hurricanes win over islanders",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T09:15:44.998361Z"
     }
   ],
   "known_sources": [
