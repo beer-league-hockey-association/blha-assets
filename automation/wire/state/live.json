@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T23:15:34.663686Z",
+  "updated_at": "2026-12-12T23:45:41.000962Z",
   "seen": [
-    {
-      "key": "d0d16108d72e719049d9b30a",
-      "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
-      "fingerprint": "056425db2904ac52",
-      "title_norm": "anthony cirelli (tbl) — cirelli (undisclosed) will not play on thursday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T23:45:37.253522Z"
-    },
-    {
-      "key": "d205043ecb82d2a373e99186",
-      "url": "https://www.nhl.com/lightning/news/sam-o-reilly-highlights-great-nhl-debut-with-first-career-point-for-tampa-bay-lightning",
-      "fingerprint": "843a8d0849577032",
-      "title_norm": "o'reilly highlights 'great' nhl debut with first career point for lightning",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-12T23:45:37.540683Z"
-    },
-    {
-      "key": "351473bdbaab85b634d0d553",
-      "url": "https://www.dailyfaceoff.com/players/news/yanni-gourde/2566",
-      "fingerprint": "d04819a6b14af580",
-      "title_norm": "yanni gourde (tbl) — gourde (undisclosed) is not on the ice for warmups; will not play thursday in columbus.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T23:45:38.677383Z"
-    },
-    {
-      "key": "6b95273a319f189bc2cae5f6",
-      "url": "https://www.dailyfaceoff.com/players/news/erik-cernak/2749",
-      "fingerprint": "851bf9fe4d1989db",
-      "title_norm": "erik cernak (tbl) — cernak (undisclosed) will not play thursday in columbus.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T23:45:38.993133Z"
-    },
-    {
-      "key": "e9c17cbbcf13a3e9c0bd73c8",
-      "url": "https://www.dailyfaceoff.com/players/news/zack-macewen/4489",
-      "fingerprint": "6a2281ab6a1a6b90",
-      "title_norm": "zack macewen (tor) — macewen (wrist) is on the ice for warmups and is expected to play on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T23:45:39.006963Z"
-    },
-    {
-      "key": "d49d2b68cbc0bfc1dbced2d2",
-      "url": "https://www.dailyfaceoff.com/players/news/alex-lyon/2873",
-      "fingerprint": "ba6c8185a4e8604c",
-      "title_norm": "alex lyon (buf) — lyon (upper-body) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T23:45:39.018347Z"
-    },
     {
       "key": "7b53622313d324a0307e5d9c",
       "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
@@ -19762,6 +19702,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T23:15:34.596270Z"
+    },
+    {
+      "key": "32aed1c934dfb6a07b973116",
+      "url": "https://www.dailyfaceoff.com/players/news/joshua-norris/28056",
+      "fingerprint": "ba06b3cc15633d6b",
+      "title_norm": "josh norris (buf) — norris (illness) will return to the lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T23:45:39.821215Z"
+    },
+    {
+      "key": "0ccb9bfd8d69cf353de43d2f",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
+      "fingerprint": "3df4b5b72d82e35b",
+      "title_norm": "tyler bertuzzi (chi) — bertuzzi (undisclosed) will play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T23:45:40.185271Z"
+    },
+    {
+      "key": "69fe8fdd92f762a1d3a720ec",
+      "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-12-2026",
+      "fingerprint": "2ace047d10cb5ba1",
+      "title_norm": "wild score three unanswered goals, rally to defeat jets",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T23:45:40.897406Z"
     }
   ],
   "known_sources": [
