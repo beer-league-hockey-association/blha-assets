@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T18:45:38.099697Z",
+  "updated_at": "2026-12-12T19:15:36.399636Z",
   "seen": [
-    {
-      "key": "cc79615bf94ef022dd270312",
-      "url": "https://www.dailyfaceoff.com/players/news/kevin-fiala/2455",
-      "fingerprint": "087e4dcdee5a39c1",
-      "title_norm": "kevin fiala (lak) — fiala (lower-body) will make his season debut vs. new york on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T19:00:39.830430Z"
-    },
     {
       "key": "7775c0ec3571cbc85eacae5b",
       "url": "https://www.dailyfaceoff.com/players/news/jean-gabriel-pageau/2057",
@@ -19722,6 +19712,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T18:45:38.046296Z"
+    },
+    {
+      "key": "cc95ccc7012b76473bc9754f",
+      "url": "https://www.dailyfaceoff.com/players/news/gabriel-perreault/35165",
+      "fingerprint": "33b54fe63dc29788",
+      "title_norm": "gabriel perreault (nyr) — perreault (lower body) has resumed skating.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T19:15:36.309552Z"
     }
   ],
   "known_sources": [
