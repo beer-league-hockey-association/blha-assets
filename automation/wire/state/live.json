@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T04:45:36.038739Z",
+  "updated_at": "2026-12-12T05:00:37.991988Z",
   "seen": [
-    {
-      "key": "4c700cb52226e6d4de08b3ab",
-      "url": "https://www.sportsnet.ca/nhl/article/ducks-gauthier-matches-105-year-old-record-with-goal-vs-predators",
-      "fingerprint": "7d459819f59dd150",
-      "title_norm": "ducks' gauthier matches 105-year-old record with goal vs. predators",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T04:45:37.070789Z"
-    },
     {
       "key": "c79d6e16e490f86b527d37fa",
       "url": "https://www.nhl.com/news/philadelphia-flyers-edmonton-oilers-game-recap-november-11-2026",
