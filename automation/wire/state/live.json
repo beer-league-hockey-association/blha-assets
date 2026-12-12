@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T15:15:45.035819Z",
+  "updated_at": "2026-12-12T15:30:49.112115Z",
   "seen": [
-    {
-      "key": "fb3ea46ff5829bde0d26dda6",
-      "url": "https://www.dailyfaceoff.com/players/news/colton-sissons/2030",
-      "fingerprint": "9fd0952f0b765daa",
-      "title_norm": "colton sissons (tor) — sissons (lower-body) has been placed on ir and is considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T15:30:49.082660Z"
-    },
     {
       "key": "c3d4f212ac8d38469ffe265c",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-recall-brendan-brisson-from-ahl-place-colton-sissons-on-ir",
@@ -19702,6 +19692,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T15:15:44.969070Z"
+    },
+    {
+      "key": "498a901f7c05c2bd338820f8",
+      "url": "https://www.dailyfaceoff.com/players/news/philipp-grubauer/2065",
+      "fingerprint": "a297a8091475c8fa",
+      "title_norm": "philipp grubauer (sea) — grubauer (upper body) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T15:30:49.036652Z"
     }
   ],
   "known_sources": [
