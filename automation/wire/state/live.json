@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T11:15:45.724658Z",
+  "updated_at": "2026-12-12T13:30:39.499312Z",
   "seen": [
-    {
-      "key": "56eaf0354002ccbe8fc32bf5",
-      "url": "https://www.nhl.com/news/seattle-kraken-nikke-kokko-embracing-nhl-global-series-finland-homecoming",
-      "fingerprint": "bdc7d1fe76a06215",
-      "title_norm": "firebirds' kokko embracing finland homecoming with kraken",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-12T13:15:40.484018Z"
-    },
-    {
-      "key": "99e4380c7e5a0bdcc2ebae36",
-      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/more-theses-than-an-academic-journal",
-      "fingerprint": "1c3c140733481bf2",
-      "title_norm": "32 thoughts podcast: latest on michkov, mcdavid, hellebuyck",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T13:15:40.838171Z"
-    },
     {
       "key": "6a72021bfc83dbce2d5ef281",
       "url": "https://www.sportsnet.ca/nhl/article/mammoth-place-dylan-guenther-on-ir-with-upper-body-injury",
@@ -19742,6 +19722,16 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-12T10:15:32.897557Z"
+    },
+    {
+      "key": "8a354fd99a8c5d53b198f977",
+      "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-time-for-maple-leafs-to-give-ben-danford-a-shot",
+      "fingerprint": "94f4d8583bc10a82",
+      "title_norm": "quick shifts: time for maple leafs to give ben danford a shot",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T13:30:39.448317Z"
     }
   ],
   "known_sources": [
