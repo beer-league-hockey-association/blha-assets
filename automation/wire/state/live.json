@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T19:45:36.842612Z",
+  "updated_at": "2026-12-12T20:15:39.977794Z",
   "seen": [
-    {
-      "key": "6769e7ffe56712a0338f84eb",
-      "url": "https://www.dailyfaceoff.com/players/news/drew-doughty/744",
-      "fingerprint": "e26e26e3875c5f17",
-      "title_norm": "drew doughty (lak) — doughty (lower-body) is expected to play vs. the islanders on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T20:01:10.082317Z"
-    },
-    {
-      "key": "0374852de9d81401013bc253",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-seattle-kraken-global-series-game-recap-november-12-2026",
-      "fingerprint": "40cd9fc5114ac16a",
-      "title_norm": "aho lifts hurricanes to global series win against kraken in home country",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T20:15:30.465163Z"
-    },
     {
       "key": "562e0e734386f56629d8520d",
       "url": "https://www.dailyfaceoff.com/players/news/konsta-helenius/38139",
@@ -19682,6 +19662,56 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-12T19:45:36.789560Z"
+    },
+    {
+      "key": "bb2a46b4f08513ba59ff9e1a",
+      "url": "https://www.dailyfaceoff.com/players/news/nikolaj-ehlers/2370",
+      "fingerprint": "db85ae2959a4fb69",
+      "title_norm": "nikolaj ehlers (car) — ehlers (lower body) will be a game-time decision on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T20:15:37.840321Z"
+    },
+    {
+      "key": "aba2dcb5a66fcb410a4b7854",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
+      "fingerprint": "576f840b6cd65848",
+      "title_norm": "elias pettersson (van) — pettersson (upper body) will be a game-time decision on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T20:15:38.046171Z"
+    },
+    {
+      "key": "8e20f80cb40588d992b3a74c",
+      "url": "https://theahl.com/news/george-slukynsky-taking-charge-reign-crease",
+      "fingerprint": "68908f5ca0ee18d9",
+      "title_norm": "george, slukynsky taking charge of reign's crease",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-12T20:15:38.410028Z"
+    },
+    {
+      "key": "a7b7b8610ba492ced41a62aa",
+      "url": "https://www.dailyfaceoff.com/players/news/brendan-gallagher/1791",
+      "fingerprint": "e7382ab65acbcb6d",
+      "title_norm": "brendan gallagher (van) — gallagher (lower body) will be a game-time decision on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T20:15:39.245616Z"
+    },
+    {
+      "key": "41929cf53235d1e9a8914a4e",
+      "url": "https://www.dailyfaceoff.com/players/news/olli-maatta/1792",
+      "fingerprint": "22aaac3de8a03a19",
+      "title_norm": "olli maatta (min) — maatta (upper body) will return to the lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T20:15:39.254688Z"
     }
   ],
   "known_sources": [
