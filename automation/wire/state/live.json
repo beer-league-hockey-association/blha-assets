@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T23:00:40.981626Z",
+  "updated_at": "2026-12-12T23:15:34.663686Z",
   "seen": [
     {
       "key": "d0d16108d72e719049d9b30a",
@@ -19752,6 +19752,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-12T23:00:40.857844Z"
+    },
+    {
+      "key": "8068a5e3fa045e94d1853a40",
+      "url": "https://www.sportsnet.ca/nhl/article/lightning-defenceman-victor-hedman-plays-forward-vs-penguins",
+      "fingerprint": "4f4689b8e1824d59",
+      "title_norm": "lightning defenceman victor hedman plays forward vs. penguins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T23:15:34.596270Z"
     }
   ],
   "known_sources": [
