@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T20:45:35.888844Z",
+  "updated_at": "2026-12-12T21:00:47.276744Z",
   "seen": [
-    {
-      "key": "562e0e734386f56629d8520d",
-      "url": "https://www.dailyfaceoff.com/players/news/konsta-helenius/38139",
-      "fingerprint": "9a1751b5c0e826cb",
-      "title_norm": "konsta helenius (buf) — helenius (upper-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-12T21:00:38.589224Z"
-    },
-    {
-      "key": "95f151ec741b7369967bb0e9",
-      "url": "https://www.nhl.com/news/minnesota-wild-gm-bill-guerin-talks-on-yurov-for-red-wings-larkin-trade-report",
-      "fingerprint": "85d7c074b2194957",
-      "title_norm": "wild gm guerin coy on yurov-for-larkin report",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T21:00:38.820263Z"
-    },
-    {
-      "key": "e5490f3f5993eac194d0942c",
-      "url": "https://www.sportsnet.ca/nhl/article/finnish-native-sebastian-aho-scores-pair-hurricanes-beat-kraken-in-finland",
-      "fingerprint": "3bc52924519685fc",
-      "title_norm": "finnish native sebastian aho scores pair, hurricanes beat kraken in finland",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T21:00:39.195725Z"
-    },
     {
       "key": "01fb68698fd9852b74a3fe82",
       "url": "https://www.sportsnet.ca/nhl/article/mammoths-logan-cooley-will-remain-sidelined-against-st-louis",
@@ -19742,6 +19712,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T20:45:35.796770Z"
+    },
+    {
+      "key": "9b3a19a60e8ebb99e2d92915",
+      "url": "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-game-recap-december-12-2026",
+      "fingerprint": "8247b6c924e3f479",
+      "title_norm": "larkin, hutson help habs top jackets to end skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T21:00:47.196125Z"
     }
   ],
   "known_sources": [
