@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T06:30:41.550943Z",
+  "updated_at": "2026-12-12T06:45:35.702149Z",
   "seen": [
-    {
-      "key": "744af7151171cd60717b75e4",
-      "url": "https://www.nhl.com/news/pittsburgh-penguins-san-jose-sharks-game-recap-november-11-2026",
-      "fingerprint": "7e060814cb076cbb",
-      "title_norm": "kindel, penguins recover to edge sharks in shootout",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T06:30:42.919241Z"
-    },
-    {
-      "key": "54a81d735fe5ba5760b8643a",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-beat-flyers-in-ot-as-goaltending-shows-signs-of-stability",
-      "fingerprint": "db14c71e07982e72",
-      "title_norm": "oilers beat flyers in ot as goaltending shows signs of stability",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T06:45:33.439064Z"
-    },
     {
       "key": "250e4fdee29a424fbe48862d",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Trade-Talks-Week-7--Time-to-Buy-Brandt-Clarke--Is-Auston-Matthews-Top-5-e3s8b0m",
@@ -19742,6 +19722,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-12T06:30:41.448851Z"
+    },
+    {
+      "key": "3e69f94bebc0d2f353d0db2d",
+      "url": "https://www.sportsnet.ca/nhl/article/sharks-beat-kings-in-feisty-meeting-between-california-rivals",
+      "fingerprint": "29ddeb397d568e5b",
+      "title_norm": "sharks beat kings in feisty meeting between california rivals",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T06:45:35.673301Z"
     }
   ],
   "known_sources": [
