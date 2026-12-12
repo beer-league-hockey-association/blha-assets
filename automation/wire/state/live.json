@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-11T23:30:43.268884Z",
+  "updated_at": "2026-12-12T00:00:40.574977Z",
   "seen": [
     {
       "key": "979a27c114c88d75016552c9",
@@ -19772,6 +19772,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-11T22:15:36.337372Z"
+    },
+    {
+      "key": "bee017abf74dd2b62d72aa20",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/25c57140-99c4-41ed-bec0-1c29a102e375",
+      "fingerprint": "d1996fe5a647c724",
+      "title_norm": "flames on sportsnet: calgary vs. philadelphia",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T00:00:40.215983Z"
+    },
+    {
+      "key": "707e655db8f14389e2d1faf2",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/cdc5f704-9d1d-434a-b732-be86984e0e0d",
+      "fingerprint": "b9aa9c0087157a8e",
+      "title_norm": "nhl on sportsnet: red wings vs. rangers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T00:00:40.532319Z"
     }
   ],
   "known_sources": [
