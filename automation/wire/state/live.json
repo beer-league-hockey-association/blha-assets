@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T00:00:40.574977Z",
+  "updated_at": "2026-12-12T02:01:02.515066Z",
   "seen": [
-    {
-      "key": "979a27c114c88d75016552c9",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/af64a8ee-76cb-448e-83a9-f231b14faf82",
-      "fingerprint": "376fc4b2f0989cf7",
-      "title_norm": "oilers on sportsnet: edmonton vs. philadelphia",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T02:00:41.415162Z"
-    },
     {
       "key": "a3c834ca0aa6a684e90abd2e",
       "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
