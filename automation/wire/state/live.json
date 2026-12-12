@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T17:00:45.986500Z",
+  "updated_at": "2026-12-12T17:15:35.859303Z",
   "seen": [
     {
       "key": "3095e9ab8018a1330abed479",
@@ -19662,6 +19662,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T17:00:45.953631Z"
+    },
+    {
+      "key": "329749c3142b0bd5a53f81d5",
+      "url": "https://www.dailyfaceoff.com/players/news/william-borgen/4680",
+      "fingerprint": "050661366d665123",
+      "title_norm": "will borgen (bos) — borgen (illness) will return to the lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T17:15:35.500484Z"
+    },
+    {
+      "key": "7fdbe0c7b2381286264274ce",
+      "url": "https://www.dailyfaceoff.com/players/news/tanner-jeannot/4695",
+      "fingerprint": "d141f3b38d4b4f09",
+      "title_norm": "tanner jeannot (bos) — jeannot (illness) will return to the lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T17:15:35.770807Z"
     }
   ],
   "known_sources": [
