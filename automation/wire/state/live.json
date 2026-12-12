@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T21:30:46.609550Z",
+  "updated_at": "2026-12-12T22:00:46.826373Z",
   "seen": [
-    {
-      "key": "d59404c3067aff27f9abcb09",
-      "url": "https://www.sportsnet.ca/nhl/article/amid-the-storm-canucks-sedins-not-shying-away-from-blowback",
-      "fingerprint": "b4d5b24c9b2ad0a9",
-      "title_norm": "amid the storm, canucks' sedins not shying away from blowback",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T22:00:38.890312Z"
-    },
     {
       "key": "e084e821e4f81ff3aecaa3d1",
       "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
