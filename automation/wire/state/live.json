@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T03:00:43.885790Z",
+  "updated_at": "2026-12-12T03:15:43.800740Z",
   "seen": [
-    {
-      "key": "62b84b597a089db751bd0204",
-      "url": "https://www.nhl.com/news/tampa-bay-lightning-buffalo-sabres-game-recap-november-11-2026",
-      "fingerprint": "e90ece5f68c99a44",
-      "title_norm": "kucherov's hat trick, carlson's five points spark lightning against sabres",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T03:15:37.207481Z"
-    },
     {
       "key": "888d7be968a1fae9b602eefa",
       "url": "https://www.nhl.com/news/new-york-rangers-calgary-flames-game-recap-november-11-2026",
@@ -19762,6 +19752,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-12T03:00:43.805211Z"
+    },
+    {
+      "key": "0a1a59bce38125f31e850c0b",
+      "url": "https://www.nhl.com/news/new-york-rangers-detroit-red-wings-game-recap-december-11-2026",
+      "fingerprint": "a96e9f438df5cf4d",
+      "title_norm": "cuylle scores 2nd in ot, rangers recover to top wings",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T03:15:43.348853Z"
+    },
+    {
+      "key": "36dfcd2938ede7c2cc6834be",
+      "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026",
+      "fingerprint": "ecc9540abedca29c",
+      "title_norm": "aho scores in ot, lifts hurricanes past islanders for third straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T03:15:43.498532Z"
+    },
+    {
+      "key": "0db7e6c95fb7b3b3517a7789",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/02291e0f-208c-41cb-97f1-560bed93f8b1",
+      "fingerprint": "b9380bf3962488b9",
+      "title_norm": "nhl on sportsnet: kings vs. sharks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T03:15:43.745995Z"
     }
   ],
   "known_sources": [
