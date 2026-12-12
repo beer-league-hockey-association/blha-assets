@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T05:30:42.505484Z",
+  "updated_at": "2026-12-12T05:45:33.179914Z",
   "seen": [
     {
       "key": "69e31f3a308182c78c7e4779",
@@ -19752,6 +19752,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T04:45:35.983763Z"
+    },
+    {
+      "key": "7cde7529cd75561576aa9e2d",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-11-2026",
+      "fingerprint": "eccd94d01527c5c8",
+      "title_norm": "status report: mantha to return for devils today",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T05:45:33.090026Z"
     }
   ],
   "known_sources": [
