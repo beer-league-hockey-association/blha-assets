@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T21:00:47.276744Z",
+  "updated_at": "2026-12-12T21:15:38.726854Z",
   "seen": [
     {
       "key": "01fb68698fd9852b74a3fe82",
@@ -19722,6 +19722,46 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-12T21:00:47.196125Z"
+    },
+    {
+      "key": "51f90006a45c379af57982eb",
+      "url": "https://www.nhl.com/news/inaugural-jessi-pierce-community-cup-youth-hockey-tournament-to-be-held-this-weekend-in-minnesota",
+      "fingerprint": "afaba1a00b300823",
+      "title_norm": "youth tournament honors legacy of jessi pierce",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T21:15:37.650546Z"
+    },
+    {
+      "key": "69d9b75d6c400dc1a75c163e",
+      "url": "https://www.nhl.com/news/nhl-all-star-game-2027-finland-projected-roster-december-12-2026",
+      "fingerprint": "496832e934c0ecd7",
+      "title_norm": "aho, saros among projected for finland for 2027 all-star game",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T21:15:37.857856Z"
+    },
+    {
+      "key": "75f19ba56f3dafacd6155790",
+      "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026",
+      "fingerprint": "8f9221c59c7a2ba2",
+      "title_norm": "meier, devils top bruins, extend win streak to 10",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-12T21:15:38.067216Z"
+    },
+    {
+      "key": "c660513839a3beb8e7eb38f2",
+      "url": "https://www.sportsnet.ca/nhl/article/hutson-gets-three-assists-canadiens-snap-blue-jackets-five-game-win-streak",
+      "fingerprint": "685463b040dc775e",
+      "title_norm": "hutson gets three assists, canadiens snap blue jackets' five-game win streak",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T21:15:38.116373Z"
     }
   ],
   "known_sources": [
