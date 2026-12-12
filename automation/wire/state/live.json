@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T13:30:39.499312Z",
+  "updated_at": "2026-12-12T14:45:44.705340Z",
   "seen": [
-    {
-      "key": "6a72021bfc83dbce2d5ef281",
-      "url": "https://www.sportsnet.ca/nhl/article/mammoth-place-dylan-guenther-on-ir-with-upper-body-injury",
-      "fingerprint": "36c4b144e87eafa3",
-      "title_norm": "mammoth place dylan guenther on ir with upper-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T14:30:44.405405Z"
-    },
     {
       "key": "261d71a71cf99db97d00020a",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-12-2026",
