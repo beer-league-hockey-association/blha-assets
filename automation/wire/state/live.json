@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T06:00:40.871711Z",
+  "updated_at": "2026-12-12T06:15:39.333343Z",
   "seen": [
-    {
-      "key": "9e27a5514b9b23a576b6ac1f",
-      "url": "https://www.nhl.com/news/utah-mammoth-vegas-golden-knights-game-recap-november-11-2026",
-      "fingerprint": "e0a533680b6e7204",
-      "title_norm": "barbashev scores twice, vegas wins 4th straight",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T06:00:42.532524Z"
-    },
-    {
-      "key": "a7f6e9dee1376364816cf266",
-      "url": "https://www.nhl.com/news/nashville-predators-anaheim-ducks-game-recap-november-11-2026",
-      "fingerprint": "9f3e80650908a41b",
-      "title_norm": "predators overcome gauthier, ducks to win 6th in row",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-12T06:15:34.212441Z"
-    },
     {
       "key": "744af7151171cd60717b75e4",
       "url": "https://www.nhl.com/news/pittsburgh-penguins-san-jose-sharks-game-recap-november-11-2026",
