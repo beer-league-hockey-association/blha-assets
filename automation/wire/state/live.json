@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T18:15:34.858144Z",
+  "updated_at": "2026-12-12T18:30:43.796780Z",
   "seen": [
     {
       "key": "34b490e54061fb704c143512",
@@ -19672,6 +19672,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-12T18:00:37.137531Z"
+    },
+    {
+      "key": "c777dc32d08c68eda4a9ca8a",
+      "url": "https://www.dailyfaceoff.com/players/news/robert-thomas/2810",
+      "fingerprint": "dfbf3c0568ed2812",
+      "title_norm": "robert thomas (stl) — thomas (lower body) is day-to-day and will not play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T18:30:43.143875Z"
+    },
+    {
+      "key": "994692c5aff54f3267a78660",
+      "url": "https://www.dailyfaceoff.com/players/news/kirill-kaprizov/26611",
+      "fingerprint": "4be83fd2267a2385",
+      "title_norm": "kirill kaprizov (min) — kaprizov (lower body) will not play on saturday and will miss at least one week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T18:30:43.425102Z"
+    },
+    {
+      "key": "44fd9c11510994244a886115",
+      "url": "https://www.dailyfaceoff.com/players/news/nathan-mackinnon/2130",
+      "fingerprint": "e87f2120d4dbef20",
+      "title_norm": "nathan mackinnon (col) — mackinnon (lower body) will not play on saturday but is practicing and ahead of schedule.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T18:30:43.699825Z"
     }
   ],
   "known_sources": [
