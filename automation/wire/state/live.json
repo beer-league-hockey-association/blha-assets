@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T17:30:40.817034Z",
+  "updated_at": "2026-12-12T18:00:37.173325Z",
   "seen": [
-    {
-      "key": "4d1bea6e8a95265fb371d413",
-      "url": "https://www.sportsnet.ca/nhl/article/breaking-down-the-many-layers-of-the-quinn-hughes-situation-with-the-wild",
-      "fingerprint": "b970f291af345afa",
-      "title_norm": "the case for wild to keep quinn hughes past trade deadline",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-12T17:45:36.922708Z"
-    },
     {
       "key": "a7b50bd2ecdfa0faf02a1035",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-quarter-mark-report-card-edmonton-off-to-very-promising-start",
@@ -19682,6 +19672,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-12T17:30:40.724727Z"
+    },
+    {
+      "key": "edf93ac0b44e2214f76da315",
+      "url": "https://www.dailyfaceoff.com/players/news/david-reinbacher/37747",
+      "fingerprint": "e4df7518836d6d01",
+      "title_norm": "david reinbacher (mtl) — reinbacher (illness) will return to the lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-12T18:00:36.763706Z"
+    },
+    {
+      "key": "a59681b91494dbf8233fe318",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/897b7afa-37b6-44ba-9472-8dc93b06fd62",
+      "fingerprint": "31efa5f8e6734697",
+      "title_norm": "nhl on sportsnet: devils vs. bruins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-12T18:00:37.137531Z"
     }
   ],
   "known_sources": [
