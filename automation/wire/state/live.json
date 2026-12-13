@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T05:15:35.740575Z",
+  "updated_at": "2026-12-13T05:30:42.162871Z",
   "seen": [
     {
       "key": "2a88ce8475dde11d2f8afaa3",
@@ -19712,6 +19712,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T05:15:35.690523Z"
+    },
+    {
+      "key": "b0cea5e37e6f52ec400036c0",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-myers/176",
+      "fingerprint": "feea42798060c6f5",
+      "title_norm": "tyler myers (dal) — myers (lower-body) is expected to be out for at least a week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T05:30:42.065294Z"
     }
   ],
   "known_sources": [
