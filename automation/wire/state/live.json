@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T15:00:43.694322Z",
+  "updated_at": "2026-12-13T16:00:43.943979Z",
   "seen": [
-    {
-      "key": "292ca2ec0e59c53c83868e2a",
-      "url": "https://www.sportsnet.ca/nhl/article/friday-four-have-hurricanes-have-become-a-model-franchise",
-      "fingerprint": "2453e14dca0f9841",
-      "title_norm": "friday four: how hurricanes have become a model franchise",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T15:45:57.488829Z"
-    },
     {
       "key": "3a4217ebbda61e9a5cfe63ba",
       "url": "https://www.nhl.com/news/carolina-hurricanes-jordan-staal-nhl-global-series-finland-playing-status-november-13-2026",
