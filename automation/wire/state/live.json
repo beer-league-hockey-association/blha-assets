@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T16:45:45.307533Z",
+  "updated_at": "2026-12-13T17:00:37.072238Z",
   "seen": [
-    {
-      "key": "83fef0a9439013a0f7aa6527",
-      "url": "https://www.dailyfaceoff.com/players/news/dylan-demelo/2033",
-      "fingerprint": "e237768a65dc9044",
-      "title_norm": "dylan demelo (wpg) — demelo (lower-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T16:45:49.627625Z"
-    },
-    {
-      "key": "6d0ae5ddcc140c29474512a4",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-indicates-finlands-block-on-russian-athletes-could-affect-future-games-there",
-      "fingerprint": "49034b9ebe58881d",
-      "title_norm": "nhl indicates finland's block on russian athletes could affect future games there",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T16:45:49.963354Z"
-    },
     {
       "key": "6c317652a9c99e5661d67dd9",
       "url": "https://www.sportsnet.ca/nhl/article/blackhawks-proving-to-be-nhls-most-curious-rebuild",
@@ -19702,6 +19682,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-13T16:45:45.246857Z"
+    },
+    {
+      "key": "48bbe5ba07852cfb077945f6",
+      "url": "https://www.dailyfaceoff.com/players/news/matthew-tkachuk/2635",
+      "fingerprint": "597be698181d1b39",
+      "title_norm": "matthew tkachuk (fla) — tkachuk (upper-body) is considered day-to-day with the injury he suffered saturday in detroit.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T17:00:37.001275Z"
     }
   ],
   "known_sources": [
