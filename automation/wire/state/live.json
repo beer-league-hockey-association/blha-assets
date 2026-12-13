@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T02:30:39.276666Z",
+  "updated_at": "2026-12-13T02:45:48.025287Z",
   "seen": [
-    {
-      "key": "78bb67c127cdc54e71a0e4df",
-      "url": "https://www.nhl.com/news/nathan-mackinnon-cale-makar-exit-game-for-colorado-avalanche",
-      "fingerprint": "a5c4df1c73f5caac",
-      "title_norm": "mackinnon, makar leave with lower-body injuries for avs",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-13T02:30:41.663296Z"
-    },
-    {
-      "key": "e51fec4f2c0dda2a77218973",
-      "url": "https://www.sportsnet.ca/nhl/article/avalanche-stars-mackinnon-makar-injured-vs-senators",
-      "fingerprint": "0b47974fe3c1c419",
-      "title_norm": "avalanche stars mackinnon, makar injured vs. senators",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T02:30:41.976407Z"
-    },
-    {
-      "key": "88958fb740ab2ff949767890",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-dylan-demelo-exits-vs-stars-with-lower-body-injury",
-      "fingerprint": "954053e0ad02ccfb",
-      "title_norm": "jets' dylan demelo exits vs. stars with lower-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T02:30:42.176073Z"
-    },
-    {
-      "key": "4c5ac8d01e5d20958fc7382d",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-chris-kreider-exits-vs-bruins-with-apparent-injury",
-      "fingerprint": "0805d4c78f6749ca",
-      "title_norm": "canadiens' chris kreider exits vs. bruins with apparent injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T02:45:33.428733Z"
-    },
     {
       "key": "596683e38656690f00c1e149",
       "url": "https://www.nhl.com/news/tampa-bay-lightning-columbus-blue-jackets-game-recap-november-12-2026",
@@ -19782,6 +19742,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T02:30:39.241363Z"
+    },
+    {
+      "key": "0f0cde9b76d611e6035ce80a",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
+      "fingerprint": "990a639fdc4b6bf1",
+      "title_norm": "elias pettersson (van) — pettersson (upper body) will return to the lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T02:45:47.597003Z"
+    },
+    {
+      "key": "a9770a56333c0c7f2e805840",
+      "url": "https://www.sportsnet.ca/nhl/article/original-proposal-was-for-this-to-be-gary-bettmans-final-year-as-commissioner",
+      "fingerprint": "915b929caf839bcb",
+      "title_norm": "original proposal was for this to be gary bettman's final year as commissioner",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T02:45:47.992400Z"
     }
   ],
   "known_sources": [
