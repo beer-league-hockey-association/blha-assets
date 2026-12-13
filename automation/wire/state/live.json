@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T17:45:42.518250Z",
+  "updated_at": "2026-12-13T18:00:45.981658Z",
   "seen": [
     {
       "key": "aabc7cedbe5a578bffd83a02",
@@ -19622,6 +19622,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-13T17:15:44.304871Z"
+    },
+    {
+      "key": "67b9399d3ccf7f2be5fbe73d",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/09a68d21-a682-4ce1-9e75-8ea3d6eed441",
+      "fingerprint": "72098c82a3e9cc8a",
+      "title_norm": "nhl on sportsnet: bruins vs. hurricanes",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T18:00:45.915759Z"
     }
   ],
   "known_sources": [
