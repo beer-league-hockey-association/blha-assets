@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T18:45:30.186600Z",
+  "updated_at": "2026-12-13T19:00:39.869561Z",
   "seen": [
     {
       "key": "067d89ea627634d5cf6b0319",
@@ -19612,6 +19612,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T18:00:45.915759Z"
+    },
+    {
+      "key": "ae80ecd183911ac75e32403c",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-call-up-akhtyamov-place-ekman-larsson-on-ir",
+      "fingerprint": "3b940aebd53a33a4",
+      "title_norm": "maple leafs call up akhtyamov, place ekman-larsson on ir",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T19:00:39.812344Z"
     }
   ],
   "known_sources": [
