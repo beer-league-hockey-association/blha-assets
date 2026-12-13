@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T20:45:38.475159Z",
+  "updated_at": "2026-12-13T21:00:47.658868Z",
   "seen": [
     {
       "key": "1cb9743969bcb0a2af7573d6",
@@ -19512,6 +19512,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T19:00:39.812344Z"
+    },
+    {
+      "key": "c7fb71d3ce00566d10a36cc3",
+      "url": "https://www.nhl.com/news/boston-bruins-carolina-hurricanes-game-recap-december-13-2026",
+      "fingerprint": "12dcfe629e029b98",
+      "title_norm": "blake extends point streak to 10, hurricanes defeat bruins",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T21:00:47.323206Z"
+    },
+    {
+      "key": "14a51fb1a3a47d302733951e",
+      "url": "https://theahl.com/news/ducks-rangers-trade-ahl-forwards",
+      "fingerprint": "c8be200053f53316",
+      "title_norm": "ducks, rangers trade ahl forwards",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-13T21:00:47.561416Z"
     }
   ],
   "known_sources": [
