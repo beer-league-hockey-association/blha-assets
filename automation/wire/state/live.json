@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T19:00:39.869561Z",
+  "updated_at": "2026-12-13T19:15:50.992336Z",
   "seen": [
-    {
-      "key": "067d89ea627634d5cf6b0319",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
-      "fingerprint": "06aa01eb42df45c1",
-      "title_norm": "sean monahan (cbj) — monahan (lower-body) is considered day-to-day but will undergo further evaluation.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T19:00:53.311858Z"
-    },
-    {
-      "key": "82c083ff9435e6633321fff4",
-      "url": "https://www.nhl.com/news/esa-tikkanen-honored-as-fourth-recipient-of-borje-salming-courage-award",
-      "fingerprint": "bb3f58aed517becd",
-      "title_norm": "tikkanen moved to tears after receiving salming award",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-13T19:00:53.623155Z"
-    },
-    {
-      "key": "50f7db532617b588a9f038d7",
-      "url": "https://www.dailyfaceoff.com/players/news/johnathan-kovacevic/28131",
-      "fingerprint": "3c49d1de80bd9fd1",
-      "title_norm": "johnathan kovacevic (njd) — kovacevic (ankle) has been placed on ir retroactive to november 10th.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T19:00:54.089029Z"
-    },
-    {
-      "key": "72d11bbb0597f98ebcf4840b",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-defenceman-tom-willander-available-to-play-vs-rangers",
-      "fingerprint": "c1e0af1099acfa6f",
-      "title_norm": "canucks defenceman tom willander available to play vs. rangers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T19:15:50.700328Z"
-    },
-    {
-      "key": "6ce07119693ae5ad2dc63b72",
-      "url": "https://theahl.com/news/amerks-griffin-della-penna-hockey-fights-cancer",
-      "fingerprint": "c7eb3d5103b9c039",
-      "title_norm": "cancer journey provided valuable lessons for amerks' new voice",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-13T19:15:50.946115Z"
-    },
     {
       "key": "9e554d3f6d65636338cca73c",
       "url": "https://www.sportsnet.ca/nhl/article/five-thoughts-about-the-nhl-at-the-quarter-mark",
