@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-12T23:45:41.000962Z",
+  "updated_at": "2026-12-13T00:00:44.580200Z",
   "seen": [
     {
       "key": "7b53622313d324a0307e5d9c",
@@ -19732,6 +19732,46 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-12T23:45:40.897406Z"
+    },
+    {
+      "key": "253633fd24767ca493d1e4e0",
+      "url": "https://www.nhl.com/news/pittsburgh-penguins-tampa-bay-lightning-game-recap-december-12-2026",
+      "fingerprint": "8305b895cd09e19f",
+      "title_norm": "crosby lifts penguins past slumping lightning in shootout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T00:00:42.980907Z"
+    },
+    {
+      "key": "ad050ce71d97c026a157c960",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/c398db5c-f33b-4677-9098-ab71b852ebb2",
+      "fingerprint": "440f797a4094cc2c",
+      "title_norm": "saturday night hockey on sportsnet: maple leafs vs. golden knights",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T00:00:43.493041Z"
+    },
+    {
+      "key": "4888cae5e32904be1203af22",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/a295b013-3add-4893-a09c-f67100d0d4f1",
+      "fingerprint": "8e32872c12010e8e",
+      "title_norm": "saturday night hockey on sportsnet: oilers vs. senators",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T00:00:43.695181Z"
+    },
+    {
+      "key": "7829830c8234d8021f8aaac7",
+      "url": "https://www.sportsnet.ca/nhl/article/red-wings-hold-edvinsson-out-vs-panthers",
+      "fingerprint": "ac6f26da3aaf665c",
+      "title_norm": "red wings hold edvinsson out vs. panthers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T00:00:43.718646Z"
     }
   ],
   "known_sources": [
