@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T16:30:48.714724Z",
+  "updated_at": "2026-12-13T16:45:45.307533Z",
   "seen": [
     {
       "key": "83fef0a9439013a0f7aa6527",
@@ -19682,6 +19682,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-13T16:30:48.640721Z"
+    },
+    {
+      "key": "d1b44915fbc574d9e0da0c61",
+      "url": "https://www.dailyfaceoff.com/players/news/oliver-ekman-larsson/1172",
+      "fingerprint": "effd757c43ff736b",
+      "title_norm": "oliver ekman-larsson (tor) — the maple leafs have placed oliver ekman-larsson (upper-body) on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T16:45:44.972588Z"
+    },
+    {
+      "key": "a6c41cb5d8fea21e0fe4e634",
+      "url": "https://www.dailyfaceoff.com/players/news/kevin-korchinski/31513",
+      "fingerprint": "0141ffbe2a6e3a0c",
+      "title_norm": "kevin korchinski (chi) — the blackhawks have activated kevin korchinski (upper-body) from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T16:45:45.246857Z"
     }
   ],
   "known_sources": [
