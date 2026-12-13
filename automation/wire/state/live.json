@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T16:00:43.943979Z",
+  "updated_at": "2026-12-13T16:15:35.301100Z",
   "seen": [
     {
       "key": "3a4217ebbda61e9a5cfe63ba",
@@ -19672,6 +19672,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T13:45:40.793263Z"
+    },
+    {
+      "key": "7972abfa66726873c6e3f83e",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-13-2026",
+      "fingerprint": "d1e351b6e3287c10",
+      "title_norm": "status report: m. tkachuk day to day for panthers",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T16:15:35.212026Z"
     }
   ],
   "known_sources": [
