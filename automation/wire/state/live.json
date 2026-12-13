@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T04:00:40.104993Z",
+  "updated_at": "2026-12-13T04:15:34.047439Z",
   "seen": [
     {
       "key": "8a880007063faac3b23894c7",
@@ -19712,6 +19712,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T03:45:39.372642Z"
+    },
+    {
+      "key": "08c44712710ca7ca345f6d6b",
+      "url": "https://www.nhl.com/news/st-louis-blues-dallas-stars-game-recap-december-12-2026",
+      "fingerprint": "7dad4baab53cd001",
+      "title_norm": "stars score 8, pull away in 3rd from blues",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T04:15:33.954878Z"
     }
   ],
   "known_sources": [
