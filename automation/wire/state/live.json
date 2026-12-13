@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T02:15:51.425128Z",
+  "updated_at": "2026-12-13T02:30:39.276666Z",
   "seen": [
     {
       "key": "78bb67c127cdc54e71a0e4df",
@@ -19752,6 +19752,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-13T02:15:51.347060Z"
+    },
+    {
+      "key": "0ba326424bb62dcec08755bc",
+      "url": "https://www.sportsnet.ca/nhl/article/panthers-matthew-tkachuk-exits-vs-red-wings-with-upper-body-injury",
+      "fingerprint": "1d663f2fdb624fb2",
+      "title_norm": "panthers' matthew tkachuk exits vs. red wings with upper-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T02:30:38.827406Z"
+    },
+    {
+      "key": "107c6dc1874a3999bb3e3371",
+      "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-latest-on-the-future-of-gary-bettman",
+      "fingerprint": "dc9ae427d64511b6",
+      "title_norm": "saturday headlines: latest on the future of gary bettman",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T02:30:39.063111Z"
+    },
+    {
+      "key": "026b7d65a4e94088bf588e94",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-coach-jim-hiller-loses-challenge-after-original-review-of-goal",
+      "fingerprint": "2be5f5d27d120c14",
+      "title_norm": "maple leafs coach jim hiller loses challenge after original review of goal",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T02:30:39.241363Z"
     }
   ],
   "known_sources": [
