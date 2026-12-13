@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T13:45:40.913561Z",
+  "updated_at": "2026-12-13T15:00:43.694322Z",
   "seen": [
-    {
-      "key": "3092cf58271dca4783a446e3",
-      "url": "https://www.nhl.com/devils/news/game-story-2026020303",
-      "fingerprint": "01cc032127f2ac2f",
-      "title_norm": "'utica hat trick' leads devils to victory",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-13T14:45:37.999279Z"
-    },
     {
       "key": "292ca2ec0e59c53c83868e2a",
       "url": "https://www.sportsnet.ca/nhl/article/friday-four-have-hurricanes-have-become-a-model-franchise",
