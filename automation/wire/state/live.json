@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T20:15:40.597173Z",
+  "updated_at": "2026-12-13T20:45:38.475159Z",
   "seen": [
-    {
-      "key": "ef0be264bfc3c34fd34dee05",
-      "url": "https://www.dailyfaceoff.com/players/news/alexander-wennberg/2145",
-      "fingerprint": "e6f6c54a084cff20",
-      "title_norm": "alexander wennberg (sjs) — wennberg (upper-body) will be a game-time decision in utah on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T20:30:47.725251Z"
-    },
     {
       "key": "1cb9743969bcb0a2af7573d6",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-shake-up-routine-at-rogers-centre-as-another-tough-test-looms",
