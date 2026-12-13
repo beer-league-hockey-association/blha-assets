@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T03:30:41.588626Z",
+  "updated_at": "2026-12-13T03:45:39.458714Z",
   "seen": [
-    {
-      "key": "3e1e2b2346c505029a473190",
-      "url": "https://www.sportsnet.ca/nhl/article/panthers-erase-three-goal-deficit-top-red-wings-behind-two-goals-from-lundell",
-      "fingerprint": "6b9ecae91e6e733b",
-      "title_norm": "panthers erase three-goal deficit, top red wings behind two goals from lundell",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T03:30:49.044442Z"
-    },
     {
       "key": "e15a1aba15ba78a8a291c091",
       "url": "https://www.nhl.com/news/detroit-red-wings-florida-panthers-game-recap-november-12-2026",
@@ -19742,6 +19732,16 @@
       "source_id": "pod_prospects2pros",
       "tier": 2,
       "seen_at": "2026-12-13T03:30:41.562784Z"
+    },
+    {
+      "key": "6f322636d5e942432157dead",
+      "url": "https://www.sportsnet.ca/nhl/article/john-tavares-scores-in-overtime-maple-leafs-top-golden-knights",
+      "fingerprint": "bb0e99405b7086a9",
+      "title_norm": "john tavares scores in overtime, maple leafs top golden knights",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T03:45:39.372642Z"
     }
   ],
   "known_sources": [
