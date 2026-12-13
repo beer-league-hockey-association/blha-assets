@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T03:45:39.458714Z",
+  "updated_at": "2026-12-13T04:00:40.104993Z",
   "seen": [
-    {
-      "key": "e15a1aba15ba78a8a291c091",
-      "url": "https://www.nhl.com/news/detroit-red-wings-florida-panthers-game-recap-november-12-2026",
-      "fingerprint": "bf74a82231e60547",
-      "title_norm": "panthers score 4 straight, rally past red wings",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-13T03:45:44.646696Z"
-    },
-    {
-      "key": "c2b3ff988ce6c73f00fa1248",
-      "url": "https://www.sportsnet.ca/nhl/article/pinto-scores-ot-winner-on-birthday-as-senators-beat-avalanche",
-      "fingerprint": "f76bc178727644a9",
-      "title_norm": "pinto scores ot winner on birthday as senators beat avalanche",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T03:45:44.920479Z"
-    },
-    {
-      "key": "49f7c469ef7242bb58b627aa",
-      "url": "https://www.sportsnet.ca/nhl/article/mark-scheifele-ties-dale-hawerchuks-winnipeg-jets-points-record",
-      "fingerprint": "006084bc2cd3c9f6",
-      "title_norm": "mark scheifele ties dale hawerchuk's winnipeg jets points record",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T04:00:37.543823Z"
-    },
     {
       "key": "8a880007063faac3b23894c7",
       "url": "https://www.nhl.com/news/buffalo-sabres-chicago-blackhawks-game-recap-november-12-2026",
