@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T16:15:35.301100Z",
+  "updated_at": "2026-12-13T16:30:48.714724Z",
   "seen": [
-    {
-      "key": "3a4217ebbda61e9a5cfe63ba",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-jordan-staal-nhl-global-series-finland-playing-status-november-13-2026",
-      "fingerprint": "cce9cfcb63582477",
-      "title_norm": "staal could return for canes at global series tomorrow",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-13T16:30:44.215995Z"
-    },
     {
       "key": "83fef0a9439013a0f7aa6527",
       "url": "https://www.dailyfaceoff.com/players/news/dylan-demelo/2033",
@@ -19682,6 +19672,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-13T16:15:35.212026Z"
+    },
+    {
+      "key": "81093ae0fb28c80d2b4add81",
+      "url": "https://www.dailyfaceoff.com/players/news/nikolaj-ehlers/2370",
+      "fingerprint": "9384a54faa799df4",
+      "title_norm": "nikolaj ehlers (car) — ehlers (lower-body) will return to the hurricanes' lineup on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T16:30:48.640721Z"
     }
   ],
   "known_sources": [
