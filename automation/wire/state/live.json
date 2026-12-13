@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T22:00:54.068807Z",
+  "updated_at": "2026-12-13T22:30:46.843042Z",
   "seen": [
-    {
-      "key": "a8ffe8148026356139d56957",
-      "url": "https://www.sportsnet.ca/nhl/article/report-nhl-expected-to-extend-texas-expansion-evaluation-process",
-      "fingerprint": "fa2d730623792aea",
-      "title_norm": "report: nhl expected to extend texas expansion evaluation process",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T22:15:45.473248Z"
-    },
     {
       "key": "d368a680a213b631e13fbfc1",
       "url": "https://www.nhl.com/news/mark-scheifele-on-verge-of-passing-dale-hawerchuk-as-winnipeg-jets-all-time-leading-scorer",
@@ -19552,6 +19542,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-13T21:15:42.097637Z"
+    },
+    {
+      "key": "854dcc97ea504a3c98b07a51",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-ben-danford-to-make-nhl-debut-vs-ducks",
+      "fingerprint": "a6d636d41f24261b",
+      "title_norm": "maple leafs' ben danford to make nhl debut vs. ducks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T22:30:46.786038Z"
     }
   ],
   "known_sources": [
