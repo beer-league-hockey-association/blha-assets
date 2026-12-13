@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T06:00:47.737899Z",
+  "updated_at": "2026-12-13T06:15:32.839145Z",
   "seen": [
     {
       "key": "741ed6ea850cbf836da9c82e",
@@ -19722,6 +19722,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-13T06:00:47.670016Z"
+    },
+    {
+      "key": "24ed34868028c0b06e6f051d",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-snap-nine-game-skid-with-win-over-kings",
+      "fingerprint": "8e39aa06da577379",
+      "title_norm": "canucks snap nine-game skid with win over kings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T06:15:32.781003Z"
     }
   ],
   "known_sources": [
