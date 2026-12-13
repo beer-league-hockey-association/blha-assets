@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T19:30:37.287548Z",
+  "updated_at": "2026-12-13T19:45:35.356475Z",
   "seen": [
-    {
-      "key": "9073b74c2bcbe65aa83e0e1f",
-      "url": "https://www.dailyfaceoff.com/players/news/isak-rosen/34670",
-      "fingerprint": "0a10b623615b955e",
-      "title_norm": "isak rosen (wpg) — rosen (undisclosed) is out vs. chicago on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T19:30:43.790164Z"
-    },
     {
       "key": "1160dce4727bf3be6a2a178c",
       "url": "https://theahl.com/news/wild-sign-anderson-to-ahl-deal",
