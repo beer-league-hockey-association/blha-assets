@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T05:00:49.665970Z",
+  "updated_at": "2026-12-13T05:15:35.740575Z",
   "seen": [
     {
       "key": "2a88ce8475dde11d2f8afaa3",
@@ -19692,6 +19692,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T05:00:49.633018Z"
+    },
+    {
+      "key": "d54efe110a78d2a1e26a72fc",
+      "url": "https://www.nhl.com/news/washington-capitals-colorado-avalance-game-recap-december-12-2026",
+      "fingerprint": "83716fb2558412b9",
+      "title_norm": "thompson makes 24 saves, capitals shut out avalanche for fourth win in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T05:15:35.446649Z"
+    },
+    {
+      "key": "1a15385c7b1c08aad9822e97",
+      "url": "https://www.sportsnet.ca/nhl/article/levi-shines-as-oilers-edge-senators-in-playoff-like-game",
+      "fingerprint": "3eecf9f9628a2985",
+      "title_norm": "levi shines as oilers edge senators in playoff-like game",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T05:15:35.690523Z"
     }
   ],
   "known_sources": [
