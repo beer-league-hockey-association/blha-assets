@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T03:00:52.393609Z",
+  "updated_at": "2026-12-13T03:15:35.254430Z",
   "seen": [
     {
       "key": "2461828a04a67ac631e02fa0",
@@ -19762,6 +19762,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-13T03:00:52.346453Z"
+    },
+    {
+      "key": "39cc67550e79c60415bc4043",
+      "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026",
+      "fingerprint": "1bbd0c87f5caafc9",
+      "title_norm": "nugent-hopkins scores lone goal in ot, oilers blank senators",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T03:15:34.887811Z"
+    },
+    {
+      "key": "6f22d145884c8da073ee252d",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/de0eee91-5221-45b5-9903-093410bf3cac",
+      "fingerprint": "7103a21c71b4f62c",
+      "title_norm": "saturday night hockey on sportsnet: canucks vs. kings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T03:15:35.192719Z"
     }
   ],
   "known_sources": [
