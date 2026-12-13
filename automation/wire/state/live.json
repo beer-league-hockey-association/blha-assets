@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T19:15:50.992336Z",
+  "updated_at": "2026-12-13T19:30:37.287548Z",
   "seen": [
-    {
-      "key": "9e554d3f6d65636338cca73c",
-      "url": "https://www.sportsnet.ca/nhl/article/five-thoughts-about-the-nhl-at-the-quarter-mark",
-      "fingerprint": "136519aa5c71f2d1",
-      "title_norm": "five thoughts about the nhl at the quarter mark",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T19:15:51.774493Z"
-    },
     {
       "key": "9073b74c2bcbe65aa83e0e1f",
       "url": "https://www.dailyfaceoff.com/players/news/isak-rosen/34670",
