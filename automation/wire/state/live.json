@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T00:15:33.189156Z",
+  "updated_at": "2026-12-13T01:30:46.318960Z",
   "seen": [
-    {
-      "key": "49748a38d6739b74f5d376fe",
-      "url": "https://www.dailyfaceoff.com/players/news/nick-schmaltz/2678",
-      "fingerprint": "1f34962670e8a8fa",
-      "title_norm": "nick schmaltz (uta) — schmaltz (lower-body) will not play thursday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T01:30:37.729456Z"
-    },
     {
       "key": "249d753a9d18ed9863d571cc",
       "url": "https://www.nhl.com/news/global-series-finland-blog-seattle-kraken-berkly-catton-november-12-2026",
