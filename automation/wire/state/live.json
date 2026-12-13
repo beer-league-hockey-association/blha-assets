@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T17:00:37.072238Z",
+  "updated_at": "2026-12-13T17:15:44.401201Z",
   "seen": [
-    {
-      "key": "6c317652a9c99e5661d67dd9",
-      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-proving-to-be-nhls-most-curious-rebuild",
-      "fingerprint": "e14ea93d4ee54358",
-      "title_norm": "blackhawks proving to be nhl's most curious rebuild",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T17:00:38.112014Z"
-    },
     {
       "key": "c041132447d20a5b1e943230",
       "url": "https://www.nhl.com/news/2027-nhl-draft-diary-dima-zhilkin-november-13-2026",
@@ -19692,6 +19682,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-13T17:00:37.001275Z"
+    },
+    {
+      "key": "f4fb79835d9aaacdd24e8d7f",
+      "url": "https://www.nhl.com/news/nhl-foundation-pwhl-continue-to-break-down-barriers-grow-game",
+      "fingerprint": "2c15e24922c1c70c",
+      "title_norm": "nhl foundation, pwhl continue support for girls hockey",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T17:15:43.991352Z"
+    },
+    {
+      "key": "130705564159f6737de6c881",
+      "url": "https://www.dailyfaceoff.com/players/news/hampus-lindholm/1947",
+      "fingerprint": "cfbc56ae418d9183",
+      "title_norm": "hampus lindholm (bos) — lindholm (undisclosed) will not play on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T17:15:44.304871Z"
     }
   ],
   "known_sources": [
