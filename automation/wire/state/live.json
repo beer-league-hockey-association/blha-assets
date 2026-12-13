@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T01:45:42.880678Z",
+  "updated_at": "2026-12-13T02:15:51.425128Z",
   "seen": [
-    {
-      "key": "5371907a0b0736d2b4844abd",
-      "url": "https://www.sportsnet.ca/nhl/article/wilds-joel-eriksson-ek-exits-vs-maple-leafs-with-injury",
-      "fingerprint": "112612abcf730b16",
-      "title_norm": "wild's joel eriksson ek exits vs. maple leafs with injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T02:15:48.298764Z"
-    },
     {
       "key": "78bb67c127cdc54e71a0e4df",
       "url": "https://www.nhl.com/news/nathan-mackinnon-cale-makar-exit-game-for-colorado-avalanche",
@@ -19752,6 +19742,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-13T01:45:42.791130Z"
+    },
+    {
+      "key": "1a42c19e7a93b29766417609",
+      "url": "https://www.dailyfaceoff.com/players/news/matthew-tkachuk/2635",
+      "fingerprint": "80f7bbc06260ea96",
+      "title_norm": "matthew tkachuk (fla) — tkachuk (upper body) left saturday's game and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T02:15:51.347060Z"
     }
   ],
   "known_sources": [
