@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T13:00:39.166833Z",
+  "updated_at": "2026-12-13T13:45:40.913561Z",
   "seen": [
-    {
-      "key": "ed21bad86f1b9328c1ff002e",
-      "url": "https://www.sportsnet.ca/nhl/article/prospects-report-why-canadiens-fans-should-be-really-excited-about-michael-hage",
-      "fingerprint": "1c66f62833238299",
-      "title_norm": "prospects report: why canadiens fans should be 'really excited' about michael hage",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T13:30:42.517052Z"
-    },
     {
       "key": "3092cf58271dca4783a446e3",
       "url": "https://www.nhl.com/devils/news/game-story-2026020303",
@@ -19692,6 +19682,16 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-13T13:00:39.129230Z"
+    },
+    {
+      "key": "0c26f9418c9e11fa08f39bf4",
+      "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-cole-hutson-emerging-as-nhls-most-creative-player",
+      "fingerprint": "19ea93de216a0b08",
+      "title_norm": "sunday overreactions: cole hutson emerging as nhl's most creative player",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T13:45:40.793263Z"
     }
   ],
   "known_sources": [
