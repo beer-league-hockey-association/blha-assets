@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T06:15:32.839145Z",
+  "updated_at": "2026-12-13T06:30:44.532159Z",
   "seen": [
-    {
-      "key": "741ed6ea850cbf836da9c82e",
-      "url": "https://www.nhl.com/news/new-york-islanders-los-angeles-kings-game-recap-november-12-2026",
-      "fingerprint": "75563104993c4e01",
-      "title_norm": "islanders defeat kings, stop losing streak at 4",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-13T06:17:17.759921Z"
-    },
     {
       "key": "9f3dea5e77e62d4d419ffc46",
       "url": "https://www.dailyfaceoff.com/players/news/lian-bichsel/36369",
@@ -19732,6 +19722,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T06:15:32.781003Z"
+    },
+    {
+      "key": "2b25926feb3c3f35d33cef8f",
+      "url": "https://www.dailyfaceoff.com/players/news/brock-nelson/1921",
+      "fingerprint": "ee6cafa13a5fa03b",
+      "title_norm": "brock nelson (col) — nelson (upper-body) left saturday's game vs. washington and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T06:30:44.405276Z"
     }
   ],
   "known_sources": [
