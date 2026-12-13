@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T04:45:45.941899Z",
+  "updated_at": "2026-12-13T05:00:49.665970Z",
   "seen": [
     {
       "key": "2a88ce8475dde11d2f8afaa3",
@@ -19682,6 +19682,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-13T04:15:33.954878Z"
+    },
+    {
+      "key": "b03d1e0216dc35b649d0212f",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-nylander-ends-long-goal-drought-in-torontos-ot-triumph",
+      "fingerprint": "ac96fc9dc3958f86",
+      "title_norm": "maple leafs' nylander ends long goal drought in toronto's ot triumph",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T05:00:49.633018Z"
     }
   ],
   "known_sources": [
