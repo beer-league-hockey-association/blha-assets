@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T06:30:44.532159Z",
+  "updated_at": "2026-12-13T08:00:43.963442Z",
   "seen": [
     {
       "key": "9f3dea5e77e62d4d419ffc46",
@@ -19732,6 +19732,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-13T06:30:44.405276Z"
+    },
+    {
+      "key": "9302b94db6eff779e2f9a14c",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-find-some-swagger-in-gritty-skid-busting-win-everyone-battled",
+      "fingerprint": "37d1a3c001ce00b3",
+      "title_norm": "canucks find some swagger in gritty, skid-busting win: 'everyone battled'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-13T08:00:43.884418Z"
     }
   ],
   "known_sources": [
