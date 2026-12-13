@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T23:15:37.752224Z",
+  "updated_at": "2026-12-13T23:45:35.504384Z",
   "seen": [
-    {
-      "key": "c61a479984cb1489202d8e68",
-      "url": "https://www.sportsnet.ca/nhl/article/sudden-faa-ground-stop-throws-sports-weekend-into-chaos",
-      "fingerprint": "2d91e5663f5b55ac",
-      "title_norm": "sudden faa ground stop throws sports weekend into chaos",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T23:30:49.569303Z"
-    },
     {
       "key": "95d3363f6dd10d16eee09123",
       "url": "https://www.nhl.com/news/mike-babcock-not-sentimental-over-toronto-return-with-oilers",
