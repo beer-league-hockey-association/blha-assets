@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T02:45:48.025287Z",
+  "updated_at": "2026-12-13T03:00:52.393609Z",
   "seen": [
-    {
-      "key": "596683e38656690f00c1e149",
-      "url": "https://www.nhl.com/news/tampa-bay-lightning-columbus-blue-jackets-game-recap-november-12-2026",
-      "fingerprint": "9c5137781534db10",
-      "title_norm": "hagel has 2 goals, assist for lightning in win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-13T03:00:47.411434Z"
-    },
-    {
-      "key": "2df92251fe81f7684242e525",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fall-to-wild-for-fifth-straight-home-loss",
-      "fingerprint": "24f21949a74f62b8",
-      "title_norm": "maple leafs fall to wild for fifth straight home loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T03:00:47.713072Z"
-    },
     {
       "key": "2461828a04a67ac631e02fa0",
       "url": "https://www.nhl.com/news/montreal-canadiens-boston-bruins-game-recap-november-12-2026",
@@ -19762,6 +19742,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T02:45:47.992400Z"
+    },
+    {
+      "key": "f8141307f7dcb4d1848190bd",
+      "url": "https://www.nhl.com/news/anaheim-ducks-buffalo-sabres-game-recap-december-12-2026",
+      "fingerprint": "1a8a300670986c7a",
+      "title_norm": "power scores in ot, lifts sabres past ducks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T03:00:52.098986Z"
+    },
+    {
+      "key": "7d201d5f92015b5f13617c62",
+      "url": "https://www.nhl.com/news/utah-mammoth-chicago-blackhawks-game-recap-december-12-2026",
+      "fingerprint": "1c2a1e951ef627ec",
+      "title_norm": "utah scores 3 short-handed goals, cruises to win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T03:00:52.346453Z"
     }
   ],
   "known_sources": [
