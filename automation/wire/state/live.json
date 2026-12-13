@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T05:45:40.648899Z",
+  "updated_at": "2026-12-13T06:00:47.737899Z",
   "seen": [
     {
       "key": "741ed6ea850cbf836da9c82e",
@@ -19702,6 +19702,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T05:45:40.573366Z"
+    },
+    {
+      "key": "6f0315b1de285a7ae6a0adc9",
+      "url": "https://www.nhl.com/news/nashville-predators-seattle-kraken-game-recap-december-12-2026",
+      "fingerprint": "86e3cdc98ca4a2ab",
+      "title_norm": "wright ties it late in seattle return, preds win in ot",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T06:00:47.431406Z"
+    },
+    {
+      "key": "8a6654b21a30180ff8527d90",
+      "url": "https://www.nhl.com/news/vancouver-canucks-los-angeles-kings-game-recap-december-12-2026",
+      "fingerprint": "afe1f2ed30bc5f6e",
+      "title_norm": "rossi breaks tie late in third period, canucks edge kings to end nine-game skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-13T06:00:47.670016Z"
     }
   ],
   "known_sources": [
