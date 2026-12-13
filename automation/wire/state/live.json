@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T04:30:42.281542Z",
+  "updated_at": "2026-12-13T04:45:45.941899Z",
   "seen": [
-    {
-      "key": "428e1c7d05aad28a560def4e",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-rout-bruins-but-continue-to-surrender-own-blue-line",
-      "fingerprint": "99ba656f94a394af",
-      "title_norm": "canadiens rout bruins but continue to surrender own blue line",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T04:45:33.411027Z"
-    },
     {
       "key": "2a88ce8475dde11d2f8afaa3",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-confidence-shaken-as-home-slump-continues",
