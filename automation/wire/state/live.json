@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T17:30:35.689674Z",
+  "updated_at": "2026-12-13T17:45:42.518250Z",
   "seen": [
-    {
-      "key": "715de657d637432a4ce7e2ce",
-      "url": "https://theahl.com/news/prishchepov-suspended-26nov13",
-      "fingerprint": "62de9e3c8c854e0d",
-      "title_norm": "eagles' prishchepov suspended one game",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-13T17:30:40.435854Z"
-    },
-    {
-      "key": "8188430d0c75a602f9e767b7",
-      "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
-      "fingerprint": "52af2e8325bccf6b",
-      "title_norm": "miro heiskanen (dal) — heiskanen (upper-body) has a chance to return vs. buffalo on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T17:45:33.756269Z"
-    },
-    {
-      "key": "4b8cfd9dd67f30bf9a0ec4b7",
-      "url": "https://www.dailyfaceoff.com/players/news/lian-bichsel/36369",
-      "fingerprint": "cdc5db8a683f2847",
-      "title_norm": "lian bichsel (dal) — bichsel (lower-body) is considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T17:45:34.117890Z"
-    },
-    {
-      "key": "7d08303ca67e13caa97b62b3",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-13-2026",
-      "fingerprint": "f0084774b98afe09",
-      "title_norm": "nhl on tap: streaks collide for preds, golden knights",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-13T17:45:35.082083Z"
-    },
-    {
-      "key": "de0f0f5e4c9ae4eaff5d3ef6",
-      "url": "https://www.dailyfaceoff.com/players/news/jonathan-huberdeau/1798",
-      "fingerprint": "e4d9820bb0b5b656",
-      "title_norm": "jonathan huberdeau (cgy) — huberdeau (hip) has been skating but will not travel on calgary's upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T17:45:35.389515Z"
-    },
-    {
-      "key": "74a54292c85cedda02f423f6",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-place-dylan-demelo-on-ir-recall-henry-thrun",
-      "fingerprint": "b5910d88ddb359bd",
-      "title_norm": "jets place dylan demelo on ir, recall henry thrun",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T17:45:35.775627Z"
-    },
     {
       "key": "aabc7cedbe5a578bffd83a02",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-13-2026",
