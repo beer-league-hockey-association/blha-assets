@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T08:00:43.963442Z",
+  "updated_at": "2026-12-13T13:00:39.166833Z",
   "seen": [
-    {
-      "key": "9f3dea5e77e62d4d419ffc46",
-      "url": "https://www.dailyfaceoff.com/players/news/lian-bichsel/36369",
-      "fingerprint": "7507b92a59c63db1",
-      "title_norm": "lian bichsel (dal) — bichsel left thursday's game with a lower-body injury and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T12:45:44.405864Z"
-    },
-    {
-      "key": "761a64e81a2e64a481235b4b",
-      "url": "https://www.dailyfaceoff.com/players/news/chris-kreider/1926",
-      "fingerprint": "f01e6ec6dd950c8b",
-      "title_norm": "chris kreider (mtl) — kreider left thursday's game with a lower-body injury and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T12:45:44.651974Z"
-    },
-    {
-      "key": "644659a61e154a6656217a94",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
-      "fingerprint": "8e79eeca0f2ef8c0",
-      "title_norm": "sean monahan (cbj) — monahan left thursday's game with an upper-body injury and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T12:45:44.881535Z"
-    },
-    {
-      "key": "6aa19c6420b19daac6caa4f1",
-      "url": "https://www.dailyfaceoff.com/players/news/joel-eriksson-ek/2494",
-      "fingerprint": "6e2d9e1d93b51a2d",
-      "title_norm": "joel eriksson ek (min) — eriksson ek left thursday's game with an upper-body injury and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T12:45:44.897610Z"
-    },
-    {
-      "key": "33eb6d18c6168c456a52f144",
-      "url": "https://www.dailyfaceoff.com/players/news/cale-makar/2788",
-      "fingerprint": "eae05c6882b6b67a",
-      "title_norm": "cale makar (col) — makar left thursday's game with a lower-body injury and is questionable to play saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T12:45:44.915505Z"
-    },
-    {
-      "key": "e47c3fd68de0b71203cebff9",
-      "url": "https://www.dailyfaceoff.com/players/news/dylan-demelo/2033",
-      "fingerprint": "943e900735f2527e",
-      "title_norm": "dylan demelo (wpg) — demelo left thursday's game with a lower-body injury and will be out week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T12:45:44.953068Z"
-    },
     {
       "key": "ed21bad86f1b9328c1ff002e",
       "url": "https://www.sportsnet.ca/nhl/article/prospects-report-why-canadiens-fans-should-be-really-excited-about-michael-hage",
@@ -19742,6 +19682,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T08:00:43.884418Z"
+    },
+    {
+      "key": "1c316a1612c7d246d91d7c14",
+      "url": "https://dobberprospects.com/2026/12/13/december-ahl-report-building-momentum",
+      "fingerprint": "ab1f6793c5f7b8ae",
+      "title_norm": "december ahl report: building momentum",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-13T13:00:39.129230Z"
     }
   ],
   "known_sources": [
