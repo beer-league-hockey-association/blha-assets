@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T00:00:44.580200Z",
+  "updated_at": "2026-12-13T00:15:33.189156Z",
   "seen": [
-    {
-      "key": "7b53622313d324a0307e5d9c",
-      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
-      "fingerprint": "026e7974629cd8e1",
-      "title_norm": "patrick kane (chi) — the blackhawks have activated patrick kane (upper-body) from ir; he's expected to play on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-13T00:00:51.942746Z"
-    },
-    {
-      "key": "ad100572b1cc79e3bf53f194",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/7b61e582-2524-4418-bc56-721870b0c895",
-      "fingerprint": "a4ce10fde8fcd6e1",
-      "title_norm": "maple leafs on sportsnet: toronto vs. minnesota",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-13T00:00:52.415461Z"
-    },
     {
       "key": "49748a38d6739b74f5d376fe",
       "url": "https://www.dailyfaceoff.com/players/news/nick-schmaltz/2678",
