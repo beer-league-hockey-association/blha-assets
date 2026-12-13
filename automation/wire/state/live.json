@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T01:30:46.318960Z",
+  "updated_at": "2026-12-13T01:45:42.880678Z",
   "seen": [
-    {
-      "key": "249d753a9d18ed9863d571cc",
-      "url": "https://www.nhl.com/news/global-series-finland-blog-seattle-kraken-berkly-catton-november-12-2026",
-      "fingerprint": "1dfd9eb2c8d73840",
-      "title_norm": "global series finland blog: kraken's berkly catton",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-13T01:45:34.748258Z"
-    },
     {
       "key": "5371907a0b0736d2b4844abd",
       "url": "https://www.sportsnet.ca/nhl/article/wilds-joel-eriksson-ek-exits-vs-maple-leafs-with-injury",
@@ -19742,6 +19732,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T00:00:43.718646Z"
+    },
+    {
+      "key": "c9407c2af01128f31c3b8601",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-myers/176",
+      "fingerprint": "c7c3ddeb1698b456",
+      "title_norm": "tyler myers (dal) — myers (lower body) left saturday's game and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T01:45:42.476413Z"
+    },
+    {
+      "key": "c45adc68df8cfce919b17e39",
+      "url": "https://www.dailyfaceoff.com/players/news/erik-b-1988-gustafsson/2550",
+      "fingerprint": "8e6bcab474b957c7",
+      "title_norm": "erik gustafsson (lak) — gustafsson (hand) is expected to return to the lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-13T01:45:42.791130Z"
     }
   ],
   "known_sources": [
