@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T10:45:36.481515Z",
+  "updated_at": "2026-12-14T13:15:48.286404Z",
   "seen": [
     {
       "key": "0796b6fc9bf0d44906ea5079",
@@ -19562,6 +19562,16 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-14T10:30:51.424767Z"
+    },
+    {
+      "key": "b0c2c14c89af97dc2a36fa82",
+      "url": "https://www.sportsnet.ca/nhl/article/dream-come-true-ben-danford-shows-promise-in-maple-leafs-debut",
+      "fingerprint": "bb2376bc290aea9a",
+      "title_norm": "'dream come true': ben danford shows promise in maple leafs debut",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T13:15:48.246224Z"
     }
   ],
   "known_sources": [
