@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T02:15:44.506651Z",
+  "updated_at": "2026-12-14T02:45:40.044058Z",
   "seen": [
     {
       "key": "c94d0a1a6f1544b24eceddef",
@@ -19492,6 +19492,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-14T02:15:44.439509Z"
+    },
+    {
+      "key": "b3eaa99b91b8114d86df0c94",
+      "url": "https://www.sportsnet.ca/nhl/article/tarasenko-breaks-third-period-tie-as-rangers-edge-blue-jackets",
+      "fingerprint": "349fa64235859bfd",
+      "title_norm": "tarasenko breaks third-period tie as rangers edge blue jackets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T02:45:39.992953Z"
     }
   ],
   "known_sources": [
