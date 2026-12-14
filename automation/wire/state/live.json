@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T14:45:49.258295Z",
+  "updated_at": "2026-12-14T15:30:50.973979Z",
   "seen": [
-    {
-      "key": "e3603428df0db6f93eb6da18",
-      "url": "https://www.dailyfaceoff.com/players/news/lian-bichsel/36369",
-      "fingerprint": "38052f03700d346b",
-      "title_norm": "lian bichsel (dal) — the stars have placed lian bichsel (lower-body) on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T15:15:41.558035Z"
-    },
-    {
-      "key": "e7b5bcdcb86e3a3938183455",
-      "url": "https://www.dailyfaceoff.com/players/news/kyle-capobianco/2921",
-      "fingerprint": "9bda21dfc6e3cdf4",
-      "title_norm": "kyle capobianco (dal) — the stars have placed kyle capobianco (leg) on ltir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T15:15:41.875199Z"
-    },
-    {
-      "key": "7a687100a07c262ea622a905",
-      "url": "https://www.dailyfaceoff.com/players/news/ryan-lindgren/4632",
-      "fingerprint": "97938c56fad48bb8",
-      "title_norm": "ryan lindgren (sea) — lindgren (lower-body) has been activated from ir and will play saturday against carolina.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T15:30:33.866768Z"
-    },
     {
       "key": "0079bc25965183f0fa4fcdf7",
       "url": "https://www.nhl.com/news/nhl-legends-kurri-and-tikkanen-talk-oilers-mcdavid-at-nhl-global-series-finland",
@@ -19562,6 +19532,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T14:45:49.205417Z"
+    },
+    {
+      "key": "20e175815486d4065a2d3897",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-mattias-ekholm-chasing-elusive-stanley-cup-as-he-hits-game-no-1000",
+      "fingerprint": "e10bc290d1b26c91",
+      "title_norm": "oilers' mattias ekholm chasing elusive stanley cup as he hits game no. 1,000",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T15:30:50.876044Z"
     }
   ],
   "known_sources": [
