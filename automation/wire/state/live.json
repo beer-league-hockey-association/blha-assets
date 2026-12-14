@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T21:15:38.065208Z",
+  "updated_at": "2026-12-14T21:30:45.934976Z",
   "seen": [
-    {
-      "key": "eb6d7cac023e1f4190a06739",
-      "url": "https://www.sportsnet.ca/nhl/article/islanders-mathew-barzal-to-make-season-debut-vs-ducks",
-      "fingerprint": "f351cb1a5d42a58d",
-      "title_norm": "islanders' mathew barzal to make season debut vs. ducks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T21:30:40.325253Z"
-    },
     {
       "key": "0fada8a9121966ea88031ff3",
       "url": "https://www.sportsnet.ca/nhl/article/mark-scheifele-sets-jets-franchise-points-record-with-goal",
@@ -19572,6 +19562,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-14T20:45:36.209007Z"
+    },
+    {
+      "key": "24f7f055e4fb5f23f275b741",
+      "url": "https://www.sportsnet.ca/nhl/article/malhotra-urges-canucks-to-channel-confidence-from-skid-busting-win",
+      "fingerprint": "ce7ace835752fd68",
+      "title_norm": "malhotra urges canucks to channel confidence from skid-busting win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T21:30:45.871766Z"
     }
   ],
   "known_sources": [
