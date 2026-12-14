@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T04:15:40.226386Z",
+  "updated_at": "2026-12-14T04:45:36.598445Z",
   "seen": [
     {
       "key": "48a00770663846b01fa33811",
@@ -19552,6 +19552,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T04:15:40.181070Z"
+    },
+    {
+      "key": "d7ddb1d5e3cb9c6983013377",
+      "url": "https://www.sportsnet.ca/nhl/article/blues-ross-johnston-gets-major-penalty-game-misconduct-for-slash-vs-lightning",
+      "fingerprint": "e70ce77c2abc6e78",
+      "title_norm": "blues' ross johnston gets major penalty, game misconduct for slash vs. lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T04:45:36.549617Z"
     }
   ],
   "known_sources": [
