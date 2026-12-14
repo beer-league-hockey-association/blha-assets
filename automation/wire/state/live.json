@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T06:30:46.824643Z",
+  "updated_at": "2026-12-14T10:30:51.454688Z",
   "seen": [
     {
       "key": "1237d188b01eb2027f31c1a7",
@@ -19552,6 +19552,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T05:45:35.570783Z"
+    },
+    {
+      "key": "6c8454b0fbfc8ecb04d819da",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-st-louis-blues-game-recap-december-13-2026",
+      "fingerprint": "2c1ee54b95c6d10a",
+      "title_norm": "point has two goals, two assists, lightning cruise past blues",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-14T10:30:51.019350Z"
+    },
+    {
+      "key": "b56f892c12f860574b87a27f",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-12-e3u6jt8",
+      "fingerprint": "42e7951be0e4e8e5",
+      "title_norm": "puzzling players: what do we do with these guys? | fantasy hockey week 12",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-14T10:30:51.424767Z"
     }
   ],
   "known_sources": [
