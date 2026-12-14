@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T22:00:42.517677Z",
+  "updated_at": "2026-12-14T22:15:34.831832Z",
   "seen": [
     {
       "key": "0fada8a9121966ea88031ff3",
@@ -19582,6 +19582,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-14T22:00:42.423954Z"
+    },
+    {
+      "key": "64c3a48c63bc2cc0454f55b7",
+      "url": "https://www.nhl.com/news/gavin-mckenna-watch-first-pick-in-2026-draft-returns-from-injury",
+      "fingerprint": "af622226a5333750",
+      "title_norm": "mckenna watch: leafs forward returns from injury",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-14T22:15:33.722870Z"
+    },
+    {
+      "key": "a008ff9422ea30bb0401d857",
+      "url": "https://www.nhl.com/news/projected-2027-top-pick-landon-dupont-to-lead-canada-at-world-junior-championship",
+      "fingerprint": "45c79f89b59908db",
+      "title_norm": "projected top pick dupont to fulfill dream at wjc",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-14T22:15:33.998958Z"
+    },
+    {
+      "key": "58a6f1bea4df8d5c68ed33c6",
+      "url": "https://www.nhl.com/news/buffalo-sabres-ottawa-senators-game-recap-december-14-2026",
+      "fingerprint": "a3712aa15d8d4ae8",
+      "title_norm": "helenius scores in ot, sabres rally to defeat senators",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-14T22:15:34.413115Z"
+    },
+    {
+      "key": "5d4ab5da3cfb0356534a78cd",
+      "url": "https://www.dailyfaceoff.com/players/news/brendan-gallagher/1791",
+      "fingerprint": "59f685e2912d2617",
+      "title_norm": "brendan gallagher (van) — gallagher (lower-body) has been activated off ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T22:15:34.755589Z"
     }
   ],
   "known_sources": [
