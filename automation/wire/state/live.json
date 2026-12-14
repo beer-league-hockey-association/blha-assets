@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-13T23:45:35.504384Z",
+  "updated_at": "2026-12-14T00:00:53.298929Z",
   "seen": [
     {
       "key": "95d3363f6dd10d16eee09123",
@@ -19502,6 +19502,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-13T22:30:46.786038Z"
+    },
+    {
+      "key": "59079b3a0f495393bc4cd53f",
+      "url": "https://www.dailyfaceoff.com/players/news/robert-thomas/2810",
+      "fingerprint": "a1283caf637f0a64",
+      "title_norm": "robert thomas (stl) — thomas (lower-body) is expected to play sunday vs. the lightning.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T00:00:52.854404Z"
+    },
+    {
+      "key": "fdd74131ceef9a065d216e1e",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/68239d6a-4e23-42d4-a045-63394a12e1bb",
+      "fingerprint": "5d123927ddf02514",
+      "title_norm": "maple leafs on sportsnet: toronto vs. anaheim",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T00:00:53.228900Z"
     }
   ],
   "known_sources": [
