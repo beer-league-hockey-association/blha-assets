@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T05:45:35.638225Z",
+  "updated_at": "2026-12-14T06:15:38.494490Z",
   "seen": [
-    {
-      "key": "8a1834535809ee5875303f12",
-      "url": "https://www.sportsnet.ca/nhl/article/josi-lifts-predators-past-golden-knights-in-shootout-for-seventh-straight-win",
-      "fingerprint": "3b64c1788772d1b0",
-      "title_norm": "josi lifts predators past golden knights in shootout for seventh straight win",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T06:15:35.415781Z"
-    },
     {
       "key": "b466048793a28844ad3b5a7a",
       "url": "https://www.nhl.com/news/nashville-predators-vegas-golden-knights-game-recap-november-13-2026",
