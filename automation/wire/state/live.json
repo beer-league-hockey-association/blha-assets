@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T18:00:49.855869Z",
+  "updated_at": "2026-12-14T18:15:35.612721Z",
   "seen": [
     {
       "key": "c6b097bc781abc6cb383846d",
@@ -19572,6 +19572,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T18:00:49.820733Z"
+    },
+    {
+      "key": "f49a515873ac7ac5c00877ca",
+      "url": "https://www.nhl.com/news/topic/3-stars/hischier-ullmark-celebrini-named-nhl-3-stars-of-week-december-14-2026",
+      "fingerprint": "7f338e56eaf611f6",
+      "title_norm": "hischier, ullmark, celebrini named 3 stars of week",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-14T18:15:35.263532Z"
+    },
+    {
+      "key": "f3f49b69a8f6ac812fc5101e",
+      "url": "https://theahl.com/news/suniev-ahl-player-week",
+      "fingerprint": "bc431ed0d2db7f49",
+      "title_norm": "wranglers' suniev named ahl player of the week",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-14T18:15:35.554549Z"
     }
   ],
   "known_sources": [
