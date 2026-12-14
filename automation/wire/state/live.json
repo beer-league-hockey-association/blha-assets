@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T21:30:45.934976Z",
+  "updated_at": "2026-12-14T22:00:42.517677Z",
   "seen": [
     {
       "key": "0fada8a9121966ea88031ff3",
@@ -19572,6 +19572,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T21:30:45.871766Z"
+    },
+    {
+      "key": "d1fe9aedbbd893f15bae2dd9",
+      "url": "https://www.dailyfaceoff.com/players/news/trevor-van-riemsdyk/2383",
+      "fingerprint": "feb09cd1b342ea08",
+      "title_norm": "trevor van riemsdyk (pit) — van riemsdyk (upper-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T22:00:42.423954Z"
     }
   ],
   "known_sources": [
