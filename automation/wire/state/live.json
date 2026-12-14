@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T16:15:46.336563Z",
+  "updated_at": "2026-12-14T16:30:41.701497Z",
   "seen": [
     {
       "key": "b6e38b680559fb6a6c5dad26",
@@ -19552,6 +19552,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-14T16:15:46.276956Z"
+    },
+    {
+      "key": "faa121a1dc53057c33ee8883",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-rumour-roundup-latest-buzz-ahead-of-holiday-trade-freeze",
+      "fingerprint": "ed0be101c4a59735",
+      "title_norm": "nhl rumour roundup: latest buzz ahead of holiday trade freeze",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T16:30:41.645169Z"
     }
   ],
   "known_sources": [
