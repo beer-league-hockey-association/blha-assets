@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T16:30:41.701497Z",
+  "updated_at": "2026-12-14T16:45:38.416418Z",
   "seen": [
-    {
-      "key": "b6e38b680559fb6a6c5dad26",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
-      "fingerprint": "301d85c4660e557a",
-      "title_norm": "mike matheson (mtl) — matheson (lower-body) will be a game-time decision on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T16:45:38.007356Z"
-    },
     {
       "key": "e966e3d14191cb7fac90b5de",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-anthony-stolarz-set-for-second-straight-start",
@@ -19562,6 +19552,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T16:30:41.645169Z"
+    },
+    {
+      "key": "192b08bbcfc88e8485c43ac4",
+      "url": "https://www.sportsnet.ca/nhl/article/sharks-ivar-stenberg-leading-charge-of-rookie-forwards-in-calder-race",
+      "fingerprint": "fdda8da5b59cc75f",
+      "title_norm": "sharks' ivar stenberg leading charge of rookie forwards in calder race",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T16:45:38.293298Z"
     }
   ],
   "known_sources": [
