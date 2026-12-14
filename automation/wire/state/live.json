@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T02:00:42.400571Z",
+  "updated_at": "2026-12-14T02:15:44.506651Z",
   "seen": [
     {
       "key": "c94d0a1a6f1544b24eceddef",
@@ -19482,6 +19482,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T00:00:53.228900Z"
+    },
+    {
+      "key": "e1afff823bb2865dd4cc19d4",
+      "url": "https://www.nhl.com/news/columbus-blue-jackets-new-york-rangers-game-recap-december-13-2026",
+      "fingerprint": "e4835695ae85c6ab",
+      "title_norm": "tarasenko's first goal of season lifts rangers past blue jackets",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-14T02:15:44.439509Z"
     }
   ],
   "known_sources": [
