@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T18:15:35.612721Z",
+  "updated_at": "2026-12-14T18:30:56.831101Z",
   "seen": [
-    {
-      "key": "c6b097bc781abc6cb383846d",
-      "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
-      "fingerprint": "38fbb557d5885562",
-      "title_norm": "miro heiskanen (dal) — heiskanen (upper-body) is doubtful to play sunday vs. the panthers.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T18:15:45.743464Z"
-    },
-    {
-      "key": "a89a13af66a3de1fbefb3578",
-      "url": "https://www.dailyfaceoff.com/players/news/pius-suter/32940",
-      "fingerprint": "a236aa15819308fe",
-      "title_norm": "pius suter (stl) — suter (illness) will be a game-time decision on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T18:15:46.688004Z"
-    },
-    {
-      "key": "6ef0d90d8c41ac41e754f70c",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/d9ec29ac-5bc8-4677-947e-b51e25063261",
-      "fingerprint": "a98621491a9f047b",
-      "title_norm": "nhl global series on sportsnet: kraken vs. hurricanes",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T18:15:46.999156Z"
-    },
-    {
-      "key": "4642f774e52a1453863572d5",
-      "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-why-zack-macewen-has-been-good-fit-for-maple-leafs",
-      "fingerprint": "b1cfda4604df2b44",
-      "title_norm": "quick shifts: why zack macewen has been good fit for maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T18:15:47.288305Z"
-    },
     {
       "key": "9972fe758ae71b4cc7b0f4fc",
       "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
@@ -19592,6 +19552,26 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-14T18:15:35.554549Z"
+    },
+    {
+      "key": "d5a71a83e753dffab54f509c",
+      "url": "https://www.dailyfaceoff.com/players/news/zachary-l-heureux/31229",
+      "fingerprint": "eaedad889c68775a",
+      "title_norm": "zachary l'heureux (col) — l'heureux (upper-body) will return vs. utah on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T18:30:56.450147Z"
+    },
+    {
+      "key": "fb324c442a4b1d27224a7051",
+      "url": "https://thehockeywriters.com/guide-to-the-2027-world-junior-championship",
+      "fingerprint": "2cfc849561ae8775",
+      "title_norm": "guide to the 2027 world junior championship",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-14T18:30:56.816098Z"
     }
   ],
   "known_sources": [
