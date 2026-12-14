@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T20:30:40.054106Z",
+  "updated_at": "2026-12-14T20:45:36.263632Z",
   "seen": [
     {
       "key": "fe79e48f4cf63f03d6c0e63e",
@@ -19582,6 +19582,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T20:30:39.910167Z"
+    },
+    {
+      "key": "fe7e7008d18b2f8ba9a14631",
+      "url": "https://www.dailyfaceoff.com/players/news/brett-howden/2660",
+      "fingerprint": "4ba649ded6c28a73",
+      "title_norm": "brett howden (vgk) — howden is week-to-week with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T20:45:36.209007Z"
     }
   ],
   "known_sources": [
