@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T22:15:34.831832Z",
+  "updated_at": "2026-12-14T22:45:34.214505Z",
   "seen": [
-    {
-      "key": "0fada8a9121966ea88031ff3",
-      "url": "https://www.sportsnet.ca/nhl/article/mark-scheifele-sets-jets-franchise-points-record-with-goal",
-      "fingerprint": "bcb46fae98de63aa",
-      "title_norm": "mark scheifele sets jets' franchise points record with goal",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T22:30:44.390807Z"
-    },
     {
       "key": "352270dedb89fe8a2820c41e",
       "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-mark-scheifele-scores-to-become-jets-all-time-points-leader",
