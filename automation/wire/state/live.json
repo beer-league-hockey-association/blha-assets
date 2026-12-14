@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T14:15:45.768803Z",
+  "updated_at": "2026-12-14T14:45:49.258295Z",
   "seen": [
-    {
-      "key": "b9ada403b2ec77bf3d741d2a",
-      "url": "https://www.sportsnet.ca/nhl/article/hurricanes-captain-jordan-staal-activated-from-injured-reserve",
-      "fingerprint": "feeb09307292ca7c",
-      "title_norm": "hurricanes captain jordan staal activated from injured reserve",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T14:45:43.161726Z"
-    },
     {
       "key": "e3603428df0db6f93eb6da18",
       "url": "https://www.dailyfaceoff.com/players/news/lian-bichsel/36369",
@@ -19552,6 +19542,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T13:15:48.246224Z"
+    },
+    {
+      "key": "85d7c235ff3087a9987df9a8",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-notebook-on-key-lineup-tweaks-discipline-dobes-pushing-fowler",
+      "fingerprint": "0fcd1a9cf28b2863",
+      "title_norm": "canadiens notebook: on key lineup tweaks, discipline, dobes pushing fowler",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T14:45:48.923950Z"
+    },
+    {
+      "key": "262d817bd42c7570d1d697e9",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-prospect-chase-harrington-taking-world-juniors-snub-in-stride",
+      "fingerprint": "d6dcd419f0e79722",
+      "title_norm": "flames prospect chase harrington taking world juniors snub in stride",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T14:45:49.205417Z"
     }
   ],
   "known_sources": [
