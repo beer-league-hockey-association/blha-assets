@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T20:45:36.263632Z",
+  "updated_at": "2026-12-14T21:00:46.239556Z",
   "seen": [
-    {
-      "key": "fe79e48f4cf63f03d6c0e63e",
-      "url": "https://www.dailyfaceoff.com/players/news/alexander-wennberg/2145",
-      "fingerprint": "ca0489ca73952cc3",
-      "title_norm": "alexander wennberg (sjs) — wennberg (undisclosed) will not play saturday in utah.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T21:00:38.185118Z"
-    },
     {
       "key": "02c0a6f562b236dc91185e9d",
       "url": "https://www.nhl.com/news/topic/short-shifts/hockey-fights-cancer-nhl-daily-digest-2026-27",
