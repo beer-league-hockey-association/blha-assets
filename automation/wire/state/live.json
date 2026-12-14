@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T06:15:38.494490Z",
+  "updated_at": "2026-12-14T06:30:46.824643Z",
   "seen": [
-    {
-      "key": "b466048793a28844ad3b5a7a",
-      "url": "https://www.nhl.com/news/nashville-predators-vegas-golden-knights-game-recap-november-13-2026",
-      "fingerprint": "42a30a3365c19cf2",
-      "title_norm": "nashville tops vegas in shootout for 7th win in row",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-14T06:30:37.219355Z"
-    },
-    {
-      "key": "d23924284d5ac5abcc17cbb7",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-still-looking-for-complete-effort-despite-week-of-rest",
-      "fingerprint": "8c54159c743a581b",
-      "title_norm": "canucks still looking for complete effort despite week of rest",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T06:30:37.559397Z"
-    },
     {
       "key": "1237d188b01eb2027f31c1a7",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-8-Waiver-Wire-Best-Adds--Drops--Streaming-Targets--Fantasy-Hockey-2026-27-e3sc1tq",
