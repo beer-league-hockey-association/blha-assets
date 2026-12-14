@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T00:00:53.298929Z",
+  "updated_at": "2026-12-14T00:30:48.277579Z",
   "seen": [
-    {
-      "key": "95d3363f6dd10d16eee09123",
-      "url": "https://www.nhl.com/news/mike-babcock-not-sentimental-over-toronto-return-with-oilers",
-      "fingerprint": "7995152093fcc825",
-      "title_norm": "babcock not getting sentimental for toronto return",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-14T00:15:44.006301Z"
-    },
     {
       "key": "7dc46a59b87c5c3266554391",
       "url": "https://www.nhl.com/news/unmasked-goalies-relating-to-devin-cooley-flow-state-unconscious-brain",
