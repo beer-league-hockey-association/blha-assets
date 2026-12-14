@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T15:45:33.478530Z",
+  "updated_at": "2026-12-14T16:00:56.830638Z",
   "seen": [
-    {
-      "key": "0079bc25965183f0fa4fcdf7",
-      "url": "https://www.nhl.com/news/nhl-legends-kurri-and-tikkanen-talk-oilers-mcdavid-at-nhl-global-series-finland",
-      "fingerprint": "8f31517f6ea8273a",
-      "title_norm": "mcdavid can get 200 points, kurri says",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-14T15:45:36.656353Z"
-    },
-    {
-      "key": "744259073a1662375b29a0a3",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
-      "fingerprint": "8bd38ba1ec52911b",
-      "title_norm": "sean monahan (cbj) — monahan (upper-body) will not play on saturday; he's considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T16:00:40.858447Z"
-    },
-    {
-      "key": "86f8a745a2d1b3c709f5558a",
-      "url": "https://www.dailyfaceoff.com/players/news/chris-kreider/1926",
-      "fingerprint": "712011969a2471e0",
-      "title_norm": "chris kreider (mtl) — kreider (lower-body) will miss 6-to-8 weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T16:00:41.332237Z"
-    },
     {
       "key": "8139b306dee850ed92e3bab6",
       "url": "https://www.sportsnet.ca/nhl/article/blue-jackets-coach-rick-bowness-to-miss-second-straight-game",
@@ -19552,6 +19522,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-14T15:45:33.385659Z"
+    },
+    {
+      "key": "610fd66f3adad8d3218ae179",
+      "url": "https://theahl.com/news/mayhew-malatesta-suspended-26dec14",
+      "fingerprint": "e42de4f08ec50876",
+      "title_norm": "monsters' mayhew, malatesta suspended",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-14T16:00:56.773185Z"
     }
   ],
   "known_sources": [
