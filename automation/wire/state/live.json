@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T03:00:39.533554Z",
+  "updated_at": "2026-12-14T03:15:39.513617Z",
   "seen": [
-    {
-      "key": "c94d0a1a6f1544b24eceddef",
-      "url": "https://www.sportsnet.ca/nhl/article/boeser-becomes-eighth-player-to-score-500-points-with-canucks",
-      "fingerprint": "6917c0e8a1a9c111",
-      "title_norm": "boeser becomes eighth player to score 500 points with canucks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T03:15:31.423269Z"
-    },
     {
       "key": "48a00770663846b01fa33811",
       "url": "https://www.sportsnet.ca/nhl/article/journeyman-gawdin-stars-to-lead-rangers-to-win-over-canucks",
