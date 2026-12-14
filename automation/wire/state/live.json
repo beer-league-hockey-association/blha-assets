@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T18:30:56.831101Z",
+  "updated_at": "2026-12-14T18:45:39.276261Z",
   "seen": [
     {
       "key": "9972fe758ae71b4cc7b0f4fc",
@@ -19572,6 +19572,16 @@
       "source_id": "thw_prospects",
       "tier": 2,
       "seen_at": "2026-12-14T18:30:56.816098Z"
+    },
+    {
+      "key": "bc737c06a4c460c87d6d1db1",
+      "url": "https://www.dailyfaceoff.com/players/news/brock-nelson/1921",
+      "fingerprint": "7bd63070d957c45e",
+      "title_norm": "brock nelson (col) — nelson (upper-body) will play vs. utah on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T18:45:39.206472Z"
     }
   ],
   "known_sources": [
