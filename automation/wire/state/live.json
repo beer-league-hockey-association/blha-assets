@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T02:45:40.044058Z",
+  "updated_at": "2026-12-14T03:00:39.533554Z",
   "seen": [
     {
       "key": "c94d0a1a6f1544b24eceddef",
@@ -19502,6 +19502,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T02:45:39.992953Z"
+    },
+    {
+      "key": "6f2f5f2abd9e1f4a7c5f7dc8",
+      "url": "https://www.nhl.com/news/anaheim-ducks-toronto-maple-leafs-game-recap-december-13-2026",
+      "fingerprint": "ce6d7716f3acbe34",
+      "title_norm": "carlsson gets two goals, game-winner, for ducks against maple leafs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-14T03:00:38.790829Z"
+    },
+    {
+      "key": "925d9b6f1d1c7bc336710591",
+      "url": "https://www.sportsnet.ca/nhl/article/leo-carlsson-scores-twice-ducks-survive-blown-two-goal-lead-to-top-maple-leafs",
+      "fingerprint": "f900f11bdc773654",
+      "title_norm": "maple leafs' rally falls short, carlsson scores late tie-breaker in ducks' win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T03:00:39.070423Z"
+    },
+    {
+      "key": "f5dc0d388a2e66e5a77b087a",
+      "url": "https://www.sportsnet.ca/nhl/article/mckenna-ties-maple-leafs-record-for-longest-point-streak-by-18-year-old",
+      "fingerprint": "ac554e7816097b93",
+      "title_norm": "mckenna ties maple leafs record for longest point streak by 18-year-old",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T03:00:39.288921Z"
+    },
+    {
+      "key": "fc7bbf4445f2cf3d07245bf4",
+      "url": "https://www.sportsnet.ca/nhl/video/maple-leafs-danford-notches-first-nhl-point-on-mckennas-goal",
+      "fingerprint": "6865d707d56a37af",
+      "title_norm": "maple leafs' danford notches first nhl point on mckenna's goal",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T03:00:39.298076Z"
+    },
+    {
+      "key": "e2653f98c7255f6f501956db",
+      "url": "https://www.sportsnet.ca/nhl/video/should-the-maple-leafs-have-been-called-for-a-second-delay-of-game-penalty",
+      "fingerprint": "d27b8c751cdaacf2",
+      "title_norm": "should the maple leafs have been called for a second delay of game penalty?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T03:00:39.306655Z"
     }
   ],
   "known_sources": [
