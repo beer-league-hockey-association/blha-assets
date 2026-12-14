@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T14:00:52.891166Z",
+  "updated_at": "2026-12-14T14:15:45.768803Z",
   "seen": [
-    {
-      "key": "f2b5ded3541b9a358a6bb165",
-      "url": "https://www.dailyfaceoff.com/players/news/jordan-staal/1246",
-      "fingerprint": "15213e7c761ead53",
-      "title_norm": "jordan staal (car) — staal (calf) has been activated from ir and will play saturday vs. seattle.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T14:15:35.922375Z"
-    },
     {
       "key": "b9ada403b2ec77bf3d741d2a",
       "url": "https://www.sportsnet.ca/nhl/article/hurricanes-captain-jordan-staal-activated-from-injured-reserve",
