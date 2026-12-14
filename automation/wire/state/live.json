@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T13:15:48.286404Z",
+  "updated_at": "2026-12-14T14:00:52.891166Z",
   "seen": [
-    {
-      "key": "0796b6fc9bf0d44906ea5079",
-      "url": "https://www.nhl.com/news/jagger-firkus-nhl-debut-for-kraken-in-global-series-finale",
-      "fingerprint": "35bfc9252c20f8f8",
-      "title_norm": "firkus to make nhl debut for kraken in finland",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-14T14:00:46.945328Z"
-    },
     {
       "key": "f2b5ded3541b9a358a6bb165",
       "url": "https://www.dailyfaceoff.com/players/news/jordan-staal/1246",
