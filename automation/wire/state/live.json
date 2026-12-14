@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T00:30:48.277579Z",
+  "updated_at": "2026-12-14T01:15:42.043667Z",
   "seen": [
-    {
-      "key": "7dc46a59b87c5c3266554391",
-      "url": "https://www.nhl.com/news/unmasked-goalies-relating-to-devin-cooley-flow-state-unconscious-brain",
-      "fingerprint": "3c059ced05663fb0",
-      "title_norm": "unmasked: cooley's flow state, unconscious brain",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-14T01:00:56.269114Z"
-    },
     {
       "key": "c389e76949d13173f67e88b2",
       "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
