@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T17:30:38.929085Z",
+  "updated_at": "2026-12-14T17:45:36.361883Z",
   "seen": [
-    {
-      "key": "7aedc11d30e0dfc5bed8802c",
-      "url": "https://www.nhl.com/news/nathan-mackinnon-cale-makar-injury-update-colorado-avalanche-november-14-2026",
-      "fingerprint": "6b6fd8a73af5a46e",
-      "title_norm": "mackinnon out 1 month, makar 2 weeks for avalanche",
-      "channel": "breaking-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-14T17:45:33.255247Z"
-    },
     {
       "key": "5465b8efb44ef7f8f09f1deb",
       "url": "https://www.sportsnet.ca/nhl/article/injured-avalanche-stars-mackinnon-makar-to-miss-weeks",
@@ -19562,6 +19552,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-14T17:30:38.877465Z"
+    },
+    {
+      "key": "dd8648bb34f680f2892cdebe",
+      "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-looking-at-ben-danfords-nhl-debut",
+      "fingerprint": "8006ccc05d8c1816",
+      "title_norm": "scout's analysis: looking at ben danford's nhl debut",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T17:45:36.286334Z"
     }
   ],
   "known_sources": [
