@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T23:00:42.748716Z",
+  "updated_at": "2026-12-14T23:15:46.693778Z",
   "seen": [
-    {
-      "key": "e15fb961726ee58f3e07ada4",
-      "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
-      "fingerprint": "5c84a9d10c1c1f0c",
-      "title_norm": "anthony cirelli (tbl) — cirelli (lower-body) will not play on saturday but the lightning are hopeful he'll play tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T23:15:39.893573Z"
-    },
-    {
-      "key": "71865fd36055022c9fb2236c",
-      "url": "https://www.dailyfaceoff.com/players/news/yanni-gourde/2566",
-      "fingerprint": "26f79c12927a6af6",
-      "title_norm": "yanni gourde (tbl) — gourde (maintenance) will be back in the lightning lineup on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T23:15:40.287648Z"
-    },
     {
       "key": "a34a59f40eca0c9888212aad",
       "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
