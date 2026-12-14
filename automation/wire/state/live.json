@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T03:15:39.513617Z",
+  "updated_at": "2026-12-14T04:15:40.226386Z",
   "seen": [
     {
       "key": "48a00770663846b01fa33811",
@@ -19542,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T03:00:39.306655Z"
+    },
+    {
+      "key": "660a8fd3b4562343073c0f4b",
+      "url": "https://www.sportsnet.ca/nhl/article/point-has-two-goals-two-assists-in-lightnings-romp-over-blues",
+      "fingerprint": "7d7207be6268457b",
+      "title_norm": "point has two goals, two assists in lightning's romp over blues",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T04:15:40.181070Z"
     }
   ],
   "known_sources": [
