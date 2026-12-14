@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T17:15:47.840082Z",
+  "updated_at": "2026-12-14T17:30:38.929085Z",
   "seen": [
     {
       "key": "7aedc11d30e0dfc5bed8802c",
@@ -19532,6 +19532,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-14T17:15:47.752948Z"
+    },
+    {
+      "key": "834c580e6ede0156f021d7be",
+      "url": "https://www.dailyfaceoff.com/players/news/matthew-tkachuk/2635",
+      "fingerprint": "2c0bc52d62974653",
+      "title_norm": "matthew tkachuk (fla) — tkachuk will miss florida's next two games with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T17:30:38.268082Z"
+    },
+    {
+      "key": "4b340427f0973190d1aff77c",
+      "url": "https://www.dailyfaceoff.com/players/news/simon-edvinsson/34667",
+      "fingerprint": "e8bf9f352de71cbb",
+      "title_norm": "simon edvinsson (det) — edvinsson (maintenance) is expected to draw back into the lineup vs. los angeles on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T17:30:38.590937Z"
+    },
+    {
+      "key": "9672e484f9a7c702dc765e0b",
+      "url": "https://www.dailyfaceoff.com/players/news/lars-eller/840",
+      "fingerprint": "af23f93a8d1172da",
+      "title_norm": "lars eller (fla) — eller (undisclosed) will draw back into the lineup in philadelphia on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T17:30:38.877465Z"
     }
   ],
   "known_sources": [
