@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T15:30:50.973979Z",
+  "updated_at": "2026-12-14T15:45:33.478530Z",
   "seen": [
     {
       "key": "0079bc25965183f0fa4fcdf7",
@@ -19542,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T15:30:50.876044Z"
+    },
+    {
+      "key": "392e0a1c7d47b38e5f0648d5",
+      "url": "https://www.dailyfaceoff.com/players/news/porter-martone/37366",
+      "fingerprint": "7248c6b92066b9f8",
+      "title_norm": "porter martone (phi) — martone (illness) will be a game-time decision vs. florida on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T15:45:33.385659Z"
     }
   ],
   "known_sources": [
