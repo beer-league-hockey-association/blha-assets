@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T05:15:35.402334Z",
+  "updated_at": "2026-12-14T05:45:35.638225Z",
   "seen": [
     {
       "key": "8a1834535809ee5875303f12",
@@ -19572,6 +19572,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-14T05:15:35.322892Z"
+    },
+    {
+      "key": "014fe85ee9d881077302b41b",
+      "url": "https://www.sportsnet.ca/nhl/article/familiar-mistakes-sink-maple-leafs-in-loss-to-ducks",
+      "fingerprint": "01e17810d1001e6a",
+      "title_norm": "familiar mistakes sink maple leafs in loss to ducks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T05:45:35.570783Z"
     }
   ],
   "known_sources": [
