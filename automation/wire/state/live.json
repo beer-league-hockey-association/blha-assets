@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T10:30:51.454688Z",
+  "updated_at": "2026-12-14T10:45:36.481515Z",
   "seen": [
-    {
-      "key": "1237d188b01eb2027f31c1a7",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-8-Waiver-Wire-Best-Adds--Drops--Streaming-Targets--Fantasy-Hockey-2026-27-e3sc1tq",
-      "fingerprint": "5f4bbd6ee663b0c9",
-      "title_norm": "week 8 waiver wire: best adds, drops & streaming targets | fantasy hockey 2026-27",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-14T10:45:30.410937Z"
-    },
     {
       "key": "0796b6fc9bf0d44906ea5079",
       "url": "https://www.nhl.com/news/jagger-firkus-nhl-debut-for-kraken-in-global-series-finale",
