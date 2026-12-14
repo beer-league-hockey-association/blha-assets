@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T19:45:37.052627Z",
+  "updated_at": "2026-12-14T20:00:51.882652Z",
   "seen": [
     {
       "key": "1c6e3c3a21c714948c0de617",
@@ -19572,6 +19572,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-14T19:45:36.969638Z"
+    },
+    {
+      "key": "c921010b8fd39659e16c1e69",
+      "url": "https://www.nhl.com/news/topic/global-series/bowen-byram-accompanying-chicago-blackhawks-to-germany-for-global-series",
+      "fingerprint": "044bf487212f842c",
+      "title_norm": "byram going to global series germany with blackhawks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-14T20:00:51.831002Z"
     }
   ],
   "known_sources": [
