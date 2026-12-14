@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T16:45:38.416418Z",
+  "updated_at": "2026-12-14T17:00:46.931629Z",
   "seen": [
-    {
-      "key": "e966e3d14191cb7fac90b5de",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-anthony-stolarz-set-for-second-straight-start",
-      "fingerprint": "ca6e0648d8d62463",
-      "title_norm": "maple leafs' anthony stolarz set for second straight start",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T16:45:38.614031Z"
-    },
     {
       "key": "6691830b977ec244c5310bbd",
       "url": "https://www.dailyfaceoff.com/players/news/cale-makar/2788",
@@ -19562,6 +19552,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-14T16:45:38.293298Z"
+    },
+    {
+      "key": "adee0cb7a80770d659936a06",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-adam-engstrom-draws-in-for-david-reinbacher-against-oilers",
+      "fingerprint": "a3fd4ad5a0670d3f",
+      "title_norm": "canadiens' adam engstrom draws in for david reinbacher against oilers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-14T17:00:46.413875Z"
+    },
+    {
+      "key": "347fdaa78b87a8a93f29d9d7",
+      "url": "https://audioboom.com/posts/8992844",
+      "fingerprint": "5a7f606ca65f1a58",
+      "title_norm": "week 12 pickups; tarasenko's impact with rangers",
+      "channel": "media",
+      "source_id": "pod_nhl_fantasy_on_ice",
+      "tier": 2,
+      "seen_at": "2026-12-14T17:00:46.901237Z"
     }
   ],
   "known_sources": [
