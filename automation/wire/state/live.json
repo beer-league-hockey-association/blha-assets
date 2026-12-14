@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T21:00:46.239556Z",
+  "updated_at": "2026-12-14T21:15:38.065208Z",
   "seen": [
-    {
-      "key": "02c0a6f562b236dc91185e9d",
-      "url": "https://www.nhl.com/news/topic/short-shifts/hockey-fights-cancer-nhl-daily-digest-2026-27",
-      "fingerprint": "5b5f70d9837c92a2",
-      "title_norm": "hockey fights cancer daily digest",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-14T21:15:33.154324Z"
-    },
     {
       "key": "eb6d7cac023e1f4190a06739",
       "url": "https://www.sportsnet.ca/nhl/article/islanders-mathew-barzal-to-make-season-debut-vs-ducks",
