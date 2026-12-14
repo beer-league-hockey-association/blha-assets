@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T22:45:34.214505Z",
+  "updated_at": "2026-12-14T23:00:42.748716Z",
   "seen": [
-    {
-      "key": "352270dedb89fe8a2820c41e",
-      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-mark-scheifele-scores-to-become-jets-all-time-points-leader",
-      "fingerprint": "a1c2346f16dcb2e2",
-      "title_norm": "gotta see it: mark scheifele scores to become jets' all-time points leader",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T22:45:47.181835Z"
-    },
     {
       "key": "e15fb961726ee58f3e07ada4",
       "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
