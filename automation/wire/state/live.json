@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T16:00:56.830638Z",
+  "updated_at": "2026-12-14T16:15:46.336563Z",
   "seen": [
-    {
-      "key": "8139b306dee850ed92e3bab6",
-      "url": "https://www.sportsnet.ca/nhl/article/blue-jackets-coach-rick-bowness-to-miss-second-straight-game",
-      "fingerprint": "aac1bb91d3af855b",
-      "title_norm": "blue jackets coach rick bowness to miss second straight game",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T16:15:33.018507Z"
-    },
     {
       "key": "b6e38b680559fb6a6c5dad26",
       "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
@@ -19532,6 +19522,36 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-14T16:00:56.773185Z"
+    },
+    {
+      "key": "4077254b68224c83941a4cd6",
+      "url": "https://www.dailyfaceoff.com/players/news/travis-konecny/2498",
+      "fingerprint": "0edac2ac26bab51f",
+      "title_norm": "travis konecny (phi) — konecny (illness) is expected to play vs. florida on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T16:15:45.745672Z"
+    },
+    {
+      "key": "fe5ce91c1729e0427adda9e1",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-14-2026",
+      "fingerprint": "4cf1cabc16bd15ac",
+      "title_norm": "status report: m. tkachuk questionable for panthers",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-14T16:15:46.016368Z"
+    },
+    {
+      "key": "cc258397451c2cb871072519",
+      "url": "https://www.dailyfaceoff.com/players/news/cameron-york/30422",
+      "fingerprint": "e69427335d4e6e82",
+      "title_norm": "cam york (phi) — york (undisclosed) is expected to be good to play vs. florida on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-14T16:15:46.276956Z"
     }
   ],
   "known_sources": [
