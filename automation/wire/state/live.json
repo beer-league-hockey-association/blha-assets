@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T00:30:49.960286Z",
+  "updated_at": "2026-12-15T00:45:46.256386Z",
   "seen": [
     {
       "key": "620b62be9597a0b528d7e413",
@@ -19482,6 +19482,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T00:30:49.922253Z"
+    },
+    {
+      "key": "aae1915adb76d322d6d91e4f",
+      "url": "https://www.sportsnet.ca/nhl/article/helenius-scores-in-overtime-as-sabres-beat-senators",
+      "fingerprint": "91252d6b0fab5b2a",
+      "title_norm": "senators upset about poor ice, poor power play, losing to sabres in ot",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T00:45:46.204103Z"
     }
   ],
   "known_sources": [
