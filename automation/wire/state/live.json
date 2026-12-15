@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T02:15:35.381489Z",
+  "updated_at": "2026-12-15T02:45:44.119106Z",
   "seen": [
-    {
-      "key": "645ec2efc62fbda15b0e3adc",
-      "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-senators-and-burakovsky-looking-for-fresh-start",
-      "fingerprint": "886f89a29ccbf5ec",
-      "title_norm": "saturday headlines: senators and burakovsky looking for fresh start",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T02:30:46.376189Z"
-    },
     {
       "key": "3ba5f5552984c1313643d6fe",
       "url": "https://www.nhl.com/news/topic/game-recap/detroit-red-wings-tampa-bay-lightning-game-recap-november-14-2026",
@@ -19502,6 +19492,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T01:45:43.026765Z"
+    },
+    {
+      "key": "b12de4c6c5fb64b4b39ebe50",
+      "url": "https://www.nhl.com/news/global-series-germany-blog-alex-vlasic",
+      "fingerprint": "56a16b89a79b2f33",
+      "title_norm": "global series germany blog: alex vlasic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T02:45:44.036938Z"
     }
   ],
   "known_sources": [
