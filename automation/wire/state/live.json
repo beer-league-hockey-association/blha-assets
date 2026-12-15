@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T16:30:51.492227Z",
+  "updated_at": "2026-12-15T16:45:45.724640Z",
   "seen": [
-    {
-      "key": "52ccc7394953534e536b1c21",
-      "url": "https://www.dailyfaceoff.com/players/news/igor-shesterkin/25267",
-      "fingerprint": "09352383d8ef8041",
-      "title_norm": "igor shesterkin (nyr) — shesterkin (lower-body) has been placed on season ending injury reserve.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-15T16:45:32.480343Z"
-    },
-    {
-      "key": "90bbd81e2453dc45fcd52a57",
-      "url": "https://www.dailyfaceoff.com/players/news/trevor-van-riemsdyk/2383",
-      "fingerprint": "cdfd5ea04f05dfca",
-      "title_norm": "trevor van riemsdyk (pit) — van riemsdyk (lower-body) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-15T16:45:32.861465Z"
-    },
     {
       "key": "aed133aa1139c926feec5117",
       "url": "https://www.nhl.com/news/mark-scheifele-passes-mentor-dale-hawerchuk-to-set-winnipeg-jets-scoring-mark",
@@ -19502,6 +19482,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-15T16:30:51.428569Z"
+    },
+    {
+      "key": "c765ce56e38dcc5dea8a5cf1",
+      "url": "https://www.dailyfaceoff.com/players/news/evan-rodrigues/2620",
+      "fingerprint": "5721e673bbc1ddd4",
+      "title_norm": "evan rodrigues (njd) — rodrigues (lower-body) will return vs. new york on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:45:44.750719Z"
+    },
+    {
+      "key": "ed40ae390a5234f6e755a4e8",
+      "url": "https://www.dailyfaceoff.com/players/news/jayden-struble/30435",
+      "fingerprint": "f61cb32791e3b615",
+      "title_norm": "jayden struble (nsh) — struble (undisclosed) will be a game-time decision vs. seattle on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:45:44.996870Z"
+    },
+    {
+      "key": "c177dee632b60b58d8cb1bbd",
+      "url": "https://www.dailyfaceoff.com/players/news/jonathan-huberdeau/1798",
+      "fingerprint": "a53a549b0ab48b2f",
+      "title_norm": "jonathan huberdeau (cgy) — huberdeau (hip/lower-body) will make his season debut in buffalo on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:45:45.297927Z"
+    },
+    {
+      "key": "02634b2414da910d377a7360",
+      "url": "https://www.sportsnet.ca/nhl/article/hutson-vs-hutson-is-cole-already-better-than-lane",
+      "fingerprint": "7f618177e5733467",
+      "title_norm": "hutson vs. hutson: is cole already better than lane?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:45:45.685954Z"
     }
   ],
   "known_sources": [
