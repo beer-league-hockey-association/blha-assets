@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-14T23:15:46.693778Z",
+  "updated_at": "2026-12-15T00:00:44.339356Z",
   "seen": [
-    {
-      "key": "a34a59f40eca0c9888212aad",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
-      "fingerprint": "65192ef6cc81c7d3",
-      "title_norm": "mike matheson (mtl) — matheson (lower-body) will not play saturday vs. the avalanche.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T23:45:35.882440Z"
-    },
-    {
-      "key": "fa4682bd598ff3f68cc113aa",
-      "url": "https://www.dailyfaceoff.com/players/news/pius-suter/32940",
-      "fingerprint": "578ab2fcbd99f0be",
-      "title_norm": "pius suter (stl) — suter (illness) is on the ice for warmups and expected to play saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-14T23:45:36.140625Z"
-    },
-    {
-      "key": "3dc59f80d23908f73cab4746",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-complete-second-four-goal-comeback-of-season-vs-blackhawks",
-      "fingerprint": "bfdca14ded7f5ec6",
-      "title_norm": "jets complete second four-goal comeback of season vs. blackhawks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-14T23:45:36.393744Z"
-    },
-    {
-      "key": "48792c939d0ba06e5c79f8ef",
-      "url": "https://www.nhl.com/news/winnipeg-jets-chicago-blackhawks-game-recap-november-14-2026",
-      "fingerprint": "806baead7fe34def",
-      "title_norm": "jets rally from down 4, top hawks for 6th win in row",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T00:00:39.523398Z"
-    },
-    {
-      "key": "a676a74201bf061390bc3417",
-      "url": "https://www.nhl.com/news/topic/nhl-global-series",
-      "fingerprint": "1868553672d49886",
-      "title_norm": "complete global series finland coverage",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T00:00:39.844384Z"
-    },
-    {
-      "key": "b1c85243f35c7d542e13fc82",
-      "url": "https://www.dailyfaceoff.com/players/news/chris-tanev/1494",
-      "fingerprint": "d9acbeec193be402",
-      "title_norm": "chris tanev (tor) — tanev (rest) will be back in the maple leafs lineup on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-15T00:00:40.168402Z"
-    },
     {
       "key": "59eb901410b1990b540ddbff",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-mike-matheson-out-vs-avalanche",
