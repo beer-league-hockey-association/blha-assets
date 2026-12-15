@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T05:30:40.926429Z",
+  "updated_at": "2026-12-15T05:45:35.713012Z",
   "seen": [
     {
       "key": "b0f703e70703d5c7dfc4691d",
@@ -19382,6 +19382,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-15T05:15:31.520199Z"
+    },
+    {
+      "key": "18e988708f5e95e15143f4f5",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-mistakes-lead-to-streak-snapping-loss-in-road-trip-finale",
+      "fingerprint": "c07f7312a7f755e1",
+      "title_norm": "oilers' mistakes lead to streak-snapping loss in road trip finale",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T05:45:35.667605Z"
     }
   ],
   "known_sources": [
