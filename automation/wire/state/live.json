@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T15:45:41.815640Z",
+  "updated_at": "2026-12-15T16:00:58.774609Z",
   "seen": [
     {
       "key": "52ccc7394953534e536b1c21",
@@ -19432,6 +19432,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-15T15:45:41.705607Z"
+    },
+    {
+      "key": "379f7014c52e27e0b2f7c18e",
+      "url": "https://www.sportsnet.ca/nhl/article/surging-stutzle-gears-up-for-german-homecoming-with-senators",
+      "fingerprint": "574bc49bd1c53b70",
+      "title_norm": "surging stutzle gears up for german homecoming with senators",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:00:58.728584Z"
     }
   ],
   "known_sources": [
