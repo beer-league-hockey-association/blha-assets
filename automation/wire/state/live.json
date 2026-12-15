@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T16:00:58.774609Z",
+  "updated_at": "2026-12-15T16:15:39.930259Z",
   "seen": [
     {
       "key": "52ccc7394953534e536b1c21",
@@ -19442,6 +19442,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T16:00:58.728584Z"
+    },
+    {
+      "key": "5f23c3df3bed3ed70ffcae26",
+      "url": "https://www.dailyfaceoff.com/players/news/jesper-bratt/2845",
+      "fingerprint": "4ace3b61c647c852",
+      "title_norm": "jesper bratt (njd) — bratt (upper-body) will return vs. new york on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:15:38.869709Z"
+    },
+    {
+      "key": "08e6b155e1ee919be02e1d63",
+      "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
+      "fingerprint": "8829c227110409c3",
+      "title_norm": "anthony cirelli (tbl) — cirelli (undisclosed) will be a game-time decision in pittsburgh on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:15:39.310568Z"
+    },
+    {
+      "key": "f22bbda4dff8500263685c45",
+      "url": "https://www.dailyfaceoff.com/players/news/sam-o-reilly/36872",
+      "fingerprint": "1808d4e3d765a84d",
+      "title_norm": "sam o'reilly (tbl) — o'reilly (lower-body) will be a game-time decision vs. pittsburgh on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:15:39.586603Z"
+    },
+    {
+      "key": "0defc15266316d47fb510ad8",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-recall-forward-aydar-suniev-from-ahl",
+      "fingerprint": "30795b599f19740a",
+      "title_norm": "flames recall forward aydar suniev from ahl",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:15:39.868321Z"
     }
   ],
   "known_sources": [
