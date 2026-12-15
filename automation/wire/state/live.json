@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T04:30:42.726551Z",
+  "updated_at": "2026-12-15T05:15:31.582250Z",
   "seen": [
-    {
-      "key": "853de9caf19b2d9b425080ce",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-fall-undeservedly-to-avs-days-after-unearned-win",
-      "fingerprint": "044e06ae421a1a07",
-      "title_norm": "canadiens fall undeservedly to avalanche days after unearned win",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T05:05:24.048642Z"
-    },
     {
       "key": "f3582fa83a1a929fdcfe5380",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-have-hill-to-climb-after-winless-homestand",
@@ -19392,6 +19382,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T04:15:40.176261Z"
+    },
+    {
+      "key": "ed8f9fe851ede1373be5cfb1",
+      "url": "https://www.nhl.com/news/nhl-all-star-game-2027-canada-projected-roster-december-15-2026",
+      "fingerprint": "8409e2b56dfb29d8",
+      "title_norm": "canada projected roster for 2027 nhl all-star game",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T05:15:31.295376Z"
+    },
+    {
+      "key": "70c92a9130e178c47681be23",
+      "url": "https://www.nhl.com/news/utah-mammoth-colorado-avalanche-game-recap-december-14-2026",
+      "fingerprint": "92e8625b03f445b4",
+      "title_norm": "guenther scores in ot, mammoth recover to defeat avalanche for third straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T05:15:31.520199Z"
     }
   ],
   "known_sources": [
