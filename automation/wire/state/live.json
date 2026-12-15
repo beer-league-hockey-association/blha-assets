@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T03:00:53.882353Z",
+  "updated_at": "2026-12-15T03:30:37.522882Z",
   "seen": [
-    {
-      "key": "b1c13a2240d154f39ab73f05",
-      "url": "https://www.sportsnet.ca/nhl/article/stars-captain-jamie-benn-records-1000th-nhl-point-vs-sabres",
-      "fingerprint": "feae7b645c418284",
-      "title_norm": "stars captain jamie benn records 1,000th nhl point vs. sabres",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T03:15:49.227564Z"
-    },
-    {
-      "key": "0ce7a43cf3fb91426b83da88",
-      "url": "https://www.nhl.com/news/philadelphia-flyers-columbus-blue-jackets-game-recap-november-14-2026",
-      "fingerprint": "2119394f466d3a3c",
-      "title_norm": "barkey gets first multigoal game, flyers top jackets",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T03:15:49.506773Z"
-    },
-    {
-      "key": "ffd1b842cc2dce4b6ba5af06",
-      "url": "https://www.nhl.com/news/minnesota-wild-boston-bruins-game-recap-november-14-2026",
-      "fingerprint": "8e2e77a9d8297e4d",
-      "title_norm": "wild cruise past bruins, run point streak to 11 games",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T03:15:49.754787Z"
-    },
-    {
-      "key": "347e0cbe3115fdcdc4602475",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-fall-to-shorthanded-avalanche",
-      "fingerprint": "2ed61e61676196fb",
-      "title_norm": "canadiens fall to shorthanded avalanche",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T03:15:49.799065Z"
-    },
-    {
-      "key": "e2ba5cdd5f9033532eac2cf9",
-      "url": "https://www.sportsnet.ca/nhl/article/tkachuk-brothers-power-panthers-to-win-after-hall-of-fame-father-honoured-by-blues",
-      "fingerprint": "ac98d6e5216b1318",
-      "title_norm": "tkachuk brothers power panthers to win after hall of fame father honoured by blues",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T03:15:49.815574Z"
-    },
     {
       "key": "17c9858ec477bec6e1322851",
       "url": "https://www.nhl.com/news/new-jersey-devils-washington-capitals-game-recap-november-14-2026",
@@ -19462,6 +19412,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T03:00:53.825442Z"
+    },
+    {
+      "key": "66889d6edb4f0fa637c8869b",
+      "url": "https://www.nhl.com/news/florida-panthers-philadelphia-flyers-game-recap-december-14-2026",
+      "fingerprint": "9c9751f246e77fef",
+      "title_norm": "flyers recover in shootout after blowing 3-goal lead",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T03:30:37.119305Z"
+    },
+    {
+      "key": "cd8a146bc7e9a7ab26da14b8",
+      "url": "https://www.sportsnet.ca/nhl/article/larkin-has-three-points-as-canadiens-snap-oilers-win-streak",
+      "fingerprint": "3a2bb45ecb430eef",
+      "title_norm": "larkin has three points as canadiens snap oilers' win streak",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T03:30:37.486675Z"
     }
   ],
   "known_sources": [
