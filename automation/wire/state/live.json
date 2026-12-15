@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T22:30:51.250869Z",
+  "updated_at": "2026-12-15T23:00:38.990980Z",
   "seen": [
-    {
-      "key": "f52668ce2ec9e8bfd62f6f13",
-      "url": "https://theahl.com/news/rangers-blackhawks-trade-goaltenders",
-      "fingerprint": "f3a84546a6539010",
-      "title_norm": "rangers, blackhawks trade goaltenders",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-15T23:00:35.760861Z"
-    },
     {
       "key": "8386db5fdddd43afbdad7dba",
       "url": "https://www.dailyfaceoff.com/players/news/ryan-nugent-hopkins/1733",
