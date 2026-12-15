@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T01:30:46.661591Z",
+  "updated_at": "2026-12-15T01:45:43.055300Z",
   "seen": [
     {
       "key": "620b62be9597a0b528d7e413",
@@ -19502,6 +19502,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-15T01:30:46.540473Z"
+    },
+    {
+      "key": "e7dacc206f01b97e85c854eb",
+      "url": "https://www.sportsnet.ca/nhl/video/canadiens-larkin-extends-goal-streak-to-four-games-with-rebound-marker",
+      "fingerprint": "dde39f1a5358cf71",
+      "title_norm": "canadiens' larkin extends goal streak to four games with rebound marker",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T01:45:43.026765Z"
     }
   ],
   "known_sources": [
