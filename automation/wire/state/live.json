@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T17:00:43.547746Z",
+  "updated_at": "2026-12-15T17:15:51.492284Z",
   "seen": [
-    {
-      "key": "aed133aa1139c926feec5117",
-      "url": "https://www.nhl.com/news/mark-scheifele-passes-mentor-dale-hawerchuk-to-set-winnipeg-jets-scoring-mark",
-      "fingerprint": "e961e5cedbea6fea",
-      "title_norm": "scheifele 'very blessed' to set jets scoring record",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T17:15:32.606020Z"
-    },
-    {
-      "key": "fa47c45b7b230af625c75c80",
-      "url": "https://www.nhl.com/news/topic/nhl-global-series/sebastian-aho-savors-carolina-hurricanes-global-series-sweep-in-homeland",
-      "fingerprint": "b264f93f418fb570",
-      "title_norm": "aho savors canes' global series sweep in homeland",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T17:15:33.258018Z"
-    },
-    {
-      "key": "c736766e88a22b6b3d995310",
-      "url": "https://www.nhl.com/news/canadiens-chris-kreider-out-6-8-weeks-with-lower-body-injury",
-      "fingerprint": "9b2d7efb459df98c",
-      "title_norm": "kreider out 6-8 weeks for canadiens with injury",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T17:15:33.500583Z"
-    },
-    {
-      "key": "5a2282baecb08d14dbc0ea0d",
-      "url": "https://www.nhl.com/news/topic/nhl-global-series/seattle-kraken-have-got-to-be-better-after-2026-global-series-finland",
-      "fingerprint": "f35678a351bd7006",
-      "title_norm": "kraken have 'got to be better' after global series",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T17:15:33.740712Z"
-    },
     {
       "key": "a6acc5d5a608ecf6f06f5e0c",
       "url": "https://www.sportsnet.ca/nhl/article/capitals-ryan-leonard-fined-for-high-sticking-devils-cody-glass",
@@ -19532,6 +19492,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T17:00:43.506046Z"
+    },
+    {
+      "key": "2cb1ee0114a99d05da7ea4ec",
+      "url": "https://www.nhl.com/news/calgary-flames-jonathan-huberdeau-playing-status-update-december-15-2026",
+      "fingerprint": "f230f80f47c5afde",
+      "title_norm": "huberdeau to make season debut for flames at sabres",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T17:15:49.350763Z"
+    },
+    {
+      "key": "08cedc6f192f8ca669664de6",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-15-2026",
+      "fingerprint": "55d59f0e37e89d1b",
+      "title_norm": "on tap: marchand's 2nd visit to boston with panthers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T17:15:50.760093Z"
+    },
+    {
+      "key": "b2aea923805a269f0c0213ca",
+      "url": "https://www.nhl.com/news/global-series-germany-blog-ottawa-senators-thomas-chabot-december-15-2026",
+      "fingerprint": "88f5084e17583d4b",
+      "title_norm": "global series germany blog: thomas chabot",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T17:15:51.126793Z"
+    },
+    {
+      "key": "f17cb2fc848dd2e06697ddd3",
+      "url": "https://www.dailyfaceoff.com/players/news/quinton-byfield/29855",
+      "fingerprint": "e9791c7d4a7a464a",
+      "title_norm": "quinton byfield (lak) — byfield (lower-body) is expected to return in detroit on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T17:15:51.438932Z"
     }
   ],
   "known_sources": [
