@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T16:15:39.930259Z",
+  "updated_at": "2026-12-15T16:30:51.492227Z",
   "seen": [
     {
       "key": "52ccc7394953534e536b1c21",
@@ -19482,6 +19482,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T16:15:39.868321Z"
+    },
+    {
+      "key": "74fb88374b741cd115b38b23",
+      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
+      "fingerprint": "6010afc6dc695f40",
+      "title_norm": "david pastrnak (bos) — pastrnak (lower-body) is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:30:50.986825Z"
+    },
+    {
+      "key": "8f9484984959164fb78708bd",
+      "url": "https://www.dailyfaceoff.com/players/news/hampus-lindholm/1947",
+      "fingerprint": "82ee2fdbb0410ca4",
+      "title_norm": "hampus lindholm (bos) — lindholm (undisclosed) is out week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T16:30:51.428569Z"
     }
   ],
   "known_sources": [
