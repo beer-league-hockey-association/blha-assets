@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T14:30:46.910531Z",
+  "updated_at": "2026-12-15T15:00:42.136372Z",
   "seen": [
-    {
-      "key": "6d2cf5c6c5ff1864322c1e99",
-      "url": "https://thehockeywriters.com/top-5-khl-prospects-off-to-a-great-start-of-2026-27",
-      "fingerprint": "51674b945edc4aca",
-      "title_norm": "top 5 khl prospects off to a great start of 2026-27",
-      "channel": "prospect-wire",
-      "source_id": "thw_prospects",
-      "tier": 2,
-      "seen_at": "2026-11-15T14:58:59.052790Z"
-    },
     {
       "key": "52ccc7394953534e536b1c21",
       "url": "https://www.dailyfaceoff.com/players/news/igor-shesterkin/25267",
@@ -19402,6 +19392,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-15T14:30:46.830281Z"
+    },
+    {
+      "key": "6d2cf5c6c5ff1864322c1e99",
+      "url": "https://thehockeywriters.com/top-5-khl-prospects-off-to-a-great-start-of-2026-27",
+      "fingerprint": "51674b945edc4aca",
+      "title_norm": "top 5 khl prospects off to a great start of 2026-27",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-15T15:00:42.132507Z"
     }
   ],
   "known_sources": [
