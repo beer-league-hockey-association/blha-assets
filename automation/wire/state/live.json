@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T19:45:45.252737Z",
+  "updated_at": "2026-12-15T20:00:44.590106Z",
   "seen": [
     {
       "key": "5cb7743068d615b91601500c",
@@ -19562,6 +19562,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T19:30:47.679066Z"
+    },
+    {
+      "key": "013a53cbd22383f30f0181f1",
+      "url": "https://www.dailyfaceoff.com/players/news/nathan-mackinnon/2130",
+      "fingerprint": "32540cbabc7441c0",
+      "title_norm": "nathan mackinnon (col) — mackinnon (lower-body) has a good chance to return for the winter classic on december 31st.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T20:00:44.499408Z"
     }
   ],
   "known_sources": [
