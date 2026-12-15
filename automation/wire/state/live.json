@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T18:15:42.168378Z",
+  "updated_at": "2026-12-15T18:30:48.406492Z",
   "seen": [
-    {
-      "key": "36fce0c09211eb8a0ef53aa7",
-      "url": "https://www.dailyfaceoff.com/players/news/jake-neighbours/29498",
-      "fingerprint": "1ec5cc1c131c17fb",
-      "title_norm": "jake neighbours (stl) — neighbours (upper-body) is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-15T18:30:35.310931Z"
-    },
-    {
-      "key": "8c2e8a1282c8ef51732c57c0",
-      "url": "https://www.dailyfaceoff.com/players/news/philip-broberg/30607",
-      "fingerprint": "e26c5ff85b0367cc",
-      "title_norm": "philip broberg (stl) — broberg (lower-body) is not practicing on sunday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-15T18:30:35.534291Z"
-    },
     {
       "key": "a898c94a41af735408e4f18f",
       "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
@@ -19542,6 +19522,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-15T18:00:54.240570Z"
+    },
+    {
+      "key": "21d560bc0ea16df7b03d1cef",
+      "url": "https://www.dailyfaceoff.com/players/news/alex-iafallo/2888",
+      "fingerprint": "43d102a6b5933787",
+      "title_norm": "alex iafallo (wpg) — iafallo (lower-body) is expected to return in st. louis on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T18:30:47.434780Z"
+    },
+    {
+      "key": "386702a5978651b626509083",
+      "url": "https://www.dailyfaceoff.com/players/news/oliver-ekman-larsson/1172",
+      "fingerprint": "3fde237226045d30",
+      "title_norm": "oliver ekman-larsson (tor) — ekman-larsson (upper-body) will return in minnesota on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T18:30:47.681639Z"
+    },
+    {
+      "key": "7c0c16184b252860a2be7ad6",
+      "url": "https://www.sportsnet.ca/nhl/article/my-time-will-come-penguins-erik-karlsson-talks-trade-rumours",
+      "fingerprint": "0cd8fe652d645e9c",
+      "title_norm": "'my time will come': penguins' erik karlsson talks trade rumours",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T18:30:47.932561Z"
+    },
+    {
+      "key": "7dce80ba8f450a16db41a3a7",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-ekman-larsson-to-return-stolarz-to-start-vs-wild",
+      "fingerprint": "a773cc7d5d6880f0",
+      "title_norm": "maple leafs' ekman-larsson to return, stolarz to start vs. wild",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T18:30:48.361595Z"
     }
   ],
   "known_sources": [
