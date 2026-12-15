@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T18:00:54.306744Z",
+  "updated_at": "2026-12-15T18:15:42.168378Z",
   "seen": [
-    {
-      "key": "9a5a777c2ed257c42643b109",
-      "url": "https://www.sportsnet.ca/nhl/article/bill-watters-longtime-nhl-executive-and-broadcaster-dead-at-83",
-      "fingerprint": "99ed52f31ea32172",
-      "title_norm": "bill watters, longtime nhl executive and broadcaster, dead at 83",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T18:15:34.924277Z"
-    },
     {
       "key": "36fce0c09211eb8a0ef53aa7",
       "url": "https://www.dailyfaceoff.com/players/news/jake-neighbours/29498",
