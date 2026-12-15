@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T19:30:47.709982Z",
+  "updated_at": "2026-12-15T19:45:45.252737Z",
   "seen": [
-    {
-      "key": "21a602523bd639e7a7771837",
-      "url": "https://www.sportsnet.ca/nhl/article/avalanche-claim-defenceman-mike-reilly-off-waivers-from-hurricanes",
-      "fingerprint": "0b61b48e5eee788f",
-      "title_norm": "avalanche claim defenceman mike reilly off waivers from hurricanes",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T19:45:35.932546Z"
-    },
     {
       "key": "5cb7743068d615b91601500c",
       "url": "https://www.nhl.com/news/capitals-ryan-leonard-fined-maximum-for-high-sticking",
