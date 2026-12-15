@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T23:30:43.220827Z",
+  "updated_at": "2026-12-15T23:45:43.672726Z",
   "seen": [
-    {
-      "key": "f37b662d7f7648833f049b55",
-      "url": "https://www.dailyfaceoff.com/players/news/alexander-wennberg/2145",
-      "fingerprint": "e1dfc5f9858b2ae0",
-      "title_norm": "alexander wennberg (sjs) — wennberg (undisclosed) is out vs. nashville on sunday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-15T23:45:35.429613Z"
-    },
     {
       "key": "9c9a0c39f42f84aafd5c9fbb",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-15-2026",
