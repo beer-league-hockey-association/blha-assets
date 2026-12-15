@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T13:00:46.326241Z",
+  "updated_at": "2026-12-15T14:15:41.961442Z",
   "seen": [
-    {
-      "key": "e8683635ed1eaab14e273da0",
-      "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-what-would-penguins-rebuild-mean-for-crosby",
-      "fingerprint": "2d9588251bb5d95c",
-      "title_norm": "sunday overreactions: what would penguins rebuild mean for crosby?",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T14:15:36.897847Z"
-    },
     {
       "key": "6d2cf5c6c5ff1864322c1e99",
       "url": "https://thehockeywriters.com/top-5-khl-prospects-off-to-a-great-start-of-2026-27",
