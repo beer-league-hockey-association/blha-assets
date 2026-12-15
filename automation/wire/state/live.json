@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T00:16:02.211161Z",
+  "updated_at": "2026-12-15T00:30:49.960286Z",
   "seen": [
-    {
-      "key": "b7aa34b2c0abfe1e0e37a2a0",
-      "url": "https://www.nhl.com/news/topic/nhl-global-series/seattle-kraken-carolina-hurricanes-global-series-game-recap-november-14-2026",
-      "fingerprint": "f3e0eacc5ed87b36",
-      "title_norm": "hurricanes complete two-game sweep of kraken at global series finland",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T00:30:37.099056Z"
-    },
     {
       "key": "620b62be9597a0b528d7e413",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-mcdavid-hits-50-points-sets-personal-best-point-streak",
@@ -19482,6 +19472,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T00:16:02.169176Z"
+    },
+    {
+      "key": "04c6cd64afeb249a7815b82e",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-players-frustrated-with-unacceptable-ice-at-canadian-tire-centre",
+      "fingerprint": "585b3c8f82db4326",
+      "title_norm": "senators players frustrated with 'unacceptable' ice at canadian tire centre",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T00:30:49.922253Z"
     }
   ],
   "known_sources": [
