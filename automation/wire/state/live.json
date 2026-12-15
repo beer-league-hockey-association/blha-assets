@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T15:00:42.136372Z",
+  "updated_at": "2026-12-15T15:15:40.377028Z",
   "seen": [
     {
       "key": "52ccc7394953534e536b1c21",
@@ -19402,6 +19402,26 @@
       "source_id": "thw_prospects",
       "tier": 2,
       "seen_at": "2026-12-15T15:00:42.132507Z"
+    },
+    {
+      "key": "6afd407dfa67f26848efdf6c",
+      "url": "https://www.sportsnet.ca/nhl/article/jonathan-huberdeaus-possible-return-arriving-with-assist-from-patrick-kane",
+      "fingerprint": "8968ccc70a08460c",
+      "title_norm": "jonathan huberdeau's possible return arriving with assist from patrick kane",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T15:15:39.836149Z"
+    },
+    {
+      "key": "f921228dd5131bffb2f59888",
+      "url": "https://www.nhl.com/news/nhl-to-host-outdoor-fan-festival-in-utah-ahead-of-winter-classic",
+      "fingerprint": "424988721677de02",
+      "title_norm": "nhl to host fan festival ahead of winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T15:15:40.259257Z"
     }
   ],
   "known_sources": [
