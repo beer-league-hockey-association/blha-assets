@@ -3,14 +3,20 @@
     "failed:draft-center": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49603223865",
+      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49612569335",
       "workflow": "BLHA Draft Center"
     },
     "failed:pick-trades": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49600042146",
+      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49612592510",
       "workflow": "BLHA Pick Trades"
+    },
+    "failed:trade-desk": {
+      "detail": "Open the workflow run and review the failed step/log output.",
+      "summary": "Latest completed live run ended with failure",
+      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49609552375",
+      "workflow": "BLHA Trade Desk"
     }
   }
 }
