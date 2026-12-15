@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T18:45:35.650250Z",
+  "updated_at": "2026-12-15T19:00:39.314683Z",
   "seen": [
     {
       "key": "21a602523bd639e7a7771837",
@@ -19552,6 +19552,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T18:45:35.615692Z"
+    },
+    {
+      "key": "8dee131452fe6b21b05e7edd",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
+      "fingerprint": "64b2333454249446",
+      "title_norm": "jordan kyrou (wsh) — kyrou (upper-body) will remain out vs. dallas on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T19:00:39.242372Z"
     }
   ],
   "known_sources": [
