@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T17:45:53.234859Z",
+  "updated_at": "2026-12-15T18:00:54.306744Z",
   "seen": [
     {
       "key": "9a5a777c2ed257c42643b109",
@@ -19542,6 +19542,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-15T17:45:53.136122Z"
+    },
+    {
+      "key": "a414de8bc55fffb3cd77807f",
+      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
+      "fingerprint": "c30bec8da60a30a6",
+      "title_norm": "nikita kucherov (tbl) — kucherov (upper-body) did not travel with the team to pittsburgh on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T18:00:54.240570Z"
     }
   ],
   "known_sources": [
