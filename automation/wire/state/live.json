@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T12:45:33.544057Z",
+  "updated_at": "2026-12-15T13:00:46.326241Z",
   "seen": [
-    {
-      "key": "09d288fee5abcc0d83aa007d",
-      "url": "https://dobberprospects.com/2026/11/15/november-ahl-report-1st-month-standouts",
-      "fingerprint": "61c5a5e2dd31b133",
-      "title_norm": "november ahl report: 1st month standouts",
-      "channel": "prospect-wire",
-      "source_id": "dobber_prospects",
-      "tier": 2,
-      "seen_at": "2026-11-15T13:00:39.030197Z"
-    },
     {
       "key": "e8683635ed1eaab14e273da0",
       "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-what-would-penguins-rebuild-mean-for-crosby",
@@ -19382,6 +19372,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-15T12:45:33.450867Z"
+    },
+    {
+      "key": "67636322f73292a44f1378a3",
+      "url": "https://www.sportsnet.ca/nhl/article/dylan-guenther-scores-in-ot-to-give-mammoth-victory-over-avalanche",
+      "fingerprint": "3541ee3f1e836079",
+      "title_norm": "dylan guenther scores in ot to give mammoth victory over avalanche",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T13:00:45.999288Z"
+    },
+    {
+      "key": "3df2fef67d2b25c6f4f79232",
+      "url": "https://dobberprospects.com/2026/12/15/december-ohl-report-three-ohl-prospects-three-paths-to-nhl-offence",
+      "fingerprint": "ddde063e1a1f6169",
+      "title_norm": "december ohl report: three ohl prospects, three paths to nhl offence",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-15T13:00:46.280083Z"
     }
   ],
   "known_sources": [
