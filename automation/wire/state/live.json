@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T16:45:45.724640Z",
+  "updated_at": "2026-12-15T17:00:43.547746Z",
   "seen": [
     {
       "key": "aed133aa1139c926feec5117",
@@ -19522,6 +19522,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T16:45:45.685954Z"
+    },
+    {
+      "key": "e60841b843965ec5c3d6616b",
+      "url": "https://www.sportsnet.ca/nhl/article/lightnings-oreilly-cirelli-could-return-vs-penguins",
+      "fingerprint": "99b11610576682b1",
+      "title_norm": "lightning's o'reilly, cirelli could return vs. penguins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T17:00:43.506046Z"
     }
   ],
   "known_sources": [
