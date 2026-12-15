@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T00:45:46.256386Z",
+  "updated_at": "2026-12-15T01:30:46.661591Z",
   "seen": [
     {
       "key": "620b62be9597a0b528d7e413",
@@ -19492,6 +19492,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T00:45:46.204103Z"
+    },
+    {
+      "key": "e1e0abf18abe708cde157a42",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/michigan-teammates-bring-college-try-to-canada-s-world-junior-championship-roster",
+      "fingerprint": "a9540b471aebaef0",
+      "title_norm": "canada's wjc roster powered by ncaa teammates",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T01:30:46.540473Z"
     }
   ],
   "known_sources": [
