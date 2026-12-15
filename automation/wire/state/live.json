@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T07:00:38.956819Z",
+  "updated_at": "2026-12-15T07:45:44.384231Z",
   "seen": [
     {
       "key": "d62785d956b06b9caf79e368",
@@ -19372,6 +19372,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-15T07:00:38.893104Z"
+    },
+    {
+      "key": "8a15182462afb43f88bb05ac",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-finding-positives-despite-loss-to-sharks-happy-with-our-effort",
+      "fingerprint": "0a417da61e2c3b6c",
+      "title_norm": "canucks finding positives despite loss to sharks: 'happy with our effort'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T07:45:44.328681Z"
     }
   ],
   "known_sources": [
