@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T20:15:39.565291Z",
+  "updated_at": "2026-12-15T21:00:50.571270Z",
   "seen": [
-    {
-      "key": "255ef57a5d9be4bee461a98a",
-      "url": "https://www.nhl.com/news/topic/short-shifts/russell-crowe-gladiator-edmonton-oilers-devon-levi",
-      "fingerprint": "476f3abdf8a00dbe",
-      "title_norm": "levi's 'gladiator' pregame ritual endorsed by crowe",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T21:00:45.528960Z"
-    },
     {
       "key": "045d74b5e7ccd3d988d0745e",
       "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
@@ -19572,6 +19562,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T20:15:39.521380Z"
+    },
+    {
+      "key": "8f3ee410ca310e4e3c248032",
+      "url": "https://www.nhl.com/news/road-to-the-nhl-winter-classic-colorado-utah-episode-2-premieres-december-16-2026",
+      "fingerprint": "502380451a5aaaa9",
+      "title_norm": "utah jerseys lauded in 'road to the winter classic'",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T21:00:50.441476Z"
     }
   ],
   "known_sources": [
