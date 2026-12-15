@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T06:00:54.404125Z",
+  "updated_at": "2026-12-15T06:15:32.080973Z",
   "seen": [
     {
       "key": "9b3dd328d6848cd78e92cc01",
@@ -19382,6 +19382,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-15T06:00:54.296894Z"
+    },
+    {
+      "key": "7c5f688c70146c1623bee2ee",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-special-teams-resurgence-fuels-impressive-win-over-oilers",
+      "fingerprint": "c1a71a831aa88ce4",
+      "title_norm": "canadiens' special-teams resurgence fuels impressive win over oilers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T06:15:32.038923Z"
     }
   ],
   "known_sources": [
