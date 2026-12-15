@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T00:00:44.339356Z",
+  "updated_at": "2026-12-15T00:16:02.211161Z",
   "seen": [
-    {
-      "key": "59eb901410b1990b540ddbff",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-mike-matheson-out-vs-avalanche",
-      "fingerprint": "54994fc241520523",
-      "title_norm": "canadiens' mike matheson out vs. avalanche",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T00:15:34.508371Z"
-    },
-    {
-      "key": "057f5b5a8772813377ee5d5a",
-      "url": "https://www.nhl.com/news/blue-jackets-coach-rick-bowness-to-miss-second-straight-game-with-health-issue",
-      "fingerprint": "fa18d4e4f50c1026",
-      "title_norm": "blue jackets coach bowness misses 2nd straight game",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T00:15:34.698461Z"
-    },
-    {
-      "key": "4b55d387520fce0721fa439b",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/1c461dcc-fe7c-40a0-a0af-5f091e66966c",
-      "fingerprint": "fa2cbc6c7c396b65",
-      "title_norm": "saturday night hockey on sportsnet: oilers vs. maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T00:15:34.916009Z"
-    },
-    {
-      "key": "a9a999aade95bb68e18382a9",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/14ad04f2-b35e-471c-8a54-130a16577402",
-      "fingerprint": "64872f0b5a1df2cb",
-      "title_norm": "saturday night hockey on sportsnet: avalanche vs. canadiens",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T00:15:35.105198Z"
-    },
-    {
-      "key": "a6d8830fa29e8156d8ece356",
-      "url": "https://www.sportsnet.ca/nhl/article/report-maple-leafs-rielly-scratched-vs-oilers-with-lower-body-injury",
-      "fingerprint": "126eb4637a5fb55a",
-      "title_norm": "report: maple leafs' rielly scratched vs. oilers with lower-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T00:15:35.295167Z"
-    },
     {
       "key": "b7aa34b2c0abfe1e0e37a2a0",
       "url": "https://www.nhl.com/news/topic/nhl-global-series/seattle-kraken-carolina-hurricanes-global-series-game-recap-november-14-2026",
@@ -19522,6 +19472,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-14T22:15:34.755589Z"
+    },
+    {
+      "key": "f5f26fafff0c27a29f95f27b",
+      "url": "https://watch.sportsnet.ca/event/Edmonton_Montreal_232090",
+      "fingerprint": "fac96f5c7acb9507",
+      "title_norm": "monday night hockey on sportsnet: oilers vs. canadiens",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T00:16:02.169176Z"
     }
   ],
   "known_sources": [
