@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T18:30:48.406492Z",
+  "updated_at": "2026-12-15T18:45:35.650250Z",
   "seen": [
-    {
-      "key": "a898c94a41af735408e4f18f",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-matheson/2583",
-      "fingerprint": "6ea445a77186dd9c",
-      "title_norm": "mike matheson (mtl) — matheson (lower-body) will not make montreal's upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-15T18:45:34.159651Z"
-    },
-    {
-      "key": "3dc75bd827cd9fd16f61543f",
-      "url": "https://www.dailyfaceoff.com/players/news/josh-anderson2/21932",
-      "fingerprint": "d7600fc718237b8d",
-      "title_norm": "josh anderson (mtl) — anderson (undisclosed) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-15T18:45:34.483932Z"
-    },
     {
       "key": "21a602523bd639e7a7771837",
       "url": "https://www.sportsnet.ca/nhl/article/avalanche-claim-defenceman-mike-reilly-off-waivers-from-hurricanes",
@@ -19562,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T18:30:48.361595Z"
+    },
+    {
+      "key": "fa0866814a373bb784695dcb",
+      "url": "https://www.sportsnet.ca/nhl/article/former-stars-maple-leafs-defenceman-jani-hakanpaa-retires",
+      "fingerprint": "f963153272a21872",
+      "title_norm": "former stars, maple leafs defenceman jani hakanpaa retires",
+      "channel": "breaking-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T18:45:35.615692Z"
     }
   ],
   "known_sources": [
