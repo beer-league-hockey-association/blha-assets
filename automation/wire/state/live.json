@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T20:00:44.590106Z",
+  "updated_at": "2026-12-15T20:15:39.565291Z",
   "seen": [
-    {
-      "key": "5cb7743068d615b91601500c",
-      "url": "https://www.nhl.com/news/capitals-ryan-leonard-fined-maximum-for-high-sticking",
-      "fingerprint": "ec67a17aedcb5917",
-      "title_norm": "caps' leonard fined maximum for high-sticking",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-15T20:00:46.949886Z"
-    },
     {
       "key": "255ef57a5d9be4bee461a98a",
       "url": "https://www.nhl.com/news/topic/short-shifts/russell-crowe-gladiator-edmonton-oilers-devon-levi",
@@ -19572,6 +19562,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-15T20:00:44.499408Z"
+    },
+    {
+      "key": "9496b1d0424ba49755ba987d",
+      "url": "https://www.sportsnet.ca/nhl/article/avalanches-mackinnon-could-return-by-winter-classic-coach-says",
+      "fingerprint": "10445b094e9b6f90",
+      "title_norm": "avalanche's mackinnon could return by winter classic, coach says",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T20:15:39.521380Z"
     }
   ],
   "known_sources": [
