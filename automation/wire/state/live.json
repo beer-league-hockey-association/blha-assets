@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T01:45:43.055300Z",
+  "updated_at": "2026-12-15T02:15:35.381489Z",
   "seen": [
-    {
-      "key": "620b62be9597a0b528d7e413",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-mcdavid-hits-50-points-sets-personal-best-point-streak",
-      "fingerprint": "c76b8617b4ae71cc",
-      "title_norm": "oilers' mcdavid hits 50 points, sets personal-best point streak",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-15T02:00:55.412137Z"
-    },
     {
       "key": "645ec2efc62fbda15b0e3adc",
       "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-senators-and-burakovsky-looking-for-fresh-start",
