@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T14:15:41.961442Z",
+  "updated_at": "2026-12-15T14:30:46.910531Z",
   "seen": [
     {
       "key": "6d2cf5c6c5ff1864322c1e99",
@@ -19382,6 +19382,26 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-15T13:00:46.280083Z"
+    },
+    {
+      "key": "32216fad69976a63ccfa685e",
+      "url": "https://www.nhl.com/news/edmonton-oilers-montreal-canadiens-game-recap-december-14-2026",
+      "fingerprint": "d688055d4805ab6b",
+      "title_norm": "larkin has 3 points, canadiens cool off oilers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T14:30:46.551880Z"
+    },
+    {
+      "key": "ad0b6ee357141d2c6f9679e9",
+      "url": "https://www.nhl.com/news/ottawa-senators-tim-stutzle-global-series-homecoming",
+      "fingerprint": "78864247d6b665c4",
+      "title_norm": "sens set for stutzle homecoming at global series",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T14:30:46.830281Z"
     }
   ],
   "known_sources": [
