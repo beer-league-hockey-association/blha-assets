@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T06:45:42.187663Z",
+  "updated_at": "2026-12-15T07:00:38.956819Z",
   "seen": [
     {
       "key": "d62785d956b06b9caf79e368",
@@ -19362,6 +19362,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T06:45:42.070770Z"
+    },
+    {
+      "key": "37e9a1f489f622f5fa7f9a29",
+      "url": "https://www.nhl.com/news/utah-mammoth-hungry-for-more-as-winter-classic-approaches",
+      "fingerprint": "1e45931e1ef30285",
+      "title_norm": "utah surging, 'hungry for more' as winter classic nears",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-15T07:00:38.893104Z"
     }
   ],
   "known_sources": [
