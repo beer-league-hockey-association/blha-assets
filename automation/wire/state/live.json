@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T03:45:37.872058Z",
+  "updated_at": "2026-12-15T04:00:46.810358Z",
   "seen": [
     {
       "key": "356eaca6ae9a26cc7f3fbf3c",
@@ -19382,6 +19382,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T03:30:37.486675Z"
+    },
+    {
+      "key": "1b5a15e4a0fc4fb655072688",
+      "url": "https://www.sportsnet.ca/nhl/article/michkov-couturier-send-flyers-past-panthers-after-squandering-3-goal-lead",
+      "fingerprint": "2362c89f5ceede74",
+      "title_norm": "michkov, couturier send flyers past panthers after squandering 3-goal lead",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T04:00:46.756631Z"
     }
   ],
   "known_sources": [
