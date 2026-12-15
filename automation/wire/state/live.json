@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T21:00:50.571270Z",
+  "updated_at": "2026-12-15T21:15:44.219118Z",
   "seen": [
     {
       "key": "045d74b5e7ccd3d988d0745e",
@@ -19572,6 +19572,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-15T21:00:50.441476Z"
+    },
+    {
+      "key": "ac0c7348773ce026a8ed8f1f",
+      "url": "https://www.dailyfaceoff.com/players/news/igor-chernyshov/38146",
+      "fingerprint": "40a9731d4fade906",
+      "title_norm": "igor chernyshov (sjs) — chernyshov (upper-body) will not return vs. vegas on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T21:15:43.914780Z"
+    },
+    {
+      "key": "caea8a7dc10f68b0537af729",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-toffoli/1656",
+      "fingerprint": "b368f8f4c96f4888",
+      "title_norm": "tyler toffoli (sjs) — toffoli (illness) is expected to return vs. vegas on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-15T21:15:44.167700Z"
     }
   ],
   "known_sources": [
