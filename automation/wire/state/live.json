@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T19:00:39.314683Z",
+  "updated_at": "2026-12-15T19:30:47.709982Z",
   "seen": [
     {
       "key": "21a602523bd639e7a7771837",
@@ -19562,6 +19562,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-15T19:00:39.242372Z"
+    },
+    {
+      "key": "fc23dd38e9e7c88ff7a9e9fa",
+      "url": "https://www.sportsnet.ca/nhl/article/wilds-kaliyev-blues-rosen-hit-waivers-as-flames-pachal-clears",
+      "fingerprint": "fecb7ddf6ffcab3d",
+      "title_norm": "wild's kaliyev, blues' rosen hit waivers as flames' pachal clears",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-15T19:30:47.679066Z"
     }
   ],
   "known_sources": [
