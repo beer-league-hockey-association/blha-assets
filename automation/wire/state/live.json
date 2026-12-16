@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T03:15:43.749753Z",
+  "updated_at": "2026-12-16T03:30:37.332569Z",
   "seen": [
     {
       "key": "ebcbd5b24e3a288e237223dc",
@@ -19612,6 +19612,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-16T03:15:43.679889Z"
+    },
+    {
+      "key": "6d9e286312e764a2090f1935",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-pittsburgh-penguins-game-recap-december-15-2026",
+      "fingerprint": "b98197b864103416",
+      "title_norm": "penguins defeat lightning for 2nd time in 4 days",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T03:30:36.812548Z"
+    },
+    {
+      "key": "a6bd5ac3c01b08f0f73896e2",
+      "url": "https://www.nhl.com/news/florida-panthers-boston-bruins-game-recap-december-15-2026",
+      "fingerprint": "68f3d363e0da058f",
+      "title_norm": "peterka scores with three seconds left in ot, bruins rally past panthers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T03:30:37.027228Z"
+    },
+    {
+      "key": "84b33f99ece36132339eb0d5",
+      "url": "https://www.sportsnet.ca/nhl/article/thompson-scores-on-breakaway-in-ot-sabres-beat-flames-after-blowing-late-lead",
+      "fingerprint": "13d3c2c760bba635",
+      "title_norm": "thompson scores on breakaway in ot, sabres beat flames after blowing late lead",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T03:30:37.284988Z"
     }
   ],
   "known_sources": [
