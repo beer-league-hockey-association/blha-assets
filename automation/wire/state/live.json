@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-15T23:45:43.672726Z",
+  "updated_at": "2026-12-16T00:00:39.765550Z",
   "seen": [
     {
       "key": "9c9a0c39f42f84aafd5c9fbb",
@@ -19552,6 +19552,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-15T22:30:51.191164Z"
+    },
+    {
+      "key": "c27f00b73476750a7155092b",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-global-series-germany-ottawa-senators-chicago-blackhawks-2026",
+      "fingerprint": "369d391a2f7cbcba",
+      "title_norm": "edge stats for 2026 nhl global series germany",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T00:00:38.868343Z"
+    },
+    {
+      "key": "1eddc4042b9d00be4b444216",
+      "url": "https://www.nhl.com/news/2027-usa-world-junior-selection-camp-notebook-december-15",
+      "fingerprint": "9f4f7975aecab8b9",
+      "title_norm": "3 things learned day 1 of usa world junior camp",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T00:00:39.170355Z"
+    },
+    {
+      "key": "200a2812b517524b2400260a",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-recall-forward-matt-savoie-from-ahl",
+      "fingerprint": "f83940e9e2f1f1af",
+      "title_norm": "oilers recall forward matt savoie from ahl",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T00:00:39.703657Z"
     }
   ],
   "known_sources": [
