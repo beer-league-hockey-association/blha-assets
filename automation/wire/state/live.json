@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T03:45:48.268658Z",
+  "updated_at": "2026-12-16T04:00:38.780887Z",
   "seen": [
     {
       "key": "9aede1a20d3307a1db616831",
@@ -19622,6 +19622,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-16T03:45:48.154698Z"
+    },
+    {
+      "key": "8a6a84dbe476192ea6d176d5",
+      "url": "https://www.nhl.com/news/winnipeg-jets-st-louis-blues-game-recap-december-15-2026",
+      "fingerprint": "549d0293f411eae9",
+      "title_norm": "skinner makes 34 saves, jets edge blues in shootout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T04:00:38.684400Z"
     }
   ],
   "known_sources": [
