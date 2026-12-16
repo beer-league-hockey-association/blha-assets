@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T04:00:38.780887Z",
+  "updated_at": "2026-12-16T04:15:40.495775Z",
   "seen": [
-    {
-      "key": "9aede1a20d3307a1db616831",
-      "url": "https://www.sportsnet.ca/nhl/article/cutter-gauthier-extends-goal-streak-to-nine-games-leading-ducks-past-flames",
-      "fingerprint": "59a439350023408c",
-      "title_norm": "cutter gauthier extends goal streak to nine games, leading ducks past flames",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T04:00:40.836577Z"
-    },
-    {
-      "key": "915ac2637ff49aa093f88b5e",
-      "url": "https://www.nhl.com/news/calgary-flames-anaheim-ducks-game-recap-november-15-2026",
-      "fingerprint": "a4cb85d7e20d5255",
-      "title_norm": "gauthier stays hot, ducks ease past flames",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-16T04:00:41.053913Z"
-    },
-    {
-      "key": "6b5b594271d2a3cb91bc8d61",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/1ba53af4-197b-445a-bf06-93634ca24002",
-      "fingerprint": "3200815882423aa8",
-      "title_norm": "canucks on sportsnet: vancouver vs. vegas",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T04:00:41.311995Z"
-    },
-    {
-      "key": "aeb0a8af52d084efe981daed",
-      "url": "https://www.sportsnet.ca/nhl/article/jason-robertson-scores-overtime-goal-to-lift-stars-past-panthers",
-      "fingerprint": "4d691a5e1cd96daa",
-      "title_norm": "jason robertson scores overtime goal to lift stars past panthers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T04:15:34.015045Z"
-    },
-    {
-      "key": "157a05aa6644a20967eef98b",
-      "url": "https://www.nhl.com/news/florida-panthers-dallas-stars-game-recap-november-15-2026",
-      "fingerprint": "66d1b4de796052ec",
-      "title_norm": "robertson has deciding goal in ot, stars top panthers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-16T04:15:34.234037Z"
-    },
     {
       "key": "3becbd0528e5d2dc3812fc57",
       "url": "https://www.nhl.com/news/nashville-predators-san-jose-sharks-game-recap-november-15-2026",
@@ -19632,6 +19582,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-16T04:00:38.684400Z"
+    },
+    {
+      "key": "6d458ffccab344465481bcf7",
+      "url": "https://www.nhl.com/news/seattle-kraken-nashville-predators-game-recap-december-15-2026",
+      "fingerprint": "7b10e8835ed68080",
+      "title_norm": "beniers gets career-high 4 points, kraken cruise",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T04:15:39.860526Z"
+    },
+    {
+      "key": "bd9cef1ec3b4e7315554f232",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-minnesota-wild-game-recap-december-15-2026",
+      "fingerprint": "54f769cd5f692689",
+      "title_norm": "hartman's second goal ties it late, wild edge maple leafs in ot",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T04:15:40.157831Z"
+    },
+    {
+      "key": "6eca9e287f60721dbd5eb176",
+      "url": "https://www.sportsnet.ca/nhl/article/postava-earns-shutout-in-2nd-start-red-wings-end-7-game-slide-against-kings",
+      "fingerprint": "8d3bc66d7672a1f9",
+      "title_norm": "postava earns shutout in 2nd start, red wings end 7-game slide against kings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T04:15:40.454217Z"
     }
   ],
   "known_sources": [
