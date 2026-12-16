@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T02:30:32.319555Z",
+  "updated_at": "2026-12-16T02:45:42.287542Z",
   "seen": [
     {
       "key": "ebcbd5b24e3a288e237223dc",
@@ -19572,6 +19572,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-16T02:30:32.243725Z"
+    },
+    {
+      "key": "3ea28b907d5912aec1fc50e9",
+      "url": "https://www.sportsnet.ca/nhl/article/jonathan-huberdeau-leaves-return-to-flames-with-apparent-injury",
+      "fingerprint": "e8b7ee065ba49c70",
+      "title_norm": "jonathan huberdeau leaves return to flames with apparent injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T02:45:42.243217Z"
     }
   ],
   "known_sources": [
