@@ -9,25 +9,31 @@
     "failed:draft-center": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49796997956",
+      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49817235642",
       "workflow": "BLHA Draft Center"
     },
     "failed:minor-eligibility": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49794262427",
+      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49797026475",
       "workflow": "BLHA Minor Eligibility"
+    },
+    "failed:morning-skate": {
+      "detail": "Open the workflow run and review the failed step/log output.",
+      "summary": "Latest completed live run ended with failure",
+      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49817249509",
+      "workflow": "BLHA Morning Skate"
     },
     "failed:pick-trades": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49797013820",
+      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49817266323",
       "workflow": "BLHA Pick Trades"
     },
     "failed:trade-desk": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49797020055",
+      "url": "https://github.com/beer-league-hockey-association/blha-assets/actions/runs/49814205987",
       "workflow": "BLHA Trade Desk"
     }
   }
