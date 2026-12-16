@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T18:15:51.439521Z",
+  "updated_at": "2026-12-16T18:30:36.083991Z",
   "seen": [
     {
       "key": "844d863cd3f85326256dd565",
@@ -19542,6 +19542,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-16T18:15:51.369336Z"
+    },
+    {
+      "key": "4456438e7144c391bf74a59f",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-o-connor/24994",
+      "fingerprint": "24ec06c870c8e464",
+      "title_norm": "logan o'connor (col) — o'connor is week-to-week with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T18:30:35.793062Z"
+    },
+    {
+      "key": "2f70f56643310f255eda777b",
+      "url": "https://www.dailyfaceoff.com/players/news/jared-mccann/2488",
+      "fingerprint": "4664e28f1e01b297",
+      "title_norm": "jared mccann (sea) — mccann (lower-body) was a full participant in wednesday's practice.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T18:30:36.000856Z"
     }
   ],
   "known_sources": [
