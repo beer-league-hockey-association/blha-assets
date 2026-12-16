@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T17:00:47.932658Z",
+  "updated_at": "2026-12-16T17:15:41.542574Z",
   "seen": [
-    {
-      "key": "794805fdcc3b27cfedf4fe70",
-      "url": "https://www.dailyfaceoff.com/players/news/jean-gabriel-pageau/2057",
-      "fingerprint": "b2424b6de34ba9b6",
-      "title_norm": "jean-gabriel pageau (nyi) — pageau (lower-body) has a chance to return vs. columbus on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T17:15:32.029204Z"
-    },
-    {
-      "key": "30014631c1152c7b33fec428",
-      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
-      "fingerprint": "8288f24225ea2b8f",
-      "title_norm": "tyler bertuzzi (chi) — bertuzzi (undisclosed) missed practice on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T17:15:32.248995Z"
-    },
     {
       "key": "534579723101c326c0e0b45c",
       "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
@@ -19522,6 +19502,66 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T17:00:47.894875Z"
+    },
+    {
+      "key": "0249a781de4bc5409a72f300",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-16-2026",
+      "fingerprint": "95db3c1378a1efa1",
+      "title_norm": "on tap: celebrini, stenberg visit vegas with sharks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T17:15:40.485241Z"
+    },
+    {
+      "key": "767626310ffbf4f9b0801ae1",
+      "url": "https://www.nhl.com/news/topic/global-series/bowen-byram-likely-to-return-for-chicago-blackhawks-in-nhl-global-series-opener",
+      "fingerprint": "fb351326c3a51db9",
+      "title_norm": "byram likely to return for hawks in global series opener",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T17:15:40.667445Z"
+    },
+    {
+      "key": "ce4a00f0ee0922d835b0eec7",
+      "url": "https://www.nhl.com/news/new-york-islanders-captain-bo-horvat-confident-goals-will-come",
+      "fingerprint": "1dbd98a0b65832cc",
+      "title_norm": "horvat breaks out, knew goals were 'going to come'",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T17:15:40.936862Z"
+    },
+    {
+      "key": "4f9d473c2c92128c18045047",
+      "url": "https://www.nhl.com/news/sean-durzi-has-tools-for-future-in-tv-after-excelling-at-broadcast-training-camp",
+      "fingerprint": "c2a2264a9fc14b23",
+      "title_norm": "durzi has tools, talent for post-nhl broadcast career",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T17:15:40.949403Z"
+    },
+    {
+      "key": "e002d328ac95a02e64d87d64",
+      "url": "https://www.nhl.com/news/topic/stadium-series/country-music-superstar-riley-green-to-headline-nhl-stadium-series",
+      "fingerprint": "fa9e1835eb85d05a",
+      "title_norm": "country superstar riley green to headline stadium series",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T17:15:40.961774Z"
+    },
+    {
+      "key": "66f858279862e6066f185483",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-jamie-drysdale-evolving-into-top-pair-defenseman",
+      "fingerprint": "063e5f9c75c1bfb3",
+      "title_norm": "drysdale evolving into top-pair defenseman for flyers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T17:15:40.973936Z"
     }
   ],
   "known_sources": [
