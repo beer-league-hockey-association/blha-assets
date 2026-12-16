@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T19:00:38.995135Z",
+  "updated_at": "2026-12-16T19:15:33.673925Z",
   "seen": [
-    {
-      "key": "0ff3b10af648082cb108478c",
-      "url": "https://www.nhl.com/news/columbus-blue-jackets-coach-rick-bowness-planning-to-return-during-road-trip",
-      "fingerprint": "db62d2df9ee2b72c",
-      "title_norm": "bowness planning on jackets return during road trip",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-16T19:00:57.975319Z"
-    },
     {
       "key": "1c640b9d5c0b3653b77df139",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-activate-isaac-howard-loan-him-to-ahl-bakersfield",
@@ -19542,6 +19532,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-16T19:00:38.913668Z"
+    },
+    {
+      "key": "fc5ac507425a8f176ac67741",
+      "url": "https://www.nhl.com/news/new-york-islanders-utah-mammoth-game-recap-december-15-2026",
+      "fingerprint": "9f30117618ae2b59",
+      "title_norm": "horvat wins it with second goal in ot, islanders defeat mammoth to end four-game skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T19:15:33.605900Z"
     }
   ],
   "known_sources": [
