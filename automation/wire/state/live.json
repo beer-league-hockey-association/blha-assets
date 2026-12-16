@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T19:45:45.055083Z",
+  "updated_at": "2026-12-16T20:15:33.027305Z",
   "seen": [
-    {
-      "key": "52133dd5eb94b53d7cb9d64f",
-      "url": "https://www.nhl.com/news/maple-leafs-gm-chayka-has-faith-in-team-despite-losing-streak",
-      "fingerprint": "021a7b44e3bb8a9b",
-      "title_norm": "leafs won't be defined by 0-6-0 homestand: gm",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-16T20:00:48.639835Z"
-    },
-    {
-      "key": "7dbdf0d9b75e976b21de5de1",
-      "url": "https://www.nhl.com/news/jaromir-jagr-hoping-for-farewell-hockey-game-next-summer",
-      "fingerprint": "75546fa239aa9d53",
-      "title_norm": "jagr hopes to host farewell hockey game next summer",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-16T20:15:32.583032Z"
-    },
     {
       "key": "b5359f8bde97aa0fc9f05d72",
       "url": "https://www.dailyfaceoff.com/players/news/olli-maatta/1792",
