@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T04:30:35.171376Z",
+  "updated_at": "2026-12-16T04:45:33.109783Z",
   "seen": [
     {
       "key": "3becbd0528e5d2dc3812fc57",
@@ -19622,6 +19622,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T04:30:35.099383Z"
+    },
+    {
+      "key": "49c966803e658cd74cd52962",
+      "url": "https://www.sportsnet.ca/nhl/article/viggo-bjorck-scores-only-goal-in-shootout-to-give-jets-win-over-blues",
+      "fingerprint": "a8c8994d3bb91d59",
+      "title_norm": "viggo bjorck scores only goal in shootout to give jets win over blues",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T04:45:32.896644Z"
+    },
+    {
+      "key": "2db54c6afdb1fa3e6773b03c",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-huberdeau-suffers-cruel-setback-in-long-awaited-return",
+      "fingerprint": "979ce12c9b661725",
+      "title_norm": "flames' huberdeau suffers cruel setback in long-awaited return",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T04:45:33.042818Z"
     }
   ],
   "known_sources": [
