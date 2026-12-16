@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T06:15:39.534771Z",
+  "updated_at": "2026-12-16T06:30:48.246132Z",
   "seen": [
     {
       "key": "bd7cd0b2775401e046d18ab0",
@@ -19632,6 +19632,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T06:15:39.500808Z"
+    },
+    {
+      "key": "610e5bacaa11c9be7231cf41",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fall-to-wild-in-ot-as-another-one-goal-game-slips-away",
+      "fingerprint": "f454669acfc681a3",
+      "title_norm": "maple leafs fall to wild in ot as another one-goal game slips away",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T06:30:48.209691Z"
     }
   ],
   "known_sources": [
