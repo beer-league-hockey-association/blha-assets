@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T22:00:48.271491Z",
+  "updated_at": "2026-12-16T22:15:47.469534Z",
   "seen": [
     {
       "key": "44886d79130a95fce414c70c",
@@ -19522,6 +19522,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-16T21:15:37.745549Z"
+    },
+    {
+      "key": "8e13c9e9006849bd77d6c8ac",
+      "url": "https://www.sportsnet.ca/world-juniors/article/ryan-getzlaf-returns-to-world-juniors-over-20-years-later-as-a-coach",
+      "fingerprint": "3a47216d1a61d09c",
+      "title_norm": "ryan getzlaf returns to world juniors over 20 years later as a coach",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T22:15:47.432088Z"
     }
   ],
   "known_sources": [
