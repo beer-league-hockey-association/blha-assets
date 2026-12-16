@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T00:45:36.721403Z",
+  "updated_at": "2026-12-16T01:15:34.461533Z",
   "seen": [
-    {
-      "key": "77290adcd1ab8c1bff87ef45",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/4ff2da58-3661-458d-9c17-24cbe813d11d",
-      "fingerprint": "10ee8120b63d68fc",
-      "title_norm": "flames on sportsnet: calgary vs. anaheim",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T01:00:46.836462Z"
-    },
     {
       "key": "2e7e4e2d72068b673a65c3df",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-mcdavid-ties-gretzkys-record-for-fewest-games-to-record-40-assists",
