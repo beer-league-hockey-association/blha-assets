@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T07:30:36.096349Z",
+  "updated_at": "2026-12-16T09:00:41.994775Z",
   "seen": [
     {
       "key": "46d4211bc657fe64ae819656",
@@ -19632,6 +19632,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T06:30:48.209691Z"
+    },
+    {
+      "key": "c27e5510b4fe29e0ad115ce8",
+      "url": "https://www.sportsnet.ca/nhl/article/zibanejad-scores-late-winner-as-rangers-rally-to-snap-devils-10-game-win-streak",
+      "fingerprint": "f438bfb0c1262971",
+      "title_norm": "zibanejad scores late winner as rangers rally to snap devils' 10-game win streak",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T09:00:41.946787Z"
     }
   ],
   "known_sources": [
