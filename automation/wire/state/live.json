@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T06:00:50.168307Z",
+  "updated_at": "2026-12-16T06:15:39.534771Z",
   "seen": [
     {
       "key": "bd7cd0b2775401e046d18ab0",
@@ -19602,6 +19602,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-16T05:45:36.939986Z"
+    },
+    {
+      "key": "ac2b293e5a7d976895944b6c",
+      "url": "https://www.dailyfaceoff.com/players/news/jonathan-huberdeau/1798",
+      "fingerprint": "bdf98ace6d4e28b8",
+      "title_norm": "jonathan huberdeau (cgy) — huberdeau (upper-body) left tuesday's game vs. buffalo for precautionary reasons.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T06:15:38.851417Z"
+    },
+    {
+      "key": "6846d21e53abb768cdd6f4f9",
+      "url": "https://www.dailyfaceoff.com/players/news/andrei-vasilevskiy/2413",
+      "fingerprint": "0fde2158d48c5c63",
+      "title_norm": "andrei vasilevskiy (tbl) — vasilevskiy (illness) left tuesday's game vs. pittsburgh and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T06:15:39.321973Z"
+    },
+    {
+      "key": "01fca068e8b1fbbc642f65eb",
+      "url": "https://www.sportsnet.ca/nhl/article/cole-hutson-scores-to-extend-point-streak-capitals-surge-past-stars",
+      "fingerprint": "5000fcd769c0ec92",
+      "title_norm": "cole hutson scores to extend point streak, capitals surge past stars",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T06:15:39.500808Z"
     }
   ],
   "known_sources": [
