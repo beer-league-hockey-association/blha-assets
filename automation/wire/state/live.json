@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T06:30:48.246132Z",
+  "updated_at": "2026-12-16T07:30:36.096349Z",
   "seen": [
-    {
-      "key": "bd7cd0b2775401e046d18ab0",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-takeaways-simple-direct-play-fuels-fourth-win-of-season",
-      "fingerprint": "370fd736bb2fa05d",
-      "title_norm": "canucks takeaways: simple, direct play fuels fourth win of season",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T07:15:45.758824Z"
-    },
     {
       "key": "46d4211bc657fe64ae819656",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-anderson-matheson-to-miss-multiple-weeks-with-lower-body-injuries",
