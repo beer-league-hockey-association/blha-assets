@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T16:30:59.379830Z",
+  "updated_at": "2026-12-16T16:45:36.551675Z",
   "seen": [
     {
       "key": "c1247ad56acf6b60abed127d",
@@ -19572,6 +19572,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-16T16:30:59.312655Z"
+    },
+    {
+      "key": "4dd4526dccaba21be34089fa",
+      "url": "https://www.dailyfaceoff.com/players/news/egor-chinakhov/30655",
+      "fingerprint": "77bebbd39bc24446",
+      "title_norm": "egor chinakhov (pit) — chinakhov is week-to-week with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T16:45:36.472205Z"
     }
   ],
   "known_sources": [
