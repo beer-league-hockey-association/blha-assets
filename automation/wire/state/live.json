@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T01:30:41.188939Z",
+  "updated_at": "2026-12-16T01:45:37.252231Z",
   "seen": [
     {
       "key": "2e7e4e2d72068b673a65c3df",
@@ -19562,6 +19562,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-16T01:30:41.106835Z"
+    },
+    {
+      "key": "8eb54e0c9b44d28ab0c6f1ee",
+      "url": "https://www.sportsnet.ca/nhl/article/lightning-goalie-andrei-vasilevskiy-exits-vs-penguins",
+      "fingerprint": "ce56b5f0e78aba30",
+      "title_norm": "lightning goalie andrei vasilevskiy exits vs. penguins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T01:45:37.194133Z"
     }
   ],
   "known_sources": [
