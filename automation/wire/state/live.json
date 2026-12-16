@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T15:45:34.620499Z",
+  "updated_at": "2026-12-16T16:00:54.363801Z",
   "seen": [
-    {
-      "key": "c18588787ecf715a9abc6d19",
-      "url": "https://www.dailyfaceoff.com/players/news/kirill-marchenko/29119",
-      "fingerprint": "a1bda770f1502976",
-      "title_norm": "kirill marchenko (tor) — marchenko remains week-to-week with a lower-body injury",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T16:00:41.218245Z"
-    },
-    {
-      "key": "7ba0434d41ebc3173184a57f",
-      "url": "https://www.dailyfaceoff.com/players/news/morgan-rielly/1935",
-      "fingerprint": "556f23e0ebd42725",
-      "title_norm": "morgan rielly (tor) — rielly (lower-body) will participate in practice on monday but is still considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T16:00:41.503446Z"
-    },
-    {
-      "key": "06650c5dfd120bb5bb82f763",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-durzi/27104",
-      "fingerprint": "6e99d1f71e76df71",
-      "title_norm": "sean durzi (nyr) — durzi (undisclosed) participated in a regular jersey for monday's morning skate.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T16:00:41.803711Z"
-    },
-    {
-      "key": "0c9249b3aab94ba1c6cdd2dc",
-      "url": "https://www.dailyfaceoff.com/players/news/hayden-hodgson/23173",
-      "fingerprint": "3c733de2dbcdfc25",
-      "title_norm": "hayden hodgson (ott) — hodgson (lower-body) is not practicing on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T16:00:41.813940Z"
-    },
     {
       "key": "dfda2789fc97fed3f318c7b5",
       "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
@@ -19602,6 +19562,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T15:15:45.326527Z"
+    },
+    {
+      "key": "43429f2ebaf22e6db9bacf2d",
+      "url": "https://theahl.com/news/rupp-callander-all-star-honorary-captains",
+      "fingerprint": "6b0b2f63d51bb201",
+      "title_norm": "rupp, callander named all-star classic honorary captains",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-16T16:00:54.288669Z"
     }
   ],
   "known_sources": [
