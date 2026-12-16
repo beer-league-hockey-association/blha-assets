@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T02:45:42.287542Z",
+  "updated_at": "2026-12-16T03:00:37.934264Z",
   "seen": [
     {
       "key": "ebcbd5b24e3a288e237223dc",
@@ -19582,6 +19582,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T02:45:42.243217Z"
+    },
+    {
+      "key": "f9f83f1274cb909f6e6e1ab0",
+      "url": "https://www.nhl.com/news/new-york-rangers-new-jersey-devils-game-recap-december-15-2026",
+      "fingerprint": "b43e78749b7c8882",
+      "title_norm": "zibanejad scores late, rangers rally to end devils winning streak at 10",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T03:00:37.807225Z"
     }
   ],
   "known_sources": [
