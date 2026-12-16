@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T02:15:37.904063Z",
+  "updated_at": "2026-12-16T02:30:32.319555Z",
   "seen": [
     {
       "key": "ebcbd5b24e3a288e237223dc",
@@ -19562,6 +19562,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T01:45:37.194133Z"
+    },
+    {
+      "key": "eafaa74463eacf3ae69e75fd",
+      "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-december-15-2026",
+      "fingerprint": "4cbd5b8809c7dbaa",
+      "title_norm": "mackinnon could be back for avs by winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T02:30:32.243725Z"
     }
   ],
   "known_sources": [
