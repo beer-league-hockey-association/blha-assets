@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T15:15:45.393957Z",
+  "updated_at": "2026-12-16T15:45:34.620499Z",
   "seen": [
-    {
-      "key": "b7e22ad97f8778dd783999d8",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-quarter-mark-report-card-ottawa-surprising-with-relentless-play",
-      "fingerprint": "b04c3b2d7e325dab",
-      "title_norm": "senators quarter-mark report card: ottawa surprising with relentless play",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T15:30:55.090444Z"
-    },
     {
       "key": "c18588787ecf715a9abc6d19",
       "url": "https://www.dailyfaceoff.com/players/news/kirill-marchenko/29119",
