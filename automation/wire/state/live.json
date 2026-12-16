@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T01:15:34.461533Z",
+  "updated_at": "2026-12-16T01:30:41.188939Z",
   "seen": [
     {
       "key": "2e7e4e2d72068b673a65c3df",
@@ -19552,6 +19552,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T00:30:37.895431Z"
+    },
+    {
+      "key": "618174cb4b2508ff574251b2",
+      "url": "https://www.dailyfaceoff.com/players/news/andrei-vasilevskiy/2413",
+      "fingerprint": "bba8c21657ed4191",
+      "title_norm": "andrei vasilevskiy (tbl) — vasilevskiy left tuesday's game with a lower-body injury and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T01:30:41.106835Z"
     }
   ],
   "known_sources": [
