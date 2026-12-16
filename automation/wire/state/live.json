@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T04:15:40.495775Z",
+  "updated_at": "2026-12-16T04:30:35.171376Z",
   "seen": [
     {
       "key": "3becbd0528e5d2dc3812fc57",
@@ -19612,6 +19612,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T04:15:40.454217Z"
+    },
+    {
+      "key": "c8712f2c6558665ec4cf3a12",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fall-to-wild-in-ot-after-losing-lead-late",
+      "fingerprint": "901e0e7a5698c332",
+      "title_norm": "maple leafs fall to wild in ot after losing lead late",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T04:30:35.099383Z"
     }
   ],
   "known_sources": [
