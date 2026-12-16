@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T09:00:41.994775Z",
+  "updated_at": "2026-12-16T10:30:49.805187Z",
   "seen": [
-    {
-      "key": "46d4211bc657fe64ae819656",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-anderson-matheson-to-miss-multiple-weeks-with-lower-body-injuries",
-      "fingerprint": "12e1505d34e71339",
-      "title_norm": "canadiens' anderson, matheson to miss multiple weeks with lower-body injuries",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T10:15:44.510765Z"
-    },
-    {
-      "key": "8bfe748d8e79e453ff4a6b29",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-8-e3sf1ga",
-      "fingerprint": "45e55e2c97c059fc",
-      "title_norm": "puzzling players: what do we do with these guys? | fantasy hockey week 8",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-16T10:15:44.750444Z"
-    },
     {
       "key": "815173650a13d8ed5ec23664",
       "url": "https://www.sportsnet.ca/podcasts/32-thoughts/records-are-made-to-be-broken-right",
