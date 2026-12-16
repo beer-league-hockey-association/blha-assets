@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T20:31:02.547370Z",
+  "updated_at": "2026-12-16T21:00:38.727044Z",
   "seen": [
     {
       "key": "fa0ec26f908614365e1e7986",
@@ -19512,6 +19512,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T20:31:02.496677Z"
+    },
+    {
+      "key": "efad138d34b110e4356f5adb",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-acquire-iorio-pick-from-rangers-in-exchange-for-mancini",
+      "fingerprint": "30946de9b87dad76",
+      "title_norm": "canucks acquire iorio, pick from rangers in exchange for mancini",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T21:00:38.680877Z"
     }
   ],
   "known_sources": [
