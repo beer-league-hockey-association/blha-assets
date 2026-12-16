@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T16:00:54.363801Z",
+  "updated_at": "2026-12-16T16:30:59.379830Z",
   "seen": [
-    {
-      "key": "dfda2789fc97fed3f318c7b5",
-      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
-      "fingerprint": "a7affa0af0bba216",
-      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (undisclosed) will be a game-time decision vs. montreal on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T16:30:49.142961Z"
-    },
-    {
-      "key": "f19d133d43a89e53ae5dd15d",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-call-up-first-rounder-tyler-boucher-from-ahl",
-      "fingerprint": "fea1a31dad862ad1",
-      "title_norm": "senators call up first-rounder tyler boucher from ahl",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T16:30:49.514532Z"
-    },
     {
       "key": "c1247ad56acf6b60abed127d",
       "url": "https://www.dailyfaceoff.com/players/news/calum-ritchie/35084",
@@ -19572,6 +19552,26 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-16T16:00:54.288669Z"
+    },
+    {
+      "key": "af78c5d24086b8082ae2da5c",
+      "url": "https://www.dailyfaceoff.com/players/news/porter-martone/37366",
+      "fingerprint": "2eee7472933bf6eb",
+      "title_norm": "porter martone (phi) — martone (illness) will be a game-time decision vs. new york on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T16:30:58.540373Z"
+    },
+    {
+      "key": "3619057da5342da30e57a758",
+      "url": "https://www.dailyfaceoff.com/players/news/dan-vladar/3831",
+      "fingerprint": "9e63505a626c972f",
+      "title_norm": "dan vladar (phi) — vladar (lower-body) has a chance to return before christmas.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T16:30:59.312655Z"
     }
   ],
   "known_sources": [
