@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T22:15:47.469534Z",
+  "updated_at": "2026-12-16T22:30:36.239863Z",
   "seen": [
     {
       "key": "44886d79130a95fce414c70c",
@@ -19532,6 +19532,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T22:15:47.432088Z"
+    },
+    {
+      "key": "a6619461641f7f939741f09c",
+      "url": "https://www.cleveland.com/entertainment/2026/12/cleveland-monsters-pledge-ahl-all-star-classic-effect-extends-beyond-rocket-arena-photos.html",
+      "fingerprint": "65801f853d326862",
+      "title_norm": "monsters pledge all-star classic effect beyond rocket arena",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-16T22:30:36.122523Z"
     }
   ],
   "known_sources": [
