@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T19:15:33.673925Z",
+  "updated_at": "2026-12-16T19:30:39.897884Z",
   "seen": [
-    {
-      "key": "1c640b9d5c0b3653b77df139",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-activate-isaac-howard-loan-him-to-ahl-bakersfield",
-      "fingerprint": "683f1925f976434a",
-      "title_norm": "oilers activate isaac howard, loan him to ahl bakersfield",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T19:30:37.730021Z"
-    },
-    {
-      "key": "76312d61e6d7245c379ef04f",
-      "url": "https://www.dailyfaceoff.com/players/news/artem-duda/36382",
-      "fingerprint": "a0a619eff5e2a38e",
-      "title_norm": "artem duda (uta) — duda (lower-body) will be a game-time decision vs. vancouver on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T19:30:38.060408Z"
-    },
-    {
-      "key": "e9afa59b8b0333eeb74c3e04",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-scheifele-leads-nhls-three-stars-after-setting-franchise-scoring-record",
-      "fingerprint": "907137452e3b3cde",
-      "title_norm": "jets' scheifele leads nhl's three stars after setting franchise scoring record",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T19:30:38.397030Z"
-    },
     {
       "key": "52133dd5eb94b53d7cb9d64f",
       "url": "https://www.nhl.com/news/maple-leafs-gm-chayka-has-faith-in-team-despite-losing-streak",
