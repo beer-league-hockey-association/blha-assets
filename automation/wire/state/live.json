@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T05:30:33.673615Z",
+  "updated_at": "2026-12-16T05:45:37.062386Z",
   "seen": [
     {
       "key": "7feecb03dc51451ad33c73ca",
@@ -19602,6 +19602,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-16T05:30:33.579203Z"
+    },
+    {
+      "key": "4d37e6c31ecb8ab5814674e0",
+      "url": "https://www.nhl.com/news/washington-capitals-dallas-stars-game-recap-december-15-2026",
+      "fingerprint": "0da8a45fe22e0b45",
+      "title_norm": "ovechkin breaks tie, helps capitals defeat stars for 5th win in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T05:45:36.939986Z"
     }
   ],
   "known_sources": [
