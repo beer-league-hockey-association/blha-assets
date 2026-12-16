@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T13:00:45.286744Z",
+  "updated_at": "2026-12-16T13:45:46.131364Z",
   "seen": [
-    {
-      "key": "815173650a13d8ed5ec23664",
-      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/records-are-made-to-be-broken-right",
-      "fingerprint": "e15f95bb8330bfa2",
-      "title_norm": "32 thoughts podcast: records are made to be broken, right?",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T13:30:41.046342Z"
-    },
-    {
-      "key": "ea4738d9ddc37c7da4b78ade",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-quarter-mark-report-card-montreal-living-up-to-expectations",
-      "fingerprint": "b66ea286b1420dad",
-      "title_norm": "canadiens quarter-mark report card: montreal living up to expectations",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T13:45:33.374057Z"
-    },
     {
       "key": "4d9386960e8a0d5c2b476416",
       "url": "https://www.sportsnet.ca/nhl/article/jets-quarter-mark-report-card-winnipeg-still-searching-for-identity",
