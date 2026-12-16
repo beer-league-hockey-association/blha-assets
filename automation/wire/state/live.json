@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T22:30:36.239863Z",
+  "updated_at": "2026-12-16T23:00:38.092538Z",
   "seen": [
     {
       "key": "44886d79130a95fce414c70c",
@@ -19542,6 +19542,16 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-16T22:30:36.122523Z"
+    },
+    {
+      "key": "6d62b5eb6059d36031a13deb",
+      "url": "https://www.sportsnet.ca/nhl/article/how-maple-leafs-duhaime-identity-line-have-found-impact-amid-trying-season",
+      "fingerprint": "1d79cc15cad282fc",
+      "title_norm": "how maple leafs' duhaime, identity line have found impact amid trying season",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T23:00:38.053416Z"
     }
   ],
   "known_sources": [
