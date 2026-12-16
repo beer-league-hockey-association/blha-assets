@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T21:00:38.727044Z",
+  "updated_at": "2026-12-16T21:15:37.829583Z",
   "seen": [
     {
       "key": "fa0ec26f908614365e1e7986",
@@ -19522,6 +19522,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T21:00:38.680877Z"
+    },
+    {
+      "key": "28d17a7ace2e72f3b7150792",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-patrick-kane-hopes-to-return-from-injury-at-nhl-global-series-germany",
+      "fingerprint": "f7b9b9aa4ca28d01",
+      "title_norm": "kane hopes to return for hawks at global series",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T21:15:37.395776Z"
+    },
+    {
+      "key": "f1ee65e3b947cdfc8c965404",
+      "url": "https://www.dailyfaceoff.com/players/news/victor-olofsson/4718",
+      "fingerprint": "081d45f56d11b0d7",
+      "title_norm": "victor olofsson (vgk) — olofsson (undisclosed) will be a game-time decision vs. san jose on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T21:15:37.745549Z"
     }
   ],
   "known_sources": [
