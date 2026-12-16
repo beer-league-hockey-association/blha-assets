@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T10:30:49.805187Z",
+  "updated_at": "2026-12-16T13:00:45.286744Z",
   "seen": [
     {
       "key": "815173650a13d8ed5ec23664",
@@ -19622,6 +19622,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T09:00:41.946787Z"
+    },
+    {
+      "key": "c4845ee9437b4fe305fe130f",
+      "url": "https://dobberprospects.com/2026/12/16/pharling-files-holiday-edition",
+      "fingerprint": "c91e608b9212acaf",
+      "title_norm": "pharling files: holiday edition",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-16T13:00:45.244921Z"
     }
   ],
   "known_sources": [
