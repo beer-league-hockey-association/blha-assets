@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T00:00:39.765550Z",
+  "updated_at": "2026-12-16T00:30:37.946492Z",
   "seen": [
     {
       "key": "9c9a0c39f42f84aafd5c9fbb",
@@ -19582,6 +19582,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T00:00:39.703657Z"
+    },
+    {
+      "key": "ced4282943bf367846887783",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/86430649-55a1-4dbe-9575-6553c69630da",
+      "fingerprint": "fe54c5b5505cf030",
+      "title_norm": "nhl on sportsnet: panthers vs. bruins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T00:30:37.895431Z"
     }
   ],
   "known_sources": [
