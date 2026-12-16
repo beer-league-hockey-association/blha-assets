@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T03:00:37.934264Z",
+  "updated_at": "2026-12-16T03:15:43.749753Z",
   "seen": [
     {
       "key": "ebcbd5b24e3a288e237223dc",
@@ -19592,6 +19592,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-16T03:00:37.807225Z"
+    },
+    {
+      "key": "4a545a778494a125613e0db2",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-columbus-blue-jackets-game-recap-december-15-2026",
+      "fingerprint": "a09306dfd794d941",
+      "title_norm": "blake pushes point streak to 11, canes win 5th in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T03:15:43.221715Z"
+    },
+    {
+      "key": "2d7195f7b909c99138e6a87d",
+      "url": "https://www.nhl.com/news/calgary-flames-buffalo-sabres-game-recap-december-15-2026",
+      "fingerprint": "705fb919c174fb13",
+      "title_norm": "sabres pull out ot win after flames tie it in final seconds of third",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T03:15:43.679889Z"
     }
   ],
   "known_sources": [
