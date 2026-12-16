@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T17:15:41.542574Z",
+  "updated_at": "2026-12-16T17:45:49.293510Z",
   "seen": [
-    {
-      "key": "534579723101c326c0e0b45c",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
-      "fingerprint": "bb77fd5397b19163",
-      "title_norm": "sean monahan (cbj) — monahan (upper-body) will not travel on columbus' upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T17:45:36.573171Z"
-    },
     {
       "key": "44d1494ae85f3a9cd4dc2ec9",
       "url": "https://www.dailyfaceoff.com/players/news/filip-gustavsson/4565",
@@ -19562,6 +19552,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-16T17:15:40.973936Z"
+    },
+    {
+      "key": "b7c14b2af530d9c82ec8462c",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-ivar-stenberg-san-jose-sharks-2026-27",
+      "fingerprint": "d818f8fa3ba8e975",
+      "title_norm": "edge stats behind stenberg's 10-game point streak",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T17:45:49.198424Z"
     }
   ],
   "known_sources": [
