@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T05:00:51.876481Z",
+  "updated_at": "2026-12-16T05:30:33.673615Z",
   "seen": [
-    {
-      "key": "10f650364e74dfc906214cd4",
-      "url": "https://www.nhl.com/news/vancouver-canucks-vegas-golden-knights-game-recap-november-15-2026",
-      "fingerprint": "91d572827fc49f2c",
-      "title_norm": "chytil, karlsson each has 2 goals, canucks end 7-game skid",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-16T05:15:30.351550Z"
-    },
-    {
-      "key": "9f6b86dad6b46108cc78583c",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-snap-seven-game-skid-with-win-over-golden-knights",
-      "fingerprint": "c46563149c993597",
-      "title_norm": "canucks snap seven-game skid with win over golden knights",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T05:15:30.601011Z"
-    },
-    {
-      "key": "5e4bb42f41e9027bf41c467e",
-      "url": "https://www.sportsnet.ca/nhl/article/sharks-snap-predators-seven-game-win-streak",
-      "fingerprint": "b0e3a18567ecb258",
-      "title_norm": "sharks snap predators' seven-game win streak",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-16T05:15:30.826256Z"
-    },
     {
       "key": "7feecb03dc51451ad33c73ca",
       "url": "https://www.dailyfaceoff.com/players/news/kiefer-sherwood/4675",
@@ -19622,6 +19592,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T04:45:33.042818Z"
+    },
+    {
+      "key": "e65bb23837124bca9d8a97a2",
+      "url": "https://www.nhl.com/news/new-york-islanders-utah-mamoth-game-recap-december-15-2026",
+      "fingerprint": "7ae38c3082cd0dff",
+      "title_norm": "horvat scores 2nd goal in ot, isles end 4-game skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-16T05:30:33.579203Z"
     }
   ],
   "known_sources": [
