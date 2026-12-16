@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T14:15:46.322513Z",
+  "updated_at": "2026-12-16T15:15:45.393957Z",
   "seen": [
-    {
-      "key": "aa2a1bb9a41bc6c683e7b97d",
-      "url": "https://www.dailyfaceoff.com/players/news/tyler-myers/176",
-      "fingerprint": "616c9873915a8716",
-      "title_norm": "tyler myers (dal) — myers (upper-body) left sunday's game vs. florida and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T15:15:34.058912Z"
-    },
     {
       "key": "b7e22ad97f8778dd783999d8",
       "url": "https://www.sportsnet.ca/nhl/article/senators-quarter-mark-report-card-ottawa-surprising-with-relentless-play",
@@ -19602,6 +19592,26 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-16T13:00:45.244921Z"
+    },
+    {
+      "key": "7a8cf23260ac50f176eb0b25",
+      "url": "https://www.dailyfaceoff.com/players/news/bowen-byram/28523",
+      "fingerprint": "45fe60d9b1df6899",
+      "title_norm": "bowen byram (chi) — byram (upper-body) has a high chance to return vs. ottawa in germany on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-16T15:15:45.041051Z"
+    },
+    {
+      "key": "d3e14bdac1edd5822a55cc2e",
+      "url": "https://www.sportsnet.ca/nhl/article/once-overlooked-on-draft-day-canucks-kudryavtsev-showing-he-belongs",
+      "fingerprint": "54169dd98bb1bda5",
+      "title_norm": "once overlooked on draft day, canucks' kudryavtsev showing he belongs",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T15:15:45.326527Z"
     }
   ],
   "known_sources": [
