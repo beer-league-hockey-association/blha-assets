@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T20:15:33.027305Z",
+  "updated_at": "2026-12-16T20:31:02.547370Z",
   "seen": [
-    {
-      "key": "b5359f8bde97aa0fc9f05d72",
-      "url": "https://www.dailyfaceoff.com/players/news/olli-maatta/1792",
-      "fingerprint": "45f8e5873f28161f",
-      "title_norm": "olli maatta (min) — maatta is expected to miss a week with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-16T20:30:40.213029Z"
-    },
     {
       "key": "fa0ec26f908614365e1e7986",
       "url": "https://www.dailyfaceoff.com/players/news/olli-maatta/1792",
@@ -19502,6 +19492,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T19:45:44.978020Z"
+    },
+    {
+      "key": "ca2d261192193fe9f085e24c",
+      "url": "https://theahl.com/news/rangers-canucks-trade-mancini-iorio",
+      "fingerprint": "2da7cbb09bdfc363",
+      "title_norm": "rangers, canucks swap calder cup-winning defensemen",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-16T20:31:02.183234Z"
+    },
+    {
+      "key": "2e9f9827609a1545f5a4fe7f",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-walman-could-be-running-out-of-chances-as-he-draws-back-into-lineup",
+      "fingerprint": "0636b5f7e86bc7ee",
+      "title_norm": "oilers' walman could be running out of chances as he draws back into lineup",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T20:31:02.496677Z"
     }
   ],
   "known_sources": [
