@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T19:30:39.897884Z",
+  "updated_at": "2026-12-16T19:45:45.055083Z",
   "seen": [
     {
       "key": "52133dd5eb94b53d7cb9d64f",
@@ -19512,6 +19512,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-16T19:15:33.605900Z"
+    },
+    {
+      "key": "0b3c73df0e79c99bffd71953",
+      "url": "https://www.sportsnet.ca/nhl/article/six-questions-facing-maple-leafs-as-they-figure-out-better-way-forward",
+      "fingerprint": "0f2eec076c3fb269",
+      "title_norm": "six questions facing maple leafs as they figure out better way forward",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-16T19:45:44.978020Z"
     }
   ],
   "known_sources": [
