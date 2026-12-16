@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T04:45:33.109783Z",
+  "updated_at": "2026-12-16T05:00:51.876481Z",
   "seen": [
-    {
-      "key": "3becbd0528e5d2dc3812fc57",
-      "url": "https://www.nhl.com/news/nashville-predators-san-jose-sharks-game-recap-november-15-2026",
-      "fingerprint": "c97a1cd8e6b68ec4",
-      "title_norm": "celebrini, sharks halt predators winning streak at 7",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-16T05:00:41.625171Z"
-    },
-    {
-      "key": "1795301dcd814a03bbeb18a7",
-      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-november-16-2026",
-      "fingerprint": "fed135a72b176e64",
-      "title_norm": "nhl nationally televised games for week of nov. 16",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-16T05:00:41.890924Z"
-    },
     {
       "key": "10f650364e74dfc906214cd4",
       "url": "https://www.nhl.com/news/vancouver-canucks-vegas-golden-knights-game-recap-november-15-2026",
