@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T21:00:48.602749Z",
+  "updated_at": "2026-12-17T21:15:46.206504Z",
   "seen": [
     {
       "key": "067004949a306c49564d0052",
@@ -19542,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T21:00:48.555581Z"
+    },
+    {
+      "key": "43e9af815ba4e57038860175",
+      "url": "https://www.dailyfaceoff.com/players/news/jeff-malott/34555",
+      "fingerprint": "852e4edaa584d375",
+      "title_norm": "jeff malott (ana) — malott (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T21:15:46.132852Z"
     }
   ],
   "known_sources": [
