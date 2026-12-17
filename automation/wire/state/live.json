@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T17:30:40.526170Z",
+  "updated_at": "2026-12-17T17:45:34.246383Z",
   "seen": [
-    {
-      "key": "ac16dc1420e6a372835945d2",
-      "url": "https://www.dailyfaceoff.com/players/news/jonathan-marchessault2/2399",
-      "fingerprint": "51723479ddbd7305",
-      "title_norm": "jonathan marchessault (nsh) — marchessault (lower-body) will return in minnesota on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T17:45:32.078327Z"
-    },
-    {
-      "key": "7edbe9e3a10a428607f77db1",
-      "url": "https://www.dailyfaceoff.com/players/news/brayden-point/2456",
-      "fingerprint": "25abcba7d251906b",
-      "title_norm": "brayden point (tbl) — point (undisclosed) is expected to return vs. washington on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T17:45:32.764832Z"
-    },
-    {
-      "key": "2f19d469f009f37c2da099c7",
-      "url": "https://www.dailyfaceoff.com/players/news/conor-geekie/31505",
-      "fingerprint": "194be33190b70e8b",
-      "title_norm": "conor geekie (tbl) — geekie (undisclosed) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T17:45:33.148515Z"
-    },
     {
       "key": "1a08de64a7d8e743c10f59d8",
       "url": "https://www.sportsnet.ca/nhl/article/how-the-winnipeg-jets-saved-their-season-from-the-brink",
