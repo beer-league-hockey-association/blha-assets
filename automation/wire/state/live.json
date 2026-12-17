@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T10:15:51.388866Z",
+  "updated_at": "2026-12-17T11:16:10.288543Z",
   "seen": [
     {
       "key": "6f43125ccb53509b347765fb",
@@ -19572,6 +19572,16 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-17T10:15:51.345796Z"
+    },
+    {
+      "key": "4f3112f01e6e558c42ed07fb",
+      "url": "https://www.sportsnet.ca/nhl/article/nicolas-roy-scores-first-nhl-hat-trick-as-avalanche-beat-islanders",
+      "fingerprint": "8df2432f15ce87fe",
+      "title_norm": "nicolas roy scores first nhl hat trick as avalanche beat islanders",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T11:16:10.252171Z"
     }
   ],
   "known_sources": [
