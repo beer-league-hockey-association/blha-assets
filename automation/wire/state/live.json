@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T06:00:59.632137Z",
+  "updated_at": "2026-12-17T06:15:37.805940Z",
   "seen": [
     {
       "key": "3fff3b7a55b536872fdea88f",
@@ -19542,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T05:15:48.041909Z"
+    },
+    {
+      "key": "104cbe14fc1202b6efa04e0d",
+      "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026",
+      "fingerprint": "eabc364b3a7d5926",
+      "title_norm": "celebrini, stenberg push point streaks to 11, sharks edge golden knights in shootout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T06:15:37.743179Z"
     }
   ],
   "known_sources": [
