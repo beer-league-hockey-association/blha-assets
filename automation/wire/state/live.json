@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T22:00:38.334424Z",
+  "updated_at": "2026-12-17T22:30:40.401535Z",
   "seen": [
     {
       "key": "987b1f07ee2576a3f86c34a7",
@@ -19562,6 +19562,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-17T22:00:38.261436Z"
+    },
+    {
+      "key": "937ab6199937c68f0b789ddf",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-activate-david-pastrnak-place-hampus-lindholm-on-ir",
+      "fingerprint": "7701a04b9de2ff42",
+      "title_norm": "bruins activate david pastrnak, place hampus lindholm on ir",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T22:30:40.354205Z"
     }
   ],
   "known_sources": [
