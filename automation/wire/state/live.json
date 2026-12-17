@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T07:15:34.566138Z",
+  "updated_at": "2026-12-17T07:30:49.436477Z",
   "seen": [
-    {
-      "key": "3fff3b7a55b536872fdea88f",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-takeaways-tolopilos-stellar-outing-fuels-second-straight-win",
-      "fingerprint": "91c96a79d2b5eae4",
-      "title_norm": "canucks takeaways: tolopilo's stellar outing fuels second straight win",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T07:30:33.755985Z"
-    },
     {
       "key": "6f43125ccb53509b347765fb",
       "url": "https://www.sportsnet.ca/nhl/article/rangers-dorofeyev-last-minute-scratch-vs-montreal-due-to-injury",
