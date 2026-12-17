@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-16T23:00:38.092538Z",
+  "updated_at": "2026-12-17T00:15:33.586579Z",
   "seen": [
-    {
-      "key": "44886d79130a95fce414c70c",
-      "url": "https://watch.sportsnet.ca/event/Montreal_New_York_Rangers_229278",
-      "fingerprint": "2f06391dda9b7daf",
-      "title_norm": "monday night hockey on sportsnet: canadiens vs. rangers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T00:00:49.785662Z"
-    },
     {
       "key": "86eb8c240615a3071bc12350",
       "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
@@ -19552,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-16T23:00:38.053416Z"
+    },
+    {
+      "key": "45d4d914a8d38c7e34508ce3",
+      "url": "https://www.dailyfaceoff.com/players/news/porter-martone/37366",
+      "fingerprint": "e27352955ccf6206",
+      "title_norm": "porter martone (phi) — martone (illness) is on the ice for warmups and is expected to play on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T00:15:33.482132Z"
     }
   ],
   "known_sources": [
