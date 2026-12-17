@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T21:31:03.566419Z",
+  "updated_at": "2026-12-17T22:00:38.334424Z",
   "seen": [
     {
       "key": "987b1f07ee2576a3f86c34a7",
@@ -19552,6 +19552,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-17T21:31:03.499982Z"
+    },
+    {
+      "key": "c0b3f760c0b42dbe5bd363b4",
+      "url": "https://www.nhl.com/news/calgary-flames-prospect-cole-reschny-named-canada-wjc-captain",
+      "fingerprint": "df9e1af3581c6f93",
+      "title_norm": "flames prospect reschny named canada wjc captain",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T22:00:38.261436Z"
     }
   ],
   "known_sources": [
