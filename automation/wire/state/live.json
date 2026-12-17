@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T11:16:10.288543Z",
+  "updated_at": "2026-12-17T12:15:39.897492Z",
   "seen": [
     {
       "key": "6f43125ccb53509b347765fb",
@@ -19582,6 +19582,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T11:16:10.252171Z"
+    },
+    {
+      "key": "372b436596cbc889dc1438d5",
+      "url": "https://www.sportsnet.ca/nhl/article/celebrini-stenberg-lead-sharks-to-shootout-win-over-golden-knights",
+      "fingerprint": "0c8c9571971b5a30",
+      "title_norm": "celebrini, stenberg lead sharks to shootout win over golden knights",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T12:15:39.850813Z"
     }
   ],
   "known_sources": [
