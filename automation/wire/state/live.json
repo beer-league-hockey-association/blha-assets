@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T20:45:48.136994Z",
+  "updated_at": "2026-12-17T21:00:48.602749Z",
   "seen": [
     {
       "key": "067004949a306c49564d0052",
@@ -19522,6 +19522,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T20:30:44.082216Z"
+    },
+    {
+      "key": "87d65eb4d14d9904ef25f8d3",
+      "url": "https://www.dailyfaceoff.com/players/news/trent-frederic/2662",
+      "fingerprint": "6fcd507111a8c9df",
+      "title_norm": "trent frederic (edm) — frederic (undisclosed) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T21:00:48.101754Z"
+    },
+    {
+      "key": "35a7cfd6631ed4f30d7fa34b",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-place-forward-trent-frederic-on-injured-reserve",
+      "fingerprint": "5bcbda72fbb71520",
+      "title_norm": "oilers place forward trent frederic on injured reserve",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T21:00:48.555581Z"
     }
   ],
   "known_sources": [
