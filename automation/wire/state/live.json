@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T19:30:55.725841Z",
+  "updated_at": "2026-12-17T19:45:52.077077Z",
   "seen": [
-    {
-      "key": "a5d93c333e3da0340a0bb04f",
-      "url": "https://www.dailyfaceoff.com/players/news/kiefer-sherwood/4675",
-      "fingerprint": "d6a096d114ee9f57",
-      "title_norm": "kiefer sherwood (sjs) — sherwood is considered week-to-week with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T19:45:41.105879Z"
-    },
     {
       "key": "19ec97979534fc99d56eb4cd",
       "url": "https://www.dailyfaceoff.com/players/news/miro-heiskanen/2803",
