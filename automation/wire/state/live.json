@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T07:30:49.436477Z",
+  "updated_at": "2026-12-17T10:15:51.388866Z",
   "seen": [
     {
       "key": "6f43125ccb53509b347765fb",
@@ -19562,6 +19562,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-17T07:15:34.447828Z"
+    },
+    {
+      "key": "9306d3f38fece1f20ef97529",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Trade-Talks-Week-12-e3ue5np",
+      "fingerprint": "50a2795be93816cf",
+      "title_norm": "trade talks week 12",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-17T10:15:51.345796Z"
     }
   ],
   "known_sources": [
