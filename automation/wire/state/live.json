@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T04:15:32.634341Z",
+  "updated_at": "2026-12-17T05:15:48.294979Z",
   "seen": [
-    {
-      "key": "6d06e9678df1474ae59eca3b",
-      "url": "https://www.nhl.com/news/norris-trophy-tracker-oilers-evan-bouchard-early-favorite-november-17-2026",
-      "fingerprint": "0a5e64b54cbb1032",
-      "title_norm": "trophy tracker: bouchard pick for norris at 1st quarter",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-17T05:15:36.101052Z"
-    },
     {
       "key": "22c157e1c84773076b0313e1",
       "url": "https://www.nhl.com/news/colorado-avalanche-scott-wedgewood-online-book-club-gaining-traction-blog",
@@ -19542,6 +19532,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T04:15:32.590754Z"
+    },
+    {
+      "key": "f69e088496766df44b92ffc9",
+      "url": "https://www.nhl.com/news/vancouver-canucks-anaheim-ducks-game-recap-december-16-2026",
+      "fingerprint": "1a9174ce0baaf93a",
+      "title_norm": "gauthier scores in 4th straight, ducks edge canucks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T05:15:47.559781Z"
+    },
+    {
+      "key": "6c4382df43750b5f4c4f2bcf",
+      "url": "https://www.nhl.com/news/chicago-ottawa-must-find-balance-at-nhl-global-series-germany",
+      "fingerprint": "0193046ba24ef7d7",
+      "title_norm": "hawks, sens must find balance at global series",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T05:15:47.782807Z"
+    },
+    {
+      "key": "1cd0a63bdfb84cef2fbb8574",
+      "url": "https://www.nhl.com/news/nhl-all-star-game-2027-world-projected-roster-december-16-2026",
+      "fingerprint": "55f27567959bc940",
+      "title_norm": "world projected roster for 2027 nhl all-star game",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T05:15:47.974553Z"
+    },
+    {
+      "key": "6c21e31f55c0e40a6d6570c3",
+      "url": "https://www.nhl.com/news/new-york-islanders-colorado-avalanche-game-recap-december-16-2026",
+      "fingerprint": "bfaab5882c44e73c",
+      "title_norm": "roy scores first nhl hat trick, avalanche hold off islanders",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T05:15:47.988800Z"
+    },
+    {
+      "key": "9047266a310025b4ace6a066",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-fall-to-ducks-as-gauthier-breaks-tie-in-third-period",
+      "fingerprint": "fb51e7b07a9dedc9",
+      "title_norm": "canucks fall to ducks as gauthier breaks tie in third period",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T05:15:48.041909Z"
     }
   ],
   "known_sources": [
