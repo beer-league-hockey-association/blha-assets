@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T05:15:48.294979Z",
+  "updated_at": "2026-12-17T06:00:59.632137Z",
   "seen": [
-    {
-      "key": "22c157e1c84773076b0313e1",
-      "url": "https://www.nhl.com/news/colorado-avalanche-scott-wedgewood-online-book-club-gaining-traction-blog",
-      "fingerprint": "128f82d1e95c7c2e",
-      "title_norm": "wedgewood's online book club gaining traction",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-17T05:45:36.855451Z"
-    },
-    {
-      "key": "18bbc6889e11ab7d13b5c7d5",
-      "url": "https://www.nhl.com/news/vancouver-canucks-utah-mammoth-game-recap-november-16-2026",
-      "fingerprint": "778b7334cd45b8c0",
-      "title_norm": "boeser has three points, canucks edge mammoth",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-17T05:45:37.417705Z"
-    },
-    {
-      "key": "a58b9e4eecf8fcf09782a41c",
-      "url": "https://www.sportsnet.ca/nhl/article/struggling-power-play-deflates-canadiens-in-loss-to-rangers",
-      "fingerprint": "22f6cc988eeb4098",
-      "title_norm": "struggling power play deflates canadiens in loss to rangers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T05:45:37.614888Z"
-    },
-    {
-      "key": "9e180a408884256ca4f3b4ae",
-      "url": "https://www.sportsnet.ca/nhl/article/boesers-late-power-play-goal-lifts-canucks-to-win-over-mammoth",
-      "fingerprint": "305d77155e448d1c",
-      "title_norm": "boeser's late power-play goal lifts canucks to win over mammoth",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T06:00:49.897272Z"
-    },
     {
       "key": "3fff3b7a55b536872fdea88f",
       "url": "https://www.sportsnet.ca/nhl/article/canucks-takeaways-tolopilos-stellar-outing-fuels-second-straight-win",
