@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T22:30:40.401535Z",
+  "updated_at": "2026-12-17T23:15:40.423179Z",
   "seen": [
     {
       "key": "987b1f07ee2576a3f86c34a7",
@@ -19572,6 +19572,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T22:30:40.354205Z"
+    },
+    {
+      "key": "988044ee5fc55d62334ea3b1",
+      "url": "https://www.dailyfaceoff.com/players/news/robert-thomas/2810",
+      "fingerprint": "df8031d0c8a22c95",
+      "title_norm": "robert thomas (stl) — thomas (lower-body) will be a game-time decision in boston on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T23:15:40.324415Z"
     }
   ],
   "known_sources": [
