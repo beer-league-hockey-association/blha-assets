@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T23:30:41.424955Z",
+  "updated_at": "2026-12-17T23:46:03.062808Z",
   "seen": [
-    {
-      "key": "307a042e3579c76ba80b41c3",
-      "url": "https://www.sportsnet.ca/nhl/article/scheifele-rewriting-record-books-of-resurgent-winnipeg-jets",
-      "fingerprint": "f055fcf023dab78a",
-      "title_norm": "scheifele rewriting record books of resurgent winnipeg jets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T23:45:30.093213Z"
-    },
     {
       "key": "7294ca793602b4666edce511",
       "url": "https://www.dailyfaceoff.com/players/news/ryan-lomberg/3905",
@@ -19552,6 +19542,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T23:30:41.379051Z"
+    },
+    {
+      "key": "a51cf0e7767fd7de4ec6d180",
+      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
+      "fingerprint": "e3802974d1e687d6",
+      "title_norm": "nikita kucherov (tbl) — kucherov (upper-body) is on the ice for warmups and expected to play on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T23:46:02.384514Z"
+    },
+    {
+      "key": "e075734420489c6f922dc8b7",
+      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
+      "fingerprint": "141eaa68fcb060ea",
+      "title_norm": "david pastrnak (bos) — pastrnak (lower-body) is on the ice for warmups and is expected to play thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T23:46:02.589270Z"
+    },
+    {
+      "key": "cf5231c9dcb650de21a47502",
+      "url": "https://www.sportsnet.ca/nhl/article/blue-jackets-bowness-wont-coach-vs-kraken-with-health-issue",
+      "fingerprint": "27f1a7389f4c8b12",
+      "title_norm": "blue jackets' bowness won't coach vs. kraken with health issue",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T23:46:03.000208Z"
     }
   ],
   "known_sources": [
