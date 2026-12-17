@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T03:00:53.106704Z",
+  "updated_at": "2026-12-17T03:30:39.852252Z",
   "seen": [
     {
       "key": "f63b477d7b61264e2f037c2e",
@@ -19552,6 +19552,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-17T03:00:53.048894Z"
+    },
+    {
+      "key": "f01f589a2cf8f21e63940db9",
+      "url": "https://www.nhl.com/news/new-york-rangers-philadelphia-flyers-game-recap-december-16-2026",
+      "fingerprint": "3497873aa93991b6",
+      "title_norm": "flyers hold off rangers to get third straight victory",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T03:30:39.232800Z"
+    },
+    {
+      "key": "2660f9530531597ac0cc5fb6",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
+      "fingerprint": "7e684fa57d297e04",
+      "title_norm": "elias pettersson (van) — pettersson (f) left wednesday's game after a collision with paul cotter and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T03:30:39.531053Z"
+    },
+    {
+      "key": "ebac7c577f193ebea2f2136b",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-pettersson-forced-to-leave-game-vs-ducks-after-collision",
+      "fingerprint": "19436282fc8144eb",
+      "title_norm": "canucks' pettersson forced to leave game vs. ducks after collision",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T03:30:39.810844Z"
     }
   ],
   "known_sources": [
