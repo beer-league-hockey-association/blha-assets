@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T21:15:46.206504Z",
+  "updated_at": "2026-12-17T21:31:03.566419Z",
   "seen": [
-    {
-      "key": "067004949a306c49564d0052",
-      "url": "https://www.nhl.com/news/anthony-mantha-johnathan-kovacevic-out-for-devils-at-least-one-month",
-      "fingerprint": "7528a3669af84ccf",
-      "title_norm": "mantha, kovacevic out at least 1 month for devils",
-      "channel": "breaking-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-17T21:30:40.228323Z"
-    },
     {
       "key": "987b1f07ee2576a3f86c34a7",
       "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
@@ -19552,6 +19542,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-17T21:15:46.132852Z"
+    },
+    {
+      "key": "e19d7be02d7c15e6f2c5722d",
+      "url": "https://www.nhl.com/news/washington-capitals-alex-ovechkin-asked-not-to-be-included-in-fan-ballot-for-2027-all-star-game",
+      "fingerprint": "70640a13cd4f70ca",
+      "title_norm": "ovechkin recuses himself from fan ballot for all-star game",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T21:31:03.499982Z"
     }
   ],
   "known_sources": [
