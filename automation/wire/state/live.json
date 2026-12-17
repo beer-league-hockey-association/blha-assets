@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T19:15:51.007905Z",
+  "updated_at": "2026-12-17T19:30:55.725841Z",
   "seen": [
-    {
-      "key": "76f724da9a244786d9e0ab15",
-      "url": "https://www.dailyfaceoff.com/players/news/scott-wedgewood/1873",
-      "fingerprint": "b456dee0f873cf95",
-      "title_norm": "scott wedgewood (col) — wedgewood (illness) left colorado's practice on tuesday and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T19:30:37.989507Z"
-    },
     {
       "key": "a5d93c333e3da0340a0bb04f",
       "url": "https://www.dailyfaceoff.com/players/news/kiefer-sherwood/4675",
@@ -19512,6 +19502,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T19:15:50.934896Z"
+    },
+    {
+      "key": "c97fba3769b5f77a128fe53d",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-stutzle-islanders-schaefer-join-all-star-skills-competition",
+      "fingerprint": "15d59ce8334274b1",
+      "title_norm": "senators' stutzle, islanders' schaefer join all-star skills competition",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T19:30:55.684476Z"
     }
   ],
   "known_sources": [
