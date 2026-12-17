@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T14:46:04.732365Z",
+  "updated_at": "2026-12-17T15:15:40.934440Z",
   "seen": [
     {
       "key": "e6e4b856e4bca976a0f4bc5b",
@@ -19562,6 +19562,46 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-17T14:01:19.121919Z"
+    },
+    {
+      "key": "77305fb2cd19bf18f1f90834",
+      "url": "https://www.nhl.com/news/ottawa-senators-focus-back-on-nhl-global-series-after-sightseeing-germany",
+      "fingerprint": "d8ac280a27b19330",
+      "title_norm": "sens' focus back on global series after sightseeing",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T15:15:39.881026Z"
+    },
+    {
+      "key": "f306f5d6cd1cb78aabfef3fe",
+      "url": "https://www.nhl.com/news/chris-chelios-talks-blackhawks-nhl-global-series-germany",
+      "fingerprint": "940c49c1f93e0cc6",
+      "title_norm": "chelios talks blackhawks, nhl global series germany",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T15:15:40.237697Z"
+    },
+    {
+      "key": "83340cf53e4fa66374736b83",
+      "url": "https://www.nhl.com/news/senators-cheered-by-fans-at-nhl-global-series-in-germany",
+      "fingerprint": "531b34dfaa3fcb3e",
+      "title_norm": "sens cheered by ottawa fans ahead of global series",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T15:15:40.460652Z"
+    },
+    {
+      "key": "68342f4c7a5e34ca2ab1866b",
+      "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-ranking-the-top-2027-nhl-draft-prospects-ahead-of-wjc",
+      "fingerprint": "e59610467e5bea8c",
+      "title_norm": "scout's analysis: ranking the top 2027 nhl draft prospects ahead of wjc",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T15:15:40.854278Z"
     }
   ],
   "known_sources": [
