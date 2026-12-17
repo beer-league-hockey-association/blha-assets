@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T20:16:00.820461Z",
+  "updated_at": "2026-12-17T20:30:44.122811Z",
   "seen": [
     {
       "key": "3471b04cbb6e91f4b605e54f",
@@ -19512,6 +19512,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T20:16:00.784694Z"
+    },
+    {
+      "key": "b52d17196b9009aa3e28dbf7",
+      "url": "https://theahl.com/news/rocket-navigating-early-turbulence-to-stay-among-leagues-best",
+      "fingerprint": "fc7e46a5a56bf930",
+      "title_norm": "rocket navigating early turbulence to stay among league's best",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-17T20:30:43.798733Z"
+    },
+    {
+      "key": "5f345742e24e189d1019e073",
+      "url": "https://www.sportsnet.ca/nhl/article/whats-behind-senators-power-play-struggles",
+      "fingerprint": "cb1fec0edef53651",
+      "title_norm": "what's behind senators' power-play struggles",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T20:30:44.082216Z"
     }
   ],
   "known_sources": [
