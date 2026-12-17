@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T13:30:53.558537Z",
+  "updated_at": "2026-12-17T14:01:19.152083Z",
   "seen": [
-    {
-      "key": "e54b0a4bd29af9a421ead37f",
-      "url": "https://www.nhl.com/news/gaudreau-brothers-to-be-honored-with-statue-at-childhood-rink",
-      "fingerprint": "96895493a875bb26",
-      "title_norm": "gaudreaus to be honored with statue at childhood rink",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-17T14:00:56.809528Z"
-    },
     {
       "key": "983d8e2de4a7c8329d853959",
       "url": "https://theahl.com/news/iowa-henderson-organizations-make-trade",
@@ -19582,6 +19572,16 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-17T13:15:46.194337Z"
+    },
+    {
+      "key": "55d8f17ceb9f0210e161eeec",
+      "url": "https://dobberprospects.com/2026/12/17/dobber-prospects-2027-draft-december-ranking",
+      "fingerprint": "b99e57b94151d09f",
+      "title_norm": "dobber prospects' 2027 draft december ranking",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-17T14:01:19.121919Z"
     }
   ],
   "known_sources": [
