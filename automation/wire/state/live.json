@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T19:45:52.077077Z",
+  "updated_at": "2026-12-17T20:00:34.318092Z",
   "seen": [
     {
       "key": "19ec97979534fc99d56eb4cd",
@@ -19502,6 +19502,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T19:30:55.684476Z"
+    },
+    {
+      "key": "9c5a5e12c50e061caa227c66",
+      "url": "https://www.sportsnet.ca/nhl/article/real-kypers-trade-board-4-0-what-the-market-looks-like-ahead-of-holiday-freeze",
+      "fingerprint": "851d6576493bc1c7",
+      "title_norm": "real kyper's trade board 4.0: what the market looks like ahead of holiday freeze",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T20:00:34.281461Z"
     }
   ],
   "known_sources": [
