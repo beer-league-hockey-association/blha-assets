@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T15:58:21.972886Z",
+  "updated_at": "2026-12-17T16:15:33.125125Z",
   "seen": [
-    {
-      "key": "21d5d03da8d12ff5d7be0527",
-      "url": "https://www.dailyfaceoff.com/players/news/bowen-byram/28523",
-      "fingerprint": "174e757938a933f3",
-      "title_norm": "bowen byram (chi) — byram (upper-body) will miss chicago's next two games.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:00:41.021608Z"
-    },
-    {
-      "key": "02974eca4888d3a1e23837c1",
-      "url": "https://www.hamiltonhammers.com/news/detail/chaffee-making-the-most-of-his-nhl-opportunity",
-      "fingerprint": "7f81cce9ca65adf4",
-      "title_norm": "chaffee making most of nhl opportunity",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:00:41.327677Z"
-    },
-    {
-      "key": "676cc376ec138ca2c01cc09b",
-      "url": "https://www.dailyfaceoff.com/players/news/cole-smith/32926",
-      "fingerprint": "2777060857b55f89",
-      "title_norm": "cole smith (chi) — smith (undisclosed) will play vs. toronto on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:00:41.581753Z"
-    },
-    {
-      "key": "f72c9301c32de7147d94a97b",
-      "url": "https://www.sportsnet.ca/nhl/article/gaudreau-brothers-to-be-honoured-with-statue-outside-childhood-rink",
-      "fingerprint": "43a93430badb0c0e",
-      "title_norm": "gaudreau brothers to be honoured with statue outside childhood rink",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:00:41.805908Z"
-    },
     {
       "key": "d113d908f810581a66a7ade5",
       "url": "https://www.dailyfaceoff.com/players/news/albert-johansson/30661",
@@ -19592,6 +19552,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-17T15:58:21.866644Z"
+    },
+    {
+      "key": "2434787bce4b483411ac0934",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "d89157fa3b1dc521",
+      "title_norm": "brandon hagel (tbl) — hagel (lower-body) will remain out vs. calgary on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T16:15:33.031062Z"
     }
   ],
   "known_sources": [
