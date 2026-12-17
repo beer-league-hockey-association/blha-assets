@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T18:45:47.292411Z",
+  "updated_at": "2026-12-17T19:00:47.149584Z",
   "seen": [
-    {
-      "key": "94032cc4f218196ecd60e7ae",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-huberdeau-seeks-more-answers-as-he-returns-to-action",
-      "fingerprint": "4a88b2e165abd5b4",
-      "title_norm": "flames' huberdeau seeks more answers as he returns to action",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T19:00:41.359810Z"
-    },
     {
       "key": "76f724da9a244786d9e0ab15",
       "url": "https://www.dailyfaceoff.com/players/news/scott-wedgewood/1873",
