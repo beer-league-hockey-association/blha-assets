@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T00:45:44.778641Z",
+  "updated_at": "2026-12-17T01:45:57.548996Z",
   "seen": [
     {
       "key": "4114dbeb6f115d8537efea8d",
@@ -19552,6 +19552,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T00:45:44.743959Z"
+    },
+    {
+      "key": "daae720875984006feabbd92",
+      "url": "https://www.dailyfaceoff.com/players/news/anthony-deangelo/2664",
+      "fingerprint": "c09c2629d9e35d4c",
+      "title_norm": "tony deangelo (nyi) — deangelo (undisclosed) will not play wednesday in colorado.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T01:45:57.474292Z"
     }
   ],
   "known_sources": [
