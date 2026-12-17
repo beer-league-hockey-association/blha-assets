@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T12:15:39.897492Z",
+  "updated_at": "2026-12-17T12:30:51.799973Z",
   "seen": [
-    {
-      "key": "6f43125ccb53509b347765fb",
-      "url": "https://www.sportsnet.ca/nhl/article/rangers-dorofeyev-last-minute-scratch-vs-montreal-due-to-injury",
-      "fingerprint": "a3d97e2b27ae1ade",
-      "title_norm": "rangers' dorofeyev last minute scratch vs. montreal due to injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T12:15:46.344926Z"
-    },
     {
       "key": "cb6a3ce0aa62393d501698a9",
       "url": "https://dobberprospects.com/2026/11/17/pharling-files-sustaining-pace-over-the-first-quarter",
