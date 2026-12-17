@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T06:15:37.805940Z",
+  "updated_at": "2026-12-17T07:00:46.760458Z",
   "seen": [
     {
       "key": "3fff3b7a55b536872fdea88f",
@@ -19552,6 +19552,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-17T06:15:37.743179Z"
+    },
+    {
+      "key": "b26940d020881127858150ca",
+      "url": "https://www.sportsnet.ca/nhl/article/petterssons-exit-after-scary-collision-overshadows-canucks-loss-to-ducks",
+      "fingerprint": "1b5a82a512c1ac1c",
+      "title_norm": "pettersson's exit after scary collision overshadows canucks' loss to ducks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T07:00:46.686930Z"
     }
   ],
   "known_sources": [
