@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T17:00:46.115105Z",
+  "updated_at": "2026-12-17T17:16:16.154308Z",
   "seen": [
-    {
-      "key": "e69b132df36a45e710277331",
-      "url": "https://www.dailyfaceoff.com/players/news/erik-b-1988-gustafsson/2550",
-      "fingerprint": "9510fe33deed505e",
-      "title_norm": "erik gustafsson (lak) — gustafsson (undisclosed) will return to the lineup in boston on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T17:00:46.375552Z"
-    },
     {
       "key": "5c4a0b70be3b2899d5bf2227",
       "url": "https://www.dailyfaceoff.com/players/news/anthony-mantha/2151",
@@ -19542,6 +19532,56 @@
       "source_id": "pod_nhl_fantasy_on_ice",
       "tier": 2,
       "seen_at": "2026-12-17T17:00:46.096089Z"
+    },
+    {
+      "key": "22518229b2ee859ef72e8cb3",
+      "url": "https://www.nhl.com/news/boston-bruins-david-pastrnak-playing-status-update-december-17-2026",
+      "fingerprint": "a4a13d492046f35b",
+      "title_norm": "pastrnak expected back for bruins against blues",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T17:16:14.280400Z"
+    },
+    {
+      "key": "adda3035f2814ea0b0eab494",
+      "url": "https://www.nhl.com/news/topic/winter-classic/2027-nhl-winter-classic-ice-truck-arrives-in-salt-lake-city",
+      "fingerprint": "59ca57e127244423",
+      "title_norm": "winter classic ice truck arrives in salt lake city",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T17:16:14.530406Z"
+    },
+    {
+      "key": "8563e980c9fbf7da584e6a07",
+      "url": "https://www.nhl.com/news/2027-nhl-all-star-rosters-in-hands-of-fans-with-voting-underway",
+      "fingerprint": "da456e237473f53b",
+      "title_norm": "2027 nhl all-star rosters now in hands of the fans",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T17:16:14.830620Z"
+    },
+    {
+      "key": "c1760fd94306f6ed8a3a879b",
+      "url": "https://www.dailyfaceoff.com/players/news/chris-kreider/1926",
+      "fingerprint": "8a209268f7adda56",
+      "title_norm": "chris kreider (mtl) — kreider (lower body) practiced on thursday and will travel on the upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T17:16:15.357604Z"
+    },
+    {
+      "key": "be9cb9fbb8497c8465498898",
+      "url": "https://www.dailyfaceoff.com/players/news/jonathan-huberdeau/1798",
+      "fingerprint": "3682ab629a12cb1f",
+      "title_norm": "jonathan huberdeau (cgy) — huberdeau (upper body) will play on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T17:16:16.087658Z"
     }
   ],
   "known_sources": [
