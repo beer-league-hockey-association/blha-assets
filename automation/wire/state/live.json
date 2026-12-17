@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T13:15:46.247569Z",
+  "updated_at": "2026-12-17T13:30:53.558537Z",
   "seen": [
-    {
-      "key": "19a7a804e0f1f4b9f80e8d8d",
-      "url": "https://www.sportsnet.ca/nhl/article/one-question-facing-each-nhl-team-at-the-season-quarter-mark",
-      "fingerprint": "60ac3bbd9f25e0fb",
-      "title_norm": "one question facing each nhl team at the season quarter mark",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T13:30:33.576435Z"
-    },
     {
       "key": "e54b0a4bd29af9a421ead37f",
       "url": "https://www.nhl.com/news/gaudreau-brothers-to-be-honored-with-statue-at-childhood-rink",
