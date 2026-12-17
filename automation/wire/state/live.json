@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T00:15:33.586579Z",
+  "updated_at": "2026-12-17T00:30:30.053346Z",
   "seen": [
-    {
-      "key": "86eb8c240615a3071bc12350",
-      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
-      "fingerprint": "a4c0c89eb91056cd",
-      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (undisclosed) will not play monday vs. montreal.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T00:15:45.092837Z"
-    },
     {
       "key": "423cf6efab5e9b968f38eb9e",
       "url": "https://www.nhl.com/news/calder-trophy-tracker-montreal-canadiens-jacob-fowler-early-favorite-november-16-2026",
@@ -19552,6 +19542,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-17T00:15:33.482132Z"
+    },
+    {
+      "key": "fb8e431cfe79209b4a55f6f9",
+      "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-top-european-players-23-or-younger",
+      "fingerprint": "56a95ed535728cfc",
+      "title_norm": "national hockey list: european players 23 or younger",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T00:30:29.986132Z"
     }
   ],
   "known_sources": [
