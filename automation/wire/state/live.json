@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T00:30:30.053346Z",
+  "updated_at": "2026-12-17T00:45:44.778641Z",
   "seen": [
-    {
-      "key": "423cf6efab5e9b968f38eb9e",
-      "url": "https://www.nhl.com/news/calder-trophy-tracker-montreal-canadiens-jacob-fowler-early-favorite-november-16-2026",
-      "fingerprint": "8840a1098c331a34",
-      "title_norm": "trophy tracker: fowler pick for calder at 1st quarter",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-17T00:30:33.241387Z"
-    },
     {
       "key": "4114dbeb6f115d8537efea8d",
       "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
@@ -19552,6 +19542,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-17T00:30:29.986132Z"
+    },
+    {
+      "key": "b70eb236bf00aa5ddef265ed",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-acquire-brazeau-from-penguins-in-exchange-for-stonehouse",
+      "fingerprint": "df0703292b3244a3",
+      "title_norm": "oilers acquire brazeau from penguins in exchange for stonehouse",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T00:45:44.743959Z"
     }
   ],
   "known_sources": [
