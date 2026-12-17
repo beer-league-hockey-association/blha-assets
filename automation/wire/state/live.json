@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T14:01:19.152083Z",
+  "updated_at": "2026-12-17T14:46:04.732365Z",
   "seen": [
-    {
-      "key": "983d8e2de4a7c8329d853959",
-      "url": "https://theahl.com/news/iowa-henderson-organizations-make-trade",
-      "fingerprint": "1cb6171b2449dfc3",
-      "title_norm": "iowa, henderson organizations make trade",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-17T14:30:42.507608Z"
-    },
-    {
-      "key": "5e9e6e9cf229c340964d1b98",
-      "url": "https://theahl.com/news/fischer-suspended-26nov17",
-      "fingerprint": "9b0984197e0787d7",
-      "title_norm": "thunderbirds' fischer suspended three games",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-17T14:45:40.952440Z"
-    },
     {
       "key": "e6e4b856e4bca976a0f4bc5b",
       "url": "https://www.dailyfaceoff.com/players/news/isak-rosen/34670",
