@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T07:00:46.760458Z",
+  "updated_at": "2026-12-17T07:15:34.566138Z",
   "seen": [
     {
       "key": "3fff3b7a55b536872fdea88f",
@@ -19562,6 +19562,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T07:00:46.686930Z"
+    },
+    {
+      "key": "dad5cf23f738cd64b20076b7",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/kraken-prospect-chase-reid-ready-to-take-leading-role-for-usa-at-2027-world-juniors",
+      "fingerprint": "a3845f1ba8b5aa5a",
+      "title_norm": "reid resolved to help u.s. reclaim title in wjc",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-17T07:15:34.447828Z"
     }
   ],
   "known_sources": [
