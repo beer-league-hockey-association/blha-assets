@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T15:45:38.044396Z",
+  "updated_at": "2026-12-17T15:58:21.972886Z",
   "seen": [
     {
       "key": "21d5d03da8d12ff5d7be0527",
@@ -19572,6 +19572,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T15:30:39.334376Z"
+    },
+    {
+      "key": "95ee84d157f79b9169bcbe38",
+      "url": "https://www.dailyfaceoff.com/players/news/andrei-vasilevskiy/2413",
+      "fingerprint": "7b0cfe605a1a30c8",
+      "title_norm": "andrei vasilevskiy (tbl) — vaasilevskiy (undisclosed) is out vs. calgary on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T15:58:21.511571Z"
+    },
+    {
+      "key": "4e7aa1d50619d209e697b17c",
+      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
+      "fingerprint": "5383c45029446e36",
+      "title_norm": "nikita kucherov (tbl) — kucherov (upper-body) is a game-time decision vs. calgary on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T15:58:21.866644Z"
     }
   ],
   "known_sources": [
