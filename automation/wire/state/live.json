@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T16:30:52.879382Z",
+  "updated_at": "2026-12-17T16:45:39.436827Z",
   "seen": [
     {
       "key": "2160bb68144a7c2504054ad7",
@@ -19532,6 +19532,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-17T16:30:52.813822Z"
+    },
+    {
+      "key": "2a48d6c58eaac901869b2259",
+      "url": "https://theahl.com/news/montembeault-joins-griffins-on-conditioning-loan",
+      "fingerprint": "49c9620837bd8c35",
+      "title_norm": "montembeault joins griffins on conditioning loan",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-17T16:45:38.828468Z"
+    },
+    {
+      "key": "e36edef8e46955f5c0d667fc",
+      "url": "https://www.dailyfaceoff.com/players/news/boone-jenner/1902",
+      "fingerprint": "f215d255cfc25999",
+      "title_norm": "boone jenner (wsh) — jenner (upper body) will be out week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T16:45:39.027451Z"
+    },
+    {
+      "key": "07ec1295660d815ec836c981",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
+      "fingerprint": "bfea6dac421b5869",
+      "title_norm": "jordan kyrou (wsh) — kyrou (upper body) will return on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T16:45:39.331504Z"
     }
   ],
   "known_sources": [
