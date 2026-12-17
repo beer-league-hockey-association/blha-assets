@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T13:00:43.431435Z",
+  "updated_at": "2026-12-17T13:15:46.247569Z",
   "seen": [
     {
       "key": "19a7a804e0f1f4b9f80e8d8d",
@@ -19572,6 +19572,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T12:15:39.850813Z"
+    },
+    {
+      "key": "6dc2c1666a9f67b6850bc190",
+      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/a-vegas-sized-dispute",
+      "fingerprint": "d93e2cf070c7756f",
+      "title_norm": "32 thoughts podcast: a vegas-sized dispute",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T13:15:45.644803Z"
+    },
+    {
+      "key": "856adfb2bf3e96ede07a5b0b",
+      "url": "https://dobberprospects.com/2026/12/17/prospect-ramblings-five-whl-prospects-trending-into-focus",
+      "fingerprint": "a1db8e8bce6f900d",
+      "title_norm": "prospect ramblings: five whl prospects trending into focus",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-17T13:15:46.194337Z"
     }
   ],
   "known_sources": [
