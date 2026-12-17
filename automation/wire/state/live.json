@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T16:45:39.436827Z",
+  "updated_at": "2026-12-17T17:00:46.115105Z",
   "seen": [
-    {
-      "key": "2160bb68144a7c2504054ad7",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-17-2026",
-      "fingerprint": "eacf9cd875f31f35",
-      "title_norm": "on tap: mcdavid on 22-game run for streaking oilers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-17T16:45:39.627967Z"
-    },
-    {
-      "key": "7569b8b2d5928e09dbeb935c",
-      "url": "https://theahl.com/news/flames-assign-huberdeau-to-wranglers-on-conditioning-loan",
-      "fingerprint": "7a9f8bbb3ccb48cf",
-      "title_norm": "flames assign huberdeau to wranglers on conditioning loan",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:45:39.884260Z"
-    },
-    {
-      "key": "318d67849c047c4294d9a1ae",
-      "url": "https://www.dailyfaceoff.com/players/news/hayden-hodgson/23173",
-      "fingerprint": "e18a3dc44f032ff2",
-      "title_norm": "hayden hodgson (ott) — hodgson (lower-body) is out vs. winnipeg on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T17:00:45.678925Z"
-    },
     {
       "key": "e69b132df36a45e710277331",
       "url": "https://www.dailyfaceoff.com/players/news/erik-b-1988-gustafsson/2550",
@@ -19562,6 +19532,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-17T16:45:39.331504Z"
+    },
+    {
+      "key": "cad436ce87ac4f28fced97a9",
+      "url": "https://audioboom.com/posts/8995426",
+      "fingerprint": "2c2c9452586c65ff",
+      "title_norm": "week 12 mailbag; hutson vs. stenberg for calder?",
+      "channel": "media",
+      "source_id": "pod_nhl_fantasy_on_ice",
+      "tier": 2,
+      "seen_at": "2026-12-17T17:00:46.096089Z"
     }
   ],
   "known_sources": [
