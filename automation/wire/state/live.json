@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T18:00:45.514157Z",
+  "updated_at": "2026-12-17T18:45:47.292411Z",
   "seen": [
-    {
-      "key": "8361e6735ce779e56cbec1c1",
-      "url": "https://www.dailyfaceoff.com/players/news/dylan-guenther/34613",
-      "fingerprint": "b3f2a4156ba2ac60",
-      "title_norm": "dylan guenther (uta) — guenther (upper-body) practiced in a non-contact jersey on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T18:45:33.994575Z"
-    },
-    {
-      "key": "c2a0a82dac8516874a13b9f3",
-      "url": "https://www.dailyfaceoff.com/players/news/alexandre-texier/4759",
-      "fingerprint": "10cbe06ed42a75cc",
-      "title_norm": "alexandre texier (mtl) — texier (illness) missed practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T18:45:34.322645Z"
-    },
     {
       "key": "94032cc4f218196ecd60e7ae",
       "url": "https://www.sportsnet.ca/nhl/article/flames-huberdeau-seeks-more-answers-as-he-returns-to-action",
@@ -19522,6 +19502,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T18:00:45.443446Z"
+    },
+    {
+      "key": "f75600b258db675f640a0b7f",
+      "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
+      "fingerprint": "b5cbd274dfade6fa",
+      "title_norm": "mikhail sergachev (uta) — sergachev (lower-body) will be a game-time decision vs. carolina on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T18:45:47.203122Z"
     }
   ],
   "known_sources": [
