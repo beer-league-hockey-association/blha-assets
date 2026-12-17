@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T17:45:34.246383Z",
+  "updated_at": "2026-12-17T18:00:45.514157Z",
   "seen": [
-    {
-      "key": "1a08de64a7d8e743c10f59d8",
-      "url": "https://www.sportsnet.ca/nhl/article/how-the-winnipeg-jets-saved-their-season-from-the-brink",
-      "fingerprint": "daf5606e2ebd91fa",
-      "title_norm": "how the winnipeg jets saved their season from the brink",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T18:00:41.247876Z"
-    },
-    {
-      "key": "b68902674ea4676421d3ca91",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-re-assign-g-nikita-tolopilo-to-ahl-one-day-after-stellar-performance",
-      "fingerprint": "b930cc657230033b",
-      "title_norm": "canucks re-assign g nikita tolopilo to ahl one day after stellar performance",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T18:00:41.628691Z"
-    },
     {
       "key": "8361e6735ce779e56cbec1c1",
       "url": "https://www.dailyfaceoff.com/players/news/dylan-guenther/34613",
@@ -19512,6 +19492,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T17:30:40.482505Z"
+    },
+    {
+      "key": "0f30f7db141cdf2e71969923",
+      "url": "https://www.dailyfaceoff.com/players/news/kaiden-guhle/32947",
+      "fingerprint": "b255a6035df2e1ce",
+      "title_norm": "kaiden guhle (mtl) — guhle (upper-body) will travel with montreal on their upcoming three-game road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T18:00:43.804445Z"
+    },
+    {
+      "key": "f2011513127faafba1db82f5",
+      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
+      "fingerprint": "02d0e7ef5b25542d",
+      "title_norm": "ivan demidov (mtl) — demidov (undisclosed) will travel on montreal's upcoming three game road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T18:00:45.127289Z"
+    },
+    {
+      "key": "07cbc9c15cb7ed7eb2ddf501",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-every-teams-world-juniors-cohort",
+      "fingerprint": "75e3ac04984c0348",
+      "title_norm": "nhl power rankings: every team's world juniors cohort",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T18:00:45.443446Z"
     }
   ],
   "known_sources": [
