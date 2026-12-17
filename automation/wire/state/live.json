@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T19:00:47.149584Z",
+  "updated_at": "2026-12-17T19:15:51.007905Z",
   "seen": [
     {
       "key": "76f724da9a244786d9e0ab15",
@@ -19502,6 +19502,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-17T18:45:47.203122Z"
+    },
+    {
+      "key": "24c96be754fd8d208e2dc6a5",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-notebook-on-what-brazeau-brings-andersens-recovery",
+      "fingerprint": "4af0419e76ed21f0",
+      "title_norm": "oilers notebook: on what brazeau brings, andersen's recovery",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-17T19:15:50.934896Z"
     }
   ],
   "known_sources": [
