@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T16:15:33.125125Z",
+  "updated_at": "2026-12-17T16:30:52.879382Z",
   "seen": [
-    {
-      "key": "d113d908f810581a66a7ade5",
-      "url": "https://www.dailyfaceoff.com/players/news/albert-johansson/30661",
-      "fingerprint": "71eb727e3d0c357b",
-      "title_norm": "albert johansson (det) — johansson (undisclosed) returned to practice in a non-contact jersey on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:15:34.235283Z"
-    },
-    {
-      "key": "1161a45a2eae0984c905064f",
-      "url": "https://www.dailyfaceoff.com/players/news/william-wallinder/33029",
-      "fingerprint": "0151db3de7b4d02f",
-      "title_norm": "william wallinder (det) — wallinder (undisclosed) missed practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:15:34.449078Z"
-    },
-    {
-      "key": "cd984a0ef7df30b3f643a27c",
-      "url": "https://www.sportsnet.ca/nhl/article/top-storylines-to-watch-for-in-second-quarter-of-nhl-season",
-      "fingerprint": "d3cf99b346b0d299",
-      "title_norm": "top storylines to watch for in second quarter of nhl season",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:15:34.779638Z"
-    },
-    {
-      "key": "88994ce86e19c7fe642d0345",
-      "url": "https://www.sportsnet.ca/nhl/article/panthers-marchand-barkov-close-to-return-says-maurice",
-      "fingerprint": "8df7e6f6880949be",
-      "title_norm": "panthers' marchand, barkov 'close' to return, says maurice",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:15:34.999590Z"
-    },
-    {
-      "key": "10e6d978195c704603191a8f",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-assign-jonathan-huberdeau-to-ahl-on-conditioning-loan",
-      "fingerprint": "8582383db30236cf",
-      "title_norm": "flames assign jonathan huberdeau to ahl on conditioning loan",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-17T16:30:34.822237Z"
-    },
     {
       "key": "2160bb68144a7c2504054ad7",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-17-2026",
@@ -19562,6 +19512,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-17T16:15:33.031062Z"
+    },
+    {
+      "key": "a5cc4df1f98961f1cfb32a28",
+      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
+      "fingerprint": "920d23698368f3a0",
+      "title_norm": "david pastrnak (bos) — pastrnak (lower body) will be a game-time decision on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T16:30:52.572317Z"
+    },
+    {
+      "key": "2cc22c91e79eee5d4e53f426",
+      "url": "https://www.dailyfaceoff.com/players/news/blake-lizotte/27482",
+      "fingerprint": "6db3ce9fb5bccf11",
+      "title_norm": "blake lizotte (pit) — lizotte (undisclosed) will be out vs. los angeles on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-17T16:30:52.813822Z"
     }
   ],
   "known_sources": [
