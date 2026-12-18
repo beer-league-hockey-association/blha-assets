@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T03:15:40.279615Z",
+  "updated_at": "2026-12-18T03:30:43.874364Z",
   "seen": [
-    {
-      "key": "ec22841fdd2cc4088d261c9c",
-      "url": "https://www.nhl.com/news/connor-bedard-leaves-chicago-blackhawks-game-with-upper-body-injury",
-      "fingerprint": "b0db5e9657e00ad5",
-      "title_norm": "bedard leaves blackhawks win with upper-body injury",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T03:30:32.242709Z"
-    },
-    {
-      "key": "6e69e5abae404a70980ac4e7",
-      "url": "https://www.nhl.com/news/washington-capitals-tampa-bay-lightning-game-recap-november-17-2026",
-      "fingerprint": "a394fba01f491bab",
-      "title_norm": "guentzel scores twice, lightning hand capitals third straight loss",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T03:30:32.496557Z"
-    },
     {
       "key": "0e3e98d37cc5f292bab7a5e9",
       "url": "https://www.nhl.com/news/toronto-maple-leafs-chicago-blackhawks-game-recap-november-17-2026",
@@ -19492,6 +19472,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-18T03:15:40.224452Z"
+    },
+    {
+      "key": "c45a088636c528df23ee78a3",
+      "url": "https://www.nhl.com/news/calgary-flames-tampa-bay-lightning-game-recap-december-17-2026",
+      "fingerprint": "9c0f2b18a56eb043",
+      "title_norm": "girgensons scores in ot, lightning top flames",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T03:30:43.421299Z"
+    },
+    {
+      "key": "d9ae4eec4a26bdd0d29dd5eb",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-new-jersey-devils-game-recap-december-17-2026",
+      "fingerprint": "6f657772d2c05d61",
+      "title_norm": "devils bounce back with win against maple leafs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T03:30:43.792835Z"
     }
   ],
   "known_sources": [
