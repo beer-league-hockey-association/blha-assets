@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T10:16:08.898002Z",
+  "updated_at": "2026-12-18T11:45:59.061638Z",
   "seen": [
-    {
-      "key": "4149eeab0033e111b200a6f3",
-      "url": "https://www.dailyfaceoff.com/players/news/samuel-honzek/37733",
-      "fingerprint": "5f39bb2e27b09dd4",
-      "title_norm": "samuel honzek (cgy) — honzek is week-to-week with a wrist injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T11:45:47.872461Z"
-    },
     {
       "key": "cd696df5916596e3773384ab",
       "url": "https://www.dailyfaceoff.com/players/news/zemgus-girgensons/1953",
