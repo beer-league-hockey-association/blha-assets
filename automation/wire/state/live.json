@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T01:16:02.204828Z",
+  "updated_at": "2026-12-18T01:45:43.875249Z",
   "seen": [
-    {
-      "key": "50b3d25471c8fccb5eba514a",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-mcdavid-extends-point-streak-to-hit-historic-milestone",
-      "fingerprint": "62fdb38649b66ece",
-      "title_norm": "oilers' mcdavid extends point streak to hit historic milestone",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T01:30:49.455761Z"
-    },
     {
       "key": "dca634d60f205dd83a3f0a1e",
       "url": "https://www.sportsnet.ca/nhl/article/flames-sam-honzek-out-week-to-week-in-ahl-with-wrist-injury",
@@ -19572,6 +19562,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T01:00:50.517323Z"
+    },
+    {
+      "key": "b0b9ea90754c6dca2c6d8db0",
+      "url": "https://www.nhl.com/news/matthew-schaefer-tim-stutzle-first-two-named-to-2027-nhl-all-star-skills",
+      "fingerprint": "0fc63e344986b95c",
+      "title_norm": "schaefer, stutzle 1st 2 named to all-star skills",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T01:45:43.756771Z"
     }
   ],
   "known_sources": [
