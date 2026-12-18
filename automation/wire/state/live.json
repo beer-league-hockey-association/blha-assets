@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T05:30:44.277208Z",
+  "updated_at": "2026-12-18T05:45:59.528559Z",
   "seen": [
-    {
-      "key": "90c2f5f731011ce3ba9099b9",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-loss-to-blackhawks-really-disappointing-for-hiller",
-      "fingerprint": "e1c3e29c02091ba5",
-      "title_norm": "maple leafs' loss to blackhawks 'really disappointing' for hiller",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T05:45:31.958139Z"
-    },
-    {
-      "key": "8db0e44e5903d533b0c41ac4",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-kings-blank-bruins-to-snap-losing-streak",
-      "fingerprint": "21dbf18851fceaa2",
-      "title_norm": "nhl roundup: kings blank bruins to snap losing streak",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T05:45:32.198563Z"
-    },
     {
       "key": "513b2204275533c565d44893",
       "url": "https://www.nhl.com/news/calgary-flames-san-jose-sharks-game-recap-november-17-2026",
