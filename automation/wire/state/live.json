@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T20:15:49.937619Z",
+  "updated_at": "2026-12-18T20:30:45.774968Z",
   "seen": [
-    {
-      "key": "d8ae7e9275a98661ee8b1c48",
-      "url": "https://www.sportsnet.ca/nhl/article/things-we-think-we-know-oilers-forging-different-identity-under-babcock",
-      "fingerprint": "8c817c3848b7deb9",
-      "title_norm": "things we (think we) know: oilers forging different identity under babcock",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T20:30:35.993598Z"
-    },
     {
       "key": "968087f4b7e13b384c2c5e76",
       "url": "https://www.dailyfaceoff.com/players/news/oskar-back/29109",
