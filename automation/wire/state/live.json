@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T23:30:41.501060Z",
+  "updated_at": "2026-12-18T23:43:11.210748Z",
   "seen": [
     {
       "key": "01c2cb34d87a0c630718e579",
@@ -19582,6 +19582,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T22:30:43.014969Z"
+    },
+    {
+      "key": "82c31db9e977b778478a5a17",
+      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
+      "fingerprint": "be7ac28b9896ca2a",
+      "title_norm": "evgeni malkin (pit) — malkin (undisclosed) will not play friday vs. the kraken.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T23:43:11.159390Z"
     }
   ],
   "known_sources": [
