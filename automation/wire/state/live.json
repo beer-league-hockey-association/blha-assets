@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T22:45:40.268289Z",
+  "updated_at": "2026-12-18T23:30:41.501060Z",
   "seen": [
-    {
-      "key": "0f3e8daf4cfc7d1cd7dfb547",
-      "url": "https://www.sportsnet.ca/nhl/article/wild-keep-winning-big-with-best-start-in-franchise-history",
-      "fingerprint": "ee093dcccfd75acf",
-      "title_norm": "wild keep winning big with best start in franchise history",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T23:30:35.278204Z"
-    },
     {
       "key": "01c2cb34d87a0c630718e579",
       "url": "https://www.dailyfaceoff.com/players/news/jonas-siegenthaler/3782",
