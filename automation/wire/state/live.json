@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T12:16:14.830611Z",
+  "updated_at": "2026-12-18T12:30:54.417369Z",
   "seen": [
     {
       "key": "4f9a8d8b13e3a3cd988182cb",
@@ -19452,6 +19452,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T05:30:44.232858Z"
+    },
+    {
+      "key": "5a329e5a9c4cf6516e5333fe",
+      "url": "https://www.nhl.com/news/byram-kane-out-for-blackhawks-in-global-opener",
+      "fingerprint": "509ed2b109885113",
+      "title_norm": "bryam, kane out for blackhawks in global opener",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T12:30:54.302986Z"
     }
   ],
   "known_sources": [
