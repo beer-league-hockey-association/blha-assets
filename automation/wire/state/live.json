@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T00:31:13.038876Z",
+  "updated_at": "2026-12-18T00:45:51.015960Z",
   "seen": [
-    {
-      "key": "f8b39c41c8d038acbbf7a001",
-      "url": "https://www.sportsnet.ca/nhl/article/hagel-geekie-out-with-injuries-for-lightning-vs-capitals",
-      "fingerprint": "48e48860dff13cde",
-      "title_norm": "hagel, geekie out with injuries for lightning vs. capitals",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T00:45:34.732311Z"
-    },
     {
       "key": "1a77afc489e22db3258a432c",
       "url": "https://www.dailyfaceoff.com/players/news/beckett-sennecke/36637",
