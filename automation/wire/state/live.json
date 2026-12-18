@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T18:00:55.768195Z",
+  "updated_at": "2026-12-18T18:15:42.790973Z",
   "seen": [
     {
       "key": "b22e108e1bf975aae841849b",
@@ -19522,6 +19522,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T18:00:55.182780Z"
+    },
+    {
+      "key": "b15908058600b530ec738f1a",
+      "url": "https://www.nhl.com/news/gary-bettman-thrilled-at-reception-for-nhl-in-germany-for-global-series",
+      "fingerprint": "c7e02520a68d9be9",
+      "title_norm": "bettman 'thrilled' at nhl's reception in germany",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T18:15:42.684587Z"
     }
   ],
   "known_sources": [
