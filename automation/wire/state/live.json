@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T04:46:08.432483Z",
+  "updated_at": "2026-12-18T05:00:59.078443Z",
   "seen": [
-    {
-      "key": "c554f3503bb0008ede835e9c",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-lineup-shuffle-pays-off-in-decisive-win-over-panthers",
-      "fingerprint": "f66d8aacb3ae9f85",
-      "title_norm": "oilers' lineup shuffle pays off in decisive win over panthers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T05:00:47.430767Z"
-    },
     {
       "key": "90c2f5f731011ce3ba9099b9",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-loss-to-blackhawks-really-disappointing-for-hiller",
@@ -19492,6 +19482,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T04:46:08.385586Z"
+    },
+    {
+      "key": "46128e3fec3af3dc7cdbcb36",
+      "url": "https://www.nhl.com/news/topic/winter-classic/university-of-utah-perfect-site-for-nhl-winter-classic-former-player-trevor-lewis-says",
+      "fingerprint": "31f18a7df99e8bfa",
+      "title_norm": "utah ideal for winter classic, ex-nhler lewis says",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T05:00:58.121948Z"
+    },
+    {
+      "key": "a2966eb8a9aa09c469e86e9f",
+      "url": "https://www.nhl.com/news/tim-stutzle-matthew-schaefer-in-2027-all-star-skills-crowning-best-of-25-and-under",
+      "fingerprint": "59d392ff2e82324a",
+      "title_norm": "nhl 'upping the ante' for 2027 all-star skills",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T05:00:58.444809Z"
+    },
+    {
+      "key": "088b132b70c541c0e86a0ea5",
+      "url": "https://www.nhl.com/news/jack-quinn-emerging-as-prime-scoring-threat-for-buffalo-sabres",
+      "fingerprint": "e29e5831fcc5a49c",
+      "title_norm": "'workhorse' quinn enjoying breakout for sabres",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T05:00:58.684926Z"
+    },
+    {
+      "key": "2f8b7a829a754909ff91b164",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026",
+      "fingerprint": "d628896e4cad148e",
+      "title_norm": "vejmelka stops 29, mammoth slow down hurricanes in shutout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T05:00:58.693141Z"
     }
   ],
   "known_sources": [
