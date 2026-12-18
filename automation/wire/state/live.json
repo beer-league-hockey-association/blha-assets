@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T21:00:59.635731Z",
+  "updated_at": "2026-12-18T21:15:53.270637Z",
   "seen": [
     {
       "key": "666cceac638359c5ebf8f945",
@@ -19562,6 +19562,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T20:15:49.877341Z"
+    },
+    {
+      "key": "f6c39b4f0c6559498e56e196",
+      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-spoil-stutzles-homecoming-beat-senators-in-germany",
+      "fingerprint": "0f57658bd8c98f26",
+      "title_norm": "blackhawks spoil stutzle's homecoming, beat senators in germany",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T21:15:53.237941Z"
     }
   ],
   "known_sources": [
