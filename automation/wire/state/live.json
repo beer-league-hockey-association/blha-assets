@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T03:30:43.874364Z",
+  "updated_at": "2026-12-18T03:45:49.975861Z",
   "seen": [
-    {
-      "key": "0e3e98d37cc5f292bab7a5e9",
-      "url": "https://www.nhl.com/news/toronto-maple-leafs-chicago-blackhawks-game-recap-november-17-2026",
-      "fingerprint": "f10261068fe18102",
-      "title_norm": "bedard scores, leaves with injury in blackhawks win against maple leafs",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T03:45:36.421111Z"
-    },
     {
       "key": "f75ff1b33d19ff151eac9dd9",
       "url": "https://www.sportsnet.ca/nhl/article/nazar-bertuzzi-each-score-twice-as-blackhawks-beat-maple-leafs",
@@ -19492,6 +19482,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-18T03:30:43.792835Z"
+    },
+    {
+      "key": "605ba48e4c52c0fb39b7eb8c",
+      "url": "https://www.sportsnet.ca/nhl/article/girgensons-scores-in-overtime-lightning-rally-from-two-down-in-third-for-win-over-flames",
+      "fingerprint": "604a1f3805e5d046",
+      "title_norm": "girgensons scores in overtime, lightning rally from two down in third for win over flames",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T03:45:49.936675Z"
     }
   ],
   "known_sources": [
