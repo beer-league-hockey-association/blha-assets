@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T04:01:23.060581Z",
+  "updated_at": "2026-12-18T04:15:43.794275Z",
   "seen": [
-    {
-      "key": "b529b41fc41a9931c9e1685a",
-      "url": "https://www.sportsnet.ca/nhl/article/matt-boldy-scores-2-goals-as-wild-cruise-to-win-over-predators",
-      "fingerprint": "d9c005a1da033bd2",
-      "title_norm": "matt boldy scores 2 goals as wild cruise to win over predators",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T04:15:31.112547Z"
-    },
     {
       "key": "c9507bdfaade1928f70b1411",
       "url": "https://www.nhl.com/news/edmonton-oilers-florida-panthers-game-recap-november-17-2026",
@@ -19492,6 +19482,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T04:01:23.013616Z"
+    },
+    {
+      "key": "2e364935e2d786fbb98e7af0",
+      "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026",
+      "fingerprint": "ff75404930ddf324",
+      "title_norm": "mcdavid pushes point streak to 13, oilers defeat stars",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T04:15:43.533000Z"
+    },
+    {
+      "key": "fa60acac9dd9085d3afcb6d9",
+      "url": "https://www.sportsnet.ca/nhl/article/draisaitl-mcdavid-lead-oilers-to-win-over-stars",
+      "fingerprint": "11dd1e39e7820570",
+      "title_norm": "draisaitl, mcdavid lead oilers to win over stars",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T04:15:43.729878Z"
     }
   ],
   "known_sources": [
