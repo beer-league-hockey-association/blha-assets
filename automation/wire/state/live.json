@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T02:30:42.607369Z",
+  "updated_at": "2026-12-18T02:45:40.503141Z",
   "seen": [
-    {
-      "key": "cb81389edb9b28bbd1ccd956",
-      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-maple-leafs-see-two-goal-deficit-erased-by-ref-reversal",
-      "fingerprint": "1bd0f2a9ef537f4f",
-      "title_norm": "gotta see it: maple leafs see two-goal deficit erased by ref reversal",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T02:45:38.165983Z"
-    },
     {
       "key": "0b50a3a0e06c921f0451262c",
       "url": "https://www.dailyfaceoff.com/players/news/alexander-wennberg/2145",
