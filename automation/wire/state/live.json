@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T17:15:57.716333Z",
+  "updated_at": "2026-12-18T17:30:53.476146Z",
   "seen": [
-    {
-      "key": "c0dd67157b12ae7155c4655f",
-      "url": "https://www.sportsnet.ca/nhl/article/brett-berard-to-make-canadiens-debut-vs-devils",
-      "fingerprint": "7d96f1fa2530b9e3",
-      "title_norm": "brett berard to make canadiens debut vs. devils",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T17:30:38.847276Z"
-    },
     {
       "key": "ec6ca7ec4f1b291c7718a4d6",
       "url": "https://www.dailyfaceoff.com/players/news/jonas-siegenthaler/3782",
@@ -19452,6 +19442,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T17:00:49.757674Z"
+    },
+    {
+      "key": "091269839ddb64322aac225d",
+      "url": "https://www.dailyfaceoff.com/players/news/william-borgen/4680",
+      "fingerprint": "f1e6ab87fde85b48",
+      "title_norm": "will borgen (bos) — borgen (undisclosed) is out vs. new jersey on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T17:30:52.886613Z"
+    },
+    {
+      "key": "3c7adc2b8218415a2000879e",
+      "url": "https://www.dailyfaceoff.com/players/news/charlie-mcavoy/2645",
+      "fingerprint": "bb4948d1473a5d25",
+      "title_norm": "charlie mcavoy (bos) — mcavoy (undisclosed) will be a game-time decision in new jersey on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T17:30:53.156504Z"
+    },
+    {
+      "key": "d1cf815c92d8730921581979",
+      "url": "https://www.sportsnet.ca/nhl/article/defenceman-david-reinbacher-in-lineup-for-canadiens-against-sabres",
+      "fingerprint": "4fd50e7dc59946d3",
+      "title_norm": "defenceman david reinbacher in lineup for canadiens against sabres",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T17:30:53.443953Z"
     }
   ],
   "known_sources": [
