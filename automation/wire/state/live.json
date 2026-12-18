@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T21:15:53.270637Z",
+  "updated_at": "2026-12-18T21:31:06.969947Z",
   "seen": [
-    {
-      "key": "666cceac638359c5ebf8f945",
-      "url": "https://www.nhl.com/news/brian-boucher-proud-dad-watching-son-tyler-nhl-debut",
-      "fingerprint": "4e0764fa8d15976a",
-      "title_norm": "boucher 'so proud' watching son's nhl debut with sens",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T21:30:34.782613Z"
-    },
     {
       "key": "9820e3c2ccdfb0677a073553",
       "url": "https://www.nhl.com/news/coach-rick-bowness-returns-to-columbus-blue-jackets-after-missing-three-games",
@@ -19572,6 +19562,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T21:15:53.237941Z"
+    },
+    {
+      "key": "8794975323a39c72b157c210",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026",
+      "fingerprint": "7619bd4714e058e3",
+      "title_norm": "blackhawks top senators in opener of global series germany",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T21:31:06.898104Z"
     }
   ],
   "known_sources": [
