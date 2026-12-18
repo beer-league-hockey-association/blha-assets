@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T05:45:59.528559Z",
+  "updated_at": "2026-12-18T06:16:07.988963Z",
   "seen": [
-    {
-      "key": "513b2204275533c565d44893",
-      "url": "https://www.nhl.com/news/calgary-flames-san-jose-sharks-game-recap-november-17-2026",
-      "fingerprint": "30dddca93859183a",
-      "title_norm": "castagna scores 1st 2 nhl goals, helps flames defeat sharks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T06:15:32.584110Z"
-    },
     {
       "key": "4bc0f74e4b4d49e3e102ca95",
       "url": "https://www.nhl.com/news/dallas-stars-vegas-golden-knights-game-recap-november-17-2026",
