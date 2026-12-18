@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T02:45:40.503141Z",
+  "updated_at": "2026-12-18T03:00:57.492243Z",
   "seen": [
-    {
-      "key": "0b50a3a0e06c921f0451262c",
-      "url": "https://www.dailyfaceoff.com/players/news/alexander-wennberg/2145",
-      "fingerprint": "25ea52951c9dde99",
-      "title_norm": "alexander wennberg (sjs) — wennberg (undisclosed) will play tuesday vs. the flames.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T03:00:36.027927Z"
-    },
-    {
-      "key": "3577dd7d1ba7798b1df80e62",
-      "url": "https://www.nhl.com/news/buffalo-sabres-philadelphia-flyers-game-recap-november-17-2026",
-      "fingerprint": "f794575d8321c1bb",
-      "title_norm": "dvorak, flyers hand sabres 5th straight loss",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T03:00:36.367469Z"
-    },
-    {
-      "key": "548d73f34c28fc8426d342fe",
-      "url": "https://www.nhl.com/news/ottawa-senators-winnipeg-jets-game-recap-november-17-2026",
-      "fingerprint": "f1d3a01c31aa0603",
-      "title_norm": "boucher scores first nhl goal, senators cool off jets",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T03:00:36.827441Z"
-    },
-    {
-      "key": "9662e042656cf699aa84c063",
-      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-connor-bedard-exits-vs-maple-leafs-with-apparent-injury",
-      "fingerprint": "ab9580f03632cd76",
-      "title_norm": "blackhawks' connor bedard exits vs. maple leafs with apparent injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T03:00:37.182063Z"
-    },
-    {
-      "key": "a0cdc9a5e1f1a81185532c93",
-      "url": "https://www.sportsnet.ca/nhl/article/stars-keep-rolling-as-oilers-beat-panthers-for-sixth-straight-win",
-      "fingerprint": "5e749c1453e1ad8d",
-      "title_norm": "stars keep rolling as oilers beat panthers for sixth straight win",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T03:00:37.504035Z"
-    },
     {
       "key": "43bd5706da575e8fc4c4bd18",
       "url": "https://www.sportsnet.ca/nhl/article/ducks-cutter-gauthier-extends-goal-streak-to-10-games",
@@ -19552,6 +19502,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-18T01:45:43.756771Z"
+    },
+    {
+      "key": "3433f1999abd9ff2f1a17a7e",
+      "url": "https://www.nhl.com/news/st-louis-blues-boston-bruins-game-recap-december-17-2026",
+      "fingerprint": "b423fd91bf957751",
+      "title_norm": "blues open with three quick goals, defeat bruins to end four-game skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T03:00:57.136194Z"
+    },
+    {
+      "key": "8d64c47b942699fd06d3d4ba",
+      "url": "https://www.nhl.com/news/detroit-red-wings-washington-capitals-game-recap-december-17-2026",
+      "fingerprint": "316f76a2e9361244",
+      "title_norm": "postava makes 23 saves, red wings end capitals' five-game winning streak",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T03:00:57.399748Z"
     }
   ],
   "known_sources": [
