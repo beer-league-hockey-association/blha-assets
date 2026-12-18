@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T05:00:59.078443Z",
+  "updated_at": "2026-12-18T05:15:39.284687Z",
   "seen": [
     {
       "key": "90c2f5f731011ce3ba9099b9",
@@ -19522,6 +19522,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-18T05:00:58.693141Z"
+    },
+    {
+      "key": "9e7825d9045711c58e124457",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-heating-up-as-christmas-break-approaches",
+      "fingerprint": "79f0221f73a553a8",
+      "title_norm": "oilers heating up as christmas break approaches",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T05:15:39.244385Z"
     }
   ],
   "known_sources": [
