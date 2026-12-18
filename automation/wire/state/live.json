@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T19:30:47.611277Z",
+  "updated_at": "2026-12-18T19:45:46.915045Z",
   "seen": [
-    {
-      "key": "0bfe426cef5d08d82b6dd1fc",
-      "url": "https://www.dailyfaceoff.com/players/news/mattias-samuelsson/28792",
-      "fingerprint": "f67151de63475f68",
-      "title_norm": "mattias samuelsson (buf) — samuelsson (maintenance) missed practice on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T19:45:34.099928Z"
-    },
     {
       "key": "b20337794b99a23e12c1c4da",
       "url": "https://www.nhl.com/news/sidney-crosby-knows-pittsburgh-penguins-need-turnaround-to-keep-core-intact",
