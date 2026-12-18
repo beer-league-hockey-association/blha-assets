@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T04:31:00.835649Z",
+  "updated_at": "2026-12-18T04:46:08.432483Z",
   "seen": [
-    {
-      "key": "455122231abc0eb7efa89382",
-      "url": "https://www.nhl.com/news/anaheim-ducks-st-louis-blues-game-recap-november-17-2026",
-      "fingerprint": "233a18995d6e57bf",
-      "title_norm": "gauthier scores another hat trick, but blues hold on late",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T04:45:45.898973Z"
-    },
     {
       "key": "c554f3503bb0008ede835e9c",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-lineup-shuffle-pays-off-in-decisive-win-over-panthers",
@@ -19492,6 +19482,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T04:15:43.729878Z"
+    },
+    {
+      "key": "3df38612823d1cf993e79e2d",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-backlund-shares-emotional-moment-with-family-in-loss-to-lightning",
+      "fingerprint": "111cc619b1e6b54e",
+      "title_norm": "flames' backlund shares emotional moment with family in loss to lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T04:46:08.385586Z"
     }
   ],
   "known_sources": [
