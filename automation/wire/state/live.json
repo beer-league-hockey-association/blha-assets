@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T01:00:50.575951Z",
+  "updated_at": "2026-12-18T01:16:02.204828Z",
   "seen": [
-    {
-      "key": "d307956a10a91231bf9c88d1",
-      "url": "https://www.sportsnet.ca/nhl/video/oilers-mcdavid-finishes-at-doorstep-for-first-power-play-goal-of-season",
-      "fingerprint": "b4453840e031a544",
-      "title_norm": "oilers' mcdavid finishes at doorstep for first power-play goal of season",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T01:15:39.732782Z"
-    },
     {
       "key": "50b3d25471c8fccb5eba514a",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-mcdavid-extends-point-streak-to-hit-historic-milestone",
