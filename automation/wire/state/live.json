@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T20:00:52.250473Z",
+  "updated_at": "2026-12-18T20:15:49.937619Z",
   "seen": [
     {
       "key": "d8ae7e9275a98661ee8b1c48",
@@ -19582,6 +19582,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T20:00:52.188552Z"
+    },
+    {
+      "key": "44f951558e9d0a785d3bb374",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-give-injury-updates-on-pettersson-debrusk",
+      "fingerprint": "aec045bb44a8ef78",
+      "title_norm": "canucks give injury updates on pettersson, debrusk",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T20:15:49.877341Z"
     }
   ],
   "known_sources": [
