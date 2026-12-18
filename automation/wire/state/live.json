@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T21:45:57.167036Z",
+  "updated_at": "2026-12-18T22:16:04.842520Z",
   "seen": [
-    {
-      "key": "9820e3c2ccdfb0677a073553",
-      "url": "https://www.nhl.com/news/coach-rick-bowness-returns-to-columbus-blue-jackets-after-missing-three-games",
-      "fingerprint": "4e64c1ff2aaaddee",
-      "title_norm": "bowness back with blue jackets, will coach tomorrow",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T22:15:35.635368Z"
-    },
     {
       "key": "9a91093fdf88552700e3b510",
       "url": "https://www.dailyfaceoff.com/players/news/isac-lundestrom/4804",
