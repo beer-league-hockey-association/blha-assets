@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-17T23:46:03.062808Z",
+  "updated_at": "2026-12-18T00:00:45.579516Z",
   "seen": [
     {
       "key": "7294ca793602b4666edce511",
@@ -19572,6 +19572,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-17T23:46:03.000208Z"
+    },
+    {
+      "key": "12ec311b1fcf871b3c90b6ca",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/6f1b19c2-bfe4-40e3-88ef-71dca572fc0b",
+      "fingerprint": "d2e86a66eb396689",
+      "title_norm": "flames on sportsnet: calgary vs. tampa bay",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T00:00:45.494225Z"
     }
   ],
   "known_sources": [
