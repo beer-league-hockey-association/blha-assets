@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T19:16:04.340557Z",
+  "updated_at": "2026-12-18T19:30:47.611277Z",
   "seen": [
     {
       "key": "0bfe426cef5d08d82b6dd1fc",
@@ -19552,6 +19552,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T19:16:04.273768Z"
+    },
+    {
+      "key": "556916c4c27b942e5d53e536",
+      "url": "https://www.dailyfaceoff.com/players/news/jeff-malott/34555",
+      "fingerprint": "b17cd706e484ee75",
+      "title_norm": "jeff malott (ana) — malott is considered week-to-week with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T19:30:47.278392Z"
+    },
+    {
+      "key": "a6b65bc9735db8d897c49e31",
+      "url": "https://www.sportsnet.ca/nhl/article/the-value-of-analytics-why-players-and-observers-need-different-information",
+      "fingerprint": "2e7c6e271c751efa",
+      "title_norm": "the value of analytics: why players and observers need different information",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T19:30:47.553912Z"
     }
   ],
   "known_sources": [
