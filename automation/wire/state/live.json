@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T17:30:53.476146Z",
+  "updated_at": "2026-12-18T17:45:54.660490Z",
   "seen": [
     {
       "key": "ec6ca7ec4f1b291c7718a4d6",
@@ -19472,6 +19472,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T17:30:53.443953Z"
+    },
+    {
+      "key": "cf94bdc51ac8180e8118d51d",
+      "url": "https://www.dailyfaceoff.com/players/news/matthew-tkachuk/2635",
+      "fingerprint": "9e4070fffa650541",
+      "title_norm": "matthew tkachuk (fla) — tkachuk (upper-body) skated on friday and has a chance to return vs. calgary on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T17:45:54.577371Z"
     }
   ],
   "known_sources": [
