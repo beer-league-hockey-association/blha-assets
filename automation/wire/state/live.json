@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T16:30:47.641250Z",
+  "updated_at": "2026-12-18T16:45:44.156500Z",
   "seen": [
     {
       "key": "74880fb28de537128af1ba46",
@@ -19502,6 +19502,16 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-18T16:30:47.593274Z"
+    },
+    {
+      "key": "21ea9255a4999b95283c5531",
+      "url": "https://www.dailyfaceoff.com/players/news/darcy-kuemper/1692",
+      "fingerprint": "d452666b389f5468",
+      "title_norm": "darcy kuemper (lak) — kuemper (lower-body) left thursday's game vs. pittsburgh and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T16:45:44.048572Z"
     }
   ],
   "known_sources": [
