@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T18:15:42.790973Z",
+  "updated_at": "2026-12-18T18:30:55.702288Z",
   "seen": [
-    {
-      "key": "b22e108e1bf975aae841849b",
-      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
-      "fingerprint": "e99dfb2128b7e5d1",
-      "title_norm": "brandon hagel (tbl) — hagel is considered day-to-day with a lower-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T18:16:01.214258Z"
-    },
-    {
-      "key": "c6579b81845b6e361edb2162",
-      "url": "https://www.dailyfaceoff.com/players/news/zemgus-girgensons/1953",
-      "fingerprint": "dff5d3b33b3609ed",
-      "title_norm": "zemgus girgensons (tbl) — girgensons is day-to-day with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T18:16:01.662698Z"
-    },
-    {
-      "key": "353f95c88907e5452f7c74e8",
-      "url": "https://www.sportsnet.ca/nhl/article/penguins-gm-dubas-wont-sacrifice-future-to-make-playoffs",
-      "fingerprint": "7ba0e71b35fcabb6",
-      "title_norm": "penguins gm dubas won't sacrifice future to make playoffs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T18:16:02.112344Z"
-    },
-    {
-      "key": "1f7e92ef0ba0470053fd581d",
-      "url": "https://www.dailyfaceoff.com/players/news/john-marino/25570",
-      "fingerprint": "8233603ced817ad2",
-      "title_norm": "john marino (uta) — marino (upper-body) returned to practice in a full-contact jersey on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T18:30:37.859062Z"
-    },
-    {
-      "key": "5bd6344d3100a28c82aa0177",
-      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-bedard-having-right-shoulder-evaluated-after-game-exit",
-      "fingerprint": "d1592746e99deafe",
-      "title_norm": "blackhawks' bedard having right shoulder evaluated after game exit",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T18:30:38.059116Z"
-    },
     {
       "key": "45e8cd86b68e5da38a58006d",
       "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
@@ -19532,6 +19482,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-18T18:15:42.684587Z"
+    },
+    {
+      "key": "03e50484959ea5d8d80a57ce",
+      "url": "https://www.sportsnet.ca/nhl/article/lightnings-sabourin-fined-for-dangerous-trip-on-flames-kuznetsov",
+      "fingerprint": "04dce30c77e3567d",
+      "title_norm": "lightning's sabourin fined for dangerous trip on flames' kuznetsov",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T18:30:55.675657Z"
     }
   ],
   "known_sources": [
