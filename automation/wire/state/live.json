@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T18:45:41.179217Z",
+  "updated_at": "2026-12-18T19:00:52.251106Z",
   "seen": [
-    {
-      "key": "45e8cd86b68e5da38a58006d",
-      "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
-      "fingerprint": "80ec8fb681e50d94",
-      "title_norm": "mikhail sergachev (uta) — sergachev (undisclosed) will be a game-time decision vs. colorado on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T19:00:42.243533Z"
-    },
     {
       "key": "e0e4e9c9e513931689f70b2e",
       "url": "https://www.sportsnet.ca/nhl/article/mcdavid-on-a-mission-as-he-chases-200-point-season-and-stanley-cup",
@@ -19542,6 +19532,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T18:45:40.903062Z"
+    },
+    {
+      "key": "b1db623fd12f0ea9a40b5ad6",
+      "url": "https://www.sportsnet.ca/nhl/article/sources-nhlpa-sets-table-for-marty-walsh-contract-extension",
+      "fingerprint": "973f9d917a4723ba",
+      "title_norm": "sources: nhlpa sets table for marty walsh contract extension",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T19:00:52.185062Z"
     }
   ],
   "known_sources": [
