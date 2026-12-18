@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T12:30:54.417369Z",
+  "updated_at": "2026-12-18T13:01:09.414909Z",
   "seen": [
     {
       "key": "4f9a8d8b13e3a3cd988182cb",
@@ -19462,6 +19462,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-18T12:30:54.302986Z"
+    },
+    {
+      "key": "0d26a1ab880d9434b0275cf4",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "cd93daee31a9d23a",
+      "title_norm": "patrick kane (chi) — kane (lower-body) will remain out on friday, the blackhawks are hopeful he'll play on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T13:01:08.828932Z"
+    },
+    {
+      "key": "c0d037749ed58478001b3242",
+      "url": "https://www.dailyfaceoff.com/players/news/bowen-byram/28523",
+      "fingerprint": "b1019382c03a66bf",
+      "title_norm": "bowen byram (chi) — byram (upper-body) will not play on friday, the blackhawks are hopeful he will play sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T13:01:09.317892Z"
     }
   ],
   "known_sources": [
