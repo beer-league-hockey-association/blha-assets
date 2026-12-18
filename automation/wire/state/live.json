@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T18:30:55.702288Z",
+  "updated_at": "2026-12-18T18:45:41.179217Z",
   "seen": [
     {
       "key": "45e8cd86b68e5da38a58006d",
@@ -19492,6 +19492,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T18:30:55.675657Z"
+    },
+    {
+      "key": "7710e7e5410d224dcba71573",
+      "url": "https://www.dailyfaceoff.com/players/news/mackenzie-blackwood/3792",
+      "fingerprint": "c73e7128d8dd63da",
+      "title_norm": "mackenzie blackwood (col) — blackwood (ankle) is considered week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T18:45:40.507041Z"
+    },
+    {
+      "key": "8006871dd05c2107f9755165",
+      "url": "https://www.dailyfaceoff.com/players/news/shakir-mukhamadullin/33038",
+      "fingerprint": "ec8c144a34a1e899",
+      "title_norm": "shakir mukhamadullin (edm) — mukhamadullin (undisclosed) is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T18:45:40.701350Z"
+    },
+    {
+      "key": "2dc7ca613cc9600b27d2d797",
+      "url": "https://www.dailyfaceoff.com/players/news/elmer-soderblom/30683",
+      "fingerprint": "ed353e8ec7676b7e",
+      "title_norm": "elmer soderblom (pit) — soderblom (upper-body) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T18:45:40.880273Z"
+    },
+    {
+      "key": "1e0ad113918eeb1ba995fc48",
+      "url": "https://www.dailyfaceoff.com/players/news/blake-lizotte/27482",
+      "fingerprint": "032f5911038d5b7d",
+      "title_norm": "blake lizotte (pit) — lizotte (lower-body) has been placed on ir and is considered week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T18:45:40.891732Z"
+    },
+    {
+      "key": "8646ba379d14364114886f37",
+      "url": "https://www.dailyfaceoff.com/players/news/rickard-rakell/1682",
+      "fingerprint": "919fe532d23359ec",
+      "title_norm": "rickard rakell (pit) — rakell (upper-body) has been placed on ir and is considered week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T18:45:40.903062Z"
     }
   ],
   "known_sources": [
