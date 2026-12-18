@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T21:31:06.969947Z",
+  "updated_at": "2026-12-18T21:45:57.167036Z",
   "seen": [
     {
       "key": "9820e3c2ccdfb0677a073553",
@@ -19572,6 +19572,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-18T21:31:06.898104Z"
+    },
+    {
+      "key": "4de92014d053a60ecd11170a",
+      "url": "https://www.nhl.com/news/topic/short-shifts/tim-stutzle-mom-reads-senators-lineup-global-series-germany",
+      "fingerprint": "c94528ba61eb12e6",
+      "title_norm": "stutzle's mom reads sens global series lineup",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T21:45:57.105393Z"
     }
   ],
   "known_sources": [
