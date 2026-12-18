@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T17:00:49.860368Z",
+  "updated_at": "2026-12-18T17:15:57.716333Z",
   "seen": [
-    {
-      "key": "b547a1b435f96f2a5fec77c5",
-      "url": "https://www.dailyfaceoff.com/players/news/nick-schmaltz/2678",
-      "fingerprint": "daddd2b8d4aabe23",
-      "title_norm": "nick schmaltz (uta) — schmaltz (lower-body) has been placed on ir and is considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T17:15:33.060065Z"
-    },
     {
       "key": "c0dd67157b12ae7155c4655f",
       "url": "https://www.sportsnet.ca/nhl/article/brett-berard-to-make-canadiens-debut-vs-devils",
