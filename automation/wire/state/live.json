@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T11:45:59.061638Z",
+  "updated_at": "2026-12-18T12:00:58.000385Z",
   "seen": [
-    {
-      "key": "cd696df5916596e3773384ab",
-      "url": "https://www.dailyfaceoff.com/players/news/zemgus-girgensons/1953",
-      "fingerprint": "dc6674c7673d393f",
-      "title_norm": "zemgus girgensons (tbl) — girgensons left tuesday's game with an undisclosed injury and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T12:00:43.230462Z"
-    },
     {
       "key": "3155d686319c4761624dda44",
       "url": "https://www.dailyfaceoff.com/players/news/connor-bedard/33531",
