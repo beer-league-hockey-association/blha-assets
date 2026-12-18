@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T13:46:06.007611Z",
+  "updated_at": "2026-12-18T14:00:47.745725Z",
   "seen": [
-    {
-      "key": "4f9a8d8b13e3a3cd988182cb",
-      "url": "https://thehockeywriters.com/canucks-prospects-report-novotny-cootes-romani-shine-again",
-      "fingerprint": "2c3e337381be2bc0",
-      "title_norm": "canucks prospects report: novotny, cootes & romani shine again",
-      "channel": "prospect-wire",
-      "source_id": "thw_prospects",
-      "tier": 2,
-      "seen_at": "2026-11-18T14:00:45.579961Z"
-    },
     {
       "key": "47d9b461cd666956dd38a241",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-must-replace-andersons-energy-get-more-from-dobson",
