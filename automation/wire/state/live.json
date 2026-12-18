@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T14:45:43.959226Z",
+  "updated_at": "2026-12-18T15:16:00.057107Z",
   "seen": [
-    {
-      "key": "e449c234c4e80e6208d54e73",
-      "url": "https://theahl.com/news/huberdeau-excited-for-return-to-action",
-      "fingerprint": "5ff0ba159c4080ee",
-      "title_norm": "huberdeau 'excited' for return to action",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-18T15:15:35.144844Z"
-    },
     {
       "key": "2bdf7ee2073641eabc8518d3",
       "url": "https://www.dailyfaceoff.com/players/news/william-wallinder/33029",
@@ -19482,6 +19472,16 @@
       "source_id": "thw_prospects",
       "tier": 2,
       "seen_at": "2026-12-18T14:15:44.575696Z"
+    },
+    {
+      "key": "b9870df41cd395aca2a4b781",
+      "url": "https://www.sportsnet.ca/nhl/article/friday-four-burning-questions-to-be-answered-for-wild-and-quinn-hughes",
+      "fingerprint": "3d27c2f6af6538f5",
+      "title_norm": "friday four: burning questions to be answered for wild and quinn hughes",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T15:16:00.015305Z"
     }
   ],
   "known_sources": [
