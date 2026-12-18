@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T00:15:53.165943Z",
+  "updated_at": "2026-12-18T00:31:13.038876Z",
   "seen": [
     {
       "key": "f8b39c41c8d038acbbf7a001",
@@ -19572,6 +19572,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T00:15:53.144003Z"
+    },
+    {
+      "key": "22846d09f091248487e1a790",
+      "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
+      "fingerprint": "8284c6ece91529d5",
+      "title_norm": "mikhail sergachev (uta) — sergachev (lower-body) has been activated from ir and is expected to play on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T00:31:12.680577Z"
+    },
+    {
+      "key": "6b26892af264af9dd2266af8",
+      "url": "https://www.dailyfaceoff.com/players/news/robert-thomas/2810",
+      "fingerprint": "bdc789f863e75b1e",
+      "title_norm": "robert thomas (stl) — thomas (lower-body) is officially active for thursday's game.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T00:31:12.966517Z"
     }
   ],
   "known_sources": [
