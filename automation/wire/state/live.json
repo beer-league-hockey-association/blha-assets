@@ -1,88 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T16:45:44.156500Z",
+  "updated_at": "2026-12-18T17:00:49.860368Z",
   "seen": [
-    {
-      "key": "74880fb28de537128af1ba46",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-18-2026",
-      "fingerprint": "2cb4b10d48985484",
-      "title_norm": "on tap: original six series closes with bruins-wings",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T17:00:39.743809Z"
-    },
-    {
-      "key": "9fdb6c47f086484ce72dda4d",
-      "url": "https://www.nhl.com/news/jack-adams-trophy-tracker-bruins-marco-sturm-early-favorite-after-strong-start",
-      "fingerprint": "2d6a7c9a65cefe8e",
-      "title_norm": "trophy tracker: sturm is adams pick at 1st quarter",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T17:00:39.915345Z"
-    },
-    {
-      "key": "86aa5428abaa5219ee3ea65f",
-      "url": "https://www.nhl.com/news/cutter-gauthier-playing-with-confidence-for-anaheim-ducks",
-      "fingerprint": "4178e438bed72285",
-      "title_norm": "gauthier 'playing with a lot of confidence' for ducks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T17:00:40.190474Z"
-    },
-    {
-      "key": "a8dee32c10e1c33f7c48e2b8",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-18-2026",
-      "fingerprint": "b83227566134f22e",
-      "title_norm": "status report: barkov, marchand 'both close' for florida",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T17:00:40.485513Z"
-    },
-    {
-      "key": "76741d6463220a696b638b0f",
-      "url": "https://www.nhl.com/news/topic/short-shifts/brian-boucher-celebrates-son-tyler-boucher-first-nhl-goal",
-      "fingerprint": "12ba98e07ee72199",
-      "title_norm": "boucher has priceless reaction to son's 1st nhl goal",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T17:00:40.495029Z"
-    },
-    {
-      "key": "c05a75848cef2ff02b2df9f9",
-      "url": "https://www.nhl.com/news/new-york-islanders-matthew-schaefer-first-career-hat-trick-adds-to-record-book",
-      "fingerprint": "16d236a77f8a42e0",
-      "title_norm": "edge stats: schaefer's historic start to career",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T17:00:40.503205Z"
-    },
-    {
-      "key": "85d7e30d6b03bd75bfa3ee16",
-      "url": "https://www.dailyfaceoff.com/players/news/connor-bedard/33531",
-      "fingerprint": "b7029d6f370ea22a",
-      "title_norm": "connor bedard (chi) — bedard is expected to miss some time, as he determines the severity of his shoulder injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T17:00:40.702634Z"
-    },
-    {
-      "key": "31f0660debc8f740ac09529c",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-unveils-uniforms-for-winter-classic-between-mammoth-and-avalanche",
-      "fingerprint": "b2923f4aa8af20c6",
-      "title_norm": "nhl unveils uniforms for winter classic between mammoth and avalanche",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T17:00:40.741307Z"
-    },
     {
       "key": "b547a1b435f96f2a5fec77c5",
       "url": "https://www.dailyfaceoff.com/players/news/nick-schmaltz/2678",
@@ -19512,6 +19432,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T16:45:44.048572Z"
+    },
+    {
+      "key": "4f3104b633ea116dc603189d",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
+      "fingerprint": "106c952b49e9a789",
+      "title_norm": "fantasy hockey top 200 player rankings for 2026-27",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T17:00:49.164125Z"
+    },
+    {
+      "key": "242a993e452fa45b3270e0c3",
+      "url": "https://www.dailyfaceoff.com/players/news/jared-mccann/2488",
+      "fingerprint": "4bc2d88c4326987a",
+      "title_norm": "jared mccann (sea) — mccann (lower-body) will be a game-time decision vs. pittsburgh on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T17:00:49.495717Z"
+    },
+    {
+      "key": "503ac483fc6395168f3df079",
+      "url": "https://www.dailyfaceoff.com/players/news/boone-jenner/1902",
+      "fingerprint": "64fcbbbce29d8b35",
+      "title_norm": "boone jenner (wsh) — jenner (finger) is expected to be out for 3-4 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T17:00:49.757674Z"
     }
   ],
   "known_sources": [
