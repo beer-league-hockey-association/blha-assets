@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T19:00:52.251106Z",
+  "updated_at": "2026-12-18T19:16:04.340557Z",
   "seen": [
-    {
-      "key": "e0e4e9c9e513931689f70b2e",
-      "url": "https://www.sportsnet.ca/nhl/article/mcdavid-on-a-mission-as-he-chases-200-point-season-and-stanley-cup",
-      "fingerprint": "3bdad89c6278dfab",
-      "title_norm": "mcdavid on a mission as he chases 200-point season and stanley cup",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T19:15:36.984868Z"
-    },
     {
       "key": "0bfe426cef5d08d82b6dd1fc",
       "url": "https://www.dailyfaceoff.com/players/news/mattias-samuelsson/28792",
@@ -19542,6 +19532,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T19:00:52.185062Z"
+    },
+    {
+      "key": "e1de219b00d5e55e0de89c2f",
+      "url": "https://www.dailyfaceoff.com/players/news/zayne-parekh/36725",
+      "fingerprint": "f48472a262a31c02",
+      "title_norm": "zayne parekh (cgy) — parekh is out vs. florida on saturday with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T19:16:04.002310Z"
+    },
+    {
+      "key": "d1f4945aee6afc744d1b2619",
+      "url": "https://www.dailyfaceoff.com/players/news/darcy-kuemper/1692",
+      "fingerprint": "6c4990254a304e11",
+      "title_norm": "darcy kuemper (lak) — kuemper (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T19:16:04.273768Z"
     }
   ],
   "known_sources": [
