@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T03:45:49.975861Z",
+  "updated_at": "2026-12-18T04:01:23.060581Z",
   "seen": [
-    {
-      "key": "f75ff1b33d19ff151eac9dd9",
-      "url": "https://www.sportsnet.ca/nhl/article/nazar-bertuzzi-each-score-twice-as-blackhawks-beat-maple-leafs",
-      "fingerprint": "825c340581b84f2f",
-      "title_norm": "nazar, bertuzzi each score twice as blackhawks beat maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T04:00:49.908210Z"
-    },
     {
       "key": "b529b41fc41a9931c9e1685a",
       "url": "https://www.sportsnet.ca/nhl/article/matt-boldy-scores-2-goals-as-wild-cruise-to-win-over-predators",
@@ -19492,6 +19482,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T03:45:49.936675Z"
+    },
+    {
+      "key": "be9a217e6021d33c6bdc66c9",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-avoid-shutout-but-cant-overcome-hellebuyck-devils",
+      "fingerprint": "e76e260b9af77f6a",
+      "title_norm": "maple leafs avoid shutout but can't overcome hellebuyck, devils",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T04:01:23.013616Z"
     }
   ],
   "known_sources": [
