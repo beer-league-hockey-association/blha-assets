@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T13:01:09.414909Z",
+  "updated_at": "2026-12-18T13:46:06.007611Z",
   "seen": [
     {
       "key": "4f9a8d8b13e3a3cd988182cb",
@@ -19482,6 +19482,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T13:01:09.317892Z"
+    },
+    {
+      "key": "01627e06f38a0900281dc496",
+      "url": "https://thehockeywriters.com/2027-nhl-draft-eligible-players-watch-wjc",
+      "fingerprint": "7691e77d082bf548",
+      "title_norm": "2027 nhl draft-eligible players to watch at the wjc",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-18T13:46:05.982792Z"
     }
   ],
   "known_sources": [
