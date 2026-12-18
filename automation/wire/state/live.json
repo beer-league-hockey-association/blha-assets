@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T19:45:46.915045Z",
+  "updated_at": "2026-12-18T20:00:52.250473Z",
   "seen": [
-    {
-      "key": "b20337794b99a23e12c1c4da",
-      "url": "https://www.nhl.com/news/sidney-crosby-knows-pittsburgh-penguins-need-turnaround-to-keep-core-intact",
-      "fingerprint": "2a537923e57931fc",
-      "title_norm": "crosby knows pens need turnaround to keep core intact",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-18T20:00:42.281274Z"
-    },
     {
       "key": "d8ae7e9275a98661ee8b1c48",
       "url": "https://www.sportsnet.ca/nhl/article/things-we-think-we-know-oilers-forging-different-identity-under-babcock",
@@ -19562,6 +19552,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T19:30:47.553912Z"
+    },
+    {
+      "key": "f6a90562dc131ce23693c11f",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-18-2026",
+      "fingerprint": "b97a5ed6a6c76744",
+      "title_norm": "status report: blackwood out at least 2 weeks for avs",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T20:00:51.292987Z"
+    },
+    {
+      "key": "de8f16d8f3b8cd69e2ad01e5",
+      "url": "https://www.dailyfaceoff.com/players/news/victor-olofsson/4718",
+      "fingerprint": "b802b2092414fb56",
+      "title_norm": "victor olofsson (vgk) — olofsson (undisclosed) will remain out vs. new york on friday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T20:00:52.145931Z"
+    },
+    {
+      "key": "f5c137fed76debb6b182c182",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-place-blankenburg-on-waivers-with-tanev-ready-to-return",
+      "fingerprint": "6b06726f9e6ec3df",
+      "title_norm": "maple leafs place blankenburg on waivers with tanev ready to return",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T20:00:52.188552Z"
     }
   ],
   "known_sources": [
