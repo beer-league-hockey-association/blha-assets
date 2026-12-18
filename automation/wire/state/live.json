@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T17:45:54.660490Z",
+  "updated_at": "2026-12-18T18:00:55.768195Z",
   "seen": [
-    {
-      "key": "ec6ca7ec4f1b291c7718a4d6",
-      "url": "https://www.dailyfaceoff.com/players/news/jonas-siegenthaler/3782",
-      "fingerprint": "eb45c93295a1be0a",
-      "title_norm": "jonas siegenthaler (njd) — siegenthaler (illness) will be a game-time decision vs. montreal on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T18:00:52.839997Z"
-    },
     {
       "key": "b22e108e1bf975aae841849b",
       "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
@@ -19482,6 +19472,56 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T17:45:54.577371Z"
+    },
+    {
+      "key": "4431fb1a6f8fbd3569a10850",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-18-2026",
+      "fingerprint": "c466ae3af0359934",
+      "title_norm": "nhl on tap: dahlin, sabres look to keep rolling",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T18:00:54.450377Z"
+    },
+    {
+      "key": "dff44eef2b7bf2635028c294",
+      "url": "https://www.nhl.com/news/gary-bettman-marty-walsh-praise-dusseldorf-as-nhl-global-series-host",
+      "fingerprint": "a07c035ea5fedca9",
+      "title_norm": "nhl, nhlpa, praise dusseldorf's hosting of global series",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T18:00:54.705947Z"
+    },
+    {
+      "key": "e3d4fe52a4992f0be2e6627b",
+      "url": "https://www.nhl.com/news/cole-hutson-staying-focused-for-washington-capitals-despite-growing-calder-hype",
+      "fingerprint": "73cffd26f25d1691",
+      "title_norm": "hutson staying focused for caps despite calder hype",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T18:00:54.943459Z"
+    },
+    {
+      "key": "c33782d37b3659051ceff38b",
+      "url": "https://www.nhl.com/news/scouts-room-evaluating-russian-prospects-requires-early-start-video-study",
+      "fingerprint": "dbb07ab1182f5799",
+      "title_norm": "scouts room: evaluating russian prospects",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T18:00:54.954683Z"
+    },
+    {
+      "key": "0191a5f3aabf0fc86e8209b3",
+      "url": "https://www.dailyfaceoff.com/players/news/josh-manson/2400",
+      "fingerprint": "ef391ff8d2aaf527",
+      "title_norm": "josh manson (col) — manson (ankle) was a full participant in friday's morning skate.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T18:00:55.182780Z"
     }
   ],
   "known_sources": [
