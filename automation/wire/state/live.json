@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T06:30:44.352782Z",
+  "updated_at": "2026-12-18T07:15:41.643694Z",
   "seen": [
-    {
-      "key": "a97c36b5f03e889fdeab5b7a",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-takeaways-rookie-jonathan-castagna-hits-milestone-in-win",
-      "fingerprint": "f94b8735ec379fc1",
-      "title_norm": "flames takeaways: rookie jonathan castagna hits milestone in win",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T07:15:34.673149Z"
-    },
     {
       "key": "bc939d150cad60366952d0d0",
       "url": "https://www.sportsnet.ca/nhl/article/boucher-nets-winner-in-debut-senators-cool-off-jets",
