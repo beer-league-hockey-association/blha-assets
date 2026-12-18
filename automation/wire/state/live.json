@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T15:16:00.057107Z",
+  "updated_at": "2026-12-18T15:46:08.176074Z",
   "seen": [
     {
       "key": "2bdf7ee2073641eabc8518d3",
@@ -19482,6 +19482,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T15:16:00.015305Z"
+    },
+    {
+      "key": "f01e6f448953dc6002db39b7",
+      "url": "https://www.nhl.com/wild/news/down-on-the-farm-building-the-iowa-wild-121726",
+      "fingerprint": "835fe8af91a3d347",
+      "title_norm": "building the wild more art than science",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-18T15:46:07.434981Z"
+    },
+    {
+      "key": "207c4d9b4eeea18890bb2065",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
+      "fingerprint": "2b9218fb184bdeac",
+      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower-body) practiced in a regular jersey on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T15:46:07.861978Z"
+    },
+    {
+      "key": "8a4e64a1e17d1ca0c100ad82",
+      "url": "https://www.dailyfaceoff.com/players/news/gabriel-perreault/35165",
+      "fingerprint": "b50ec153f58ba286",
+      "title_norm": "gabriel perreault (nyr) — perreault (lower-body) returned to practice in a non-contact jersey on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T15:46:08.108803Z"
     }
   ],
   "known_sources": [
