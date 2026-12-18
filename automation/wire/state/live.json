@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T00:45:51.015960Z",
+  "updated_at": "2026-12-18T01:00:50.575951Z",
   "seen": [
-    {
-      "key": "1a77afc489e22db3258a432c",
-      "url": "https://www.dailyfaceoff.com/players/news/beckett-sennecke/36637",
-      "fingerprint": "ffd6b380f6daa832",
-      "title_norm": "beckett sennecke (ana) — sennecke (illness) will not play on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T01:00:49.295463Z"
-    },
     {
       "key": "d307956a10a91231bf9c88d1",
       "url": "https://www.sportsnet.ca/nhl/video/oilers-mcdavid-finishes-at-doorstep-for-first-power-play-goal-of-season",
@@ -19582,6 +19572,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T00:31:12.966517Z"
+    },
+    {
+      "key": "f7df1ac4038f450372ee6652",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/37b90a35-8ea5-4ac1-bfe8-45cbe7d29d36",
+      "fingerprint": "982519c9b35886bf",
+      "title_norm": "oilers on sportsnet: edmonton vs. dallas",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T01:00:50.517323Z"
     }
   ],
   "known_sources": [
