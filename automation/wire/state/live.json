@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T22:16:04.842520Z",
+  "updated_at": "2026-12-18T22:30:43.103794Z",
   "seen": [
     {
       "key": "9a91093fdf88552700e3b510",
@@ -19572,6 +19572,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-18T21:45:57.105393Z"
+    },
+    {
+      "key": "669a5906bed9b3961fc21b51",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-buchnevich/2673",
+      "fingerprint": "8b9b2b3859c8574a",
+      "title_norm": "pavel buchnevich (stl) — buchnevich left thursday's game vs. boston with an undisclosed injury and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T22:30:42.482665Z"
+    },
+    {
+      "key": "3783b0bad8a1041ceeef0b0e",
+      "url": "https://www.dailyfaceoff.com/players/news/elmer-soderblom/30683",
+      "fingerprint": "b611a77dfdc4dc5b",
+      "title_norm": "elmer soderblom (pit) — soderblom (upper-body) will return to the lineup vs. seattle on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T22:30:42.711437Z"
+    },
+    {
+      "key": "da80fcf3f57fe434c32046a3",
+      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
+      "fingerprint": "1bd5b20d54778188",
+      "title_norm": "evgeni malkin (pit) — malkin (undisclosed) will be a game-time decision vs. seattle on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-18T22:30:43.014969Z"
     }
   ],
   "known_sources": [
