@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T05:15:39.284687Z",
+  "updated_at": "2026-12-18T05:30:44.277208Z",
   "seen": [
     {
       "key": "90c2f5f731011ce3ba9099b9",
@@ -19532,6 +19532,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T05:15:39.244385Z"
+    },
+    {
+      "key": "701e81f008cf0a411650339b",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-offence-not-dangerous-in-loss-to-devils",
+      "fingerprint": "ee5b26d700f3091e",
+      "title_norm": "maple leafs' offence not 'dangerous' in loss to devils",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T05:30:43.788741Z"
+    },
+    {
+      "key": "5ff0956f3f2c58236c348fd0",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-vejmelka-earns-fourth-shutout-as-mammoth-stonewall-hurricanes",
+      "fingerprint": "06c80ec188fb144f",
+      "title_norm": "nhl roundup: vejmelka earns fourth shutout as mammoth stonewall hurricanes",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T05:30:44.232858Z"
     }
   ],
   "known_sources": [
