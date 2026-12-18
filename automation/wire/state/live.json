@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T00:00:45.579516Z",
+  "updated_at": "2026-12-18T00:15:53.165943Z",
   "seen": [
-    {
-      "key": "7294ca793602b4666edce511",
-      "url": "https://www.dailyfaceoff.com/players/news/ryan-lomberg/3905",
-      "fingerprint": "6464f7e3d1985116",
-      "title_norm": "ryan lomberg (cbj) — lomberg (undisclosed) will not play on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T00:00:48.295307Z"
-    },
-    {
-      "key": "6ad1959fd9d5c069fdcc8d61",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/0689108f-a600-4d41-b213-04280057e82d",
-      "fingerprint": "f340d309bf8d5b87",
-      "title_norm": "oilers on sportsnet: edmonton vs. florida",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T00:00:48.755152Z"
-    },
-    {
-      "key": "8aa31b5e6cdedde6df00d0bb",
-      "url": "https://www.dailyfaceoff.com/players/news/morgan-rielly/1935",
-      "fingerprint": "62e9db2a628b6862",
-      "title_norm": "morgan rielly (tor) — rielly (lower-body) will play tuesday in chicago.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-18T00:15:36.206711Z"
-    },
     {
       "key": "f8b39c41c8d038acbbf7a001",
       "url": "https://www.sportsnet.ca/nhl/article/hagel-geekie-out-with-injuries-for-lightning-vs-capitals",
@@ -19582,6 +19552,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-18T00:00:45.494225Z"
+    },
+    {
+      "key": "7c78b1dea1f73b6582317436",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-17-2026",
+      "fingerprint": "4ce158d80e93a9c2",
+      "title_norm": "nhl on tap: devils eye 11th win in 12 games, host leafs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-18T00:15:52.967877Z"
+    },
+    {
+      "key": "632c453bd519b80234765417",
+      "url": "https://www.sportsnet.ca/nhl/article/how-jets-are-finding-success-with-daws-skinner-goalie-tandem",
+      "fingerprint": "288a739cfa9e055a",
+      "title_norm": "how jets are finding success with daws-skinner goalie tandem",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-18T00:15:53.144003Z"
     }
   ],
   "known_sources": [
