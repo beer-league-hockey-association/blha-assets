@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T20:45:44.840008Z",
+  "updated_at": "2026-12-18T21:00:59.635731Z",
   "seen": [
-    {
-      "key": "24400c4410513ba16e69526b",
-      "url": "https://www.sportsnet.ca/nhl/article/revisiting-pre-season-questions-matthews-back-but-maple-leafs-struggling",
-      "fingerprint": "fe3562954179b30f",
-      "title_norm": "revisiting pre-season questions: matthews back, but maple leafs struggling",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-18T21:00:39.825937Z"
-    },
     {
       "key": "666cceac638359c5ebf8f945",
       "url": "https://www.nhl.com/news/brian-boucher-proud-dad-watching-son-tyler-nhl-debut",
