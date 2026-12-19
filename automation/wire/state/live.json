@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T16:45:43.981628Z",
+  "updated_at": "2026-12-19T17:00:49.055941Z",
   "seen": [
     {
       "key": "5cec1fc7f7db1ac878bdbccb",
@@ -19572,6 +19572,46 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-19T16:00:50.615993Z"
+    },
+    {
+      "key": "ad498932e500e8fe7d2ba8ce",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "8535eefa5ebcb283",
+      "title_norm": "brandon hagel (tbl) — hagel (lower-body) will remain out for saturdays game in toronto.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:00:47.877450Z"
+    },
+    {
+      "key": "ac0801f11cc8232484d0235c",
+      "url": "https://www.dailyfaceoff.com/players/news/andrei-vasilevskiy/2413",
+      "fingerprint": "61736aaf9ba7ba74",
+      "title_norm": "andrei vasilevskiy (tbl) — vasilevskiy (undisclosed) will remain sidelined for saturday's game in toronto.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:00:48.475131Z"
+    },
+    {
+      "key": "8d5bd3c5796006ecb9113764",
+      "url": "https://www.dailyfaceoff.com/players/news/yanni-gourde/2566",
+      "fingerprint": "3c5b79286590197f",
+      "title_norm": "yanni gourde (tbl) — gourde (undisclosed) will not play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:00:48.736004Z"
+    },
+    {
+      "key": "a74a608c6e9015cc9966ba6b",
+      "url": "https://www.dailyfaceoff.com/players/news/charlie-mcavoy/2645",
+      "fingerprint": "86bf614f5c074b85",
+      "title_norm": "charlie mcavoy (bos) — mcavoy (undisclosed) will play saturday in new jersey.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:00:48.748510Z"
     }
   ],
   "known_sources": [
