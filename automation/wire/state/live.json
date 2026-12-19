@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T13:45:53.945254Z",
+  "updated_at": "2026-12-19T15:00:38.243454Z",
   "seen": [
-    {
-      "key": "955d2d034cd43a2f5de716da",
-      "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-looking-at-the-top-calder-trophy-candidates",
-      "fingerprint": "d3d51a392719c3b0",
-      "title_norm": "scout's analysis: looking at the top calder trophy candidates",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T14:45:40.554250Z"
-    },
     {
       "key": "e71dcd38cfab6737887afb0c",
       "url": "https://www.nhl.com/news/topic/short-shifts/flames-support-jonathan-huberdeau-in-first-game-back",
@@ -19582,6 +19572,26 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-19T10:31:04.289539Z"
+    },
+    {
+      "key": "94fa9415f617e09027cd40d0",
+      "url": "https://www.sportsnet.ca/nhl/article/two-years-after-massive-stroke-10-year-old-steals-show-at-blackhawks-practice",
+      "fingerprint": "73d59d505fcab487",
+      "title_norm": "two years after massive stroke, 10-year-old steals show at blackhawks practice",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T15:00:38.008975Z"
+    },
+    {
+      "key": "5acca9e156ed4f9771f412cd",
+      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-byram-out-kane-doubtful-vs-senators",
+      "fingerprint": "14a0bcaf5882bd3f",
+      "title_norm": "blackhawks' byram out, kane doubtful vs. senators",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T15:00:38.218267Z"
     }
   ],
   "known_sources": [
