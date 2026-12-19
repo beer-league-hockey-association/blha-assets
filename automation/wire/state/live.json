@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T15:45:52.974671Z",
+  "updated_at": "2026-12-19T16:00:50.751658Z",
   "seen": [
     {
       "key": "f96671bf20918b2ae1f1f0bb",
@@ -19632,6 +19632,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T15:45:52.911804Z"
+    },
+    {
+      "key": "1b7d508b9297c7ed6bf79d1b",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-19-2026",
+      "fingerprint": "94392ba69aef64c5",
+      "title_norm": "status report: kaprizov questionable for wild tonight",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T16:00:50.615993Z"
     }
   ],
   "known_sources": [
