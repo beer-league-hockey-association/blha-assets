@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T05:30:42.826755Z",
+  "updated_at": "2026-12-19T05:45:53.495794Z",
   "seen": [
-    {
-      "key": "eb17d126c310b8a4c5e9b53d",
-      "url": "https://www.nhl.com/news/winter-classic-jerseys-for-colorado-avalanche-utah-mammoth-reach-new-heights",
-      "fingerprint": "1cfde3222c049199",
-      "title_norm": "mammoth players, fans love winter classic jerseys",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-19T05:45:47.731293Z"
-    },
     {
       "key": "02354b2315ddb03e61d2aa3f",
       "url": "https://www.nhl.com/news/prime-watch-party-a-hit-with-montreal-canadien-fans",
