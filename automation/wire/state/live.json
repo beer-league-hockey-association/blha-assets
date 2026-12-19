@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T21:30:58.102509Z",
+  "updated_at": "2026-12-19T21:45:41.594532Z",
   "seen": [
     {
       "key": "04ae21afcab2c3a5811d0409",
@@ -19642,6 +19642,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T21:15:49.619541Z"
+    },
+    {
+      "key": "9ad10c4c9bd993c1bc0aba1b",
+      "url": "https://www.nhl.com/news/boston-bruins-new-jersey-devils-game-recap-december-19-2026",
+      "fingerprint": "85b5ea92fe279e8c",
+      "title_norm": "gritsyuk extends point streak to eight, devils ease past bruins",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T21:45:41.508831Z"
     }
   ],
   "known_sources": [
