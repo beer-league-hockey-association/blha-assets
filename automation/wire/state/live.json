@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T12:45:46.795125Z",
+  "updated_at": "2026-12-19T13:45:53.945254Z",
   "seen": [
-    {
-      "key": "a5a427e54274b7845f8f8663",
-      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/gta-grand-trade-anxiety",
-      "fingerprint": "c1b615611f1240d7",
-      "title_norm": "32 thoughts podcast: breaking down what's next for the maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T13:45:35.110045Z"
-    },
     {
       "key": "955d2d034cd43a2f5de716da",
       "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-looking-at-the-top-calder-trophy-candidates",
