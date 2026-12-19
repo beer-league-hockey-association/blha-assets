@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T17:00:49.055941Z",
+  "updated_at": "2026-12-19T17:15:42.799666Z",
   "seen": [
-    {
-      "key": "5cec1fc7f7db1ac878bdbccb",
-      "url": "https://www.sportsnet.ca/nhl/article/bedard-to-remain-out-while-blackhawks-weigh-rehab-vs-surgery",
-      "fingerprint": "b2cd11f68f08e82c",
-      "title_norm": "bedard to remain out while blackhawks weigh rehab vs. surgery",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T17:00:56.688097Z"
-    },
     {
       "key": "bd55fc6cfda44111de0f6a7b",
       "url": "https://www.dailyfaceoff.com/players/news/jean-gabriel-pageau/2057",
@@ -19612,6 +19602,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T17:00:48.748510Z"
+    },
+    {
+      "key": "d4c77453beafbb3b8b9ab0c6",
+      "url": "https://www.dailyfaceoff.com/players/news/gabriel-perreault/35165",
+      "fingerprint": "fb95f9ec53c5868a",
+      "title_norm": "gabriel perreault (nyr) — perreault (lower body) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:15:42.725362Z"
     }
   ],
   "known_sources": [
