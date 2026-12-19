@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T06:00:49.410242Z",
+  "updated_at": "2026-12-19T06:15:42.959754Z",
   "seen": [
     {
       "key": "21721bcd01fd55e0e49f7793",
@@ -19592,6 +19592,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-19T05:30:42.756834Z"
+    },
+    {
+      "key": "7723cd8e0803e6c293c3e1bf",
+      "url": "https://www.nhl.com/news/new-york-islanders-vegas-golden-knights-game-recap-december-18-2026",
+      "fingerprint": "8c2f25b46ce1a8c8",
+      "title_norm": "barzal gives islanders ot win against golden knights",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T06:15:42.575142Z"
+    },
+    {
+      "key": "f1ce5c945770b30a532c6c40",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-loan-forward-florian-xhekaj-to-ahl",
+      "fingerprint": "ae6c0dedc48ab351",
+      "title_norm": "canadiens loan forward florian xhekaj to ahl",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T06:15:42.918734Z"
     }
   ],
   "known_sources": [
