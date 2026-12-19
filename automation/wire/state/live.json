@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T19:45:44.908079Z",
+  "updated_at": "2026-12-19T20:15:42.851465Z",
   "seen": [
     {
       "key": "57834a6210fe3a1902b7accc",
@@ -19602,6 +19602,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T19:30:46.909584Z"
+    },
+    {
+      "key": "0ba38ce5e68de8c018f11685",
+      "url": "https://www.nhl.com/news/topic/global-series/blackhawks-senators-seek-win-in-global-series-germany-finale-before-break",
+      "fingerprint": "2d6df688b4b6b88f",
+      "title_norm": "hawks, sens seek win at global series before break",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T20:15:42.079421Z"
+    },
+    {
+      "key": "4fc8853836a30cb5502bebe5",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
+      "fingerprint": "7574f8451b6eeaf7",
+      "title_norm": "logan cooley (uta) — cooley (lower body) will not play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T20:15:42.754084Z"
     }
   ],
   "known_sources": [
