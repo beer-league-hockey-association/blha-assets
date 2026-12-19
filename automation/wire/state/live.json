@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T17:15:42.799666Z",
+  "updated_at": "2026-12-19T17:31:02.229623Z",
   "seen": [
-    {
-      "key": "bd55fc6cfda44111de0f6a7b",
-      "url": "https://www.dailyfaceoff.com/players/news/jean-gabriel-pageau/2057",
-      "fingerprint": "854f2dbbb01e6ce0",
-      "title_norm": "jean-gabriel pageau (nyi) — pageau (lower-body) is a game-time decision in winnipeg on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T17:15:50.215781Z"
-    },
-    {
-      "key": "2c201b4c04bfc4777c06fc27",
-      "url": "https://www.nhl.com/news/blackhawks-connor-bedard-may-need-shoulder-surgery",
-      "fingerprint": "967b22f07f7a0fe4",
-      "title_norm": "bedard may need surgery, no timeline for return",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-19T17:15:50.464042Z"
-    },
-    {
-      "key": "01fcb83d15bcbad89b078213",
-      "url": "https://www.sportsnet.ca/nhl/video/maple-leafs-hiller-details-lineup-changes-ahead-of-tilt-with-kings",
-      "fingerprint": "15164fbe1925528c",
-      "title_norm": "maple leafs' hiller details lineup changes ahead of tilt with kings",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T17:15:50.782791Z"
-    },
-    {
-      "key": "01878edf175b3f8a360a80fe",
-      "url": "https://www.dailyfaceoff.com/players/news/trevor-moore/2878",
-      "fingerprint": "54f8f9c7498e9e09",
-      "title_norm": "trevor moore (lak) — moore (undisclosed) is out vs. toronto on thursday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T17:30:39.302651Z"
-    },
     {
       "key": "8bfa4f2c399306fb07e470bc",
       "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
@@ -19612,6 +19572,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T17:15:42.725362Z"
+    },
+    {
+      "key": "f00540c94aa1d62e6cb70603",
+      "url": "https://www.dailyfaceoff.com/players/news/lian-bichsel/36369",
+      "fingerprint": "bf4e99169cae2420",
+      "title_norm": "lian bichsel (dal) — bichsel (lower body) is hopeful to return on tuesday vs. calgary.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:31:01.844913Z"
+    },
+    {
+      "key": "9f3555ee7b0d56f0401a0521",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-seguin/139",
+      "fingerprint": "afb65418e1219fe8",
+      "title_norm": "tyler seguin (dal) — seguin (lower body) will not play on saturday and will be out for a \"little bit.\"",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:31:02.167476Z"
     }
   ],
   "known_sources": [
