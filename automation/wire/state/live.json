@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T18:00:47.905497Z",
+  "updated_at": "2026-12-19T18:15:50.746155Z",
   "seen": [
-    {
-      "key": "630625f97fc907fc5e600971",
-      "url": "https://www.dailyfaceoff.com/players/news/william-wallinder/33029",
-      "fingerprint": "bc35eaf4ce7670ee",
-      "title_norm": "william wallinder (det) — wallinder (upper-body) is questionable for saturday vs. new york.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T18:00:51.475620Z"
-    },
-    {
-      "key": "7c5748d7da826598d0518da9",
-      "url": "https://www.dailyfaceoff.com/players/news/isac-lundestrom/4804",
-      "fingerprint": "4917638b166b1acf",
-      "title_norm": "isac lundestrom (cbj) — lundestrom (achillies) will make his season debut in chicago on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T18:15:36.372138Z"
-    },
     {
       "key": "57048e986009d425a2530d67",
       "url": "https://www.sportsnet.ca/nhl/article/mckenna-promoted-nylander-dropped-as-maple-leafs-mix-lines",
@@ -19642,6 +19622,46 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-19T18:00:47.823248Z"
+    },
+    {
+      "key": "2b5e8f2569996d32eab060c5",
+      "url": "https://www.dailyfaceoff.com/players/news/sean-durzi/27104",
+      "fingerprint": "7ab89fb9aae7a6dd",
+      "title_norm": "sean durzi (nyr) — durzi (lower body) will be a game-time decision on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T18:15:49.519032Z"
+    },
+    {
+      "key": "876d2f6580d5bcb1aa9a6cad",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
+      "fingerprint": "2f10e63a4c1ff04b",
+      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower body) will be a game-time decision on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T18:15:49.768477Z"
+    },
+    {
+      "key": "8d0b63c9bc6591e22ebc3149",
+      "url": "https://www.dailyfaceoff.com/players/news/gabriel-perreault/35165",
+      "fingerprint": "02b82082e50cd50a",
+      "title_norm": "gabriel perreault (nyr) — perreault (lower body) will be a game-time decision on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T18:15:50.437809Z"
+    },
+    {
+      "key": "9a9901298e26faac5e684f79",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-seguin/139",
+      "fingerprint": "4c768a641e756a50",
+      "title_norm": "tyler seguin (dal) — seguin (lower body) will not play on saturday and has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T18:15:50.457941Z"
     }
   ],
   "known_sources": [
