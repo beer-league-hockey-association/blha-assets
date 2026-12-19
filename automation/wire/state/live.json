@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T00:00:42.718312Z",
+  "updated_at": "2026-12-19T00:15:38.629300Z",
   "seen": [
     {
       "key": "01c2cb34d87a0c630718e579",
@@ -19602,6 +19602,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T00:00:42.671968Z"
+    },
+    {
+      "key": "9efc7bf83a80b47e4756037d",
+      "url": "https://www.dailyfaceoff.com/players/news/nate-danielson/31508",
+      "fingerprint": "25c901a6adeba03c",
+      "title_norm": "nate danielson (det) — danielson (upper-body) will not play on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T00:15:38.269358Z"
+    },
+    {
+      "key": "a30a2545554c3d94778a7fe8",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-rasmussen/2784",
+      "fingerprint": "06f6bd3e30cbed0a",
+      "title_norm": "michael rasmussen (det) — rasmussen (lower-body) will be back in the red wings lineup on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T00:15:38.560849Z"
     }
   ],
   "known_sources": [
