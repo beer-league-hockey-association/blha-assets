@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T00:30:47.853155Z",
+  "updated_at": "2026-12-19T02:30:40.582394Z",
   "seen": [
     {
       "key": "0e9fde076e1850fe0f013b95",
@@ -19612,6 +19612,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T00:15:38.560849Z"
+    },
+    {
+      "key": "2ac2f8570bcada6b55cfca92",
+      "url": "https://www.nhl.com/news/capitals-alex-ovechkin-plays-santa-for-local-toy-drive",
+      "fingerprint": "8918e13a03b6decf",
+      "title_norm": "ovechkin plays role of santa in local toy drive",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T02:30:40.516248Z"
     }
   ],
   "known_sources": [
