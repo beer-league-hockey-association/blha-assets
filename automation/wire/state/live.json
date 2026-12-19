@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T03:45:42.716035Z",
+  "updated_at": "2026-12-19T04:00:48.390203Z",
   "seen": [
-    {
-      "key": "d3aa88fbc9aa2f8869344b3d",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-end-power-play-drought-in-win-hand-hellebuyck-1st-devils-loss",
-      "fingerprint": "c56a3892be6b3b7a",
-      "title_norm": "canadiens end power-play drought in win, hand hellebuyck 1st devils loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T04:00:36.624611Z"
-    },
     {
       "key": "660e413143b3111e9787a6bb",
       "url": "https://www.sportsnet.ca/nhl/article/senators-tyler-boucher-to-have-father-brian-boucher-call-game-vs-flyers",
