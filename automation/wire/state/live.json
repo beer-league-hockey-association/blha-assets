@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T10:31:04.339800Z",
+  "updated_at": "2026-12-19T12:45:46.795125Z",
   "seen": [
-    {
-      "key": "07c7c99ebb13694822bbae44",
-      "url": "https://www.sportsnet.ca/nhl/article/mammoth-beat-avalanche-to-end-six-game-slide",
-      "fingerprint": "76e5436f4ab6ad9f",
-      "title_norm": "mammoth beat avalanche to end six-game slide",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T12:45:31.640271Z"
-    },
     {
       "key": "a5a427e54274b7845f8f8663",
       "url": "https://www.sportsnet.ca/podcasts/32-thoughts/gta-grand-trade-anxiety",
