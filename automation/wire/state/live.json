@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-18T23:43:11.210748Z",
+  "updated_at": "2026-12-19T00:00:42.718312Z",
   "seen": [
     {
       "key": "01c2cb34d87a0c630718e579",
@@ -19592,6 +19592,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-18T23:43:11.159390Z"
+    },
+    {
+      "key": "8a419f7d0bb24c13d2134d77",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/7e576417-46ef-453e-8151-dfb14c8a8723",
+      "fingerprint": "cccb8b141f95cf36",
+      "title_norm": "nhl on sportsnet: kraken vs. penguins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T00:00:42.671968Z"
     }
   ],
   "known_sources": [
