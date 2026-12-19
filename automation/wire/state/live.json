@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T04:45:38.334239Z",
+  "updated_at": "2026-12-19T05:01:03.674088Z",
   "seen": [
     {
       "key": "0ffcb819c8324763f26eac15",
@@ -19582,6 +19582,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-19T04:15:43.993529Z"
+    },
+    {
+      "key": "e44f0f44195c41b3a54e7601",
+      "url": "https://www.dailyfaceoff.com/players/news/jason-zucker/1898",
+      "fingerprint": "79792e0ad2a11feb",
+      "title_norm": "jason zucker (buf) — zucker (upper-body) left friday's game vs. montreal and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T05:01:03.326003Z"
+    },
+    {
+      "key": "4bed4f41ca8b4c7e4ea029cf",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-blow-playoff-like-game-in-loss-to-sabres",
+      "fingerprint": "d938719f3e0a32cf",
+      "title_norm": "canadiens' blow playoff-like game in loss to sabres",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T05:01:03.631060Z"
     }
   ],
   "known_sources": [
