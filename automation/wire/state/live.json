@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T05:15:40.352918Z",
+  "updated_at": "2026-12-19T05:30:42.826755Z",
   "seen": [
-    {
-      "key": "0ffcb819c8324763f26eac15",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-restore-balance-in-bounce-back-win-over-devils",
-      "fingerprint": "dd83d73b70a8878e",
-      "title_norm": "canadiens restore balance in bounce-back win over devils",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T05:30:31.058611Z"
-    },
     {
       "key": "eb17d126c310b8a4c5e9b53d",
       "url": "https://www.nhl.com/news/winter-classic-jerseys-for-colorado-avalanche-utah-mammoth-reach-new-heights",
@@ -19612,6 +19602,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T05:15:40.318367Z"
+    },
+    {
+      "key": "515a774a94bd4d36ed2f6dbf",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-colorado-avalanche-game-recap-december-18-2026",
+      "fingerprint": "c0bf4c209ec737a3",
+      "title_norm": "hurricanes pull out ot win after avalanche tie it in final seconds of third",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T05:30:42.756834Z"
     }
   ],
   "known_sources": [
