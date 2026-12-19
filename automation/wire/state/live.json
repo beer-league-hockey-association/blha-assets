@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T05:01:03.674088Z",
+  "updated_at": "2026-12-19T05:15:40.352918Z",
   "seen": [
     {
       "key": "0ffcb819c8324763f26eac15",
@@ -19602,6 +19602,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T05:01:03.631060Z"
+    },
+    {
+      "key": "797a848019cf8921f963f1e2",
+      "url": "https://www.sportsnet.ca/nhl/video/sabres-thompson-ties-it-late-benson-scores-ot-winner-vs-canadiens",
+      "fingerprint": "3b46be898a13f414",
+      "title_norm": "gotta see it: thompson ties it late, benson scores ot winner for sabres",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T05:15:40.318367Z"
     }
   ],
   "known_sources": [
