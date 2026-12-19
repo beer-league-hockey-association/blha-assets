@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T16:00:50.751658Z",
+  "updated_at": "2026-12-19T16:15:41.413227Z",
   "seen": [
-    {
-      "key": "f96671bf20918b2ae1f1f0bb",
-      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
-      "fingerprint": "c3cecc4aaf8771f0",
-      "title_norm": "brandon hagel (tbl) — hagel (lower-body) has been placed on ir retroactive to november 15th.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T16:00:51.411070Z"
-    },
-    {
-      "key": "51a51f93ec2e28fa79655d0d",
-      "url": "https://www.flohockey.tv/articles/16416207-5-must-watch-ahl-games-this-weekend-nov-20-22-2026",
-      "fingerprint": "f4bdf0e4fbe087ad",
-      "title_norm": "5 games to watch this weekend",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-19T16:00:51.676470Z"
-    },
     {
       "key": "17fa46f4309948a506e63712",
       "url": "https://www.sportsnet.ca/nhl/article/handing-out-alternative-nhl-awards-for-the-first-quarter",
