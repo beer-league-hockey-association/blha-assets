@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T20:15:42.851465Z",
+  "updated_at": "2026-12-19T20:45:41.742032Z",
   "seen": [
     {
       "key": "57834a6210fe3a1902b7accc",
@@ -19622,6 +19622,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T20:15:42.754084Z"
+    },
+    {
+      "key": "73db4c7afb8d7b6d7b198667",
+      "url": "https://www.dailyfaceoff.com/players/news/nathan-mackinnon/2130",
+      "fingerprint": "a7a8217f71393d55",
+      "title_norm": "nathan mackinnon (col) — mackinnon (lower body) was a full participant at saturday's practice.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T20:45:41.656726Z"
     }
   ],
   "known_sources": [
