@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T18:30:44.622451Z",
+  "updated_at": "2026-12-19T18:45:43.138285Z",
   "seen": [
-    {
-      "key": "a21499fbe2c7eef643e1e3bc",
-      "url": "https://www.dailyfaceoff.com/players/news/beckett-sennecke/36637",
-      "fingerprint": "5bcb3e613e50c562",
-      "title_norm": "beckett sennecke (ana) — sennecke (illness) is expected to return vs. colorado on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T18:45:42.712265Z"
-    },
     {
       "key": "3628165753ff1e98347cc814",
       "url": "https://www.dailyfaceoff.com/players/news/brad-marchand/124",
@@ -19652,6 +19642,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T18:30:44.592073Z"
+    },
+    {
+      "key": "4762ad69feacd0250c9e038f",
+      "url": "https://www.nhl.com/news/topic/global-series/tim-stutzle-embracing-spotlight-in-native-germany-for-global-series",
+      "fingerprint": "ae2313b4487d4422",
+      "title_norm": "stutzle embracing spotlight at global series germany",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T18:45:43.029065Z"
     }
   ],
   "known_sources": [
