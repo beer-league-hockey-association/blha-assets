@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T20:45:41.742032Z",
+  "updated_at": "2026-12-19T21:01:09.408671Z",
   "seen": [
     {
       "key": "57834a6210fe3a1902b7accc",
@@ -19632,6 +19632,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T20:45:41.656726Z"
+    },
+    {
+      "key": "97df4e07a232c3a64e08dd2f",
+      "url": "https://www.nhl.com/news/calgary-flames-florida-panthers-game-recap-december-19-2026",
+      "fingerprint": "4e84c386382cb212",
+      "title_norm": "m. tkachuk has goal, assist, panthers top flames",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T21:01:09.322142Z"
     }
   ],
   "known_sources": [
