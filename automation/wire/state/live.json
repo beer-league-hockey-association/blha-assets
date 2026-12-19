@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T17:31:02.229623Z",
+  "updated_at": "2026-12-19T17:45:45.179373Z",
   "seen": [
-    {
-      "key": "8bfa4f2c399306fb07e470bc",
-      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
-      "fingerprint": "ff13105fc077cdcb",
-      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (undisclosed) skated on thursday but is still day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T17:45:31.834043Z"
-    },
-    {
-      "key": "8acd3bdad1018133b5c3caac",
-      "url": "https://www.dailyfaceoff.com/players/news/zachary-bolduc/31240",
-      "fingerprint": "7d0ec505ce5d7172",
-      "title_norm": "zack bolduc (mtl) — bolduc (undisclosed) will be out vs. carolina on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T17:45:32.060545Z"
-    },
-    {
-      "key": "f2057753b6d057bc7ab79d50",
-      "url": "https://www.sportsnet.ca/nhl/article/sources-edvinsson-passed-on-offer-sheets-to-avoid-staying-in-detroit",
-      "fingerprint": "85d45725d1392ca1",
-      "title_norm": "sources: edvinsson passed on offer sheets to avoid staying in detroit",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T17:45:32.245251Z"
-    },
     {
       "key": "630625f97fc907fc5e600971",
       "url": "https://www.dailyfaceoff.com/players/news/william-wallinder/33029",
@@ -19592,6 +19562,76 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T17:31:02.167476Z"
+    },
+    {
+      "key": "ffd9b9854279803c017956e8",
+      "url": "https://www.nhl.com/news/topic/global-series/bowen-byran-patrick-kane-injury-status-update-global-series-germany-december-19-2026",
+      "fingerprint": "7a7d8cb72bc8fa1f",
+      "title_norm": "byram out, kane doubtful for hawks for global finale",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T17:45:43.480126Z"
+    },
+    {
+      "key": "d4ede9ebc1405a0f4a32a4d9",
+      "url": "https://www.nhl.com/news/topic/global-series/ottawa-senators-drake-batherson-family-enjoying-return-to-germany-for-global-series",
+      "fingerprint": "b7de77e8dbeda0d0",
+      "title_norm": "sens' batherson, family enjoying return to germany",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T17:45:43.891612Z"
+    },
+    {
+      "key": "72e7e298b387d7b4b0f0cf28",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/chl-notebook-chovan-novotny-hamilton-likely-world-junior-championship-stars",
+      "fingerprint": "1cc47645dac61c34",
+      "title_norm": "chl notebook: chovan, notvotny likely to star in wjc",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T17:45:44.203559Z"
+    },
+    {
+      "key": "f2552bc9deaccb886448ff1e",
+      "url": "https://www.nhl.com/news/topic/global-series/son-of-blackhawks-scout-gets-raves-for-skills-during-global-series-practice",
+      "fingerprint": "05de428f04b6211a",
+      "title_norm": "10-year-old son of blackhawks scout shows off skills",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T17:45:44.549231Z"
+    },
+    {
+      "key": "1029c50639583c7576af3a1f",
+      "url": "https://www.dailyfaceoff.com/players/news/kirill-kaprizov/26611",
+      "fingerprint": "638b3dd795d9ef4d",
+      "title_norm": "kirill kaprizov (min) — kaprizov (lower body) has been activated from ir and is expected to play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:45:44.815925Z"
+    },
+    {
+      "key": "c8f876147dee5c3d34af3add",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/1e58dea4-7a64-40ab-84ed-27a73effddbb",
+      "fingerprint": "566bcc6ff92dd640",
+      "title_norm": "flames on sportsnet: calgary vs. florida",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:45:44.846806Z"
+    },
+    {
+      "key": "13c31e79b323f1592aa92a1a",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-william-nylander-returns-to-top-power-play-unit-vs-lightning",
+      "fingerprint": "b3ad8f586d89fb05",
+      "title_norm": "maple leafs' william nylander returns to top power-play unit vs. lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T17:45:44.859011Z"
     }
   ],
   "known_sources": [
