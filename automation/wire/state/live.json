@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T16:15:41.413227Z",
+  "updated_at": "2026-12-19T16:31:04.693291Z",
   "seen": [
-    {
-      "key": "17fa46f4309948a506e63712",
-      "url": "https://www.sportsnet.ca/nhl/article/handing-out-alternative-nhl-awards-for-the-first-quarter",
-      "fingerprint": "0e0eba7078252164",
-      "title_norm": "handing out alternative nhl awards for the first quarter",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T16:15:41.469709Z"
-    },
-    {
-      "key": "6d0e1d940cd8f7a938a62211",
-      "url": "https://audioboom.com/posts/8978964",
-      "fingerprint": "8cc55d654cb5256c",
-      "title_norm": "week 8 mailbag; schaefer for norris?",
-      "channel": "media",
-      "source_id": "pod_nhl_fantasy_on_ice",
-      "tier": 2,
-      "seen_at": "2026-11-19T16:15:41.918321Z"
-    },
     {
       "key": "4f1643fe7b88eb6c19dbd554",
       "url": "https://www.dailyfaceoff.com/players/news/connor-bedard/33531",
