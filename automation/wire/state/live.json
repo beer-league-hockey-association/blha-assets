@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T04:15:44.089016Z",
+  "updated_at": "2026-12-19T04:45:38.334239Z",
   "seen": [
-    {
-      "key": "dd7fa0b754159eb265a96458",
-      "url": "https://www.dailyfaceoff.com/players/news/gavin-brindley/33176",
-      "fingerprint": "e6e0d641e1494a92",
-      "title_norm": "gavin brindley (col) — brindley (upper body) left wednesday's game vs. utah and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T04:45:37.974032Z"
-    },
     {
       "key": "0ffcb819c8324763f26eac15",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-restore-balance-in-bounce-back-win-over-devils",
