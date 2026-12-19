@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T22:30:56.649834Z",
+  "updated_at": "2026-12-19T23:01:00.250929Z",
   "seen": [
-    {
-      "key": "04ae21afcab2c3a5811d0409",
-      "url": "https://www.sportsnet.ca/nhl/article/how-scheifele-proved-doubters-wrong-and-etched-name-into-jets-lore",
-      "fingerprint": "e7f4e2a1252eb3d5",
-      "title_norm": "how scheifele proved doubters wrong and etched name into jets lore",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T23:00:47.161468Z"
-    },
-    {
-      "key": "fe9ba2deab4426ac32769c7f",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-checking-in-on-all-32-coaches",
-      "fingerprint": "a9885e48ca919668",
-      "title_norm": "nhl power rankings: checking in on all 32 coaches",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T23:00:47.435945Z"
-    },
     {
       "key": "23172f34598f0a142c763468",
       "url": "https://www.dailyfaceoff.com/players/news/jean-gabriel-pageau/2057",
@@ -19662,6 +19642,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T22:30:56.573417Z"
+    },
+    {
+      "key": "ada92be18ec5f39e29524b05",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-buchnevich/2673",
+      "fingerprint": "8fd720c13d304367",
+      "title_norm": "pavel buchnevich (stl) — buchnevich (lower body) will not play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T23:01:00.166957Z"
     }
   ],
   "known_sources": [
