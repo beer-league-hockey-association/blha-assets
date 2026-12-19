@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T03:30:47.511620Z",
+  "updated_at": "2026-12-19T03:45:42.716035Z",
   "seen": [
-    {
-      "key": "76e56b2f031fe1c11a1182dc",
-      "url": "https://www.nhl.com/news/montreal-canadiens-new-jersey-devils-game-recap-november-18-2026",
-      "fingerprint": "35dfa908bcd98556",
-      "title_norm": "canadiens hand hellebuyck first loss in eight games with devils",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-19T03:45:34.815461Z"
-    },
-    {
-      "key": "902474bc0786c5fe47fc2f0f",
-      "url": "https://www.sportsnet.ca/nhl/article/bruins-beat-red-wings-spoil-detroits-centennial-celebration-game",
-      "fingerprint": "af001076253ac54c",
-      "title_norm": "bruins beat red wings, spoil detroit's centennial celebration game",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T03:45:35.071569Z"
-    },
     {
       "key": "d3aa88fbc9aa2f8869344b3d",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-end-power-play-drought-in-win-hand-hellebuyck-1st-devils-loss",
@@ -19612,6 +19592,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T03:30:47.459387Z"
+    },
+    {
+      "key": "0517b2a60994719f59f6cb8a",
+      "url": "https://www.nhl.com/news/montreal-canadiens-buffalo-sabres-game-recap-december-18-2026",
+      "fingerprint": "6e10b459ced0b080",
+      "title_norm": "benson's quick ot winner caps sabres rally past habs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T03:45:42.287661Z"
+    },
+    {
+      "key": "a5434b8c9d5a7e55e4b60862",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-blow-late-lead-to-sabres-fall-in-ot",
+      "fingerprint": "38cfa9e433fbaee0",
+      "title_norm": "canadiens blow late lead to sabres, fall in ot",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T03:45:42.664696Z"
     }
   ],
   "known_sources": [
