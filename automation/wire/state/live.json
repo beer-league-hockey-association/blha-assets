@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T16:31:04.693291Z",
+  "updated_at": "2026-12-19T16:45:43.981628Z",
   "seen": [
-    {
-      "key": "4f1643fe7b88eb6c19dbd554",
-      "url": "https://www.dailyfaceoff.com/players/news/connor-bedard/33531",
-      "fingerprint": "3aff48a84402245d",
-      "title_norm": "connor bedard (chi) — bedard (shoulder) will not travel on the upcoming road trip and is without a timeline to return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T16:45:36.111763Z"
-    },
-    {
-      "key": "284439e64ddf69e1059d2326",
-      "url": "https://www.dailyfaceoff.com/players/news/dylan-demelo/2033",
-      "fingerprint": "f3bbec149891fa06",
-      "title_norm": "dylan demelo (wpg) — demelo (lower-body) is expected to be out for 4-6 weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T16:45:36.373357Z"
-    },
-    {
-      "key": "5d38cdcb9d72cc86555ebc39",
-      "url": "https://www.dailyfaceoff.com/players/news/nicholas-robertson/29254",
-      "fingerprint": "6d9476dbc6c019c9",
-      "title_norm": "nicholas robertson (pit) — robertson (undisclosed) left morning skate early and will be a game-time decision vs. st. louis.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T16:45:36.686767Z"
-    },
     {
       "key": "5cec1fc7f7db1ac878bdbccb",
       "url": "https://www.sportsnet.ca/nhl/article/bedard-to-remain-out-while-blackhawks-weigh-rehab-vs-surgery",
