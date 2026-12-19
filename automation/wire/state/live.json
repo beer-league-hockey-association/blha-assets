@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T19:15:43.477772Z",
+  "updated_at": "2026-12-19T19:30:46.944550Z",
   "seen": [
     {
       "key": "af83d22c4933d5fdda654b33",
@@ -19612,6 +19612,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-19T18:45:43.029065Z"
+    },
+    {
+      "key": "f8d76eac6915bd87b3b864dd",
+      "url": "https://www.nhl.com/news/jordan-kyrou-set-to-face-st-louis-blues-for-first-time-since-trade-to-washington-capitals",
+      "fingerprint": "9eff7abac4b92a9e",
+      "title_norm": "kyrou set to face blues for 1st time with capitals",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T19:30:46.847824Z"
+    },
+    {
+      "key": "31b500e96e1dae25d6720efa",
+      "url": "https://www.sportsnet.ca/nhl/article/penguins-claim-nick-blankenburg-off-waivers",
+      "fingerprint": "581a77b60ee273e7",
+      "title_norm": "penguins claim nick blankenburg off waivers",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T19:30:46.909584Z"
     }
   ],
   "known_sources": [
