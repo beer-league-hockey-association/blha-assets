@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T18:45:43.138285Z",
+  "updated_at": "2026-12-19T19:01:04.452315Z",
   "seen": [
-    {
-      "key": "3628165753ff1e98347cc814",
-      "url": "https://www.dailyfaceoff.com/players/news/brad-marchand/124",
-      "fingerprint": "cef84635a937c6b6",
-      "title_norm": "brad marchand (fla) — marchand (knee) is nearing a return and will be evaluated by doctors on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T18:45:43.199808Z"
-    },
-    {
-      "key": "8b0d9eed4d77a55e93f420f5",
-      "url": "https://www.dailyfaceoff.com/players/news/aleksander-barkov/2132",
-      "fingerprint": "0e9a1af698fcb640",
-      "title_norm": "aleksander barkov (fla) — barkov (knee) is nearing a return and will be evaluated by doctors on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T18:45:43.453688Z"
-    },
-    {
-      "key": "c33ce47838efe7d19a34cfd3",
-      "url": "https://www.dailyfaceoff.com/players/news/jacob-melanson/31241",
-      "fingerprint": "22d90e21f8643399",
-      "title_norm": "jacob melanson (sea) — melanson (upper-body) is a game-time decision vs. vancouver on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T18:59:38.555769Z"
-    },
     {
       "key": "6e15bd3bf42411e4ee2b11a5",
       "url": "https://www.dailyfaceoff.com/players/news/beckett-sennecke/36637",
