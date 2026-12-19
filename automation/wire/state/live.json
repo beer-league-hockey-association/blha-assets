@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T15:15:53.513283Z",
+  "updated_at": "2026-12-19T15:30:44.819440Z",
   "seen": [
     {
       "key": "37bf7fa1768af6da8479f1b7",
@@ -19582,6 +19582,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T15:15:53.443794Z"
+    },
+    {
+      "key": "6486d504e5d370976384f47f",
+      "url": "https://www.dailyfaceoff.com/players/news/marshall-rifai/25666",
+      "fingerprint": "4f2e4c41da1a148c",
+      "title_norm": "marshall rifai (tor) — rifai is considered week-to-week with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T15:30:43.767714Z"
+    },
+    {
+      "key": "d78bccbe5f6e11bf8cbf04b3",
+      "url": "https://www.dailyfaceoff.com/players/news/johnathan-kovacevic/28131",
+      "fingerprint": "693b71e474bbe79f",
+      "title_norm": "johnathan kovacevic (njd) — kovacevic (ankle) is expected to miss the rest of december.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T15:30:44.140442Z"
+    },
+    {
+      "key": "82435d6a31a9f3aa3aaa2d5b",
+      "url": "https://www.dailyfaceoff.com/players/news/brett-pesce/2541",
+      "fingerprint": "a4b71ac811d5d9f2",
+      "title_norm": "brett pesce (njd) — pesce (throat) is expected to miss the rest of december.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T15:30:44.454051Z"
+    },
+    {
+      "key": "199bc5fb3015504eff9a2c72",
+      "url": "https://www.dailyfaceoff.com/players/news/cody-glass/2785",
+      "fingerprint": "f10e63268adb82ca",
+      "title_norm": "cody glass (njd) — glass (lower-body) is nearing a return to the devils' lineup but will not play saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T15:30:44.473428Z"
     }
   ],
   "known_sources": [
