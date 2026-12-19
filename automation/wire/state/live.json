@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T15:00:38.243454Z",
+  "updated_at": "2026-12-19T15:15:53.513283Z",
   "seen": [
-    {
-      "key": "e71dcd38cfab6737887afb0c",
-      "url": "https://www.nhl.com/news/topic/short-shifts/flames-support-jonathan-huberdeau-in-first-game-back",
-      "fingerprint": "70031933f009a2ca",
-      "title_norm": "flames, families support huberdeau in first game back",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-19T15:00:42.393768Z"
-    },
-    {
-      "key": "b8883eb18c0c77d11b5323ba",
-      "url": "https://www.nhl.com/senators/news/after-the-buzzer-a-fairytale-evening-for-the-boucher-family-ends-in-fitting-fashion",
-      "fingerprint": "a5185f1c5baddb68",
-      "title_norm": "boucher's fairy-tale evening ends in fitting fashion",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-19T15:15:39.414868Z"
-    },
     {
       "key": "37bf7fa1768af6da8479f1b7",
       "url": "https://www.dailyfaceoff.com/players/news/nick-blankenburg/36299",
@@ -19592,6 +19572,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T15:00:38.218267Z"
+    },
+    {
+      "key": "a0ceec05f996ceab042f6118",
+      "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-time-for-maple-leafs-to-punch-back",
+      "fingerprint": "fb57f364b80a360f",
+      "title_norm": "quick shifts: time for maple leafs to punch back",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T15:15:53.443794Z"
     }
   ],
   "known_sources": [
