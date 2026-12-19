@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T21:45:41.594532Z",
+  "updated_at": "2026-12-19T22:30:56.649834Z",
   "seen": [
     {
       "key": "04ae21afcab2c3a5811d0409",
@@ -19652,6 +19652,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-19T21:45:41.508831Z"
+    },
+    {
+      "key": "172bd86727f378d263ebb98d",
+      "url": "https://www.dailyfaceoff.com/players/news/yanni-gourde/2566",
+      "fingerprint": "4d4132d5bb48fda1",
+      "title_norm": "yanni gourde (tbl) — gourde (lower body) is out week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-19T22:30:56.573417Z"
     }
   ],
   "known_sources": [
