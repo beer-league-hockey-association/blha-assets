@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T00:15:38.629300Z",
+  "updated_at": "2026-12-19T00:30:47.853155Z",
   "seen": [
-    {
-      "key": "01c2cb34d87a0c630718e579",
-      "url": "https://www.dailyfaceoff.com/players/news/jonas-siegenthaler/3782",
-      "fingerprint": "3a101910ce2b28b4",
-      "title_norm": "jonas siegenthaler (njd) — siegenthaler (illness) is on the ice for warmups and expected to play wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T00:30:39.552242Z"
-    },
     {
       "key": "0e9fde076e1850fe0f013b95",
       "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
