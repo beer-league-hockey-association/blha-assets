@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T03:15:38.368441Z",
+  "updated_at": "2026-12-19T03:30:47.511620Z",
   "seen": [
-    {
-      "key": "bb095e704c156693e1ba162c",
-      "url": "https://www.nhl.com/news/boston-bruins-detroit-red-wings-game-recap-november-18-2026",
-      "fingerprint": "1a493c9587737de4",
-      "title_norm": "pastrnak has goal, assist, bruins end 3-game skid",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-19T03:30:42.470295Z"
-    },
-    {
-      "key": "34866ce6b7960f98e1bac86c",
-      "url": "https://www.dailyfaceoff.com/players/news/zachary-bolduc/31240",
-      "fingerprint": "ccb2c6805506ddfa",
-      "title_norm": "zack bolduc (mtl) — bolduc (undisclosed) left wednesday game vs. new jersey and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T03:30:42.801484Z"
-    },
-    {
-      "key": "264a70813f5dd5a98aeda831",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-bolduc-exits-vs-devils-with-apparent-injury",
-      "fingerprint": "cccff2d277ab5b77",
-      "title_norm": "canadiens' bolduc exits vs. devils with apparent injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T03:30:43.090464Z"
-    },
     {
       "key": "76e56b2f031fe1c11a1182dc",
       "url": "https://www.nhl.com/news/montreal-canadiens-new-jersey-devils-game-recap-november-18-2026",
@@ -19632,6 +19602,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-19T03:15:38.286722Z"
+    },
+    {
+      "key": "15c93d02463bd2853285e6f8",
+      "url": "https://www.sportsnet.ca/nhl/article/karlssons-second-goal-gives-penguins-victory-over-kraken-in-overtime",
+      "fingerprint": "762001ac063655b8",
+      "title_norm": "karlsson's second goal gives penguins victory over kraken in overtime",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T03:30:47.459387Z"
     }
   ],
   "known_sources": [
