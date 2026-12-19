@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T19:01:04.452315Z",
+  "updated_at": "2026-12-19T19:15:43.477772Z",
   "seen": [
-    {
-      "key": "6e15bd3bf42411e4ee2b11a5",
-      "url": "https://www.dailyfaceoff.com/players/news/beckett-sennecke/36637",
-      "fingerprint": "05d01b7f5bcec7db",
-      "title_norm": "beckett sennecke (ana) — sennecke (illness) will return in colorado on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T19:15:31.646928Z"
-    },
     {
       "key": "af83d22c4933d5fdda654b33",
       "url": "https://www.nhl.com/news/columbus-blue-jackets-coach-rick-bowness-ready-to-lead-team-after-missing-three-games",
