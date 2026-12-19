@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T10:15:52.026389Z",
+  "updated_at": "2026-12-19T10:31:04.339800Z",
   "seen": [
     {
       "key": "07c7c99ebb13694822bbae44",
@@ -19592,6 +19592,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T06:30:45.461176Z"
+    },
+    {
+      "key": "93a8f1ef00c12bae9c436b7f",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-13-Fantasy-Hockey-Waiver-Wire--MUST-ADD-Players--Top-Streamers--Players-to-Drop-e3uj37v",
+      "fingerprint": "03f915b8900b58ae",
+      "title_norm": "week 13 fantasy hockey waiver wire | must-add players, top streamers & players to drop",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-19T10:31:04.289539Z"
     }
   ],
   "known_sources": [
