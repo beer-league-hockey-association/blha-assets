@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T17:45:45.179373Z",
+  "updated_at": "2026-12-19T18:00:47.905497Z",
   "seen": [
     {
       "key": "630625f97fc907fc5e600971",
@@ -19632,6 +19632,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T17:45:44.859011Z"
+    },
+    {
+      "key": "de4cc1c2c49eda39643e7ff3",
+      "url": "https://www.nhl.com/penguins/news/building-on-belief-zonnon-makes-nhl-debut",
+      "fingerprint": "49ad152fe2713f15",
+      "title_norm": "building on belief: zonnon makes nhl debut",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-19T18:00:47.823248Z"
     }
   ],
   "known_sources": [
