@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T02:30:40.582394Z",
+  "updated_at": "2026-12-19T03:00:55.244774Z",
   "seen": [
-    {
-      "key": "0e9fde076e1850fe0f013b95",
-      "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
-      "fingerprint": "f1f9968a5f563238",
-      "title_norm": "mikhail sergachev (uta) — sergachev (undisclosed) is on the ice for warmups and will play on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T02:45:32.938094Z"
-    },
-    {
-      "key": "f5938a783d6ac251ba669ae4",
-      "url": "https://www.dailyfaceoff.com/players/news/scott-wedgewood/1873",
-      "fingerprint": "09df6284cdd23690",
-      "title_norm": "scott wedgewood (col) — wedgewood (illness) will serve as the backup on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T03:00:38.048202Z"
-    },
-    {
-      "key": "160fa173d4b4eea6edadc064",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-brock-boeser-embracing-leadership-role-amid-rebuilding-season",
-      "fingerprint": "347cc43a90be3f49",
-      "title_norm": "canucks' brock boeser embracing leadership role amid rebuilding season",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-19T03:00:38.306998Z"
-    },
     {
       "key": "bb095e704c156693e1ba162c",
       "url": "https://www.nhl.com/news/boston-bruins-detroit-red-wings-game-recap-november-18-2026",
@@ -19622,6 +19592,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-19T02:30:40.516248Z"
+    },
+    {
+      "key": "e0af2808ef2de715d404c252",
+      "url": "https://www.nhl.com/news/detroit-red-wings-philadelphia-flyers-game-recap-december-18-2026",
+      "fingerprint": "1ad5252f2a373d42",
+      "title_norm": "barkey, knuble each has career-high 3 points in flyers win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T03:00:54.884860Z"
+    },
+    {
+      "key": "09cdac8f4a2ee0e1116732a0",
+      "url": "https://www.sportsnet.ca/nhl/video/canadiens-suzuki-opens-scoring-against-sabres-in-second-period",
+      "fingerprint": "404160fffc855f72",
+      "title_norm": "canadiens' suzuki opens scoring against sabres in second period",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T03:00:55.189569Z"
     }
   ],
   "known_sources": [
