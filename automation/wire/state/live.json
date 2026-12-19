@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T23:01:00.250929Z",
+  "updated_at": "2026-12-19T23:45:41.808954Z",
   "seen": [
-    {
-      "key": "23172f34598f0a142c763468",
-      "url": "https://www.dailyfaceoff.com/players/news/jean-gabriel-pageau/2057",
-      "fingerprint": "a382d4dceb152710",
-      "title_norm": "jean-gabriel pageau (nyi) — pageau (lower-body) is on the ice for warmups and is expected to play in winnipeg.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T23:45:32.080875Z"
-    },
-    {
-      "key": "ce114b9eaa533f748f273d95",
-      "url": "https://www.dailyfaceoff.com/players/news/nicholas-robertson/29254",
-      "fingerprint": "cd8f1bf105d914c2",
-      "title_norm": "nicholas robertson (pit) — robertson (undisclosed) will not play thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-19T23:45:32.331294Z"
-    },
     {
       "key": "68e5f27736d299410e6b8f49",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-19-2026",
@@ -19652,6 +19632,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-19T23:01:00.166957Z"
+    },
+    {
+      "key": "330fa58f89e9b1a19d4ae8f4",
+      "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026",
+      "fingerprint": "87ed042fd2767349",
+      "title_norm": "mcdavid lifts oilers past mammoth in ot with 1,300th nhl point",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T23:45:41.225437Z"
+    },
+    {
+      "key": "79360c9362e5c8be0d97c546",
+      "url": "https://www.sportsnet.ca/nhl/article/mcdavid-scores-overtime-winner-to-give-oilers-win-over-mammoth",
+      "fingerprint": "0f189f67cebc6dc3",
+      "title_norm": "mcdavid scores overtime winner to give oilers win over mammoth",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T23:45:41.498431Z"
+    },
+    {
+      "key": "578cf53b923dffce335392a5",
+      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-oilers-mcdavid-buries-one-timer-for-ot-winner-vs-mammoth",
+      "fingerprint": "9e49086b94a49d6b",
+      "title_norm": "gotta see it: oilers' mcdavid buries one-timer for ot winner vs. mammoth",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-19T23:45:41.760348Z"
     }
   ],
   "known_sources": [
