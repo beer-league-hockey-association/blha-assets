@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T03:00:55.244774Z",
+  "updated_at": "2026-12-19T03:15:38.368441Z",
   "seen": [
     {
       "key": "bb095e704c156693e1ba162c",
@@ -19612,6 +19612,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T03:00:55.189569Z"
+    },
+    {
+      "key": "02fe0eaec78004af3f4867b7",
+      "url": "https://www.nhl.com/news/nashville-predators-new-york-rangers-game-recap-december-18-2026",
+      "fingerprint": "787903ec20e29f94",
+      "title_norm": "forsberg, bourque help predators pull away from rangers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T03:15:38.021776Z"
+    },
+    {
+      "key": "47984a4253ec1e9062947b2f",
+      "url": "https://www.nhl.com/news/seattle-kraken-pittsburgh-penguins-game-recap-december-18-2026",
+      "fingerprint": "63259268b9de21d1",
+      "title_norm": "karlsson scores twice, lifts penguins past kraken in ot",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-19T03:15:38.286722Z"
     }
   ],
   "known_sources": [
