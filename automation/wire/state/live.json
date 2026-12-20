@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T04:30:41.495751Z",
+  "updated_at": "2026-12-20T04:45:53.178530Z",
   "seen": [
-    {
-      "key": "a783e5a0baa37ed337a77484",
-      "url": "https://www.sportsnet.ca/nhl/article/two-oilers-streaks-snapped-in-stingy-loss-to-lightning",
-      "fingerprint": "6b04fcbabcbbdb09",
-      "title_norm": "two oilers streaks snapped in stingy loss to lightning",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T04:45:33.712146Z"
-    },
     {
       "key": "d74d2015ab8674fdd774d3b2",
       "url": "https://www.sportsnet.ca/nhl/article/lane-hutson-leads-canadiens-to-gutsiest-win-of-the-season",
