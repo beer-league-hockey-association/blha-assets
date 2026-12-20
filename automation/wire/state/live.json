@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T19:45:46.268710Z",
+  "updated_at": "2026-12-20T20:15:44.491035Z",
   "seen": [
-    {
-      "key": "09fda91eb9acb88addfb5c43",
-      "url": "https://www.sportsnet.ca/nhl/article/friday-four-sorting-surprising-teams-into-contenders-or-pretenders",
-      "fingerprint": "05502301a294c294",
-      "title_norm": "friday four: sorting surprising teams into contenders or pretenders",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T20:00:52.132978Z"
-    },
     {
       "key": "4e1c4cb2e839ced2666b21ae",
       "url": "https://www.nhl.com/news/hart-trophy-tracker-connor-mcdavid-unanimous-pick-as-league-mvp-with-edmonton-oilers",
