@@ -1,16 +1,5 @@
 {
   "dates": {
-    "2026-10-18": {
-      "complete": true,
-      "games": 2,
-      "posted_at": "2026-10-19T12:30:42.288751+00:00",
-      "reel": 1,
-      "summary": 1,
-      "videos": [
-        "2Dmv4RqQ4CM",
-        "MmtkRLNEGAM"
-      ]
-    },
     "2026-10-19": {
       "complete": true,
       "games": 4,
@@ -693,7 +682,15 @@
         "BO_tEXBoKYc",
         "Ps3DD7u-I_s"
       ]
+    },
+    "2026-12-19": {
+      "summary": 1,
+      "videos": [
+        "2hyJ_eWAmlw",
+        "ElcAbyqM7ck",
+        "XFP_lr2eJG8"
+      ]
     }
   },
-  "updated_at": "2026-12-19T13:30:47.528409+00:00"
+  "updated_at": "2026-12-20T13:33:24.522823+00:00"
 }
