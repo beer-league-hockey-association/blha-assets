@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T17:45:56.917790Z",
+  "updated_at": "2026-12-20T18:00:51.377638Z",
   "seen": [
-    {
-      "key": "0c7eacf1193fd40ccabfd619",
-      "url": "https://www.sportsnet.ca/nhl/article/rory-mcilroy-sports-psychologist-bob-rotella-meet-with-maple-leafs",
-      "fingerprint": "f15fd1d46749a855",
-      "title_norm": "rory mcilroy, sports psychologist bob rotella meet with maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T18:00:38.244658Z"
-    },
     {
       "key": "0853716c61c8a5c3f5295685",
       "url": "https://www.nhl.com/news/colorado-avalanche-utah-mammoth-winter-classic-merchandise-sets-sales-record",
