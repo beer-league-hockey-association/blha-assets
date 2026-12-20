@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T03:30:48.043019Z",
+  "updated_at": "2026-12-20T03:45:40.227947Z",
   "seen": [
     {
       "key": "e156e26dd5f96530bc28d380",
@@ -19642,6 +19642,46 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-20T03:30:47.959588Z"
+    },
+    {
+      "key": "22e0f3bf9f38571800f25071",
+      "url": "https://www.nhl.com/news/los-angeles-kings-columbus-blue-jackets-game-recap-december-19-2026",
+      "fingerprint": "9c36fd970bbb344c",
+      "title_norm": "nichushkin has 4 points, jackets top kings in shootout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T03:45:39.465054Z"
+    },
+    {
+      "key": "4d9fa632d624db52c536a8e0",
+      "url": "https://www.nhl.com/news/montreal-canadiens-minnesota-wild-game-recap-december-19-2026",
+      "fingerprint": "fe176ed2d5e90ac8",
+      "title_norm": "larkin scores in ot, canadiens recover to defeat wild",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T03:45:39.701705Z"
+    },
+    {
+      "key": "8fda678adec0ab6f2183dd2a",
+      "url": "https://www.sportsnet.ca/nhl/article/iafallo-helps-lift-jets-to-win-over-stumbling-stars",
+      "fingerprint": "9fef2bb01837d74c",
+      "title_norm": "iafallo helps lift jets to win over stumbling stars",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T03:45:39.956606Z"
+    },
+    {
+      "key": "c093d50852bf5ad1a33056fd",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-mcdavid-adds-to-a-milestone-filled-season-in-victory-over-mammoth",
+      "fingerprint": "4919314b2011ba38",
+      "title_norm": "oilers' mcdavid adds to a milestone-filled season in victory over mammoth",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T03:45:39.968103Z"
     }
   ],
   "known_sources": [
