@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T00:15:41.987974Z",
+  "updated_at": "2026-12-20T00:30:56.794798Z",
   "seen": [
-    {
-      "key": "14a77f03031e93fc002b4a28",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/189d8de4-32aa-4aed-8fa3-6287e07d3b09",
-      "fingerprint": "68c828ea09310afa",
-      "title_norm": "oilers on sportsnet: edmonton vs. tampa bay",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T00:30:40.679739Z"
-    },
     {
       "key": "d2b900a66723131bd68cf211",
       "url": "https://www.sportsnet.ca/nhl/video/matthews-picks-his-spot-on-the-power-play-for-early-maple-leafs-lead",
