@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T03:45:40.227947Z",
+  "updated_at": "2026-12-20T04:00:41.620658Z",
   "seen": [
-    {
-      "key": "e156e26dd5f96530bc28d380",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-auston-matthews-fine-despite-weird-fall-in-ot",
-      "fingerprint": "db3ff801b80b6619",
-      "title_norm": "maple leafs' auston matthews 'fine' despite weird fall in ot",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T03:45:43.812671Z"
-    },
-    {
-      "key": "c2d7a3db0cd29a79eb8b8822",
-      "url": "https://www.sportsnet.ca/nhl/article/kempe-scores-shootout-winner-kings-hand-maple-leafs-eighth-straight-loss",
-      "fingerprint": "55ac5fa9d2e4ea6d",
-      "title_norm": "maple leafs get a point but fall to kings in shootout",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T03:45:44.153922Z"
-    },
     {
       "key": "d791907948594ce7f60a6891",
       "url": "https://www.nhl.com/news/columbus-blue-jackets-chicago-blackhawks-game-recap-november-19-2026",
@@ -19682,6 +19662,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T03:45:39.968103Z"
+    },
+    {
+      "key": "4c1d36e28fdd3fc551bf2931",
+      "url": "https://www.sportsnet.ca/nhl/article/larkin-scores-in-ot-as-canadiens-win-in-minnesota-for-first-time-since-2011",
+      "fingerprint": "a0bc95560cdeaa5e",
+      "title_norm": "larkin scores in ot as canadiens win in minnesota for first time since 2011",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T04:00:41.593572Z"
     }
   ],
   "known_sources": [
