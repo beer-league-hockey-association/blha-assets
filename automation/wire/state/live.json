@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T06:16:02.360404Z",
+  "updated_at": "2026-12-20T06:30:48.456046Z",
   "seen": [
     {
       "key": "5989080da6d72b6257e1c397",
@@ -19592,6 +19592,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-20T06:16:02.260278Z"
+    },
+    {
+      "key": "8b650bf6357d15ea717179d9",
+      "url": "https://www.sportsnet.ca/nhl/article/surging-sharks-sink-canucks-for-fourth-straight-win",
+      "fingerprint": "8c3827e98d079220",
+      "title_norm": "surging sharks sink canucks for fourth straight win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T06:30:48.416475Z"
     }
   ],
   "known_sources": [
