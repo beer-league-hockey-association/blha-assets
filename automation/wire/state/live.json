@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T23:30:43.730751Z",
+  "updated_at": "2026-12-20T23:45:40.639708Z",
   "seen": [
     {
       "key": "82416fb114390e1cde9fdd70",
@@ -19572,6 +19572,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T22:45:43.850725Z"
+    },
+    {
+      "key": "dbfbed3381a1f516e315e762",
+      "url": "https://www.dailyfaceoff.com/players/news/sean-durzi/27104",
+      "fingerprint": "5636412f2ce6e658",
+      "title_norm": "sean durzi (nyr) — durzi (lower-body) will return vs. new york on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T23:45:40.022781Z"
+    },
+    {
+      "key": "50a4a9ca140661fb162276b0",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
+      "fingerprint": "6856535471dd0fa5",
+      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower-body) will return vs. new york on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T23:45:40.363358Z"
+    },
+    {
+      "key": "572d24fa3fe9afe901ba2f3a",
+      "url": "https://www.dailyfaceoff.com/players/news/gabriel-perreault/35165",
+      "fingerprint": "23d8601aeb2ae1f4",
+      "title_norm": "gabriel perreault (nyr) — perreault (lower-body) will return vs. new york on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T23:45:40.574060Z"
     }
   ],
   "known_sources": [
