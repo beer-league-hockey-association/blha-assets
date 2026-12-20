@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T21:45:41.621373Z",
+  "updated_at": "2026-12-20T22:00:47.618430Z",
   "seen": [
     {
       "key": "4f0bebff5040c38dad6171b4",
@@ -19542,6 +19542,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-20T21:45:41.554445Z"
+    },
+    {
+      "key": "fb49d063604ee7440ddbd1c1",
+      "url": "https://www.dailyfaceoff.com/players/news/lian-bichsel/36369",
+      "fingerprint": "cc5811d508c6870c",
+      "title_norm": "lian bichsel (dal) — bichsel (lower-body) will return vs. winnipeg on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T22:00:46.809517Z"
+    },
+    {
+      "key": "b6193cc2e861dec42665ffe7",
+      "url": "https://www.dailyfaceoff.com/players/news/cody-glass/2785",
+      "fingerprint": "282eb1ea7855fad6",
+      "title_norm": "cody glass (njd) — glass (lower-body) will return vs. nashville on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T22:00:47.076241Z"
+    },
+    {
+      "key": "048bbaeac589c7efc39e43af",
+      "url": "https://www.dailyfaceoff.com/players/news/nathan-mackinnon/2130",
+      "fingerprint": "79209637000d978a",
+      "title_norm": "nathan mackinnon (col) — mackinnon (lower-body) is expected to return vs. seattle on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T22:00:47.338290Z"
+    },
+    {
+      "key": "5ea9cc8f2db4ca59b213b15e",
+      "url": "https://www.dailyfaceoff.com/players/news/ben-chiarot/1587",
+      "fingerprint": "3da31784f6a50a4d",
+      "title_norm": "ben chiarot (det) — chiarot (undisclosed) is out vs. tampa bay on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T22:00:47.352223Z"
     }
   ],
   "known_sources": [
