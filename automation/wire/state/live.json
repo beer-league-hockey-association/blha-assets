@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T02:00:48.734873Z",
+  "updated_at": "2026-12-20T02:30:42.773161Z",
   "seen": [
-    {
-      "key": "a0e9b512b0c8f37d89547d0a",
-      "url": "https://www.sportsnet.ca/nhl/article/rory-mcilroy-attends-maple-leafs-game-reads-starting-lineup",
-      "fingerprint": "0770ad8ec99f260e",
-      "title_norm": "rory mcilroy attends maple leafs game, reads starting lineup",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T02:30:39.984692Z"
-    },
     {
       "key": "0aa756f0e8ba106e35178eb8",
       "url": "https://www.nhl.com/news/new-york-islanders-winnipeg-jets-game-recap-november-19-2026",
@@ -19672,6 +19662,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T02:00:48.697193Z"
+    },
+    {
+      "key": "f6f6c73bd4df91568b4f505a",
+      "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-nhl-nhlpa-to-negotiate-over-next-years-salary-cap",
+      "fingerprint": "0da27ca2bbb936ed",
+      "title_norm": "saturday headlines: nhl, nhlpa to negotiate over next year's salary cap",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T02:30:42.257509Z"
+    },
+    {
+      "key": "78637816bd70a277aafefc30",
+      "url": "https://www.sportsnet.ca/nhl/article/philadelphia-to-host-2027-nhl-draft",
+      "fingerprint": "aea987fb158240ea",
+      "title_norm": "philadelphia to host 2027 nhl draft",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T02:30:42.732143Z"
     }
   ],
   "known_sources": [
