@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T19:01:14.336852Z",
+  "updated_at": "2026-12-20T19:16:15.298006Z",
   "seen": [
     {
       "key": "161cf7c5877f29cd5d73cb47",
@@ -19542,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T19:01:14.307676Z"
+    },
+    {
+      "key": "ab72106abd7926437e952c22",
+      "url": "https://www.nhl.com/news/alex-ovechkin-gavin-mckenna-set-for-first-nhl-matchup",
+      "fingerprint": "28baa179f20f01a3",
+      "title_norm": "ovechkin, mckenna set to face each other for 1st time",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T19:16:15.225926Z"
     }
   ],
   "known_sources": [
