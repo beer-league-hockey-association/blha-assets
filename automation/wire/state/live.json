@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T20:15:44.491035Z",
+  "updated_at": "2026-12-20T21:01:03.208782Z",
   "seen": [
     {
       "key": "4e1c4cb2e839ced2666b21ae",
@@ -19532,6 +19532,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-20T19:45:46.164175Z"
+    },
+    {
+      "key": "4f8748a8970e77fb8221e77f",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-boston-bruins-game-recap-december-20-2026",
+      "fingerprint": "0e009ff632609029",
+      "title_norm": "cates scores twice, flyers defeat bruins for fifth win in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T21:01:03.104831Z"
     }
   ],
   "known_sources": [
