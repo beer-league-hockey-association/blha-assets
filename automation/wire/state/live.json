@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T07:15:42.842357Z",
+  "updated_at": "2026-12-20T08:00:46.038237Z",
   "seen": [
-    {
-      "key": "5989080da6d72b6257e1c397",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-abandon-winning-form-as-short-lived-streak-comes-to-end",
-      "fingerprint": "f11cbf39a0bb0cef",
-      "title_norm": "canucks abandon winning form as short-lived streak comes to end",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T08:00:38.493757Z"
-    },
     {
       "key": "86fd367fb3140176cdedd085",
       "url": "https://www.sportsnet.ca/nhl/article/morrissey-nets-ot-winner-for-first-goal-of-season-as-jets-beat-islanders",
@@ -19612,6 +19602,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T07:15:42.799473Z"
+    },
+    {
+      "key": "cc1306bb094535fdd2369193",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-veteran-luke-schenn-finding-success-with-honest-physical-game",
+      "fingerprint": "84b2fdfe50c1d500",
+      "title_norm": "canucks veteran luke schenn finding success with honest, physical game",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T08:00:45.975061Z"
     }
   ],
   "known_sources": [
