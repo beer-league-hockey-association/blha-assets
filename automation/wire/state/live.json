@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T22:15:40.411779Z",
+  "updated_at": "2026-12-20T22:30:42.145692Z",
   "seen": [
-    {
-      "key": "50ec12c63e2218ae45ab3fe6",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-look-to-draw-inspiration-from-mcilroys-journey",
-      "fingerprint": "202b7c5713b4a6da",
-      "title_norm": "maple leafs look to draw inspiration from mcilroy's journey",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T22:30:39.724816Z"
-    },
     {
       "key": "b47ca816082255bdcad00345",
       "url": "https://www.sportsnet.ca/nhl/article/nemec-gets-unlikely-assist-from-flames-equipment-manager-ben-dumaine",
@@ -19562,6 +19552,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-20T22:00:47.352223Z"
+    },
+    {
+      "key": "05ec20dba3f9ac8d578eb964",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
+      "fingerprint": "f61c0d647e4cc6db",
+      "title_norm": "logan cooley (uta) — cooley (lower-body) returned to practice on sunday and is expected to play on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T22:30:41.863927Z"
+    },
+    {
+      "key": "1538b49e8946fd02ef17bfed",
+      "url": "https://www.sportsnet.ca/nhl/article/sharks-place-g-askarov-on-ir-recall-comrie-from-ahl",
+      "fingerprint": "4ea49e41f35288d6",
+      "title_norm": "sharks place g askarov on ir, recall comrie from ahl",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T22:30:42.095773Z"
     }
   ],
   "known_sources": [
