@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T04:45:53.178530Z",
+  "updated_at": "2026-12-20T05:00:47.146238Z",
   "seen": [
-    {
-      "key": "d74d2015ab8674fdd774d3b2",
-      "url": "https://www.sportsnet.ca/nhl/article/lane-hutson-leads-canadiens-to-gutsiest-win-of-the-season",
-      "fingerprint": "58d06ea0e90b90f3",
-      "title_norm": "lane hutson leads canadiens to gutsiest win of season",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T05:00:38.383457Z"
-    },
-    {
-      "key": "98208553f1529526410142ea",
-      "url": "https://www.nhl.com/news/anaheim-ducks-colorado-avalanche-game-recap-november-19-2026",
-      "fingerprint": "2b9816fcc8a2d1bc",
-      "title_norm": "wedgewood makes 25 saves, avalanche shutout gauthier, ducks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T05:00:38.629226Z"
-    },
-    {
-      "key": "20e35dee7eeb2a254a2dfe35",
-      "url": "https://www.sportsnet.ca/nhl/article/support-from-flames-says-plenty-of-huberdeaus-reputation",
-      "fingerprint": "742ea6a1beba7cf1",
-      "title_norm": "support from flames says plenty of huberdeau's reputation",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T05:00:38.970508Z"
-    },
     {
       "key": "a8ec83a728b9d362d84815f6",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gain-point-but-fall-to-kings-to-extend-winless-streak",
@@ -19622,6 +19592,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T04:30:41.468797Z"
+    },
+    {
+      "key": "7cd0b7da50f7dad694ea64e1",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-get-early-christmas-miracle-with-ot-win-over-wild",
+      "fingerprint": "bf5d79e9a6596e1a",
+      "title_norm": "canadiens get early christmas miracle with ot win over wild",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T05:00:46.845999Z"
+    },
+    {
+      "key": "3671c26318d27fe7bc7ef2f2",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-devils-beat-bruins-for-12th-win-in-13-games",
+      "fingerprint": "ee87365490e296b4",
+      "title_norm": "nhl roundup: devils beat bruins for 12th win in 13 games",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T05:00:47.119922Z"
     }
   ],
   "known_sources": [
