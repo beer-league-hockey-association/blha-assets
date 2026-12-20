@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T01:30:46.437693Z",
+  "updated_at": "2026-12-20T02:00:48.734873Z",
   "seen": [
     {
       "key": "a0e9b512b0c8f37d89547d0a",
@@ -19662,6 +19662,16 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-20T01:30:46.353262Z"
+    },
+    {
+      "key": "99a67ce92fbdec37dc1f30e5",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-mcdavid-showcases-continued-growth-on-another-milestone-night",
+      "fingerprint": "3bcf9a698f239201",
+      "title_norm": "oilers' mcdavid showcases continued growth on another milestone night",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T02:00:48.697193Z"
     }
   ],
   "known_sources": [
