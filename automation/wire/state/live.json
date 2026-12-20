@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T17:00:57.587551Z",
+  "updated_at": "2026-12-20T17:15:34.299805Z",
   "seen": [
     {
       "key": "1e70d2d25cee5d1798d85bba",
@@ -19582,6 +19582,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T17:00:57.545157Z"
+    },
+    {
+      "key": "6a068039f0430ec22435b2ce",
+      "url": "https://www.dailyfaceoff.com/players/news/mikko-rantanen/2477",
+      "fingerprint": "385d3998f25cd941",
+      "title_norm": "mikko rantanen (dal) — rantanen (hand) is out vs. winnipeg and expected to be out for a while.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T17:15:34.026123Z"
+    },
+    {
+      "key": "b85dc0cb9751a068abf8e16f",
+      "url": "https://thehockeywriters.com/team-finlands-players-to-watch-at-2027-world-juniors",
+      "fingerprint": "db33d99cb7d35db1",
+      "title_norm": "team finland's players to watch at 2027 world juniors",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-20T17:15:34.291464Z"
     }
   ],
   "known_sources": [
