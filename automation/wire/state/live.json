@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T12:46:02.555731Z",
+  "updated_at": "2026-12-20T14:01:27.935588Z",
   "seen": [
     {
       "key": "01f075608197b2c9a7a58394",
@@ -19612,6 +19612,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-20T12:46:02.504062Z"
+    },
+    {
+      "key": "4d31a90c53fa48fdfd64debb",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-20-2026",
+      "fingerprint": "6c4dae585f9ec27d",
+      "title_norm": "on tap: zibanejad chasing rangers milestone at isles",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T14:01:27.860707Z"
     }
   ],
   "known_sources": [
