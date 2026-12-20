@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T01:00:49.172810Z",
+  "updated_at": "2026-12-20T01:30:46.437693Z",
   "seen": [
-    {
-      "key": "fca32f0fd2abc6d62c639904",
-      "url": "https://www.nhl.com/news/connor-mcdavid-leon-draisaitl-works-of-art-at-edmonton-grocery",
-      "fingerprint": "d33b76ad559c6288",
-      "title_norm": "mcdavid, draisaitl are works of art at edmonton grocery",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T01:30:36.232978Z"
-    },
     {
       "key": "a0e9b512b0c8f37d89547d0a",
       "url": "https://www.sportsnet.ca/nhl/article/rory-mcilroy-attends-maple-leafs-game-reads-starting-lineup",
@@ -19662,6 +19652,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T01:00:49.136848Z"
+    },
+    {
+      "key": "a03a4eccbc6da15483df09ca",
+      "url": "https://theahl.com/news/young-roadrunners-contributing-to-hot-start-in-the-desert",
+      "fingerprint": "71498322fcc453c2",
+      "title_norm": "young roadrunners contributing to hot start in the desert",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-20T01:30:46.353262Z"
     }
   ],
   "known_sources": [
