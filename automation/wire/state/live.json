@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T00:30:56.794798Z",
+  "updated_at": "2026-12-20T01:00:49.172810Z",
   "seen": [
-    {
-      "key": "d2b900a66723131bd68cf211",
-      "url": "https://www.sportsnet.ca/nhl/video/matthews-picks-his-spot-on-the-power-play-for-early-maple-leafs-lead",
-      "fingerprint": "ca85728bf515b6a4",
-      "title_norm": "matthews picks his spot on the power play for early maple leafs' lead",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T01:00:35.757536Z"
-    },
     {
       "key": "fca32f0fd2abc6d62c639904",
       "url": "https://www.nhl.com/news/connor-mcdavid-leon-draisaitl-works-of-art-at-edmonton-grocery",
@@ -19662,6 +19652,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T00:00:48.763242Z"
+    },
+    {
+      "key": "a47e86a286f29eb5f2ad0a3e",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/a3906f20-d7c1-41d8-98f0-388baab396aa",
+      "fingerprint": "63de2cd30423c87c",
+      "title_norm": "saturday night hockey on sportsnet: canadiens vs. wild",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T01:00:49.136848Z"
     }
   ],
   "known_sources": [
