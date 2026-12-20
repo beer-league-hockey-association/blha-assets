@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T15:15:42.998308Z",
+  "updated_at": "2026-12-20T16:15:40.094457Z",
   "seen": [
     {
       "key": "fa555fd874e21fbc9b5a8873",
@@ -19642,6 +19642,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-20T15:15:42.930229Z"
+    },
+    {
+      "key": "3699b7bdaf9153207c0f3a41",
+      "url": "https://www.nhl.com/news/ottawa-senators-chicago-blackhawks-nhl-global-series-game-recap-december-20-2026",
+      "fingerprint": "f1016e62251cc217",
+      "title_norm": "senators defeat blackhawks, salvage split at global series germany",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T16:15:39.693127Z"
+    },
+    {
+      "key": "290f13bb1b0fc1b109b45624",
+      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
+      "fingerprint": "68228482d0ade846",
+      "title_norm": "owen tippett (phi) — tippett (undisclosed) will be out vs. pittsburgh on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T16:15:40.049185Z"
     }
   ],
   "known_sources": [
