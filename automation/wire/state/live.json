@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T05:30:48.400830Z",
+  "updated_at": "2026-12-20T06:00:57.748018Z",
   "seen": [
-    {
-      "key": "e4c8923228fd6728ab8689e1",
-      "url": "https://www.nhl.com/news/vancouver-canucks-seattle-kraken-game-recap-november-19-2026",
-      "fingerprint": "b1a5c0f966b65f07",
-      "title_norm": "catton gets 1st nhl hat trick, kraken ease past canucks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T06:00:43.843362Z"
-    },
     {
       "key": "bb1372770bd610d53a5521ae",
       "url": "https://www.sportsnet.ca/nhl/article/drew-doughty-opens-up-about-free-agency-trade-noise-asking-price-injury",
