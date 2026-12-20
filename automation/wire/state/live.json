@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T10:15:45.129948Z",
+  "updated_at": "2026-12-20T12:46:02.555731Z",
   "seen": [
     {
       "key": "01f075608197b2c9a7a58394",
@@ -19602,6 +19602,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-20T08:45:53.456739Z"
+    },
+    {
+      "key": "dd58b0dd548cc38c413b1de4",
+      "url": "https://www.nhl.com/news/former-nhl-goalie-antti-niemi-dies-at-age-43",
+      "fingerprint": "fc769e4847b06862",
+      "title_norm": "niemi dies at 43, goalie won cup with blackhawks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T12:46:02.504062Z"
     }
   ],
   "known_sources": [
