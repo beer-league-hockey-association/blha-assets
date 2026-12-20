@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T03:00:50.080885Z",
+  "updated_at": "2026-12-20T03:15:37.030644Z",
   "seen": [
     {
       "key": "246fb8bcf95333070e9a88da",
@@ -19692,6 +19692,46 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-20T03:00:50.001275Z"
+    },
+    {
+      "key": "e0476892e86f788864ecaf83",
+      "url": "https://www.nhl.com/news/dallas-stars-winnipeg-jets-game-recap-december-19-2026",
+      "fingerprint": "281047e52d137c48",
+      "title_norm": "jets defeat stars for 4th win in past 5 games",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T03:15:35.960626Z"
+    },
+    {
+      "key": "705885011bd4e078425d4822",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-toronto-maple-leafs-game-recap-december-19-2026",
+      "fingerprint": "112c16463555d6b6",
+      "title_norm": "hedman scores first two goals as forward, lightning top sliding maple leafs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T03:15:36.163582Z"
+    },
+    {
+      "key": "5838287aa15168b31dcaba3c",
+      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-canadiens-larkin-buries-ot-winner-against-wild",
+      "fingerprint": "f0d150890a9c0aa2",
+      "title_norm": "gotta see it: canadiens' larkin buries ot winner against wild",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T03:15:36.400457Z"
+    },
+    {
+      "key": "56cfbc54a70ae4e59acf7810",
+      "url": "https://www.sportsnet.ca/nhl/article/hedman-kucherov-each-score-twice-as-maple-leafs-fall-to-lightning",
+      "fingerprint": "320ef14301578dc5",
+      "title_norm": "hedman, kucherov each score twice as maple leafs fall to lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T03:15:36.409253Z"
     }
   ],
   "known_sources": [
