@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T18:00:51.377638Z",
+  "updated_at": "2026-12-20T18:15:37.559247Z",
   "seen": [
     {
       "key": "0853716c61c8a5c3f5295685",
@@ -19562,6 +19562,26 @@
       "source_id": "thw_prospects",
       "tier": 2,
       "seen_at": "2026-12-20T17:15:34.291464Z"
+    },
+    {
+      "key": "b02416b32bc317f2f5df8184",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-20-2026",
+      "fingerprint": "85b6085a56cdbe63",
+      "title_norm": "status report: rantanen placed on ir by stars",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T18:15:37.239000Z"
+    },
+    {
+      "key": "066278b32f15cd8a0fdcad39",
+      "url": "https://www.dailyfaceoff.com/players/news/yaroslav-askarov/33018",
+      "fingerprint": "375387c1a3adc96a",
+      "title_norm": "yaroslav askarov (sjs) — askarov (upper-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T18:15:37.511465Z"
     }
   ],
   "known_sources": [
