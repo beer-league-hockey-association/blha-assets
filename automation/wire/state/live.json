@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T19:16:15.298006Z",
+  "updated_at": "2026-12-20T19:45:46.268710Z",
   "seen": [
-    {
-      "key": "161cf7c5877f29cd5d73cb47",
-      "url": "https://www.dailyfaceoff.com/players/news/bryan-rust/2407",
-      "fingerprint": "220b3c88a6ec0205",
-      "title_norm": "bryan rust (pit) — rust (lower-body) returned to practice in a non-contact jersey on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-20T19:30:45.364319Z"
-    },
-    {
-      "key": "c5dc2528d29ac390ce86f6a0",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-place-g-clay-stevenson-on-waivers",
-      "fingerprint": "7c6b9c69846e88e0",
-      "title_norm": "jets place g clay stevenson on waivers",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T19:30:45.399157Z"
-    },
     {
       "key": "09fda91eb9acb88addfb5c43",
       "url": "https://www.sportsnet.ca/nhl/article/friday-four-sorting-surprising-teams-into-contenders-or-pretenders",
@@ -19552,6 +19532,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-20T19:16:15.225926Z"
+    },
+    {
+      "key": "615a99e84fdeec9f8dd6fdb9",
+      "url": "https://www.nhl.com/news/topic/winter-classic/cale-makar-born-to-play-outside-ready-to-lead-avalanche-at-winter-classic",
+      "fingerprint": "0aac337ce0365b64",
+      "title_norm": "makar born to play outdoors, set for winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T19:45:46.164175Z"
     }
   ],
   "known_sources": [
