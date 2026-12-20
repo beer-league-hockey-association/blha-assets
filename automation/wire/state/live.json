@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T04:15:38.440153Z",
+  "updated_at": "2026-12-20T04:30:41.495751Z",
   "seen": [
     {
       "key": "a783e5a0baa37ed337a77484",
@@ -19622,6 +19622,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T04:00:41.593572Z"
+    },
+    {
+      "key": "655983fd1f4e5085708a6f7c",
+      "url": "https://www.sportsnet.ca/nhl/article/sharks-yaroslav-askarov-exits-vs-canucks-with-apparent-injury",
+      "fingerprint": "091cd42899be8019",
+      "title_norm": "sharks' yaroslav askarov exits vs. canucks with apparent injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T04:30:41.468797Z"
     }
   ],
   "known_sources": [
