@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T06:30:48.456046Z",
+  "updated_at": "2026-12-20T07:15:42.842357Z",
   "seen": [
     {
       "key": "5989080da6d72b6257e1c397",
@@ -19602,6 +19602,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T06:30:48.416475Z"
+    },
+    {
+      "key": "39538ecfeae9d08e44620ce6",
+      "url": "https://www.sportsnet.ca/juniors/article/bill-that-caps-international-students-in-ncaa-passes-u-s-senate",
+      "fingerprint": "0b63b6e71ec6539a",
+      "title_norm": "bill that caps international students in ncaa passes u.s. senate",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T07:15:42.799473Z"
     }
   ],
   "known_sources": [
