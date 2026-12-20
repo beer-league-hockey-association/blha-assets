@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T17:15:34.299805Z",
+  "updated_at": "2026-12-20T17:30:47.022308Z",
   "seen": [
-    {
-      "key": "1e70d2d25cee5d1798d85bba",
-      "url": "https://www.dailyfaceoff.com/players/news/albert-johansson/30661",
-      "fingerprint": "dca8a1a0f6f3f16d",
-      "title_norm": "albert johansson (det) — johansson (undisclosed) will return vs. the islanders on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-20T17:30:39.324716Z"
-    },
-    {
-      "key": "81ce2ee063c1dca1ee6399b1",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-coach-jim-hiller-under-the-microscope-after-winless-streak",
-      "fingerprint": "dce9139ab9068581",
-      "title_norm": "maple leafs coach jim hiller under the microscope after winless streak",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T17:30:39.615191Z"
-    },
     {
       "key": "a5704b5d1c3ebe169fa606bf",
       "url": "https://www.dailyfaceoff.com/players/news/cole-hutson/37137",
