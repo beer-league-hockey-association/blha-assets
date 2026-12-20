@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T23:15:37.853429Z",
+  "updated_at": "2026-12-20T23:30:43.730751Z",
   "seen": [
-    {
-      "key": "a03a642f0b3a956314e37eb5",
-      "url": "https://www.nhl.com/news/max-sasson-traded-to-new-york-rangers-from-vancouver-canucks",
-      "fingerprint": "5a281384bab9b785",
-      "title_norm": "sasson traded to rangers from canucks",
-      "channel": "nhl-transactions",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T23:30:37.882048Z"
-    },
-    {
-      "key": "32cac1823592d0e0363d6f6e",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-trade-max-sasson-to-rangers-for-fourth-round-pick",
-      "fingerprint": "3a71979fe8881b45",
-      "title_norm": "canucks trade max sasson to rangers for fourth-round pick",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T23:30:37.936207Z"
-    },
     {
       "key": "82416fb114390e1cde9fdd70",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-21-2026",
