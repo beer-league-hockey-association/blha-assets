@@ -1,108 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T03:15:37.030644Z",
+  "updated_at": "2026-12-20T03:30:48.043019Z",
   "seen": [
-    {
-      "key": "246fb8bcf95333070e9a88da",
-      "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavids-season-opening-point-streak-ends-at-23-games",
-      "fingerprint": "c97fd079c130489c",
-      "title_norm": "connor mcdavid's season-opening point streak ends at 23 games",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T03:15:40.506056Z"
-    },
-    {
-      "key": "c5258391e2833696e40b0e61",
-      "url": "https://www.nhl.com/news/montreal-canadiens-carolina-hurricanes-game-recap-november-19-2026",
-      "fingerprint": "1e065fa837e55679",
-      "title_norm": "hutson's 2nd of game lifts habs to ot win against canes",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T03:15:40.732873Z"
-    },
-    {
-      "key": "39a5a19096c30e8d98115329",
-      "url": "https://www.nhl.com/news/st-louis-blues-pittsburgh-penguins-game-recap-november-19-2026",
-      "fingerprint": "050efcf8cc7d42d5",
-      "title_norm": "snuggerud scores 2, thomas has 3 assists in blues win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T03:15:40.995006Z"
-    },
-    {
-      "key": "ff4cb8c3891334a1ad7cf2c0",
-      "url": "https://www.nhl.com/news/philadelphia-flyers-ottawa-senators-game-recap-november-19-2026",
-      "fingerprint": "a546f0056e943066",
-      "title_norm": "flyers rally from down 3, stun senators in overtime",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T03:15:41.007251Z"
-    },
-    {
-      "key": "5c35450b932385d5dcac6572",
-      "url": "https://www.nhl.com/news/buffalo-sabres-washington-capitals-game-recap-november-19-2026",
-      "fingerprint": "a63d6ffad3506fb8",
-      "title_norm": "quinn scores twice, sabres defeat capitals to end five-game skid",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T03:15:41.030117Z"
-    },
-    {
-      "key": "b873b437d4f7bebf56ffb02c",
-      "url": "https://www.sportsnet.ca/nhl/article/hutson-strikes-twice-including-ot-winner-as-canadiens-beat-hurricanes",
-      "fingerprint": "adb5671e75c2a540",
-      "title_norm": "hutson strikes twice, including ot winner, as canadiens beat hurricanes",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T03:15:41.078018Z"
-    },
-    {
-      "key": "d285c660435e87be6d344848",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-blow-late-lead-fall-to-flyers-in-ot",
-      "fingerprint": "d6f9a171e8a13308",
-      "title_norm": "senators blow late lead, fall to flyers in ot",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T03:15:41.088089Z"
-    },
-    {
-      "key": "c169c94d9be512d0cb82c457",
-      "url": "https://www.nhl.com/news/los-angeles-kings-toronto-maple-leafs-game-recap-november-19-2026",
-      "fingerprint": "34cb996c0b9c681f",
-      "title_norm": "kings win in shootout, hand leafs 8th straight loss",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T03:30:36.901333Z"
-    },
-    {
-      "key": "521db473ac41ba64d2a8dfe4",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/cea54df3-5550-41be-852a-c6bdf44cce29",
-      "fingerprint": "cb85740dfa27486d",
-      "title_norm": "flames on sportsnet: calgary vs. minnesota",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T03:30:37.141058Z"
-    },
-    {
-      "key": "23d58c88e75d6be107b00b7e",
-      "url": "https://www.sportsnet.ca/nhl/article/sabres-beat-capitals-sending-washington-to-4th-straight-loss",
-      "fingerprint": "631b2d0260465162",
-      "title_norm": "sabres beat capitals, sending washington to fourth straight loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T03:30:37.298135Z"
-    },
     {
       "key": "e156e26dd5f96530bc28d380",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-auston-matthews-fine-despite-weird-fall-in-ot",
@@ -19732,6 +19632,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T03:15:36.409253Z"
+    },
+    {
+      "key": "f4a56393c1e26ca3cfdf9f46",
+      "url": "https://www.nhl.com/news/topic/global-series/drew-commesso-making-most-of-chance-with-chicago-blackhawks-at-global-series-germany",
+      "fingerprint": "4b844b3f14111777",
+      "title_norm": "commesso making most of chance with blackhawks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T03:30:47.959588Z"
     }
   ],
   "known_sources": [
