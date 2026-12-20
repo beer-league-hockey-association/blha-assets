@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T02:30:42.773161Z",
+  "updated_at": "2026-12-20T02:45:42.330569Z",
   "seen": [
     {
       "key": "0aa756f0e8ba106e35178eb8",
@@ -19682,6 +19682,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T02:30:42.732143Z"
+    },
+    {
+      "key": "148491e6b549b43e7fefd404",
+      "url": "https://www.sportsnet.ca/nhl/article/rantanen-skinner-exit-in-jets-stars",
+      "fingerprint": "1bf105a0530988fa",
+      "title_norm": "rantanen, skinner exit in jets-stars",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T02:45:42.277557Z"
     }
   ],
   "known_sources": [
