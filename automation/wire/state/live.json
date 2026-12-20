@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T16:15:40.094457Z",
+  "updated_at": "2026-12-20T16:30:59.611660Z",
   "seen": [
-    {
-      "key": "fa555fd874e21fbc9b5a8873",
-      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
-      "fingerprint": "79c26d11ce031d87",
-      "title_norm": "evgeni malkin (pit) — malkin (upper-body) is considered day-to-day and will not travel with the team this weekend.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-20T16:30:55.301861Z"
-    },
-    {
-      "key": "539d42a04fbaa3f3f3824ee3",
-      "url": "https://www.dailyfaceoff.com/players/news/nicholas-robertson/29254",
-      "fingerprint": "17838d7490e6537f",
-      "title_norm": "nicholas robertson (pit) — robertson (lower-body) has been placed on ir and will be re-evaluated in two weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-20T16:30:55.569266Z"
-    },
     {
       "key": "d177563e8e8710f108b34563",
       "url": "https://www.dailyfaceoff.com/players/news/oliver-bjorkstrand/2603",
