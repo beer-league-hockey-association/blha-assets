@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T17:30:47.022308Z",
+  "updated_at": "2026-12-20T17:45:56.917790Z",
   "seen": [
-    {
-      "key": "a5704b5d1c3ebe169fa606bf",
-      "url": "https://www.dailyfaceoff.com/players/news/cole-hutson/37137",
-      "fingerprint": "8fe2b77285b97523",
-      "title_norm": "cole hutson (wsh) — hutson (maintenance) missed practice on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-20T17:45:41.114623Z"
-    },
     {
       "key": "0c7eacf1193fd40ccabfd619",
       "url": "https://www.sportsnet.ca/nhl/article/rory-mcilroy-sports-psychologist-bob-rotella-meet-with-maple-leafs",
