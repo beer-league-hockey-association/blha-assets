@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T05:00:47.146238Z",
+  "updated_at": "2026-12-20T05:30:48.400830Z",
   "seen": [
-    {
-      "key": "a8ec83a728b9d362d84815f6",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gain-point-but-fall-to-kings-to-extend-winless-streak",
-      "fingerprint": "4837068a5e9b07d6",
-      "title_norm": "maple leafs gain point, but fall to kings to extend winless streak",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-20T05:30:45.253279Z"
-    },
     {
       "key": "e4c8923228fd6728ab8689e1",
       "url": "https://www.nhl.com/news/vancouver-canucks-seattle-kraken-game-recap-november-19-2026",
@@ -19612,6 +19602,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T05:00:47.119922Z"
+    },
+    {
+      "key": "5b90e24c07c2b274febe10f2",
+      "url": "https://www.sportsnet.ca/nhl/article/hildeby-stands-tall-to-win-first-start-vs-maple-leafs-since-trade",
+      "fingerprint": "a073776dd2d1ffcb",
+      "title_norm": "hildeby stands tall to win first start vs. maple leafs since trade",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T05:30:48.343184Z"
     }
   ],
   "known_sources": [
