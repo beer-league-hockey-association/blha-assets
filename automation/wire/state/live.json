@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T18:30:57.904048Z",
+  "updated_at": "2026-12-20T19:01:14.336852Z",
   "seen": [
     {
       "key": "161cf7c5877f29cd5d73cb47",
@@ -19532,6 +19532,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-20T18:15:37.511465Z"
+    },
+    {
+      "key": "444273461f2d8b125f11cc1e",
+      "url": "https://www.sportsnet.ca/nhl/article/stars-place-mikko-rantanen-on-injured-reserve-with-hand-injury",
+      "fingerprint": "92e4affee9ee3527",
+      "title_norm": "stars place mikko rantanen on injured reserve with hand injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T19:01:14.307676Z"
     }
   ],
   "known_sources": [
