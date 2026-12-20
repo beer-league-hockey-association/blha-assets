@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T09:00:55.723710Z",
+  "updated_at": "2026-12-20T10:15:45.129948Z",
   "seen": [
-    {
-      "key": "bfd19d7892656f308fc3909a",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/DEEP-CUTS-5-Under-the-Radar-Fantasy-Hockey-Targets--Under-15-Rostered-e3sn2hs",
-      "fingerprint": "2109ac75014b4893",
-      "title_norm": "deep cuts: 5 under-the-radar fantasy hockey targets | under 15% rostered",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-20T10:15:32.129774Z"
-    },
     {
       "key": "01f075608197b2c9a7a58394",
       "url": "https://www.citizensvoice.com/2026/11/19/hoffmann-penguins-new-ownership-committed-to-organizational-synergy",
