@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T02:45:42.330569Z",
+  "updated_at": "2026-12-20T03:00:50.080885Z",
   "seen": [
-    {
-      "key": "0aa756f0e8ba106e35178eb8",
-      "url": "https://www.nhl.com/news/new-york-islanders-winnipeg-jets-game-recap-november-19-2026",
-      "fingerprint": "866ba604a28460f8",
-      "title_norm": "morrissey's ot goal lifts jets past islanders",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T03:00:37.121016Z"
-    },
     {
       "key": "246fb8bcf95333070e9a88da",
       "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavids-season-opening-point-streak-ends-at-23-games",
@@ -19692,6 +19682,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T02:45:42.277557Z"
+    },
+    {
+      "key": "3498a9bc49b5b5e19c3a7ce5",
+      "url": "https://www.nhl.com/news/st-louis-blues-washington-capitals-game-recap-december-19-2026",
+      "fingerprint": "6d3660bfa358cdac",
+      "title_norm": "holloway scores late in third period, lifts blues past capitals",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-20T03:00:50.001275Z"
     }
   ],
   "known_sources": [
