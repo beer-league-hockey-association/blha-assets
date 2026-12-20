@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-19T23:45:41.808954Z",
+  "updated_at": "2026-12-20T00:00:48.810611Z",
   "seen": [
-    {
-      "key": "68e5f27736d299410e6b8f49",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-19-2026",
-      "fingerprint": "420e84b9d1b52004",
-      "title_norm": "on tap: stone can set golden knights' points record",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T00:00:45.025966Z"
-    },
     {
       "key": "4cb9aad9dadd974f0360116a",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/445a1244-a26f-4e6a-8247-4dd3cc3c6d98",
@@ -19662,6 +19652,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-19T23:45:41.760348Z"
+    },
+    {
+      "key": "9c7fdcd74a0118a727da3c9f",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/8ed8f51f-f957-4134-bca6-a0c6b182c345",
+      "fingerprint": "9b60733a2fce6bc8",
+      "title_norm": "saturday night hockey on sportsnet: maple leafs vs. lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T00:00:48.205966Z"
+    },
+    {
+      "key": "9865ecb52bef27bb32843251",
+      "url": "https://www.sportsnet.ca/nhl/article/tkachuks-ties-to-flames-fading-but-fond-memories-remain",
+      "fingerprint": "4f3c13a8ce4ba00d",
+      "title_norm": "tkachuk's ties to flames fading, but fond memories remain",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T00:00:48.584366Z"
+    },
+    {
+      "key": "2adf66134a5a6732f487ac6f",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/808713c3-d907-45e6-a4c1-818bfe8ead41",
+      "fingerprint": "5434c29867d66454",
+      "title_norm": "saturday night hockey on sportsnet: jets vs. stars",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T00:00:48.763242Z"
     }
   ],
   "known_sources": [
