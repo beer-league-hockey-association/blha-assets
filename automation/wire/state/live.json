@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T21:01:03.208782Z",
+  "updated_at": "2026-12-20T21:15:44.974646Z",
   "seen": [
     {
       "key": "4e1c4cb2e839ced2666b21ae",
@@ -19542,6 +19542,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-20T21:01:03.104831Z"
+    },
+    {
+      "key": "b7522c5c3372ada08e01bbf2",
+      "url": "https://www.dailyfaceoff.com/players/news/nathan-mackinnon/2130",
+      "fingerprint": "fb52496c90834f33",
+      "title_norm": "nathan mackinnon (col) — mackinnon (lower-body) has been activated off ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T21:15:44.668576Z"
+    },
+    {
+      "key": "f05540f82a99f6ebeb2ea54a",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
+      "fingerprint": "547cb85dda49319d",
+      "title_norm": "logan cooley (uta) — cooley (lower-body) returned to practice on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T21:15:44.897384Z"
     }
   ],
   "known_sources": [
