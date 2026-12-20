@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T21:30:46.717119Z",
+  "updated_at": "2026-12-20T21:45:41.621373Z",
   "seen": [
     {
       "key": "4f0bebff5040c38dad6171b4",
@@ -19522,6 +19522,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-20T21:15:44.897384Z"
+    },
+    {
+      "key": "af216e6e78960fabbe9f6e11",
+      "url": "https://www.dailyfaceoff.com/players/news/cody-glass/2785",
+      "fingerprint": "9be35a169a4bc037",
+      "title_norm": "cody glass (njd) — glass (lower-body) has been activated off ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T21:45:41.287714Z"
+    },
+    {
+      "key": "a13e20972eb87d91a9dbeb71",
+      "url": "https://www.dailyfaceoff.com/players/news/nico-daws/29186",
+      "fingerprint": "8d38fe5fea4eef5b",
+      "title_norm": "nico daws (wpg) — daws (illness) is out vs. dallas on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T21:45:41.554445Z"
     }
   ],
   "known_sources": [
