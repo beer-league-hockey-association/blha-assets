@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T14:46:03.496156Z",
+  "updated_at": "2026-12-20T15:00:47.275947Z",
   "seen": [
     {
       "key": "fa555fd874e21fbc9b5a8873",
@@ -19622,6 +19622,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-20T14:46:03.437315Z"
+    },
+    {
+      "key": "bd1eba1c22f0748eb8937fd4",
+      "url": "https://www.sportsnet.ca/nhl/article/former-stanley-cup-winning-goaltender-antti-niemi-passes-away-at-43",
+      "fingerprint": "2b0adf05576b3e41",
+      "title_norm": "former stanley cup-winning goaltender antti niemi passes away at 43",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T15:00:47.233530Z"
     }
   ],
   "known_sources": [
