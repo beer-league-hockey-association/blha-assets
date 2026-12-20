@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T15:00:47.275947Z",
+  "updated_at": "2026-12-20T15:15:42.998308Z",
   "seen": [
     {
       "key": "fa555fd874e21fbc9b5a8873",
@@ -19632,6 +19632,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T15:00:47.233530Z"
+    },
+    {
+      "key": "bc949fbd753de7e0f723899a",
+      "url": "https://www.dailyfaceoff.com/players/news/jason-zucker/1898",
+      "fingerprint": "66d37430e2aaae6d",
+      "title_norm": "jason zucker (buf) — zucker is week-to-week with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T15:15:42.930229Z"
     }
   ],
   "known_sources": [
