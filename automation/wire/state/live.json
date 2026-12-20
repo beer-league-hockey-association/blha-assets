@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T22:30:42.145692Z",
+  "updated_at": "2026-12-20T22:45:43.883758Z",
   "seen": [
     {
       "key": "b47ca816082255bdcad00345",
@@ -19572,6 +19572,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-20T22:30:42.095773Z"
+    },
+    {
+      "key": "988eae57595dcd111f5ddbe4",
+      "url": "https://www.dailyfaceoff.com/players/news/mitchell-chaffee/32923",
+      "fingerprint": "59a48ba948f323a0",
+      "title_norm": "mitchell chaffee (nyi) — chaffee (lower-body) is out vs. new york on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T22:45:42.815976Z"
+    },
+    {
+      "key": "59128520fcdd58883c6a06f7",
+      "url": "https://www.dailyfaceoff.com/players/news/bo-horvat/2141",
+      "fingerprint": "eb62dd0d66d8901d",
+      "title_norm": "bo horvat (nyi) — horvat (lower-body) is out vs. new york on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-20T22:45:43.542994Z"
+    },
+    {
+      "key": "833cf7c160a98661d1cf8918",
+      "url": "https://www.sportsnet.ca/nhl/article/nathan-mackinnon-returns-to-avalanche-lineup-ahead-of-schedule",
+      "fingerprint": "9cc2ba53909d8f4e",
+      "title_norm": "nathan mackinnon returns to avalanche lineup ahead of schedule",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-20T22:45:43.850725Z"
     }
   ],
   "known_sources": [
