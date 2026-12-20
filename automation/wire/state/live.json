@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T22:00:47.618430Z",
+  "updated_at": "2026-12-20T22:15:40.411779Z",
   "seen": [
-    {
-      "key": "4f0bebff5040c38dad6171b4",
-      "url": "https://www.nhl.com/news/utah-stadium-rice-eccles-perfect-setting-for-winter-classic-between-avalanche-mammoth",
-      "fingerprint": "3549443041ea1acb",
-      "title_norm": "utah stadium perfect setting for winter classic",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-20T22:15:36.046535Z"
-    },
-    {
-      "key": "ddfb51ad7b735d5d51ffb601",
-      "url": "https://theahl.com/news/monsters-acquire-mayhew",
-      "fingerprint": "f353da1e0c10020d",
-      "title_norm": "monsters acquire mayhew",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-20T22:15:36.289125Z"
-    },
     {
       "key": "50ec12c63e2218ae45ab3fe6",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-look-to-draw-inspiration-from-mcilroys-journey",
