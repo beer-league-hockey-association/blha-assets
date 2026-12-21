@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T04:45:57.956467Z",
+  "updated_at": "2026-12-21T05:00:50.206210Z",
   "seen": [
     {
       "key": "32b367a8c34490423e62accf",
@@ -19732,6 +19732,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T04:30:42.113491Z"
+    },
+    {
+      "key": "6f825c3023aad5b1b6223e1f",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-schaefer-scores-in-ot-islanders-rally-to-edge-rangers",
+      "fingerprint": "597f45e01c5a58ff",
+      "title_norm": "nhl roundup: schaefer scores in ot, islanders rally to edge rangers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T05:00:50.153496Z"
     }
   ],
   "known_sources": [
