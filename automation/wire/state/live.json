@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T18:00:57.745373Z",
+  "updated_at": "2026-12-21T18:16:06.619043Z",
   "seen": [
-    {
-      "key": "3d5d3fbaf4a9aabd41ba9b04",
-      "url": "https://www.dailyfaceoff.com/players/news/trevor-moore/2878",
-      "fingerprint": "4c001247351df578",
-      "title_norm": "trevor moore (lak) — moore (undisclosed) skated on saturday but is not expected to play in ottawa.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T18:15:37.980391Z"
-    },
-    {
-      "key": "24b587e3dbbbabf2e6430ee8",
-      "url": "https://www.dailyfaceoff.com/players/news/artemi-panarin/2519",
-      "fingerprint": "67a553c25622acf7",
-      "title_norm": "artemi panarin (lak) — panarin (personal) skated on saturday but is not expected to play in ottawa.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T18:15:38.266429Z"
-    },
     {
       "key": "ceab817c835309360c7c177f",
       "url": "https://www.dailyfaceoff.com/players/news/conor-geekie/31505",
@@ -19752,6 +19732,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T17:45:58.522399Z"
+    },
+    {
+      "key": "957a6cf934a6fbee4c95c293",
+      "url": "https://www.nhl.com/news/postava-beniers-dahlin-named-nhl-3-stars-of-week-december-21-2026",
+      "fingerprint": "11cd259ae2569192",
+      "title_norm": "postava, beniers, dahlin named 3 stars of week",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T18:16:05.994166Z"
+    },
+    {
+      "key": "58842e6da72576a6deafbef2",
+      "url": "https://theahl.com/news/mcging-ahl-player-week",
+      "fingerprint": "38c76201c798d417",
+      "title_norm": "penguins' mcging named ahl player of the week",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-21T18:16:06.250850Z"
+    },
+    {
+      "key": "401b75727ce6808092ed1b32",
+      "url": "https://www.sportsnet.ca/nhl/article/how-the-protect-college-sports-act-could-wildly-impact-ncaa-chl-nhl",
+      "fingerprint": "5f58ad7e331f852b",
+      "title_norm": "how the protect college sports act could wildly impact ncaa, chl, nhl",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T18:16:06.559373Z"
     }
   ],
   "known_sources": [
