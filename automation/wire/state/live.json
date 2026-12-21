@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T21:30:57.686661Z",
+  "updated_at": "2026-12-21T21:45:42.754266Z",
   "seen": [
     {
       "key": "5a4cb7d5f5b9dbf7ca561262",
@@ -19732,6 +19732,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-21T21:30:57.618422Z"
+    },
+    {
+      "key": "c3eeed25ea0647083d84b279",
+      "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-recap-december-21-2026",
+      "fingerprint": "4a36516060238ef4",
+      "title_norm": "thompson makes 24 saves, capitals shut out maple leafs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T21:45:42.659675Z"
     }
   ],
   "known_sources": [
