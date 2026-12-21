@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T05:00:50.206210Z",
+  "updated_at": "2026-12-21T10:00:49.074947Z",
   "seen": [
     {
       "key": "32b367a8c34490423e62accf",
@@ -19742,6 +19742,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T05:00:50.153496Z"
+    },
+    {
+      "key": "d552d4eea47ce4d4358dcd60",
+      "url": "https://www.sportsnet.ca/nhl/article/mackinnon-scores-twice-in-return-from-injury-as-avalanche-beat-kraken-in-ot",
+      "fingerprint": "b28a65f3a25c8bf8",
+      "title_norm": "mackinnon scores twice in return from injury as avalanche beat kraken in ot",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T10:00:48.827747Z"
+    },
+    {
+      "key": "341624e08c888168c5aed887",
+      "url": "https://www.sportsnet.ca/nhl/video/avalanches-mackinnon-snipes-it-past-grubauer-in-return-from-injury",
+      "fingerprint": "64e9a04ebd6557e7",
+      "title_norm": "avalanche's mackinnon snipes it past grubauer in return from injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T10:00:49.044309Z"
     }
   ],
   "known_sources": [
