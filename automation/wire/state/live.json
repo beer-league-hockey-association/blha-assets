@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T16:30:48.637515Z",
+  "updated_at": "2026-12-21T16:45:42.888580Z",
   "seen": [
-    {
-      "key": "be156863bd07b02daf835b08",
-      "url": "https://www.dailyfaceoff.com/players/news/elias-salomonsson/36380",
-      "fingerprint": "761299f9ff70e22c",
-      "title_norm": "elias salomonsson (wpg) — salomonsson (personal) will be a game-time decision on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T16:45:34.277664Z"
-    },
     {
       "key": "8c8941f9e79bb60126433e51",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-21-2026",
