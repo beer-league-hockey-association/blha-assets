@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T02:45:52.106652Z",
+  "updated_at": "2026-12-21T03:01:00.484040Z",
   "seen": [
-    {
-      "key": "ed653c86b64763cd1ca8efb4",
-      "url": "https://www.sportsnet.ca/hockey/article/line-brawl-breaks-out-between-michigan-michigan-state",
-      "fingerprint": "493c213b81401159",
-      "title_norm": "line brawl breaks out between michigan, michigan state",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T02:45:55.125901Z"
-    },
     {
       "key": "e20c6b8e67de6f6159d90249",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-20-2026",
@@ -19672,6 +19662,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T02:45:52.077831Z"
+    },
+    {
+      "key": "40c6cef364561aba067bc1b4",
+      "url": "https://www.nhl.com/news/new-york-islanders-ilya-sorokin-injury-update-december-20-2026",
+      "fingerprint": "0d171af6503e5790",
+      "title_norm": "sorokin leaves game for islanders with undisclosed injury",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T03:01:00.114063Z"
+    },
+    {
+      "key": "e8d772d49be99b77dfdc8618",
+      "url": "https://www.nhl.com/news/nashville-predators-new-jersey-devils-game-recap-december-20-2026",
+      "fingerprint": "81a18f0e43740344",
+      "title_norm": "predators rally past devils with two goals in third period",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T03:01:00.414564Z"
     }
   ],
   "known_sources": [
