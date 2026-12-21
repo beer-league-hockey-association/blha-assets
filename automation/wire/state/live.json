@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T13:45:48.373308Z",
+  "updated_at": "2026-12-21T14:16:04.588555Z",
   "seen": [
     {
       "key": "1c695aacb4df0d11b3d30776",
@@ -19782,6 +19782,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T13:45:48.311452Z"
+    },
+    {
+      "key": "7f9380bce26011380df91680",
+      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/our-ice-our-state",
+      "fingerprint": "c718b4162fb3a7c6",
+      "title_norm": "32 thoughts podcast: what proposed college player cap could mean",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T14:16:04.553617Z"
     }
   ],
   "known_sources": [
