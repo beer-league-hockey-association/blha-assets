@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T01:15:45.837139Z",
+  "updated_at": "2026-12-21T02:00:51.671352Z",
   "seen": [
-    {
-      "key": "127472605d2ce9fd58b7b912",
-      "url": "https://www.nhl.com/news/flames-jonathan-huberdeau-touched-by-support-in-return-to-ice",
-      "fingerprint": "020a73d96d7e75fe",
-      "title_norm": "huberdeau 'touched' by flames support in return to ice",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-21T02:00:41.050578Z"
-    },
     {
       "key": "ed653c86b64763cd1ca8efb4",
       "url": "https://www.sportsnet.ca/hockey/article/line-brawl-breaks-out-between-michigan-michigan-state",
@@ -19652,6 +19642,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T01:15:45.805495Z"
+    },
+    {
+      "key": "e9c66a3f134cc6449458ccf6",
+      "url": "https://www.nhl.com/news/los-angeles-kings-buffalo-sabres-game-recap-december-20-2026",
+      "fingerprint": "f5e542041284079c",
+      "title_norm": "benson has 3 points, sabres top kings, win 5th straight",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T02:00:51.266227Z"
+    },
+    {
+      "key": "e53f6b43c2686651850f6833",
+      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-oilers-mcdavid-circles-net-before-setting-up-draisaitl",
+      "fingerprint": "a37fd8399bb22b55",
+      "title_norm": "gotta see it: oilers' mcdavid circles net before setting up draisaitl",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T02:00:51.614885Z"
     }
   ],
   "known_sources": [
