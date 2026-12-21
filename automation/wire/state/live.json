@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T12:16:04.047470Z",
+  "updated_at": "2026-12-21T13:31:02.794888Z",
   "seen": [
-    {
-      "key": "a06dd9c320018963e65e7e78",
-      "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-how-should-maple-leafs-handle-gavin-mckenna",
-      "fingerprint": "b4ad5aa4aa45e76d",
-      "title_norm": "quick shifts: how should maple leafs handle gavin mckenna?",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T13:30:44.168597Z"
-    },
     {
       "key": "1c695aacb4df0d11b3d30776",
       "url": "https://www.dailyfaceoff.com/players/news/kirill-marchenko/29119",
@@ -19772,6 +19762,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T12:16:04.019839Z"
+    },
+    {
+      "key": "2ea7ed394c554552d3726873",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-notebook-st-louis-finding-balance-between-accountability-trust",
+      "fingerprint": "0ed21467ea340a72",
+      "title_norm": "canadiens notebook: st. louis finding balance between accountability, trust",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T13:31:02.765974Z"
     }
   ],
   "known_sources": [
