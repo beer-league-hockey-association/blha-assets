@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T22:45:38.006044Z",
+  "updated_at": "2026-12-21T23:00:56.046835Z",
   "seen": [
-    {
-      "key": "012e1d35136b05612c708181",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-get-reality-check-in-loss-to-defending-champion-hurricanes",
-      "fingerprint": "18d54ff8397a9984",
-      "title_norm": "oilers get reality check in loss to defending champion hurricanes",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T22:45:38.339930Z"
-    },
-    {
-      "key": "278aa14c4706e5995e1f5c5b",
-      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-kaiser-ejected-for-hit-that-injures-flames-pospisil",
-      "fingerprint": "c973ba5989238b5c",
-      "title_norm": "blackhawks' kaiser ejected for hit that injures flames' pospisil",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T23:00:44.539658Z"
-    },
     {
       "key": "95b7cccc230d4df308b077f7",
       "url": "https://theahl.com/news/gustavsson-joins-iowa-as-he-works-towards-nhl-return",
