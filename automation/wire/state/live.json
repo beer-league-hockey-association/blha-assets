@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T17:15:48.553995Z",
+  "updated_at": "2026-12-21T17:45:58.551184Z",
   "seen": [
     {
       "key": "6fda593c9e9cd5a23c30c7ab",
@@ -19732,6 +19732,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T17:15:48.501275Z"
+    },
+    {
+      "key": "2eaaf9fb638195124b1e7469",
+      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
+      "fingerprint": "4bc00b5a07d9c251",
+      "title_norm": "evgeni malkin (pit) — malkin (undisclosed) was a full participant in practice on monday but is still considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T17:45:58.183819Z"
+    },
+    {
+      "key": "77f2c009779e52c48d0637d4",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-buchnevich/2673",
+      "fingerprint": "af40255db569e1a4",
+      "title_norm": "pavel buchnevich (stl) — buchnevich (lower-body) will return in florida on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T17:45:58.488582Z"
+    },
+    {
+      "key": "49f7cfcc496b6f437cd705a3",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-sign-morgan-barron-to-seven-year-31-5-million-extension",
+      "fingerprint": "006ed80e8867e037",
+      "title_norm": "jets sign morgan barron to seven-year, $31.5-million extension",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T17:45:58.522399Z"
     }
   ],
   "known_sources": [
