@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T18:41:49.741361Z",
+  "updated_at": "2026-12-21T19:00:49.974289Z",
   "seen": [
-    {
-      "key": "ceab817c835309360c7c177f",
-      "url": "https://www.dailyfaceoff.com/players/news/conor-geekie/31505",
-      "fingerprint": "fce2df0a6fc0cee5",
-      "title_norm": "conor geekie (tbl) — geekie is out indefinitely with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T18:45:36.484996Z"
-    },
-    {
-      "key": "66a99e9bb7ce2610f143c7af",
-      "url": "https://www.dailyfaceoff.com/players/news/beckett-sennecke/36637",
-      "fingerprint": "d0d442263102e24a",
-      "title_norm": "beckett sennecke (ana) — the ducks have placed beckett sennecke (upper-body) on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T18:45:37.479927Z"
-    },
-    {
-      "key": "140669865b5d0d9c6354a3a5",
-      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
-      "fingerprint": "2121333850178687",
-      "title_norm": "quinn hughes (min) — hughes (upper-body) will miss the final two games of the wild's road-trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T18:45:37.727844Z"
-    },
-    {
-      "key": "b4a6ae8830361fa628cf0c1d",
-      "url": "https://www.sportsnet.ca/nhl/article/wilds-quinn-hughes-out-against-canucks",
-      "fingerprint": "6a1cd087a6a2ccfe",
-      "title_norm": "wild's quinn hughes out against canucks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T19:00:44.899046Z"
-    },
     {
       "key": "140ced83184a64c0a0732691",
       "url": "https://www.dailyfaceoff.com/players/news/yakov-trenin/3775",
@@ -19782,6 +19742,26 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-21T18:41:49.701552Z"
+    },
+    {
+      "key": "a14c3f93fdfe5701f01dd403",
+      "url": "https://www.dailyfaceoff.com/players/news/yaroslav-askarov/33018",
+      "fingerprint": "86ef070c2deb1431",
+      "title_norm": "yaroslav askarov (sjs) — askarov (hand) is out week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T19:00:49.677562Z"
+    },
+    {
+      "key": "1704096f88c66b8b7b24aa20",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/afd71d32-cc16-4d82-9ae0-87fc2b140e5a",
+      "fingerprint": "26a0ad442a23d59e",
+      "title_norm": "maple leafs on sportsnet: toronto vs. washington",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T19:00:49.920597Z"
     }
   ],
   "known_sources": [
