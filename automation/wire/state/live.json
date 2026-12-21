@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T21:45:42.754266Z",
+  "updated_at": "2026-12-21T22:00:51.728780Z",
   "seen": [
     {
       "key": "5a4cb7d5f5b9dbf7ca561262",
@@ -19742,6 +19742,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-21T21:45:42.659675Z"
+    },
+    {
+      "key": "f3a843ca794af2057ec14f2b",
+      "url": "https://www.dailyfaceoff.com/players/news/dan-vladar/3831",
+      "fingerprint": "583f1952505c815e",
+      "title_norm": "dan vladar (phi) — vladar (lower-body) will travel with philadelphia on their road trip after christmas.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T22:00:50.290568Z"
+    },
+    {
+      "key": "635f29f0ebdf4d2abb469f36",
+      "url": "https://www.dailyfaceoff.com/players/news/matvey-michkov/33997",
+      "fingerprint": "a56eb18d4a4fb520",
+      "title_norm": "matvei michkov (phi) — michkov (upper-body) is out vs. columbus on monday and considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T22:00:51.472651Z"
+    },
+    {
+      "key": "4785c52684f4924436f2421a",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-shut-out-by-capitals-in-final-home-game-before-christmas",
+      "fingerprint": "250d39f05c01c583",
+      "title_norm": "maple leafs shut out by capitals in final home game before christmas",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T22:00:51.684664Z"
     }
   ],
   "known_sources": [
