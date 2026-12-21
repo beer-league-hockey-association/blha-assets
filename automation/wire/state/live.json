@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T18:16:06.619043Z",
+  "updated_at": "2026-12-21T18:30:46.341203Z",
   "seen": [
     {
       "key": "ceab817c835309360c7c177f",
@@ -19762,6 +19762,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T18:16:06.559373Z"
+    },
+    {
+      "key": "f22859acfb69e5883b67bc4b",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-arena-to-be-world-leader-and-on-time-latest-scotia-place-update",
+      "fingerprint": "42e96df94487a604",
+      "title_norm": "flames' arena to be world leader, and on time: latest scotia place update",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T18:30:46.287009Z"
     }
   ],
   "known_sources": [
