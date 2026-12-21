@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T10:15:44.377805Z",
+  "updated_at": "2026-12-21T10:30:47.421472Z",
   "seen": [
     {
       "key": "a06dd9c320018963e65e7e78",
@@ -19752,6 +19752,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T10:00:49.044309Z"
+    },
+    {
+      "key": "880c49275b86c9ac87aef104",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/The-Biggest-Fantasy-Hockey-Surprises-of-2026-27-So-Far--Breakouts--Busts--Preseason-Whiffs-e3umupo",
+      "fingerprint": "525c088aa036785d",
+      "title_norm": "the biggest fantasy hockey surprises of 2026-27 so far | breakouts, busts & preseason whiffs",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-21T10:30:47.375696Z"
     }
   ],
   "known_sources": [
