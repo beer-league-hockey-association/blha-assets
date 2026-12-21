@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T00:00:52.216531Z",
+  "updated_at": "2026-12-21T00:15:47.759909Z",
   "seen": [
-    {
-      "key": "82416fb114390e1cde9fdd70",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-21-2026",
-      "fingerprint": "bbd5a1463202d9ec",
-      "title_norm": "nhl on tap: white-hot wild eye 6th straight victory",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-21T00:15:32.977895Z"
-    },
     {
       "key": "127472605d2ce9fd58b7b912",
       "url": "https://www.nhl.com/news/flames-jonathan-huberdeau-touched-by-support-in-return-to-ice",
