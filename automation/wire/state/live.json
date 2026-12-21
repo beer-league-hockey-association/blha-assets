@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T16:15:46.494514Z",
+  "updated_at": "2026-12-21T16:30:48.637515Z",
   "seen": [
-    {
-      "key": "e5df7223cd43a6834b3c3242",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-defenceman-david-reinbacher-draws-in-against-flyers",
-      "fingerprint": "524727d5446c5f96",
-      "title_norm": "canadiens defenceman david reinbacher draws in against flyers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T16:30:37.325403Z"
-    },
-    {
-      "key": "4744efd9cd86b91f524746f9",
-      "url": "https://www.dailyfaceoff.com/players/news/nick-cousins/1893",
-      "fingerprint": "944444d4f75babe1",
-      "title_norm": "nick cousins (ott) — cousins (upper-body) will be back in the senators lineup on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T16:30:37.571610Z"
-    },
-    {
-      "key": "8534df29d095c837eb24d46a",
-      "url": "https://www.sportsnet.ca/nhl/article/nick-cousins-returning-to-senators-lineup-against-kings",
-      "fingerprint": "9fd2f89ad23a9379",
-      "title_norm": "nick cousins returning to senators lineup against kings",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T16:30:37.826286Z"
-    },
     {
       "key": "be156863bd07b02daf835b08",
       "url": "https://www.dailyfaceoff.com/players/news/elias-salomonsson/36380",
