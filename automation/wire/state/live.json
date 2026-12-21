@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T18:30:46.341203Z",
+  "updated_at": "2026-12-21T18:41:49.741361Z",
   "seen": [
     {
       "key": "ceab817c835309360c7c177f",
@@ -19772,6 +19772,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T18:30:46.287009Z"
+    },
+    {
+      "key": "03aaeb698b50e16819ce3e92",
+      "url": "https://dobberprospects.com/2026/12/21/december-shl-report",
+      "fingerprint": "364a769eb6e16efb",
+      "title_norm": "december shl report:",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-21T18:41:49.701552Z"
     }
   ],
   "known_sources": [
