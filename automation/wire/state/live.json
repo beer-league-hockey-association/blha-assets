@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T19:15:45.975906Z",
+  "updated_at": "2026-12-21T19:45:36.447292Z",
   "seen": [
-    {
-      "key": "140ced83184a64c0a0732691",
-      "url": "https://www.dailyfaceoff.com/players/news/yakov-trenin/3775",
-      "fingerprint": "56e30a5f29a9b1b2",
-      "title_norm": "yakov trenin (min) — trenin (personal) will be back in the wild lineup on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T19:30:46.678942Z"
-    },
-    {
-      "key": "14874fc0dcdbe78704db52b6",
-      "url": "https://www.nhl.com/news/blue-jackets-matthew-knies-expects-emotional-return-to-toronto-after-trade-from-maple-leafs",
-      "fingerprint": "8222e239db5868ab",
-      "title_norm": "knies expects emotional return to toronto with jackets",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-21T19:30:47.069314Z"
-    },
-    {
-      "key": "fb9aefb109a120b6f0b52dcb",
-      "url": "https://www.sportsnet.ca/nhl/article/ducks-place-sennecke-on-injured-reserve-recall-myatovic",
-      "fingerprint": "0d7079fed34d7423",
-      "title_norm": "ducks place sennecke on injured reserve, recall myatovic",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T19:45:35.639339Z"
-    },
     {
       "key": "b375e4572c5bd27d284f027e",
       "url": "https://theahl.com/news/capitals-get-stevenson-back",
@@ -19812,6 +19782,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-21T19:15:45.883451Z"
+    },
+    {
+      "key": "51143e5dd93b744df0e9c014",
+      "url": "https://theahl.com/news/wranglers-carry-winning-ways-into-christmas-break",
+      "fingerprint": "612733b234bca778",
+      "title_norm": "wranglers carry winning ways into christmas break",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-21T19:45:35.964647Z"
+    },
+    {
+      "key": "f93e8d52dcd50f0154149d72",
+      "url": "https://www.dailyfaceoff.com/players/news/bo-horvat/2141",
+      "fingerprint": "f3dccc31f6cfb6aa",
+      "title_norm": "bo horvat (nyi) — horvat (lower-body) has been placed on ir and is expected to miss the next 4-6 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T19:45:36.394238Z"
     }
   ],
   "known_sources": [
