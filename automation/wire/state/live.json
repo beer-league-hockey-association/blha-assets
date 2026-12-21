@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T20:00:44.805404Z",
+  "updated_at": "2026-12-21T20:16:11.246904Z",
   "seen": [
-    {
-      "key": "b375e4572c5bd27d284f027e",
-      "url": "https://theahl.com/news/capitals-get-stevenson-back",
-      "fingerprint": "4be83880547d1bdc",
-      "title_norm": "capitals get stevenson back",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-21T20:15:40.934006Z"
-    },
     {
       "key": "648081baf08aea3ac27781be",
       "url": "https://www.dailyfaceoff.com/players/news/nathan-mackinnon/2130",
