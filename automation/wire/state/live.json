@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T22:00:51.728780Z",
+  "updated_at": "2026-12-21T22:15:43.838518Z",
   "seen": [
-    {
-      "key": "5a4cb7d5f5b9dbf7ca561262",
-      "url": "https://www.sportsnet.ca/nhl/article/hurricanes-surge-past-oilers-for-victory",
-      "fingerprint": "cbfcf5cc409ab415",
-      "title_norm": "hurricanes surge past oilers for victory",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T22:15:40.425639Z"
-    },
     {
       "key": "36cdf167d0697b695dae57e0",
       "url": "https://www.dailyfaceoff.com/players/news/ryan-o-reilly/362",
@@ -19772,6 +19762,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T22:00:51.684664Z"
+    },
+    {
+      "key": "1f1c3d6950e19b76d36d82c2",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-william-nylander-benched-for-third-period-vs-capitals",
+      "fingerprint": "66e61a44a9ababcb",
+      "title_norm": "maple leafs' william nylander benched for third period vs. capitals",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T22:15:43.319986Z"
+    },
+    {
+      "key": "d462e50971b78ac9e5a3d957",
+      "url": "https://www.sportsnet.ca/nhl/video/nylander-benching-new-low-for-the-maple-leafs-star",
+      "fingerprint": "e41c6a9b8cafa84e",
+      "title_norm": "nylander benching new low for the maple leafs' star",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T22:15:43.528438Z"
+    },
+    {
+      "key": "e09a1841007b746e61f94416",
+      "url": "https://www.sportsnet.ca/juniors/article/boston-college-suspends-mens-hockey-team-after-hazing-investigation",
+      "fingerprint": "4f0c734299f52d9e",
+      "title_norm": "boston college suspends men's hockey team after hazing investigation",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T22:15:43.788637Z"
     }
   ],
   "known_sources": [
