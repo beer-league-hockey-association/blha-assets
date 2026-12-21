@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T03:45:41.359659Z",
+  "updated_at": "2026-12-21T04:15:35.760041Z",
   "seen": [
     {
       "key": "e20c6b8e67de6f6159d90249",
@@ -19722,6 +19722,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-21T03:45:41.294189Z"
+    },
+    {
+      "key": "682c7f5c20220bc3ac5ee529",
+      "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026",
+      "fingerprint": "12d7886b99b7ff07",
+      "title_norm": "mackinnon scores twice in return, avalanche rally past kraken for ot win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T04:15:35.703256Z"
     }
   ],
   "known_sources": [
