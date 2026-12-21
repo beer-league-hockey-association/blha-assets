@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T16:45:42.888580Z",
+  "updated_at": "2026-12-21T17:01:02.338933Z",
   "seen": [
-    {
-      "key": "8c8941f9e79bb60126433e51",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-21-2026",
-      "fingerprint": "37221f3465d2670c",
-      "title_norm": "status report: bjorkstrand, smits out 2-3 months",
-      "channel": "breaking-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-21T17:00:40.083692Z"
-    },
     {
       "key": "da4f19f9afaea01597fceed8",
       "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
@@ -19722,6 +19712,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T16:15:46.451585Z"
+    },
+    {
+      "key": "18206f4ad9dd4437264f70fb",
+      "url": "https://audioboom.com/posts/8996986",
+      "fingerprint": "7061df077e2bf085",
+      "title_norm": "trophy races; week 13 pickups",
+      "channel": "media",
+      "source_id": "pod_nhl_fantasy_on_ice",
+      "tier": 2,
+      "seen_at": "2026-12-21T17:01:02.331248Z"
     }
   ],
   "known_sources": [
