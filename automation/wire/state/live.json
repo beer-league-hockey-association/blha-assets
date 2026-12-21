@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T15:16:04.102293Z",
+  "updated_at": "2026-12-21T15:45:39.553062Z",
   "seen": [
-    {
-      "key": "bc7fe9ca4fe81132d6af63bb",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-upgrade-injured-marchenko-blankenburg-to-day-to-day",
-      "fingerprint": "171e1d6dd43ffe8b",
-      "title_norm": "maple leafs upgrade injured marchenko, blankenburg to day-to-day",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T15:45:32.050354Z"
-    },
     {
       "key": "f8823e7a0561eef09f1678c7",
       "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
