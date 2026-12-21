@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T10:30:47.421472Z",
+  "updated_at": "2026-12-21T12:16:04.047470Z",
   "seen": [
     {
       "key": "a06dd9c320018963e65e7e78",
@@ -19762,6 +19762,16 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-21T10:30:47.375696Z"
+    },
+    {
+      "key": "28b0893aae1c112ac51e6e06",
+      "url": "https://www.sportsnet.ca/nhl/article/islanders-captain-bo-horvat-out-four-to-six-weeks-with-lower-body-injury",
+      "fingerprint": "12b0a26c4490470e",
+      "title_norm": "islanders captain bo horvat out four to six weeks with lower-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T12:16:04.019839Z"
     }
   ],
   "known_sources": [
