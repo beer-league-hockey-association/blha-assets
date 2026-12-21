@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T02:00:51.671352Z",
+  "updated_at": "2026-12-21T02:45:52.106652Z",
   "seen": [
     {
       "key": "ed653c86b64763cd1ca8efb4",
@@ -19662,6 +19662,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T02:00:51.614885Z"
+    },
+    {
+      "key": "a4237689d6149291f2227933",
+      "url": "https://www.sportsnet.ca/nhl/article/islanders-ilya-sorokin-exits-vs-rangers",
+      "fingerprint": "8bc67f562ea83d3e",
+      "title_norm": "islanders' ilya sorokin exits vs. rangers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T02:45:52.077831Z"
     }
   ],
   "known_sources": [
