@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T22:15:43.838518Z",
+  "updated_at": "2026-12-21T22:45:38.006044Z",
   "seen": [
-    {
-      "key": "36cdf167d0697b695dae57e0",
-      "url": "https://www.dailyfaceoff.com/players/news/ryan-o-reilly/362",
-      "fingerprint": "5cd5d54637cf8a55",
-      "title_norm": "ryan o'reilly (nsh) — o'reilly (undisclosed) is on the ice for warmups and is expected to play saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T22:45:36.008538Z"
-    },
     {
       "key": "012e1d35136b05612c708181",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-get-reality-check-in-loss-to-defending-champion-hurricanes",
