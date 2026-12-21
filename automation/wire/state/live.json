@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T19:45:36.447292Z",
+  "updated_at": "2026-12-21T20:00:44.805404Z",
   "seen": [
     {
       "key": "b375e4572c5bd27d284f027e",
@@ -19802,6 +19802,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-21T19:45:36.394238Z"
+    },
+    {
+      "key": "21f5a3e0079fb4a56a01a667",
+      "url": "https://www.sportsnet.ca/nhl/article/rangers-abhor-missed-calls-in-loss-to-islanders-file-complaint-with-bettman",
+      "fingerprint": "71fec873d93dfc65",
+      "title_norm": "rangers 'abhor' missed calls in loss to islanders, file complaint to bettman",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T20:00:44.777213Z"
     }
   ],
   "known_sources": [
