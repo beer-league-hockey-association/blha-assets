@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T10:00:49.074947Z",
+  "updated_at": "2026-12-21T10:15:44.377805Z",
   "seen": [
-    {
-      "key": "32b367a8c34490423e62accf",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-9-Waiver-Wire-A-Streaming-Nightmare----Crossing-the-Streams-e3sp668",
-      "fingerprint": "ca9de0586a40c0b9",
-      "title_norm": "week 9 waiver wire: a streaming nightmare?! | crossing the streams",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-21T10:15:34.064715Z"
-    },
     {
       "key": "a06dd9c320018963e65e7e78",
       "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-how-should-maple-leafs-handle-gavin-mckenna",
