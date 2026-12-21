@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T19:00:49.974289Z",
+  "updated_at": "2026-12-21T19:15:45.975906Z",
   "seen": [
     {
       "key": "140ced83184a64c0a0732691",
@@ -19762,6 +19762,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T19:00:49.920597Z"
+    },
+    {
+      "key": "954b5bf730c858af10797a26",
+      "url": "https://www.nhl.com/news/morgan-barron-signs-seven-year-contract-with-winnipeg-jets",
+      "fingerprint": "b30e3d12d8390f0b",
+      "title_norm": "barron signs 7-year, $31.5 million contract with jets",
+      "channel": "nhl-transactions",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T19:15:43.555300Z"
+    },
+    {
+      "key": "87cce2d8d411cc9c37f25e46",
+      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-december-21-2026",
+      "fingerprint": "c5efa0d6f621a996",
+      "title_norm": "nhl nationally televised games for this week",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T19:15:43.828662Z"
+    },
+    {
+      "key": "735a979053fb402be2e79a3b",
+      "url": "https://www.dailyfaceoff.com/players/news/chris-kreider/1926",
+      "fingerprint": "6b9da2f38e5cdf57",
+      "title_norm": "chris kreider (mtl) — kreider (lower-body) is an option vs. columbus on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T19:15:44.116401Z"
+    },
+    {
+      "key": "d367d115fbcdabd6f3316c9a",
+      "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
+      "fingerprint": "da4750da07cfde94",
+      "title_norm": "sean monahan (cbj) — monahan (undisclosed) is expected to play in philadelphia on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T19:15:45.691767Z"
+    },
+    {
+      "key": "8e46ff5834df98db9cada426",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fantilli/33179",
+      "fingerprint": "34bb896191887cc8",
+      "title_norm": "adam fantilli (cbj) — fantilli (undisclosed) is expected to play in philadelphia on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T19:15:45.883451Z"
     }
   ],
   "known_sources": [
