@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T13:31:02.794888Z",
+  "updated_at": "2026-12-21T13:45:48.373308Z",
   "seen": [
     {
       "key": "1c695aacb4df0d11b3d30776",
@@ -19772,6 +19772,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T13:31:02.765974Z"
+    },
+    {
+      "key": "4fe6910a6fb69f009a3ba547",
+      "url": "https://www.sportsnet.ca/nhl/article/how-maple-leafs-duhaime-found-his-role-hes-worked-his-way-up-the-hard-way",
+      "fingerprint": "ba6f733c3eb3c7fd",
+      "title_norm": "how maple leafs' duhaime found his role: 'he's worked his way up the hard way'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T13:45:48.311452Z"
     }
   ],
   "known_sources": [
