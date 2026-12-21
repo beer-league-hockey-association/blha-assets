@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T04:30:42.162064Z",
+  "updated_at": "2026-12-21T04:45:57.956467Z",
   "seen": [
-    {
-      "key": "e20c6b8e67de6f6159d90249",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-20-2026",
-      "fingerprint": "facb721ef7c651c5",
-      "title_norm": "status report: malkin out for penguins on saturday",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-21T04:45:36.850913Z"
-    },
     {
       "key": "32b367a8c34490423e62accf",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-9-Waiver-Wire-A-Streaming-Nightmare----Crossing-the-Streams-e3sp668",
