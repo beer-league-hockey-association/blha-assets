@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T23:45:40.639708Z",
+  "updated_at": "2026-12-21T00:00:52.216531Z",
   "seen": [
     {
       "key": "82416fb114390e1cde9fdd70",
@@ -19602,6 +19602,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-20T23:45:40.574060Z"
+    },
+    {
+      "key": "83b254ec418931ffceaf4bcf",
+      "url": "https://www.dailyfaceoff.com/players/news/mitchell-chaffee/32923",
+      "fingerprint": "4f0ecac78de32008",
+      "title_norm": "mitchell chaffee (nyi) — chaffee is out for 1-2 weeks with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T00:00:51.571381Z"
+    },
+    {
+      "key": "ebd7b9d52371e653884d34ef",
+      "url": "https://www.dailyfaceoff.com/players/news/bo-horvat/2141",
+      "fingerprint": "1499a62bdd6f6055",
+      "title_norm": "bo horvat (nyi) — horvat (lower-body) is out for the next 4-6 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T00:00:51.802296Z"
+    },
+    {
+      "key": "2bf30e9dadbcc7e4a151250b",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/5828f6da-bfc4-4728-8419-6c5158e1c733",
+      "fingerprint": "7dd8814a57e02665",
+      "title_norm": "oilers on sportsnet: edmonton vs. anaheim",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T00:00:52.165574Z"
     }
   ],
   "known_sources": [
