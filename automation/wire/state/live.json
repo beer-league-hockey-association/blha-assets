@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T00:15:47.759909Z",
+  "updated_at": "2026-12-21T01:15:45.837139Z",
   "seen": [
     {
       "key": "127472605d2ce9fd58b7b912",
@@ -19622,6 +19622,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T00:00:52.165574Z"
+    },
+    {
+      "key": "55752c4fd4ea782a1277ef07",
+      "url": "https://www.nhl.com/news/dallas-stars-winnipeg-jets-game-recap-december-20-2026",
+      "fingerprint": "b07b603c072c5489",
+      "title_norm": "benn scores twice, stars defeat jets to end skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T01:15:45.320097Z"
+    },
+    {
+      "key": "de0ce3978c52a1c52703857f",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-detroit-red-wings-game-recap-december-20-2026",
+      "fingerprint": "394b6b21c7626849",
+      "title_norm": "edvinsson's 1st of season helps wings top bolts",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T01:15:45.576879Z"
+    },
+    {
+      "key": "db9afcca1c489007c8262b7c",
+      "url": "https://www.sportsnet.ca/nhl/article/benn-helps-stars-snap-three-game-skid-with-win-over-jets",
+      "fingerprint": "29dcaf1111f425ab",
+      "title_norm": "benn helps stars snap three-game skid with win over jets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T01:15:45.805495Z"
     }
   ],
   "known_sources": [
