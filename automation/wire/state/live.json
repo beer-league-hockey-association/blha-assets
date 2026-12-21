@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T03:15:39.073379Z",
+  "updated_at": "2026-12-21T03:45:41.359659Z",
   "seen": [
     {
       "key": "e20c6b8e67de6f6159d90249",
@@ -19712,6 +19712,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T03:15:39.026201Z"
+    },
+    {
+      "key": "7dc5023e130f3180bd0034ee",
+      "url": "https://www.dailyfaceoff.com/players/news/ilya-sorokin/25264",
+      "fingerprint": "82f34efe1939b7b5",
+      "title_norm": "ilya sorokin (nyi) — sorokin (undisclosed) left sunday's game vs. new york and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T03:45:41.294189Z"
     }
   ],
   "known_sources": [
