@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T04:15:35.760041Z",
+  "updated_at": "2026-12-21T04:30:42.162064Z",
   "seen": [
     {
       "key": "e20c6b8e67de6f6159d90249",
@@ -19732,6 +19732,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-21T04:15:35.703256Z"
+    },
+    {
+      "key": "6f9b992e138530f224b68274",
+      "url": "https://www.sportsnet.ca/nhl/article/oh-what-fun-oilers-roll-into-christmas-break-as-league-leaders",
+      "fingerprint": "921f28c998cfbe3d",
+      "title_norm": "oh, what fun: oilers roll into christmas break as league leaders",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T04:30:42.113491Z"
     }
   ],
   "known_sources": [
