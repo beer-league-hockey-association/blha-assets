@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T14:16:04.588555Z",
+  "updated_at": "2026-12-21T15:16:04.102293Z",
   "seen": [
-    {
-      "key": "1c695aacb4df0d11b3d30776",
-      "url": "https://www.dailyfaceoff.com/players/news/kirill-marchenko/29119",
-      "fingerprint": "4b74bd7aa3fed769",
-      "title_norm": "kirill marchenko (tor) — marchenko (lower-body) has been upgraded to day-to-day; will skate in a non-contact jersey on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T15:15:41.709930Z"
-    },
-    {
-      "key": "f628270bb0778f5c2cf4e376",
-      "url": "https://www.nhl.com/news/nhl-shop-holiday-gift-guide-2026",
-      "fingerprint": "02c8155a4d6dd159",
-      "title_norm": "nhl, nhlshop.com holiday gift guide",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-21T15:15:41.978595Z"
-    },
-    {
-      "key": "b4725f8b9832094e7e85724d",
-      "url": "https://www.dailyfaceoff.com/players/news/brad-marchand/124",
-      "fingerprint": "7975ca98038d51c7",
-      "title_norm": "brad marchand (fla) — marchand (knee) will not play saturday vs. the sabres.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T15:15:42.239465Z"
-    },
-    {
-      "key": "6e3530214f301a20e805ff5c",
-      "url": "https://www.dailyfaceoff.com/players/news/aleksander-barkov/2132",
-      "fingerprint": "690f8820ec86552e",
-      "title_norm": "aleksander barkov (fla) — barkov (knee) will not play saturday vs. the sabres.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T15:15:44.922037Z"
-    },
     {
       "key": "bc7fe9ca4fe81132d6af63bb",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-upgrade-injured-marchenko-blankenburg-to-day-to-day",
@@ -19792,6 +19752,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T14:16:04.553617Z"
+    },
+    {
+      "key": "e5cd8463a48cff3dc4bc1f91",
+      "url": "https://www.nhl.com/news/tim-stutzle-put-senators-first-at-nhl-global-series-germany",
+      "fingerprint": "d6cb1cb096c38540",
+      "title_norm": "stutzle put sens 1st all week in native germany",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T15:16:02.931353Z"
+    },
+    {
+      "key": "e399e604a4a34f49803c7dc6",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-poehling/2792",
+      "fingerprint": "21bfb3b7dfcfba5e",
+      "title_norm": "ryan poehling (ana) — poehling (upper-body) left sunday's game vs. edmonton and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T15:16:03.209935Z"
+    },
+    {
+      "key": "03f72cae9db998771d2340f3",
+      "url": "https://www.dailyfaceoff.com/players/news/jiri-kulich/36381",
+      "fingerprint": "db4e32d7d201eee4",
+      "title_norm": "jiri kulich (buf) — kulich (lower-body) is unsure if he will be available vs. pittsburgh on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T15:16:03.515773Z"
+    },
+    {
+      "key": "bcd328e5aacd317f8cf230fa",
+      "url": "https://www.dailyfaceoff.com/players/news/sean-monahan/2138",
+      "fingerprint": "4b943979168f31fe",
+      "title_norm": "sean monahan (cbj) — it is unclear whether monahan (undisclosed) will play vs. philadelphia on monday after travelling with the club.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T15:16:03.768218Z"
+    },
+    {
+      "key": "81eca244155f3959a175eac6",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fantilli/33179",
+      "fingerprint": "0d83379340f8ec5d",
+      "title_norm": "adam fantilli (cbj) — fantilli (undisclosed) is travelling but it's unclear if he'll play vs. philadelphia on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T15:16:03.789357Z"
     }
   ],
   "known_sources": [
