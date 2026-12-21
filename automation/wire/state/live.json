@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T17:01:02.338933Z",
+  "updated_at": "2026-12-21T17:15:48.553995Z",
   "seen": [
-    {
-      "key": "da4f19f9afaea01597fceed8",
-      "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
-      "fingerprint": "a24be9436bb9e294",
-      "title_norm": "ryan pulock (nyi) — pulock (upper-body) will not play saturday in detroit.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-21T17:15:33.944437Z"
-    },
-    {
-      "key": "27f6d90fbb838062e21690f4",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-scratch-oliver-ekman-larsson-against-blue-jackets",
-      "fingerprint": "b604f5f10f148cf1",
-      "title_norm": "maple leafs scratch oliver ekman-larsson against blue jackets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T17:15:34.217136Z"
-    },
-    {
-      "key": "6b5e83f96a94b93513843f54",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-place-gallagher-on-ir-recall-mueller-quillan-tolopilo-from-ahl",
-      "fingerprint": "2bf3efd7a31c0a24",
-      "title_norm": "canucks place gallagher on ir, recall mueller, quillan, tolopilo from ahl",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-21T17:15:34.457584Z"
-    },
     {
       "key": "6fda593c9e9cd5a23c30c7ab",
       "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
@@ -19722,6 +19692,46 @@
       "source_id": "pod_nhl_fantasy_on_ice",
       "tier": 2,
       "seen_at": "2026-12-21T17:01:02.331248Z"
+    },
+    {
+      "key": "eee616431404bc4732daebc9",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-21-2026",
+      "fingerprint": "32ce2a6aa217d5c0",
+      "title_norm": "status report: cooley expected back for utah tonight",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-21T17:15:47.440762Z"
+    },
+    {
+      "key": "03c34779785affb552f11b04",
+      "url": "https://www.dailyfaceoff.com/players/news/ben-chiarot/1587",
+      "fingerprint": "3607681cee5c86ba",
+      "title_norm": "ben chiarot (det) — chiarot (upper-body) is questionable to return vs. toronto on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T17:15:47.720111Z"
+    },
+    {
+      "key": "6166a2300dfbc722b2503566",
+      "url": "https://www.dailyfaceoff.com/players/news/dakota-joshua/25020",
+      "fingerprint": "226f97c874226500",
+      "title_norm": "dakota joshua (tor) — joshua (illness) will draw back into the lineup vs. washington on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-21T17:15:48.198697Z"
+    },
+    {
+      "key": "3e33077ed5956e5d447008f0",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-dakota-joshua-returns-for-matinee-vs-capitals-bobrovsky-to-start",
+      "fingerprint": "323f7699da3523d5",
+      "title_norm": "maple leafs' dakota joshua returns for matinee vs. capitals, bobrovsky to start",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-21T17:15:48.501275Z"
     }
   ],
   "known_sources": [
