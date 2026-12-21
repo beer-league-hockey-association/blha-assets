@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T23:00:56.046835Z",
+  "updated_at": "2026-12-21T23:15:45.816954Z",
   "seen": [
-    {
-      "key": "95b7cccc230d4df308b077f7",
-      "url": "https://theahl.com/news/gustavsson-joins-iowa-as-he-works-towards-nhl-return",
-      "fingerprint": "7a92020e715a6cae",
-      "title_norm": "gustavsson joins iowa as he works towards nhl return",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-21T23:15:33.595576Z"
-    },
     {
       "key": "19ea9d299a1994ba8c42e984",
       "url": "https://www.nhl.com/news/topic/short-shifts/taylor-halls-wife-sons-congratulate-forward-on-1000-nhl-games",
