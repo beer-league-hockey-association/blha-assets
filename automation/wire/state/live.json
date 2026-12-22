@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T18:00:47.825259Z",
+  "updated_at": "2026-12-22T18:15:50.221598Z",
   "seen": [
     {
       "key": "119f8d0c071502997e37670d",
@@ -19602,6 +19602,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-22T18:00:47.723369Z"
+    },
+    {
+      "key": "192a329d6b1e5a1b05811a12",
+      "url": "https://www.sportsnet.ca/nhl/article/how-lightnings-victor-hedman-is-faring-after-switch-to-forward",
+      "fingerprint": "99ec52100b10a551",
+      "title_norm": "how lightning's victor hedman is faring after switch to forward",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T18:15:49.923046Z"
+    },
+    {
+      "key": "bd241f18f794795f103403d4",
+      "url": "https://www.sportsnet.ca/nhl/video/maple-leafs-hiller-on-what-it-will-take-to-get-offence-going-again",
+      "fingerprint": "6c0d2d0ae58b8997",
+      "title_norm": "maple leafs' hiller on what it will take to get offence going again",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T18:15:50.167218Z"
     }
   ],
   "known_sources": [
