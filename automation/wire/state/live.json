@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T02:16:00.271605Z",
+  "updated_at": "2026-12-22T02:30:42.836805Z",
   "seen": [
-    {
-      "key": "c8b824ac744113abbd908a8c",
-      "url": "https://www.buffalohockeybeat.com/sabres-prospect-radim-mrtka-ahls-youngest-player-settled-in-rochester-and-developing-with-amerks",
-      "fingerprint": "897a9eb57d8fce00",
-      "title_norm": "ahl's youngest player, mrtka settling in with amerks",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-22T02:30:35.945082Z"
-    },
-    {
-      "key": "62c4f499c8435543d63586ad",
-      "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-clearing-up-maple-leafs-first-round-pick",
-      "fingerprint": "b36a057fd8cef8d7",
-      "title_norm": "saturday headlines: clearing up maple leafs' first-round pick",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T02:30:36.214556Z"
-    },
     {
       "key": "710352760bbe5385b6bf19c8",
       "url": "https://www.sportsnet.ca/nhl/article/red-wings-adjusting-ask-for-dylan-larkin",
