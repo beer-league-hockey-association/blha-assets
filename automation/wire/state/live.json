@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T20:45:43.477706Z",
+  "updated_at": "2026-12-22T21:16:22.682711Z",
   "seen": [
-    {
-      "key": "519b2077ed941539d487e550",
-      "url": "https://www.sportsnet.ca/nhl/article/bussi-makes-25-saves-to-help-hurricanes-down-rangers",
-      "fingerprint": "264c73e7b84309c0",
-      "title_norm": "bussi makes 25 saves to help hurricanes down rangers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T21:15:43.026287Z"
-    },
     {
       "key": "ae417e403fe05f060e29ce5c",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/b0ab1fe8-972b-42f3-9137-e71f244a6e28",
