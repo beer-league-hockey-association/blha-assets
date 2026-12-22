@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T05:00:42.957137Z",
+  "updated_at": "2026-12-22T05:15:47.688055Z",
   "seen": [
-    {
-      "key": "b92cf8293c05c8116e390218",
-      "url": "https://www.nhl.com/news/anaheim-ducks-utah-mammoth-game-recap-november-21-2026",
-      "fingerprint": "1431e011dde66815",
-      "title_norm": "cossa makes 29 saves, mammoth hold off ducks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T05:00:46.137781Z"
-    },
-    {
-      "key": "e18945bb4a1805572e0c0ce7",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-lose-to-blue-jackets-extend-winless-skid",
-      "fingerprint": "5e11c870ff6f238a",
-      "title_norm": "maple leafs lose to blue jackets, extend winless skid",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T05:00:46.472509Z"
-    },
-    {
-      "key": "e7f11bb5023363738dbb2cf5",
-      "url": "https://www.sportsnet.ca/nhl/article/fowler-shows-hes-human-as-canadiens-fall-to-flyers-in-final-minute",
-      "fingerprint": "41eefb4438ed3d55",
-      "title_norm": "fowler shows he's human as canadiens fall to flyers in final minute",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T05:00:46.780653Z"
-    },
     {
       "key": "8a974e12f50e99dec023b30b",
       "url": "https://www.sportsnet.ca/nhl/article/fans-frustrated-as-maple-leaf-losses-mount",
@@ -19582,6 +19552,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T05:00:42.912634Z"
+    },
+    {
+      "key": "33cbf92c7468b88b86a6d91f",
+      "url": "https://www.nhl.com/news/cutter-gauthier-put-in-work-to-become-elite-goal-scorer-for-ducks",
+      "fingerprint": "00722040ccb7bb4f",
+      "title_norm": "gauthier put in work to become elite goal-scorer",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T05:15:47.075737Z"
+    },
+    {
+      "key": "446d090ad9a775e1ce41261a",
+      "url": "https://www.nhl.com/news/utah-mammoth-vancouver-canucks-game-recap-december-21-2026",
+      "fingerprint": "aacf11122e386174",
+      "title_norm": "merilainen makes 31 saves, canucks top mammoth",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T05:15:47.303803Z"
+    },
+    {
+      "key": "5442f78bfdd034797734cd3c",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/landon-dupont-dima-zhilkin-among-top-2027-nhl-draft-prospects-to-watch-at-world-juniors",
+      "fingerprint": "3efc9170d610d802",
+      "title_norm": "top 2027 nhl draft prospects to watch at wjc",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T05:15:47.575269Z"
     }
   ],
   "known_sources": [
