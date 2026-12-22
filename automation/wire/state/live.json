@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T06:45:46.105628Z",
+  "updated_at": "2026-12-22T07:00:46.696920Z",
   "seen": [
-    {
-      "key": "8a7f3a1c6a6edeef7b5df28d",
-      "url": "https://www.nhl.com/news/minnesota-wild-vancouver-canucks-game-recap-november-21-2026",
-      "fingerprint": "5c08024d99e18ff1",
-      "title_norm": "rossi scores twice, helps canucks rally for shootout win against wild",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T06:45:47.698074Z"
-    },
-    {
-      "key": "f887959e7ff34afd6bd26223",
-      "url": "https://www.sportsnet.ca/nhl/article/debrusk-lifts-resilient-canucks-over-wild-with-shootout-winner",
-      "fingerprint": "6c7a966883bc7f1b",
-      "title_norm": "debrusk lifts resilient canucks over wild with shootout winner",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T06:45:47.897415Z"
-    },
     {
       "key": "043584c32b0c19eec6b2f4c3",
       "url": "https://www.sportsnet.ca/nhl/article/rossi-buium-help-take-down-former-team-in-canucks-gritty-win-over-wild",
@@ -19562,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T06:45:46.054434Z"
+    },
+    {
+      "key": "6fd2bb9caa19d2592f9fb76f",
+      "url": "https://www.sportsnet.ca/nhl/article/rare-home-win-lifts-canucks-spirits-heading-into-holiday-break",
+      "fingerprint": "da23060e0f6028d0",
+      "title_norm": "rare home win lifts canucks' spirits heading into holiday break",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T07:00:46.661759Z"
     }
   ],
   "known_sources": [
