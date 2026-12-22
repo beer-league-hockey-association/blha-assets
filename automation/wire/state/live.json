@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T19:15:51.919207Z",
+  "updated_at": "2026-12-22T19:45:46.680473Z",
   "seen": [
-    {
-      "key": "68efc0402f59a33f325ea27e",
-      "url": "https://www.dailyfaceoff.com/players/news/artemi-panarin/2519",
-      "fingerprint": "5b20deb016688fd8",
-      "title_norm": "artemi panarin (lak) — panarin (personal) will \"most likely\" play monday in montreal.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-22T19:45:46.290884Z"
-    },
-    {
-      "key": "f2991de291b0700bafd3ddd4",
-      "url": "https://www.sportsnet.ca/nhl/article/panthers-place-reinhardt-on-waivers-with-barkov-nearing-return",
-      "fingerprint": "526c1c1102897b88",
-      "title_norm": "panthers place reinhardt on waivers with barkov nearing return",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T19:45:46.357473Z"
-    },
     {
       "key": "d87524dc92597c90e54930c7",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-22-2026",
