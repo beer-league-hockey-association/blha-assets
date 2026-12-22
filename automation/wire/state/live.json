@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T16:01:13.511211Z",
+  "updated_at": "2026-12-22T16:16:08.635636Z",
   "seen": [
     {
       "key": "ad27ca9688c2d4c8e9d1ff7f",
@@ -19472,6 +19472,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-22T15:45:35.368099Z"
+    },
+    {
+      "key": "f9a989dca80b3ce1a718a466",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv",
+      "fingerprint": "3936305fbd14a74f",
+      "title_norm": "2027 world junior championship schedule, tv",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T16:16:08.208878Z"
+    },
+    {
+      "key": "e2ef2bdc7572d8296dc4d9b2",
+      "url": "https://www.dailyfaceoff.com/players/news/ben-chiarot/1587",
+      "fingerprint": "3f102a71565b5a20",
+      "title_norm": "ben chiarot (det) — chiarot (upper-body) is out vs. toronto on tuesday and considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T16:16:08.571119Z"
     }
   ],
   "known_sources": [
