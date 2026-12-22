@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T15:14:30.246968Z",
+  "updated_at": "2026-12-22T15:30:45.643436Z",
   "seen": [
-    {
-      "key": "b2f3b5549f61fae7a1b93292",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-loan-brett-berard-david-reinbacher-to-ahl",
-      "fingerprint": "5e770c9f64119303",
-      "title_norm": "canadiens loan brett berard, david reinbacher to ahl",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T15:30:36.664181Z"
-    },
-    {
-      "key": "c7cf8d295422c467fefe5215",
-      "url": "https://www.dailyfaceoff.com/players/news/connor-bedard/33531",
-      "fingerprint": "44f95fb427edcdc1",
-      "title_norm": "connor bedard (chi) — the blackhawks have placed connor bedard (shoulder surgery) on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-22T15:30:36.982578Z"
-    },
     {
       "key": "ad73fb2215d655e1e77f8fbe",
       "url": "https://www.nytimes.com/athletic/7801971/2026/11/22/david-reinbachers-canadiens-flyers-development",
