@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T04:46:01.926885Z",
+  "updated_at": "2026-12-22T05:00:42.957137Z",
   "seen": [
     {
       "key": "b92cf8293c05c8116e390218",
@@ -19572,6 +19572,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T03:45:44.923208Z"
+    },
+    {
+      "key": "d2e12ff33d5bb1d9ab138a41",
+      "url": "https://www.sportsnet.ca/nhl/article/rossi-registers-two-points-as-canucks-beat-mammoth",
+      "fingerprint": "45d7e5ba6eb0e6d0",
+      "title_norm": "rossi registers two points as canucks beat mammoth",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T05:00:42.912634Z"
     }
   ],
   "known_sources": [
