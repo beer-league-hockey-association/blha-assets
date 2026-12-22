@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T07:00:46.696920Z",
+  "updated_at": "2026-12-22T07:45:55.806609Z",
   "seen": [
-    {
-      "key": "043584c32b0c19eec6b2f4c3",
-      "url": "https://www.sportsnet.ca/nhl/article/rossi-buium-help-take-down-former-team-in-canucks-gritty-win-over-wild",
-      "fingerprint": "b6f4b3d1d87f5db2",
-      "title_norm": "rossi, buium help take down former team in canucks' gritty win over wild",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T07:45:32.355666Z"
-    },
     {
       "key": "9da8795e24e782550b5046cb",
       "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-november-21-2026",
