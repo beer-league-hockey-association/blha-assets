@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T06:00:49.410173Z",
+  "updated_at": "2026-12-22T06:15:40.638764Z",
   "seen": [
-    {
-      "key": "5adcdba35f402b4f21e78397",
-      "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-recap-november-21-2026",
-      "fingerprint": "eebf59b16cf4eedd",
-      "title_norm": "celebrini, stenberg power sharks past kraken",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T06:15:34.799155Z"
-    },
     {
       "key": "8a7f3a1c6a6edeef7b5df28d",
       "url": "https://www.nhl.com/news/minnesota-wild-vancouver-canucks-game-recap-november-21-2026",
