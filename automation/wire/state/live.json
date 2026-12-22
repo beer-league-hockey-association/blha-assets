@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T03:15:43.859909Z",
+  "updated_at": "2026-12-22T03:30:45.940408Z",
   "seen": [
-    {
-      "key": "4f34b0a29c4d51d0e0b03cb6",
-      "url": "https://www.nhl.com/news/columbus-blue-jackets-toronto-maple-leafs-game-recap-november-21-2026",
-      "fingerprint": "be55a21ae5e20002",
-      "title_norm": "jackets score 2 late, send leafs to 9th loss in row",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T03:15:47.387430Z"
-    },
-    {
-      "key": "616bf842aca57f4a9d01907d",
-      "url": "https://www.nhl.com/news/philadelphia-flyers-montreal-canadiens-game-recap-november-21-2026",
-      "fingerprint": "2c982e9e06cebf9f",
-      "title_norm": "cates breaks tie with 31 seconds left, flyers recover",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T03:15:47.611728Z"
-    },
-    {
-      "key": "8ea155995b51d4dac3460f3e",
-      "url": "https://www.nhl.com/news/los-angeles-kings-ottawa-senators-game-recap-november-21-2026",
-      "fingerprint": "cc1960363d8888d5",
-      "title_norm": "stutzle has three points, senators pull away from kings in third period",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T03:15:47.958549Z"
-    },
-    {
-      "key": "ba3921be301df8bc4ef954f5",
-      "url": "https://www.nhl.com/news/washington-capitals-boston-bruins-game-recap-november-21-2026",
-      "fingerprint": "8411e4e12406afbc",
-      "title_norm": "elias lindholm scores four goals, bruins hold off slumping capitals",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T03:30:41.033522Z"
-    },
     {
       "key": "560a99f357727a518317cb9f",
       "url": "https://www.nhl.com/news/vegas-golden-knights-winnipeg-jets-game-recap-november-21-2026",
@@ -19622,6 +19582,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T03:15:43.811813Z"
+    },
+    {
+      "key": "05a01fa3efda6a321c9b6802",
+      "url": "https://www.nhl.com/news/st-louis-blues-florida-panthers-game-recap-december-21-2026",
+      "fingerprint": "02373e28afcc60f8",
+      "title_norm": "mcmichael breaks tie late, blues outlast panthers in back-and-forth game",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T03:30:45.844938Z"
     }
   ],
   "known_sources": [
