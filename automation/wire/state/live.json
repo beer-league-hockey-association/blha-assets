@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T02:00:59.831122Z",
+  "updated_at": "2026-12-22T02:16:00.271605Z",
   "seen": [
-    {
-      "key": "45e45a3387469a6534a27794",
-      "url": "https://www.nhl.com/news/buffalo-sabres-florida-panthers-game-recap-november-21-2026",
-      "fingerprint": "40905af4cab70363",
-      "title_norm": "bennett gets hat trick, assist to power panthers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T02:15:38.457007Z"
-    },
-    {
-      "key": "fc09f52b2d2a145468eeef18",
-      "url": "https://www.nhl.com/news/pittsburgh-penguins-nashville-predators-game-recap-november-21-2026",
-      "fingerprint": "575a70d4f08b00b7",
-      "title_norm": "struble breaks tie in 3rd, predators edge penguins",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T02:15:38.724599Z"
-    },
-    {
-      "key": "51edd82d43493c1305e5e769",
-      "url": "https://www.sportsnet.ca/nhl/article/francis-kaiser-hit-on-flames-pospisil-deserves-suspension",
-      "fingerprint": "5e1138b42ea2a5b7",
-      "title_norm": "francis: kaiser hit on flames' pospisil deserves suspension",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T02:15:39.098825Z"
-    },
     {
       "key": "c8b824ac744113abbd908a8c",
       "url": "https://www.buffalohockeybeat.com/sabres-prospect-radim-mrtka-ahls-youngest-player-settled-in-rochester-and-developing-with-amerks",
@@ -19702,6 +19672,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T01:45:44.782998Z"
+    },
+    {
+      "key": "41b62f198ced4680fa8c30c6",
+      "url": "https://www.nhl.com/news/snowstorm-provides-majestic-setting-for-nhl-winter-classic-in-utah",
+      "fingerprint": "a2beb9c72208d0d4",
+      "title_norm": "storm provides 'majestic' setting at winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T02:16:00.202807Z"
     }
   ],
   "known_sources": [
