@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T05:30:55.395450Z",
+  "updated_at": "2026-12-22T06:00:49.410173Z",
   "seen": [
-    {
-      "key": "83504ffe2028c71bb65dcdfa",
-      "url": "https://www.sportsnet.ca/nhl/article/knies-spurs-blue-jackets-comeback-in-emotional-return-to-toronto",
-      "fingerprint": "824e5772c0022958",
-      "title_norm": "knies spurs blue jackets' comeback in emotional return to toronto",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T06:00:36.631997Z"
-    },
     {
       "key": "5adcdba35f402b4f21e78397",
       "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-recap-november-21-2026",
@@ -19562,6 +19552,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-22T05:15:47.575269Z"
+    },
+    {
+      "key": "11fc0f09c4aff9cffa095ae6",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-vegas-golden-knights-game-recap-december-21-2026",
+      "fingerprint": "7782a1e37df1ba07",
+      "title_norm": "golden knights score three early, slow down hurricanes",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T06:00:49.312564Z"
     }
   ],
   "known_sources": [
