@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T17:45:46.714708Z",
+  "updated_at": "2026-12-22T18:00:47.825259Z",
   "seen": [
     {
       "key": "119f8d0c071502997e37670d",
@@ -19592,6 +19592,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-22T17:45:46.612406Z"
+    },
+    {
+      "key": "70fd2387c4f05b1ebb372416",
+      "url": "https://www.dailyfaceoff.com/players/news/dylan-demelo/2033",
+      "fingerprint": "6ccbf5e124513273",
+      "title_norm": "dylan demelo (wpg) — demelo (lower-body) returned to practice in a full contact jersey on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T18:00:47.723369Z"
     }
   ],
   "known_sources": [
