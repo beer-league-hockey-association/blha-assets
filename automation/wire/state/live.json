@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T05:15:47.688055Z",
+  "updated_at": "2026-12-22T05:30:55.395450Z",
   "seen": [
-    {
-      "key": "8a974e12f50e99dec023b30b",
-      "url": "https://www.sportsnet.ca/nhl/article/fans-frustrated-as-maple-leaf-losses-mount",
-      "fingerprint": "ebd17d418a2836e7",
-      "title_norm": "fans frustrated as maple leafs' losses mount",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T05:30:33.150407Z"
-    },
-    {
-      "key": "d822c0f583d891f70c5ecb4a",
-      "url": "https://www.sportsnet.ca/nhl/article/stutzle-sizzles-offensively-in-third-period-as-senators-beat-kings",
-      "fingerprint": "eda506a7af5b1fa5",
-      "title_norm": "cousins makes an impact on winning in return to senators",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T05:30:33.642395Z"
-    },
     {
       "key": "83504ffe2028c71bb65dcdfa",
       "url": "https://www.sportsnet.ca/nhl/article/knies-spurs-blue-jackets-comeback-in-emotional-return-to-toronto",
