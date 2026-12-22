@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T03:00:47.782038Z",
+  "updated_at": "2026-12-22T03:15:43.859909Z",
   "seen": [
     {
       "key": "4f34b0a29c4d51d0e0b03cb6",
@@ -19612,6 +19612,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-22T03:00:47.693226Z"
+    },
+    {
+      "key": "1ca74692cd1d6518140cc166",
+      "url": "https://www.sportsnet.ca/nhl/article/seven-different-blues-score-in-wild-win-over-panthers",
+      "fingerprint": "b073dfd56b39dbae",
+      "title_norm": "seven different blues score in wild win over panthers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T03:15:43.811813Z"
     }
   ],
   "known_sources": [
