@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T18:15:50.221598Z",
+  "updated_at": "2026-12-22T19:00:57.548961Z",
   "seen": [
     {
       "key": "119f8d0c071502997e37670d",
@@ -19622,6 +19622,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T18:15:50.167218Z"
+    },
+    {
+      "key": "7a902bc7a464940b84dd3baf",
+      "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-and-wife-lauren-announce-theyre-expecting-first-child",
+      "fingerprint": "826836fb5d5263d4",
+      "title_norm": "connor mcdavid and wife lauren announce they're expecting first child",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T19:00:57.507637Z"
     }
   ],
   "known_sources": [
