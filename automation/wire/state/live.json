@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T17:15:46.367743Z",
+  "updated_at": "2026-12-22T17:30:45.938768Z",
   "seen": [
-    {
-      "key": "69116f816906326d5398cb43",
-      "url": "https://www.dailyfaceoff.com/players/news/sean-durzi/27104",
-      "fingerprint": "dad2cd81abae2f96",
-      "title_norm": "sean durzi (nyr) — durzi (lower-body) will be back in the rangers lineup on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-22T17:30:36.382793Z"
-    },
     {
       "key": "a16dfd91b22389bc0b716af7",
       "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
@@ -19582,6 +19572,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T17:15:46.321365Z"
+    },
+    {
+      "key": "3b5214a0291d12f7e5afb5fa",
+      "url": "https://www.nhl.com/news/road-to-the-nhl-winter-classic-colorado-utah-episode-3-premieres-december-22-2026",
+      "fingerprint": "0bb7fbc96a2d4430",
+      "title_norm": "mackinnon's return focus in 'road to winter classic'",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T17:30:45.366187Z"
+    },
+    {
+      "key": "30d395237ae3c4419b4c9ea2",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-myers/176",
+      "fingerprint": "5ecc02041e77037e",
+      "title_norm": "tyler myers (dal) — myers (lower-body) will return vs. calgary on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T17:30:45.876303Z"
     }
   ],
   "known_sources": [
