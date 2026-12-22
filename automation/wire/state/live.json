@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T02:45:40.798697Z",
+  "updated_at": "2026-12-22T03:00:47.782038Z",
   "seen": [
-    {
-      "key": "c594fb3965eb78dd3fd07b55",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gavin-mckenna-wont-play-in-world-juniors",
-      "fingerprint": "cb77c8a5e289b3f2",
-      "title_norm": "maple leafs' gavin mckenna not going to world juniors",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T03:00:41.966871Z"
-    },
-    {
-      "key": "caaf579453d3ebe2d0996af2",
-      "url": "https://www.nhl.com/news/new-york-islanders-detroit-red-wings-game-recap-november-21-2026",
-      "fingerprint": "55a07e3fd4be4b7e",
-      "title_norm": "palat scores twice, islanders run point streak to 7",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T03:00:42.236860Z"
-    },
-    {
-      "key": "f26077f5f5cd6839217c780a",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/83f3c9e7-4c33-42b0-8e26-d2b14290fb53",
-      "fingerprint": "3c69a03ef2fb4e29",
-      "title_norm": "saturday night hockey on sportsnet: wild vs. canucks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T03:00:42.533476Z"
-    },
-    {
-      "key": "7e4114362aa15374969e5a5d",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-give-up-late-goal-fall-to-flyers",
-      "fingerprint": "4c69fb78f4859cf4",
-      "title_norm": "canadiens give up late goal, fall to flyers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T03:00:42.785113Z"
-    },
     {
       "key": "4f34b0a29c4d51d0e0b03cb6",
       "url": "https://www.nhl.com/news/columbus-blue-jackets-toronto-maple-leafs-game-recap-november-21-2026",
@@ -19642,6 +19602,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-22T02:16:00.202807Z"
+    },
+    {
+      "key": "6b756bf730fa28a7a2ebc303",
+      "url": "https://www.nhl.com/news/columbus-blue-jackets-philadelphia-flyers-game-recap-december-21-2026",
+      "fingerprint": "30b593fb734e836f",
+      "title_norm": "fantilli scores second goal in ot, blue jackets end flyers winning streak at five",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T03:00:47.693226Z"
     }
   ],
   "known_sources": [
