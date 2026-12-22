@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T00:45:47.623048Z",
+  "updated_at": "2026-12-22T01:30:43.961743Z",
   "seen": [
-    {
-      "key": "9b54984798549e9e8f18a2b8",
-      "url": "https://www.sportsnet.ca/nhl/article/devils-hellebuyck-pulled-midway-through-first-period-after-allowing-four-goals",
-      "fingerprint": "a46541c2bd0a0666",
-      "title_norm": "devils' hellebuyck pulled midway through first period after allowing four goals",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T01:30:37.802011Z"
-    },
     {
       "key": "76a84f1fd8416de4e622d0dc",
       "url": "https://www.dailyfaceoff.com/players/news/clayton-keller/2642",
