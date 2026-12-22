@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T17:30:45.938768Z",
+  "updated_at": "2026-12-22T17:45:46.714708Z",
   "seen": [
-    {
-      "key": "a16dfd91b22389bc0b716af7",
-      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
-      "fingerprint": "1fd6a28ab7a630dc",
-      "title_norm": "jack roslovic (tor) — roslovic missed sunday's practice and is considered day-to-day with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-22T17:45:35.724923Z"
-    },
     {
       "key": "119f8d0c071502997e37670d",
       "url": "https://www.nhl.com/news/wyatt-kaiser-suspended-three-games-for-actions-in-blackhawks-game",
@@ -19592,6 +19582,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-22T17:30:45.876303Z"
+    },
+    {
+      "key": "eb8890146e021088cda83c44",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-poehling/2792",
+      "fingerprint": "df8a2f4d658abad3",
+      "title_norm": "ryan poehling (ana) — poehling (lower-body) is expected to play vs. vegas on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T17:45:46.612406Z"
     }
   ],
   "known_sources": [
