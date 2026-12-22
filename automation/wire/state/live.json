@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T16:16:08.635636Z",
+  "updated_at": "2026-12-22T16:30:52.546737Z",
   "seen": [
     {
       "key": "ad27ca9688c2d4c8e9d1ff7f",
@@ -19492,6 +19492,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-22T16:16:08.571119Z"
+    },
+    {
+      "key": "6fbba3e0a585e4a5fe664db2",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "0843a858b418261d",
+      "title_norm": "brandon hagel (tbl) — hagel (lower-body) will remain out on tuesday but is a possibility to return on saturday vs. florida.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T16:30:51.827844Z"
+    },
+    {
+      "key": "957c861aae65779969387a5f",
+      "url": "https://www.dailyfaceoff.com/players/news/samuel-girard/2773",
+      "fingerprint": "aa3c5de4e962ffba",
+      "title_norm": "samuel girard (pit) — girard (lower body) is out vs. buffalo on tuesday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T16:30:52.186409Z"
+    },
+    {
+      "key": "8803138ed6703e93a4a38814",
+      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
+      "fingerprint": "d8636281a58284cf",
+      "title_norm": "evgeni malkin (pit) — malkin (undisclosed) is out vs. buffalo on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T16:30:52.444893Z"
     }
   ],
   "known_sources": [
