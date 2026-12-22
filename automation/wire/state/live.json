@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T17:01:05.983729Z",
+  "updated_at": "2026-12-22T17:15:46.367743Z",
   "seen": [
     {
       "key": "69116f816906326d5398cb43",
@@ -19562,6 +19562,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-22T17:01:05.913258Z"
+    },
+    {
+      "key": "f2fe791d1e0012d5b73c97cd",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-chris-kreider-returning-vs-blue-jackets",
+      "fingerprint": "565e444c5c7c55cc",
+      "title_norm": "canadiens' chris kreider returning vs. blue jackets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T17:15:46.010772Z"
+    },
+    {
+      "key": "d83d3ae2542484d5a9748e89",
+      "url": "https://www.sportsnet.ca/world-juniors/article/team-canada-to-wear-generic-jerseys-at-world-juniors-and-u18-womens-worlds",
+      "fingerprint": "a8fc956b6f7865b3",
+      "title_norm": "team canada to wear generic jerseys at world juniors and u18 women's worlds",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T17:15:46.321365Z"
     }
   ],
   "known_sources": [
