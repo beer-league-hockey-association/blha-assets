@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T00:30:52.948383Z",
+  "updated_at": "2026-12-22T00:45:47.623048Z",
   "seen": [
     {
       "key": "9b54984798549e9e8f18a2b8",
@@ -19702,6 +19702,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T00:15:41.925883Z"
+    },
+    {
+      "key": "10992bb3c6e8a5ac8a3b3484",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-season-hits-new-low-with-nylander-benching",
+      "fingerprint": "bc80f9f8c5f9fc5f",
+      "title_norm": "maple leafs season hits new low with nylander benching",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T00:45:47.078153Z"
+    },
+    {
+      "key": "57a4805b82ee8d2b2e0d6f12",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-unveils-landscape-for-avalanche-mammoth-winter-classic-game-in-utah",
+      "fingerprint": "a0da241e489f27b5",
+      "title_norm": "nhl unveils landscape for avalanche-mammoth winter classic game in utah",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T00:45:47.565360Z"
     }
   ],
   "known_sources": [
