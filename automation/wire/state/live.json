@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-21T23:15:45.816954Z",
+  "updated_at": "2026-12-22T00:00:46.178901Z",
   "seen": [
-    {
-      "key": "19ea9d299a1994ba8c42e984",
-      "url": "https://www.nhl.com/news/topic/short-shifts/taylor-halls-wife-sons-congratulate-forward-on-1000-nhl-games",
-      "fingerprint": "8b67ab370d39a029",
-      "title_norm": "hall joined by family to celebrate 1,000 games",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T00:00:44.370341Z"
-    },
-    {
-      "key": "e4f2d45b1dca12fb72526f69",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-calgary-flames-game-recap-november-21-2026",
-      "fingerprint": "f9e6fcbb35ead9b3",
-      "title_norm": "blackhawks defeat flames in ot for first road victory of season",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T00:00:44.786026Z"
-    },
     {
       "key": "2f3c043f91d8354d38ac0ff8",
       "url": "https://www.sportsnet.ca/nhl/article/sam-rinzels-overtime-goal-lifts-blackhawks-over-flames",
@@ -19752,6 +19732,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-21T22:15:43.788637Z"
+    },
+    {
+      "key": "fb7dd68a2e09303135a7b735",
+      "url": "https://www.nhl.com/news/william-nylander-benched-by-maple-leafs-for-mistake-against-capitals",
+      "fingerprint": "d9abed8a1fc9962f",
+      "title_norm": "nylander benched for 'egregious' mistake, hiller says",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T00:00:46.041946Z"
     }
   ],
   "known_sources": [
