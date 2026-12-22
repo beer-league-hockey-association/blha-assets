@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T15:45:35.426930Z",
+  "updated_at": "2026-12-22T16:01:13.511211Z",
   "seen": [
-    {
-      "key": "ad73fb2215d655e1e77f8fbe",
-      "url": "https://www.nytimes.com/athletic/7801971/2026/11/22/david-reinbachers-canadiens-flyers-development",
-      "fingerprint": "06ee03ed8424acd8",
-      "title_norm": "reinbacher part of canadiens' larger plan",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-22T15:45:36.612607Z"
-    },
     {
       "key": "ad27ca9688c2d4c8e9d1ff7f",
       "url": "https://www.youtube.com/watch",
