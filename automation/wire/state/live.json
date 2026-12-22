@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T15:00:49.148393Z",
+  "updated_at": "2026-12-22T15:14:30.246968Z",
   "seen": [
     {
       "key": "b2f3b5549f61fae7a1b93292",
@@ -19482,6 +19482,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-22T15:00:49.090281Z"
+    },
+    {
+      "key": "720ce12110d0f08263a43b0b",
+      "url": "https://www.sportsnet.ca/nhl/article/rangers-tye-kartye-agree-to-four-year-4-5m-extension",
+      "fingerprint": "5bab76b73e478602",
+      "title_norm": "rangers, tye kartye agree to four-year, $4.5m extension",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T15:14:30.210909Z"
     }
   ],
   "known_sources": [
