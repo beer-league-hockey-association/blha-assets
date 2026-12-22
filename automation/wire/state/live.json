@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T20:00:48.647010Z",
+  "updated_at": "2026-12-22T20:30:50.610823Z",
   "seen": [
     {
       "key": "d87524dc92597c90e54930c7",
@@ -19612,6 +19612,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T20:00:48.600069Z"
+    },
+    {
+      "key": "7fdebb7676a4bf3302cfb5c4",
+      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
+      "fingerprint": "36be3d64f0f8d514",
+      "title_norm": "owen tippett (phi) — tippett (lower-body) has been placed on ir retroactive to december 18th.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T20:30:50.550610Z"
     }
   ],
   "known_sources": [
