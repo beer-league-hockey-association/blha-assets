@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T14:30:48.265643Z",
+  "updated_at": "2026-12-22T14:45:47.058260Z",
   "seen": [
     {
       "key": "c5773ec2f7641a9f056c18b8",
@@ -19472,6 +19472,16 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-22T14:00:52.407120Z"
+    },
+    {
+      "key": "6d9d143a06a3ef371ff8ec01",
+      "url": "https://www.nhl.com/news/2027-nhl-all-star-fan-vote-sharks-celebrini-stenberg-smith-top-early-vote-getters",
+      "fingerprint": "c7c455b000bd7025",
+      "title_norm": "sharks lead all-star fan vote; triple tuesday today",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T14:45:46.927652Z"
     }
   ],
   "known_sources": [
