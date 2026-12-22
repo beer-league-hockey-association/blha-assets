@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T16:46:02.688043Z",
+  "updated_at": "2026-12-22T17:01:05.983729Z",
   "seen": [
-    {
-      "key": "ad27ca9688c2d4c8e9d1ff7f",
-      "url": "https://www.youtube.com/watch",
-      "fingerprint": "a97ea916e0937457",
-      "title_norm": "huberdeau notches three assists in wranglers debut",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-22T17:00:37.458545Z"
-    },
     {
       "key": "69116f816906326d5398cb43",
       "url": "https://www.dailyfaceoff.com/players/news/sean-durzi/27104",
@@ -19562,6 +19552,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T16:46:02.657155Z"
+    },
+    {
+      "key": "d51b377f034a5e18bd04c59e",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-22-2026",
+      "fingerprint": "b7ffb912f2cecea4",
+      "title_norm": "status report: kreider could return for canadiens tonight",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T17:01:05.913258Z"
     }
   ],
   "known_sources": [
