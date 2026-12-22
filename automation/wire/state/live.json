@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T03:45:44.948384Z",
+  "updated_at": "2026-12-22T04:01:12.631434Z",
   "seen": [
-    {
-      "key": "bd4fa9fcd2bc964107805c33",
-      "url": "https://www.nhl.com/news/wyatt-kaiser-to-have-player-safety-hearing-for-actions-in-chicago-blackhawks-game",
-      "fingerprint": "ad8257c8253c104d",
-      "title_norm": "kaiser of blackhawks to have player safety hearing",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T04:00:49.484633Z"
-    },
     {
       "key": "f3b185e26adfed0408907496",
       "url": "https://www.nhl.com/news/new-jersey-devils-st-louis-blues-game-recap-november-21-2026",
