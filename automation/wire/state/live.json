@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T00:00:46.178901Z",
+  "updated_at": "2026-12-22T00:15:41.962299Z",
   "seen": [
     {
       "key": "2f3c043f91d8354d38ac0ff8",
@@ -19742,6 +19742,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-22T00:00:46.041946Z"
+    },
+    {
+      "key": "76c3715b203f8d48a31aa955",
+      "url": "https://www.sportsnet.ca/nhl/article/islanders-ilya-sorokin-day-to-day-with-lower-body-injury",
+      "fingerprint": "260919679977716a",
+      "title_norm": "islanders' ilya sorokin day-to-day with lower-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T00:15:41.925883Z"
     }
   ],
   "known_sources": [
