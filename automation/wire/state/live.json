@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T16:30:52.546737Z",
+  "updated_at": "2026-12-22T16:46:02.688043Z",
   "seen": [
     {
       "key": "ad27ca9688c2d4c8e9d1ff7f",
@@ -19522,6 +19522,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-22T16:30:52.444893Z"
+    },
+    {
+      "key": "203a3162178c39e0b1d0acec",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-22-2026",
+      "fingerprint": "ca5953e45b7c0146",
+      "title_norm": "nhl on tap: celebrini, stenberg can stretch streaks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T16:46:01.817475Z"
+    },
+    {
+      "key": "63e48718058a7fa01f200f61",
+      "url": "https://www.dailyfaceoff.com/players/news/jiri-kulich/36381",
+      "fingerprint": "e175c162d2cf9d3c",
+      "title_norm": "jiri kulich (buf) — kulich is out vs. pittsburgh on tuesday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T16:46:02.104808Z"
+    },
+    {
+      "key": "06036182d8af1b27617f62f7",
+      "url": "https://www.dailyfaceoff.com/players/news/ukko-pekka-luukkonen/4783",
+      "fingerprint": "ac00bf2504f719cc",
+      "title_norm": "ukko-pekka luukkonen (buf) — luukkonen is out vs. pittsburgh on tuesday and considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T16:46:02.397112Z"
+    },
+    {
+      "key": "1a1cd48e3168bdc8ef655a24",
+      "url": "https://www.sportsnet.ca/nhl/article/lightnings-andrei-vasilevskiy-returning-to-lineup-vs-blues",
+      "fingerprint": "b34cd98ebffdf74c",
+      "title_norm": "lightning's andrei vasilevskiy returning to lineup vs. blues",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-22T16:46:02.657155Z"
     }
   ],
   "known_sources": [
