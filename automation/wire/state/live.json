@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T21:30:50.763764Z",
+  "updated_at": "2026-12-22T22:15:43.251989Z",
   "seen": [
-    {
-      "key": "ae417e403fe05f060e29ce5c",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/b0ab1fe8-972b-42f3-9137-e71f244a6e28",
-      "fingerprint": "1ccd04980c90adb5",
-      "title_norm": "nhl on sportsnet: sabres vs. lightning",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T22:00:53.461315Z"
-    },
-    {
-      "key": "1811842719bc0d85175f794c",
-      "url": "https://www.nhl.com/news/montreal-nhl-office-charity-ball-hockey-event-for-hockey-fights-cancer",
-      "fingerprint": "e28987a7606591ee",
-      "title_norm": "montreal nhl office stages charity ball hockey event",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T22:15:41.961386Z"
-    },
-    {
-      "key": "4b68f421419fe19e8d5960a5",
-      "url": "https://www.dailyfaceoff.com/players/news/declan-carlile/30124",
-      "fingerprint": "168dd3c9d9e17893",
-      "title_norm": "declan carlile (pit) — carlile (lower-body) is day-to-day and will not play sunday in dallas.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-22T22:15:42.285173Z"
-    },
     {
       "key": "c664def4897f9d470c716096",
       "url": "https://www.dailyfaceoff.com/players/news/zach-hyman/2468",
