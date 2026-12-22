@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T04:01:12.631434Z",
+  "updated_at": "2026-12-22T04:46:01.926885Z",
   "seen": [
-    {
-      "key": "f3b185e26adfed0408907496",
-      "url": "https://www.nhl.com/news/new-jersey-devils-st-louis-blues-game-recap-november-21-2026",
-      "fingerprint": "036300bbde23b53d",
-      "title_norm": "neighbours ties blues record with five assists in win against devils",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T04:45:31.912237Z"
-    },
     {
       "key": "b92cf8293c05c8116e390218",
       "url": "https://www.nhl.com/news/anaheim-ducks-utah-mammoth-game-recap-november-21-2026",
