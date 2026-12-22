@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T02:30:42.836805Z",
+  "updated_at": "2026-12-22T02:45:40.798697Z",
   "seen": [
-    {
-      "key": "710352760bbe5385b6bf19c8",
-      "url": "https://www.sportsnet.ca/nhl/article/red-wings-adjusting-ask-for-dylan-larkin",
-      "fingerprint": "0ff6fab78b1c5998",
-      "title_norm": "red wings adjusting ask for dylan larkin",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T02:45:35.427232Z"
-    },
-    {
-      "key": "187c5f3b1a6c32396250d83c",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-showing-interest-in-penguins-rakell-rust",
-      "fingerprint": "546a7f5938e9d8fd",
-      "title_norm": "senators showing interest in penguins' rakell, rust",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-22T02:45:35.735404Z"
-    },
     {
       "key": "c594fb3965eb78dd3fd07b55",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gavin-mckenna-wont-play-in-world-juniors",
