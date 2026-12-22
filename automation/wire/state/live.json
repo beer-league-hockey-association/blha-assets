@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T21:16:22.682711Z",
+  "updated_at": "2026-12-22T21:30:50.763764Z",
   "seen": [
     {
       "key": "ae417e403fe05f060e29ce5c",
@@ -19592,6 +19592,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-22T20:30:50.550610Z"
+    },
+    {
+      "key": "141ccb0d5c541cfaa7d6799c",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fantilli/33179",
+      "fingerprint": "e86c826f4d0e8965",
+      "title_norm": "adam fantilli (cbj) — fantilli (illness) is out vs. montreal on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-22T21:30:50.681342Z"
     }
   ],
   "known_sources": [
