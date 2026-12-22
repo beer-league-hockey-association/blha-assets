@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T15:30:45.643436Z",
+  "updated_at": "2026-12-22T15:45:35.426930Z",
   "seen": [
     {
       "key": "ad73fb2215d655e1e77f8fbe",
@@ -19472,6 +19472,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-22T15:14:30.210909Z"
+    },
+    {
+      "key": "5fe0b8f43395f1c51f3c6673",
+      "url": "https://www.nhl.com/news/tye-kartye-signs-4-year-contract-with-new-york-rangers",
+      "fingerprint": "e57adf5d958470c7",
+      "title_norm": "kartye signs 4-year contract with rangers",
+      "channel": "nhl-transactions",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-22T15:45:35.368099Z"
     }
   ],
   "known_sources": [
