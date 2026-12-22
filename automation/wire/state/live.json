@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T07:45:55.806609Z",
+  "updated_at": "2026-12-22T08:46:21.779668Z",
   "seen": [
-    {
-      "key": "9da8795e24e782550b5046cb",
-      "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-november-21-2026",
-      "fingerprint": "dd343e72438ff731",
-      "title_norm": "mackinnon out 12 weeks for avs after reevaluation",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-22T08:45:42.706296Z"
-    },
     {
       "key": "fd5ded486d0983b38d870ebd",
       "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
