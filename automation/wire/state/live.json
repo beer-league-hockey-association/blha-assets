@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T03:45:47.075997Z",
+  "updated_at": "2026-12-23T04:15:59.235116Z",
   "seen": [
-    {
-      "key": "8c6e616bf3e527b73064fea5",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-vancouver-canucks-game-recap-november-22-2026",
-      "fingerprint": "822de5a30a8e1b4a",
-      "title_norm": "kantserov's 1st hat trick lifts blackhawks past canucks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T04:15:41.302678Z"
-    },
-    {
-      "key": "a80624699d3cf5a7f8f2c8c4",
-      "url": "https://www.sportsnet.ca/nhl/article/blues-rally-over-oilers-in-shootout-for-fourth-straight-win",
-      "fingerprint": "f93f116dd6a00be3",
-      "title_norm": "oilers blow three-goal lead, lose to blues in shootout",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T04:15:41.609288Z"
-    },
     {
       "key": "e35763f3ffa217a535f53900",
       "url": "https://www.nhl.com/news/nhl-edge-stats-dylan-larkin-trade-to-montreal-canadiens-2026-27",
@@ -19612,6 +19592,46 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-23T03:45:46.962247Z"
+    },
+    {
+      "key": "a5f6d7e14bb6f5f0285ccd80",
+      "url": "https://www.nhl.com/news/winnipeg-jets-nashville-predators-game-recap-december-22-2026",
+      "fingerprint": "af940d6bb2b8682d",
+      "title_norm": "scheifele, jets recover, top predators in shootout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T04:15:58.337406Z"
+    },
+    {
+      "key": "15fa92cda98587e2c531c53b",
+      "url": "https://www.nhl.com/news/calgary-flames-dallas-stars-game-recap-december-22-2026",
+      "fingerprint": "c2b442edab4206ac",
+      "title_norm": "johnston scores again, stars cruise past flames",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T04:15:58.620338Z"
+    },
+    {
+      "key": "f9a5427725b8a40f02c9143c",
+      "url": "https://www.nhl.com/news/boston-bruins-new-york-islanders-game-recap-december-22-2026",
+      "fingerprint": "02c6d0212628ee13",
+      "title_norm": "schaefer scores twice again, islanders top bruins",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T04:15:58.822911Z"
+    },
+    {
+      "key": "87ff256dee38543d57786387",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-enter-holiday-break-with-loss-to-stars",
+      "fingerprint": "344323fbda5dfec3",
+      "title_norm": "flames enter holiday break with loss to stars",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T04:15:58.859738Z"
     }
   ],
   "known_sources": [
