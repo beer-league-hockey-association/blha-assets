@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T10:30:55.410151Z",
+  "updated_at": "2026-12-23T10:45:45.631813Z",
   "seen": [
-    {
-      "key": "69bd4b34d6b437e3e9304eb9",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-9-e3srnte",
-      "fingerprint": "25da0982f356bb21",
-      "title_norm": "puzzling players: what do we do with these guys? | fantasy hockey week 9",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-23T10:31:11.013255Z"
-    },
     {
       "key": "807fe6c2c647e984d74d4a04",
       "url": "https://www.sportsnet.ca/podcasts/32-thoughts/bonjour-dylan",
