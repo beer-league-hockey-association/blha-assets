@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T21:15:51.161015Z",
+  "updated_at": "2026-12-23T21:30:39.571987Z",
   "seen": [
     {
       "key": "a2d9f1c9dff24e650156a0dc",
@@ -19412,6 +19412,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-23T20:15:46.515494Z"
+    },
+    {
+      "key": "9060e718b0be487e4cd734f0",
+      "url": "https://www.sportsnet.ca/nhl/article/gary-bettman-addresses-rangers-officiating-complaint",
+      "fingerprint": "bb16a338af993f14",
+      "title_norm": "gary bettman addresses rangers' officiating complaint",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T21:30:39.539825Z"
     }
   ],
   "known_sources": [
