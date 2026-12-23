@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T05:30:53.357240Z",
+  "updated_at": "2026-12-23T05:46:06.183394Z",
   "seen": [
-    {
-      "key": "1e294c3c1578874a64c676f7",
-      "url": "https://www.sportsnet.ca/nhl/article/engels-larkin-worth-the-hefty-price-canadiens-paid-red-wings",
-      "fingerprint": "f1e71291ea503e7d",
-      "title_norm": "engels: larkin worth the hefty price canadiens paid red wings",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T05:45:38.205076Z"
-    },
     {
       "key": "2dcd7c8526e5776ea546095b",
       "url": "https://www.sportsnet.ca/nhl/article/canucks-inconsistency-re-emerges-in-stupefying-loss-to-blackhawks",
@@ -19682,6 +19672,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T05:30:53.312289Z"
+    },
+    {
+      "key": "6bab065237ceab5c319d78bf",
+      "url": "https://www.nhl.com/news/san-jose-sharks-seattle-kraken-game-recap-december-22-2026",
+      "fingerprint": "0da57b6dfb3e9e28",
+      "title_norm": "celebrini point streak hits 13, sharks rally past kraken for 5th win in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T05:46:06.112129Z"
     }
   ],
   "known_sources": [
