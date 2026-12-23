@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T00:45:40.268968Z",
+  "updated_at": "2026-12-23T01:15:57.794994Z",
   "seen": [
-    {
-      "key": "67b1ec420139d0d23ba0421c",
-      "url": "https://www.sportsnet.ca/nhl/article/tage-thompson-scores-twice-as-sabres-top-lightning",
-      "fingerprint": "8063a62fe26ff384",
-      "title_norm": "tage thompson scores twice as sabres top lightning",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T01:15:33.689869Z"
-    },
-    {
-      "key": "d72ab32585a26b89ad41d8bd",
-      "url": "https://www.nhl.com/news/buffalo-sabres-tampa-bay-lightning-game-recap-november-22-2026",
-      "fingerprint": "650e53a7a474e6e8",
-      "title_norm": "thompson scores twice, sabres bounce back against bolts",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T01:15:33.985721Z"
-    },
     {
       "key": "c0ea225273a283ab5278225d",
       "url": "https://www.sportsnet.ca/nhl/video/oilers-draisaitl-reaches-1100-career-points-with-goal-vs-blues",
