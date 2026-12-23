@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T02:45:46.472663Z",
+  "updated_at": "2026-12-23T03:00:52.875612Z",
   "seen": [
-    {
-      "key": "95e17f693770c65e733577af",
-      "url": "https://www.nhl.com/news/pittsburgh-penguins-dallas-stars-game-recap-november-22-2026",
-      "fingerprint": "d3d04d05eb15e884",
-      "title_norm": "oettinger makes 34 saves, stars shut out penguins",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T03:00:46.985226Z"
-    },
     {
       "key": "4a93e7a7c3495355e6e40f66",
       "url": "https://www.nhl.com/news/edmonton-oilers-st-louis-blues-game-recap-november-22-2026",
@@ -19572,6 +19562,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T02:45:46.428370Z"
+    },
+    {
+      "key": "9d09b247af9f6fdde75a09b1",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-detroit-red-wings-game-recap-december-22-2026",
+      "fingerprint": "0da569eb9fd1d0aa",
+      "title_norm": "wings hold off leafs push, get 4th win in past 5",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T03:00:52.481879Z"
+    },
+    {
+      "key": "a02bf41795a66e396162452b",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fall-to-red-wings-for-sixth-straight-loss",
+      "fingerprint": "db43c045a11b51c0",
+      "title_norm": "maple leafs fall to red wings for sixth straight loss",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T03:00:52.813616Z"
     }
   ],
   "known_sources": [
