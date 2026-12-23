@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T14:15:39.666703Z",
+  "updated_at": "2026-12-23T15:15:39.103004Z",
   "seen": [
-    {
-      "key": "3f84c2a4a4ee728cb680d8d2",
-      "url": "https://theahl.com/news/rocket-sell-out-bell-centre-for-teddy-bear-toss",
-      "fingerprint": "a73a8dc2f5d0e035",
-      "title_norm": "rocket sell out bell centre for teddy bear toss",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-23T15:15:38.555407Z"
-    },
     {
       "key": "c32bb346a7c5da8bc4a979d8",
       "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
@@ -19682,6 +19672,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T13:30:44.313080Z"
+    },
+    {
+      "key": "e22bc71b402d9df7b1203e8e",
+      "url": "https://dobberprospects.com/2026/12/23/2027-world-junior-championship-group-a-preview",
+      "fingerprint": "72592ad9f5573bb1",
+      "title_norm": "2027 world junior championship: group a preview",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-23T15:15:39.072447Z"
     }
   ],
   "known_sources": [
