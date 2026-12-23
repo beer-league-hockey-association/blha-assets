@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T06:15:42.128813Z",
+  "updated_at": "2026-12-23T06:45:43.925871Z",
   "seen": [
     {
       "key": "69bd4b34d6b437e3e9304eb9",
@@ -19672,6 +19672,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-23T05:46:06.112129Z"
+    },
+    {
+      "key": "4105b3f7cba8603c1122c8e4",
+      "url": "https://www.nhl.com/news/topic/winter-classic/dan-rosen-weekly-national-hockey-list-top-nhl-winter-classic-moments",
+      "fingerprint": "b042ba4c5201b629",
+      "title_norm": "national hockey list: top winter classic moments",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T06:45:43.829362Z"
     }
   ],
   "known_sources": [
