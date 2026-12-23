@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T18:30:48.723502Z",
+  "updated_at": "2026-12-23T19:00:51.645913Z",
   "seen": [
-    {
-      "key": "8acbdda69d785a112806eb4f",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-23-2026",
-      "fingerprint": "b7f025e6210a4144",
-      "title_norm": "status report: panarin to return for kings tonight",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T19:00:43.323430Z"
-    },
     {
       "key": "7216c576f4f016f9002a512f",
       "url": "https://www.sportsnet.ca/nhl/video/he-doesnt-need-to-be-the-guy-engels-on-canadiens-acquiring-larkin",
@@ -19452,6 +19442,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-23T17:16:01.704511Z"
+    },
+    {
+      "key": "bb29d10bb4fe9f14f7471685",
+      "url": "https://thehockeynews.com/nhl/utah/players/tomas-lavoie-riding-wave-of-confidence-after-unexpected-nhl-debut",
+      "fingerprint": "0d04d8c2bf9e1ec4",
+      "title_norm": "lavoie riding wave of confidence after unexpected nhl debut",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-23T19:00:51.243945Z"
+    },
+    {
+      "key": "bbf0691f8c091eeec0235401",
+      "url": "https://www.dailyfaceoff.com/players/news/jason-robertson/2793",
+      "fingerprint": "b8e17efd66b23177",
+      "title_norm": "jason robertson (dal) — robertson (lower body) left tuesday's game and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-23T19:00:51.548251Z"
     }
   ],
   "known_sources": [
