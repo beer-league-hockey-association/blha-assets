@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T04:45:43.379591Z",
+  "updated_at": "2026-12-23T05:01:08.952958Z",
   "seen": [
-    {
-      "key": "f765404fc6db6e62bd982c76",
-      "url": "https://www.nhl.com/news/dylan-larkin-saga-ends-with-blockbuster-trade-to-montreal-canadiens",
-      "fingerprint": "d81cb7d2d9491740",
-      "title_norm": "larkin saga ends with blockbuster trade to canadiens",
-      "channel": "breaking-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T05:00:42.888276Z"
-    },
     {
       "key": "2223d9fbd5858e170f787d35",
       "url": "https://www.nhl.com/news/rookie-watch-ivar-stenberg-viggo-bjorck-trending-up-with-san-jose-winnipeg",
