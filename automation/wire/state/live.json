@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T17:00:49.600018Z",
+  "updated_at": "2026-12-23T17:16:01.832012Z",
   "seen": [
-    {
-      "key": "c20999b9581da1a1929215a8",
-      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
-      "fingerprint": "c4e0ed527ce4cf91",
-      "title_norm": "jordan kyrou (wsh) — kyrou is expected to miss at least the next week with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T17:15:36.708738Z"
-    },
-    {
-      "key": "c62054a2cfbfda8904afc411",
-      "url": "https://www.nhl.com/news/gavin-mckenna-watch-no-1-pick-maple-leafs-hope-to-end-skid",
-      "fingerprint": "d3681aa2cacb0b2a",
-      "title_norm": "mckenna watch: no. 1 pick, leafs mired in slump",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T17:15:36.945904Z"
-    },
-    {
-      "key": "8415dde8d79a05bc1abeef36",
-      "url": "https://www.nhl.com/news/color-of-hockey-marcus-laraque-forging-own-path-to-nhl-from-dad-georges",
-      "fingerprint": "2bd798d47eb41933",
-      "title_norm": "color of hockey: younger laraque forging own path to nhl",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T17:15:37.248216Z"
-    },
     {
       "key": "8877fa37b06b4c5190e35e3f",
       "url": "https://www.dailyfaceoff.com/players/news/clayton-keller/2642",
@@ -19592,6 +19562,16 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-23T15:15:39.072447Z"
+    },
+    {
+      "key": "cdf5897462ae29e36be2c7c8",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-23-2026",
+      "fingerprint": "323d3779c2cd41f2",
+      "title_norm": "status report: stenberg to be evaluated after break",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T17:16:01.704511Z"
     }
   ],
   "known_sources": [
