@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T22:15:41.421435Z",
+  "updated_at": "2026-12-23T22:31:16.029278Z",
   "seen": [
-    {
-      "key": "84a8cf7812a44e2c976c05d2",
-      "url": "https://www.dailyfaceoff.com/players/news/dylan-guenther/34613",
-      "fingerprint": "369418f6fdbd14c3",
-      "title_norm": "dylan guenther (uta) — guenther (upper-body) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T22:30:53.852673Z"
-    },
-    {
-      "key": "1f4eb23f845cc88d47639904",
-      "url": "https://www.dailyfaceoff.com/players/news/artem-duda/36382",
-      "fingerprint": "6b4409c2685a55de",
-      "title_norm": "artem duda (uta) — duda (lower-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T22:30:54.090597Z"
-    },
     {
       "key": "25eeb31390ad373d309af1a0",
       "url": "https://www.sportsnet.ca/nhl/article/kings-erik-gustafsson-place-on-injured-reserve-will-miss-multiple-weeks",
