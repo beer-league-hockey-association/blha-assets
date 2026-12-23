@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T00:00:46.359647Z",
+  "updated_at": "2026-12-23T00:15:55.948108Z",
   "seen": [
-    {
-      "key": "d2c71a8b6167bff0ef694483",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/eb38e7f5-fca2-454f-b28a-d065347af882",
-      "fingerprint": "f6376ecd19b4e282",
-      "title_norm": "oilers on sportsnet: edmonton vs. st. louis",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T00:15:34.836043Z"
-    },
     {
       "key": "ab21df57f287861eea16254d",
       "url": "https://www.dailyfaceoff.com/players/news/anton-frondell/38471",
@@ -19572,6 +19562,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T00:00:46.305941Z"
+    },
+    {
+      "key": "0f436e32ba7781d7f1e4c80e",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/usa-goalies-embrace-pressure-heading-into-2027-world-junior-championship",
+      "fingerprint": "03a8ba8bf7cc1e2b",
+      "title_norm": "u.s. goalies 'embrace pressure' heading into wjc",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T00:15:54.810249Z"
+    },
+    {
+      "key": "36c777ecb5801aa4b61eef8b",
+      "url": "https://www.nhl.com/news/coaches-room-developing-young-players-in-nhl-takes-tact-patience-planning",
+      "fingerprint": "79ff2f9b0269b76c",
+      "title_norm": "coaches room: developing young players takes patience",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T00:15:55.129479Z"
+    },
+    {
+      "key": "79056ed5cbae77b4da39f7bb",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-ekman-larsson-scratched-vs-red-wings",
+      "fingerprint": "bf106982ad6b95f7",
+      "title_norm": "maple leafs' ekman-larsson scratched vs. red wings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T00:15:55.912707Z"
     }
   ],
   "known_sources": [
