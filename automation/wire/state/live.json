@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T19:30:57.190086Z",
+  "updated_at": "2026-12-23T20:15:46.671022Z",
   "seen": [
-    {
-      "key": "405f6db7ed4a744771ae9518",
-      "url": "https://www.dailyfaceoff.com/players/news/jacob-trouba/2099",
-      "fingerprint": "5b14e9eee27f274e",
-      "title_norm": "jacob trouba (sjs) — trouba (lower-body) is out vs. minnesota on monday and will miss the remainder of the week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T20:00:50.009434Z"
-    },
-    {
-      "key": "5e1d2b46c69882b95e009cae",
-      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
-      "fingerprint": "8260ac48c829cdc9",
-      "title_norm": "quinn hughes (min) — hughes (upper-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T20:00:50.264342Z"
-    },
-    {
-      "key": "18413065b6bcba7bc81d3c9d",
-      "url": "https://www.sportsnet.ca/nhl/article/larkins-hidden-desire-to-join-canadians-key-to-completing-trade-with-red-wings",
-      "fingerprint": "ae083d51ebe81ee0",
-      "title_norm": "larkin's hidden desire to join canadiens key to completing trade with red wings",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T20:00:50.499776Z"
-    },
-    {
-      "key": "48154dbca82353aa0b288a1a",
-      "url": "https://www.sportsnet.ca/nhl/article/this-is-where-i-want-to-be-aatu-raty-excited-for-fresh-start-with-maple-leafs",
-      "fingerprint": "cc6c1065b36c18f0",
-      "title_norm": "'this is where i want to be': aatu raty excited for fresh start with maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T20:00:50.898881Z"
-    },
-    {
-      "key": "685bb06c3f5cc8a404cc5ba7",
-      "url": "https://theahl.com/news/iowa-wild-riley-mercer-hockey-fights-cancer",
-      "fingerprint": "2d9b8f90a0b7fc94",
-      "title_norm": "family's cancer battles continue to inspire wild's mercer",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-23T20:15:40.278966Z"
-    },
-    {
-      "key": "0871e82c0d3a233f37d1caef",
-      "url": "https://www.sportsnet.ca/nhl/article/uncovering-three-key-concerns-facing-the-oilers",
-      "fingerprint": "c00d55ac45b56707",
-      "title_norm": "uncovering three key concerns facing the oilers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T20:15:40.791546Z"
-    },
     {
       "key": "35d42d7720bb80711b663119",
       "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
@@ -19462,6 +19402,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T19:30:57.150098Z"
+    },
+    {
+      "key": "4d586e2a9cfe5cbece668e2b",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/maddox-schultz-potential-top-pick-2028-nhl-draft-aims-to-impress-at-wjc",
+      "fingerprint": "1c0db5ef3264f5c8",
+      "title_norm": "schultz, 16, looks to impress for canada at wjc",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T20:15:46.261083Z"
+    },
+    {
+      "key": "2b85d7eefc3c07d92042a602",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/nhl-draft-class-podcast-top-2027-picks-discussed-ahead-of-world-junior-championship",
+      "fingerprint": "b2695ff24f98ddcb",
+      "title_norm": "potential top 2027 picks discussed on 'nhl draft class'",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T20:15:46.515494Z"
     }
   ],
   "known_sources": [
