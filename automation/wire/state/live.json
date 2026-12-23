@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T02:30:43.787357Z",
+  "updated_at": "2026-12-23T02:45:46.472663Z",
   "seen": [
     {
       "key": "95e17f693770c65e733577af",
@@ -19552,6 +19552,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-23T02:30:43.741925Z"
+    },
+    {
+      "key": "3ecba23eb847aaa1a96b28e6",
+      "url": "https://www.dailyfaceoff.com/players/news/ivar-stenberg/38939",
+      "fingerprint": "aba929d33fab502b",
+      "title_norm": "ivar stenberg (sjs) — stenberg will not play tuesday due to a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-23T02:45:45.636808Z"
+    },
+    {
+      "key": "233acaccbf3a162e7424b46b",
+      "url": "https://www.sportsnet.ca/nhl/article/stars-jason-robertson-exits-vs-flames-with-lower-body-injury",
+      "fingerprint": "f2793bf10a0a6530",
+      "title_norm": "stars' jason robertson exits vs. flames with lower-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T02:45:46.428370Z"
     }
   ],
   "known_sources": [
