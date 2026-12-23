@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T06:45:43.925871Z",
+  "updated_at": "2026-12-23T10:30:55.410151Z",
   "seen": [
     {
       "key": "69bd4b34d6b437e3e9304eb9",
@@ -19682,6 +19682,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-23T06:45:43.829362Z"
+    },
+    {
+      "key": "97d1c5a312f1cd2ee995094a",
+      "url": "https://www.sportsnet.ca/nhl/article/kempe-has-hat-trick-kings-score-most-goals-in-over-a-decade-to-beat-wild",
+      "fingerprint": "a5249d1e8b7b5384",
+      "title_norm": "kempe has hat trick, kings score most goals in over a decade to beat wild",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T10:30:55.364920Z"
     }
   ],
   "known_sources": [
