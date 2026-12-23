@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T01:15:57.794994Z",
+  "updated_at": "2026-12-23T02:00:46.602285Z",
   "seen": [
-    {
-      "key": "c0ea225273a283ab5278225d",
-      "url": "https://www.sportsnet.ca/nhl/video/oilers-draisaitl-reaches-1100-career-points-with-goal-vs-blues",
-      "fingerprint": "f439ea5a1eaafcdb",
-      "title_norm": "oilers' draisaitl reaches 1,100 career points with goal vs. blues",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T02:00:38.229519Z"
-    },
     {
       "key": "b67176c92fd7ccb2347b0908",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-acquire-dylan-larkin-from-red-wings",
