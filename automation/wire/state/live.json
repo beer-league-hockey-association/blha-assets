@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T19:00:51.645913Z",
+  "updated_at": "2026-12-23T19:16:17.349582Z",
   "seen": [
-    {
-      "key": "7216c576f4f016f9002a512f",
-      "url": "https://www.sportsnet.ca/nhl/video/he-doesnt-need-to-be-the-guy-engels-on-canadiens-acquiring-larkin",
-      "fingerprint": "99ccb9931280a5ef",
-      "title_norm": "'he doesn't need to be the guy': engels on canadiens acquiring larkin",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T19:15:36.411243Z"
-    },
     {
       "key": "8f946fa5f277aafe74ef6cbf",
       "url": "https://www.sportsnet.ca/nhl/article/canucks-claim-cole-reinhardt-off-waivers-from-panthers",
@@ -19462,6 +19452,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-23T19:00:51.548251Z"
+    },
+    {
+      "key": "0f74b470fd560742b373b035",
+      "url": "https://www.dailyfaceoff.com/players/news/chris-kreider/1926",
+      "fingerprint": "fd19d542b03d2c53",
+      "title_norm": "chris kreider (mtl) — kreider (lower-body) will return vs. columbus on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-23T19:16:17.299583Z"
     }
   ],
   "known_sources": [
