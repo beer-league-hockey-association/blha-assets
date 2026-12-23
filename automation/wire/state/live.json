@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T10:45:45.631813Z",
+  "updated_at": "2026-12-23T13:15:42.739555Z",
   "seen": [
-    {
-      "key": "807fe6c2c647e984d74d4a04",
-      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/bonjour-dylan",
-      "fingerprint": "f4d594ab7e40c9fc",
-      "title_norm": "32 thoughts podcast: bonjour, dylan",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T13:15:38.591572Z"
-    },
     {
       "key": "3ff4e0980f13f8d2ad69293f",
       "url": "https://www.nhl.com/news/topic/trade-coverage/dylan-larkin-traded-to-montreal-canadiens-from-detroit-red-wings",
@@ -19682,6 +19672,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T10:30:55.364920Z"
+    },
+    {
+      "key": "bc7562fca3ffccf6c0619c52",
+      "url": "https://bellevillesens.com/a-love-for-the-game-that-started-in-hamar-eskild-bakke-olsen",
+      "fingerprint": "d20614163a52721e",
+      "title_norm": "for bakke olsen, love for the game started in hamar",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-23T13:15:42.642149Z"
     }
   ],
   "known_sources": [
