@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T00:15:55.948108Z",
+  "updated_at": "2026-12-23T00:45:40.268968Z",
   "seen": [
-    {
-      "key": "ab21df57f287861eea16254d",
-      "url": "https://www.dailyfaceoff.com/players/news/anton-frondell/38471",
-      "fingerprint": "8ef527c1d3c406ee",
-      "title_norm": "anton frondell (chi) — frondell (undisclosed) will not play sunday in vancouver.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T00:45:36.891556Z"
-    },
     {
       "key": "67b1ec420139d0d23ba0421c",
       "url": "https://www.sportsnet.ca/nhl/article/tage-thompson-scores-twice-as-sabres-top-lightning",
@@ -19592,6 +19582,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T00:15:55.912707Z"
+    },
+    {
+      "key": "26a02e44f2b0f00ac2c38fc8",
+      "url": "https://www.dailyfaceoff.com/players/news/kyle-connor/2483",
+      "fingerprint": "d1605ce2d55bf89c",
+      "title_norm": "kyle connor (wpg) — connor (undisclosed) will play tuesday in nashville.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-23T00:45:39.978715Z"
+    },
+    {
+      "key": "eb5c5c5cb34b0610a83788bb",
+      "url": "https://www.sportsnet.ca/nhl/article/schaefer-makes-history-again-with-most-five-game-point-streaks-by-teen-defenceman",
+      "fingerprint": "cea524e7c204faec",
+      "title_norm": "schaefer makes history again with most five-game point streaks by teen defenceman",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T00:45:40.238897Z"
     }
   ],
   "known_sources": [
