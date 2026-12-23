@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-22T23:01:24.549699Z",
+  "updated_at": "2026-12-23T00:00:46.359647Z",
   "seen": [
     {
       "key": "d2c71a8b6167bff0ef694483",
@@ -19562,6 +19562,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-22T21:30:50.681342Z"
+    },
+    {
+      "key": "07854fbcb95f2df4d84dab1a",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/cf6e2b9e-d3ea-4380-856f-c3708ae5cdb5",
+      "fingerprint": "78e24a34aa8fbe1c",
+      "title_norm": "maple leafs on sportsnet: toronto vs. detroit",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T00:00:46.305941Z"
     }
   ],
   "known_sources": [
