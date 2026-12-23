@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T04:30:40.003606Z",
+  "updated_at": "2026-12-23T04:45:43.379591Z",
   "seen": [
-    {
-      "key": "e35763f3ffa217a535f53900",
-      "url": "https://www.nhl.com/news/nhl-edge-stats-dylan-larkin-trade-to-montreal-canadiens-2026-27",
-      "fingerprint": "bccf027e7fca7f4c",
-      "title_norm": "edge stats: larkin trade boosts canadiens' cup chances",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T04:30:44.004521Z"
-    },
     {
       "key": "f765404fc6db6e62bd982c76",
       "url": "https://www.nhl.com/news/dylan-larkin-saga-ends-with-blockbuster-trade-to-montreal-canadiens",
