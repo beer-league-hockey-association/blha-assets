@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T04:15:59.235116Z",
+  "updated_at": "2026-12-23T04:30:40.003606Z",
   "seen": [
     {
       "key": "e35763f3ffa217a535f53900",
@@ -19632,6 +19632,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T04:15:58.859738Z"
+    },
+    {
+      "key": "7cc9a0b1d81f0ee0d143d292",
+      "url": "https://www.nhl.com/news/los-angeles-kings-minnesota-wild-game-recap-december-22-2026",
+      "fingerprint": "2fcc9ee9cc28e436",
+      "title_norm": "kempe has hat trick, kings score 9 goals against wild",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T04:30:38.857532Z"
+    },
+    {
+      "key": "c9ff8ebd8d959e34f6535e52",
+      "url": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-22-2026",
+      "fingerprint": "dbdec9e52c2348d3",
+      "title_norm": "zibanejad goal helps rangers edge devils, end three-game skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T04:30:39.525452Z"
+    },
+    {
+      "key": "9a84c7d48d593b16ca54becf",
+      "url": "https://www.sportsnet.ca/nhl/article/loss-in-columbus-leaves-canadiens-searching-for-consistency-killer-instinct",
+      "fingerprint": "f0ce625513858f56",
+      "title_norm": "loss in columbus leaves canadiens searching for consistency, killer instinct",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T04:30:39.758710Z"
+    },
+    {
+      "key": "25b10541d2ef305561c54259",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-scheifele-scores-shootout-winner-in-1000th-game-with-franchise",
+      "fingerprint": "3638ebe128c219aa",
+      "title_norm": "jets' scheifele scores shootout winner in 1,000th game with franchise",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T04:30:39.773808Z"
     }
   ],
   "known_sources": [
