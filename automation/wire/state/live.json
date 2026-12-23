@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T03:00:52.875612Z",
+  "updated_at": "2026-12-23T03:15:38.682464Z",
   "seen": [
     {
       "key": "4a93e7a7c3495355e6e40f66",
@@ -19582,6 +19582,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T03:00:52.813616Z"
+    },
+    {
+      "key": "a16d12c1bf09dee812e29e72",
+      "url": "https://www.nhl.com/news/buffalo-sabres-pittsburgh-penguins-game-recap-december-22-2026",
+      "fingerprint": "3e88091cd079815e",
+      "title_norm": "benson breaks tie, sabres push winning streak to 6 games",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T03:15:37.994169Z"
+    },
+    {
+      "key": "05ac57cff0a97daf12f43e47",
+      "url": "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-game-recap-december-22-2026",
+      "fingerprint": "ce8e819721fd6aa2",
+      "title_norm": "coyle scores in ot, blue jackets top canadiens for fourth straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T03:15:38.282596Z"
+    },
+    {
+      "key": "190917a44e9548b0511d24d3",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-lose-as-blue-jackets-pull-off-another-late-rally",
+      "fingerprint": "f4261b8af45086e0",
+      "title_norm": "canadiens lose as blue jackets pull off another late rally",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T03:15:38.647257Z"
     }
   ],
   "known_sources": [
