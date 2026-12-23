@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T03:15:38.682464Z",
+  "updated_at": "2026-12-23T03:30:38.037727Z",
   "seen": [
     {
       "key": "4a93e7a7c3495355e6e40f66",
@@ -19612,6 +19612,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T03:15:38.647257Z"
+    },
+    {
+      "key": "27bf077aeb21800690bbda12",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/30327b68-c002-468a-9904-1d41cc20dd1a",
+      "fingerprint": "ddeb43e38c0199b1",
+      "title_norm": "flames on sportsnet: calgary vs. dallas",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T03:30:38.003235Z"
     }
   ],
   "known_sources": [
