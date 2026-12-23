@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T03:30:38.037727Z",
+  "updated_at": "2026-12-23T03:45:47.075997Z",
   "seen": [
-    {
-      "key": "4a93e7a7c3495355e6e40f66",
-      "url": "https://www.nhl.com/news/edmonton-oilers-st-louis-blues-game-recap-november-22-2026",
-      "fingerprint": "d74e8e5b868e4469",
-      "title_norm": "blues rally from three down in third period, defeat oilers in shootout",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T03:45:34.286668Z"
-    },
-    {
-      "key": "2e2bed66ad92d639a1befae2",
-      "url": "https://www.sportsnet.ca/nhl/video/breaking-down-larkin-blockbuster-between-red-wings-and-canadiens",
-      "fingerprint": "08e2cd172770920e",
-      "title_norm": "breaking down larkin blockbuster between red wings and canadiens",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T03:45:34.495282Z"
-    },
     {
       "key": "8c6e616bf3e527b73064fea5",
       "url": "https://www.nhl.com/news/chicago-blackhawks-vancouver-canucks-game-recap-november-22-2026",
@@ -19622,6 +19602,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T03:30:38.003235Z"
+    },
+    {
+      "key": "4b8d315ac25f51e3a3ae48da",
+      "url": "https://www.nhl.com/news/topic/Hofer%20makes%2029%20saves,%20Suter%20scores%20for%20St.%20Louis/st-louis-blues-tampa-bay-lightning-game-recap-december-22-2026",
+      "fingerprint": "5c9dbb2f9b58acb5",
+      "title_norm": "blues top bolts in shootout, sweep 4-game trip",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T03:45:46.962247Z"
     }
   ],
   "known_sources": [
