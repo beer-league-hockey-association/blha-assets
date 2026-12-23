@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T02:15:44.298449Z",
+  "updated_at": "2026-12-23T02:30:43.787357Z",
   "seen": [
-    {
-      "key": "a948421366d8809d5c52c0fe",
-      "url": "https://www.sportsnet.ca/nhl/article/cup-contender-hockey-fans-reacts-to-canadiens-blockbuster-larkin-trade",
-      "fingerprint": "f14830ad3615e8a5",
-      "title_norm": "'cup contender': hockey fans react to canadiens' blockbuster larkin trade",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T02:30:36.692148Z"
-    },
     {
       "key": "95e17f693770c65e733577af",
       "url": "https://www.nhl.com/news/pittsburgh-penguins-dallas-stars-game-recap-november-22-2026",
@@ -19552,6 +19542,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T00:45:40.238897Z"
+    },
+    {
+      "key": "68956840dbf02abb770e5c65",
+      "url": "https://www.dailyfaceoff.com/players/news/rasmus-andersson/2762",
+      "fingerprint": "7d1149123b75117f",
+      "title_norm": "rasmus andersson (vgk) — andersson (lower-body) will not play tuesday in anaheim.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-23T02:30:43.741925Z"
     }
   ],
   "known_sources": [
