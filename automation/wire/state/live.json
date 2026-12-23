@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T13:30:44.373281Z",
+  "updated_at": "2026-12-23T14:15:39.666703Z",
   "seen": [
-    {
-      "key": "3ff4e0980f13f8d2ad69293f",
-      "url": "https://www.nhl.com/news/topic/trade-coverage/dylan-larkin-traded-to-montreal-canadiens-from-detroit-red-wings",
-      "fingerprint": "092edfda97f05f2d",
-      "title_norm": "larkin traded to habs for package involving dach, hage",
-      "channel": "nhl-transactions",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-23T14:15:34.779602Z"
-    },
     {
       "key": "3f84c2a4a4ee728cb680d8d2",
       "url": "https://theahl.com/news/rocket-sell-out-bell-centre-for-teddy-bear-toss",
