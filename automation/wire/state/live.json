@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T05:15:47.703123Z",
+  "updated_at": "2026-12-23T05:30:53.357240Z",
   "seen": [
     {
       "key": "1e294c3c1578874a64c676f7",
@@ -19642,6 +19642,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T05:15:47.667284Z"
+    },
+    {
+      "key": "e5c487ad9c3bbae0cc9c8d93",
+      "url": "https://www.nhl.com/news/vegas-golden-knights-anaheim-ducks-game-recap-december-22-2026",
+      "fingerprint": "254fe1906a9643a3",
+      "title_norm": "gauthier scores twice, ducks edge golden knights",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-23T05:30:52.501275Z"
+    },
+    {
+      "key": "0baa6660934fe6b83f4416d8",
+      "url": "https://www.dailyfaceoff.com/players/news/ryker-evans/32988",
+      "fingerprint": "9542c157e819a1e5",
+      "title_norm": "ryker evans (sea) — evans (upper-body) left tuesday's game vs. san jose and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-23T05:30:52.735591Z"
+    },
+    {
+      "key": "56fac2884a94fe6af30cd3b5",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-misa/37508",
+      "fingerprint": "2f3169c93ffc6911",
+      "title_norm": "michael misa (sjs) — misa (upper-body) left tuesday's game vs. seattle and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-23T05:30:53.042756Z"
+    },
+    {
+      "key": "7c7991edebdea524861dd6ca",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-mcmichael-lifts-blues-to-shootout-win-over-lightning",
+      "fingerprint": "71c46bcc4a7b5df8",
+      "title_norm": "nhl roundup: mcmichael lifts blues to shootout win over lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T05:30:53.312289Z"
     }
   ],
   "known_sources": [
