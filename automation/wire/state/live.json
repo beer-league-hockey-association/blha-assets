@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T05:46:06.183394Z",
+  "updated_at": "2026-12-23T06:15:42.128813Z",
   "seen": [
-    {
-      "key": "2dcd7c8526e5776ea546095b",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-inconsistency-re-emerges-in-stupefying-loss-to-blackhawks",
-      "fingerprint": "14ac27e4e8930139",
-      "title_norm": "canucks' inconsistency re-emerges in stupefying loss to blackhawks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T06:15:36.682709Z"
-    },
     {
       "key": "69bd4b34d6b437e3e9304eb9",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-9-e3srnte",
