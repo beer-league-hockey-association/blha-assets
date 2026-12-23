@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T21:30:39.571987Z",
+  "updated_at": "2026-12-23T22:15:41.421435Z",
   "seen": [
-    {
-      "key": "a2d9f1c9dff24e650156a0dc",
-      "url": "https://www.dailyfaceoff.com/players/news/erik-b-1988-gustafsson/2550",
-      "fingerprint": "a259d48eb43fe655",
-      "title_norm": "erik gustafsson (lak) — gustafsson (hand) has been placed on ir and will be out for the 2-4 weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T22:15:35.913879Z"
-    },
     {
       "key": "84a8cf7812a44e2c976c05d2",
       "url": "https://www.dailyfaceoff.com/players/news/dylan-guenther/34613",
