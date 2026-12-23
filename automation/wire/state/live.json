@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T17:16:01.832012Z",
+  "updated_at": "2026-12-23T18:00:54.136636Z",
   "seen": [
-    {
-      "key": "8877fa37b06b4c5190e35e3f",
-      "url": "https://www.dailyfaceoff.com/players/news/clayton-keller/2642",
-      "fingerprint": "e2aeb6f076c22b23",
-      "title_norm": "clayton keller (uta) — keller (illness) is expected to return in winnipeg on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T18:00:39.588747Z"
-    },
-    {
-      "key": "8c7afb7f8a87813297db333f",
-      "url": "https://www.dailyfaceoff.com/players/news/dylan-guenther/34613",
-      "fingerprint": "0f33d691812efa25",
-      "title_norm": "dylan guenther (uta) — guenther (upper-body) will remain out vs. winnipeg on monday and is still considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T18:00:39.893300Z"
-    },
-    {
-      "key": "c50e327ddd36029a3ed96b84",
-      "url": "https://www.dailyfaceoff.com/players/news/john-marino/25570",
-      "fingerprint": "e46e81afb3309e31",
-      "title_norm": "john marino (uta) — marino (upper-body) is day-to-day and unsure if he will play on the current road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T18:00:40.228908Z"
-    },
-    {
-      "key": "eb786408b78b09e307b052ce",
-      "url": "https://www.dailyfaceoff.com/players/news/michael-carcone/3864",
-      "fingerprint": "b07a17486dab1b9f",
-      "title_norm": "michael carcone (uta) — carcone (upper-body) is expected to be for the next 3-4 months.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-23T18:00:40.236011Z"
-    },
     {
       "key": "663f05bc0ae155b3c340e55d",
       "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
