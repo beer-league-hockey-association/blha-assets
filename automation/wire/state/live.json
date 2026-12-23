@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-23T19:16:17.349582Z",
+  "updated_at": "2026-12-23T19:30:57.190086Z",
   "seen": [
-    {
-      "key": "8f946fa5f277aafe74ef6cbf",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-claim-cole-reinhardt-off-waivers-from-panthers",
-      "fingerprint": "eadbbfed5b3e8f6b",
-      "title_norm": "canucks claim cole reinhardt off waivers from panthers",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-23T19:30:39.797838Z"
-    },
     {
       "key": "405f6db7ed4a744771ae9518",
       "url": "https://www.dailyfaceoff.com/players/news/jacob-trouba/2099",
@@ -19462,6 +19452,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-23T19:16:17.299583Z"
+    },
+    {
+      "key": "669cfd4de917cc455dea4bd2",
+      "url": "https://www.sportsnet.ca/nhl/video/what-does-the-path-forward-look-like-for-maple-leafs-and-matthews",
+      "fingerprint": "0f4bbd725503f2e6",
+      "title_norm": "what does the path forward look like for maple leafs and matthews?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-23T19:30:57.150098Z"
     }
   ],
   "known_sources": [
