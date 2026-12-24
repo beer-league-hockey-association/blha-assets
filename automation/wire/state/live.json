@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T01:00:57.163956Z",
+  "updated_at": "2026-12-24T01:45:41.553497Z",
   "seen": [
-    {
-      "key": "c82bd027d7f7f0e02658f37c",
-      "url": "https://www.sportsnet.ca/nhl/article/agent-says-crosby-wants-to-be-a-penguin-forever",
-      "fingerprint": "422ff7aec88b13ff",
-      "title_norm": "agent says crosby wants 'to be a penguin forever'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T01:45:35.479585Z"
-    },
     {
       "key": "cf1f1a14007831fa1580d9d8",
       "url": "https://www.dailyfaceoff.com/players/news/mathieu-olivier/23595",
