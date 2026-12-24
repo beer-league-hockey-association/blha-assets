@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T03:00:47.207859Z",
+  "updated_at": "2026-12-24T03:16:15.728235Z",
   "seen": [
-    {
-      "key": "5b9f21a9d6b60cb5d92977d0",
-      "url": "https://www.sportsnet.ca/nhl/article/mckenna-helps-maple-leafs-beat-islanders-to-end-winless-streak",
-      "fingerprint": "1a90bf6da0013459",
-      "title_norm": "mckenna helps maple leafs beat islanders to end winless streak",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T03:15:38.061574Z"
-    },
     {
       "key": "09b4543da309565572ce189e",
       "url": "https://www.nhl.com/news/utah-mammoth-winnipeg-jets-game-recap-november-23-2026",
