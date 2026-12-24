@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T22:45:39.447704Z",
+  "updated_at": "2026-12-24T23:30:47.163550Z",
   "seen": [
     {
       "key": "23bd8c5499cddee18b072f36",
@@ -18502,6 +18502,66 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-24T17:46:03.383600Z"
+    },
+    {
+      "key": "06541bb56b3860bbbd405aeb",
+      "url": "https://www.nhl.com/news/jessi-pierce-remembered-in-special-end-of-year-tribute-by-wild-captain-spurgeon",
+      "fingerprint": "e8af7a98cb1cb954",
+      "title_norm": "wild's spurgeon writes tribute to jessi pierce",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-24T23:30:46.388257Z"
+    },
+    {
+      "key": "d01d3dca7d465a467e90bfbe",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026",
+      "fingerprint": "862bf03aac8fbda4",
+      "title_norm": "nhl on tap: canadiens can extend point streak tomorrow",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-24T23:30:46.563818Z"
+    },
+    {
+      "key": "38717602ea15a1c1ff54e931",
+      "url": "https://www.nhl.com/news/topic/winter-classic/friendship-between-anders-lee-brock-nelson-to-be-tested-at-winter-classic",
+      "fingerprint": "e2bb265f366e3248",
+      "title_norm": "lee-nelson friendship put to test at winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-24T23:30:46.714117Z"
+    },
+    {
+      "key": "a5eb5d696be38ec1d9b4f1fb",
+      "url": "https://www.nhl.com/news/2027-world-junior-championship-nhl-staff-predictions",
+      "fingerprint": "ae56a6b83c9ac1aa",
+      "title_norm": "2027 world junior championship predictions",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-24T23:30:46.867716Z"
+    },
+    {
+      "key": "1394039f93f3537dd3aeaa4a",
+      "url": "https://www.nhl.com/news/youth-event-bens-cup-keeping-memory-legacy-of-oiler-fan-stelter-alive",
+      "fingerprint": "eb0db8fd5e2bb221",
+      "title_norm": "ben's cup keeping memory, legacy of stelter alive",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-24T23:30:46.875358Z"
+    },
+    {
+      "key": "da807fdbabc18e180b3e0483",
+      "url": "https://www.nhl.com/news/nhl-draft-diary-landon-dupont-december-25-2026",
+      "fingerprint": "97734974403fc4a9",
+      "title_norm": "2027 draft diary: landon dupont",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-24T23:30:46.881043Z"
     }
   ],
   "known_sources": [
