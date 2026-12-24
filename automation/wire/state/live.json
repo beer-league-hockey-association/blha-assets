@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T14:45:46.707363Z",
+  "updated_at": "2026-12-24T15:00:58.279828Z",
   "seen": [
-    {
-      "key": "c778d843bc057528364db4cc",
-      "url": "https://www.cleveland.com/entertainment/2026/11/cleveland-monsters-eager-to-showcase-rocket-arena-in-all-star-classic.html",
-      "fingerprint": "76318460cb7f918c",
-      "title_norm": "monsters eager to showcase rocket arena at ahl all-star classic",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-24T15:00:47.673195Z"
-    },
     {
       "key": "018a13d3d519d1b5461516c3",
       "url": "https://www.dailyfaceoff.com/players/news/conor-geekie/31505",
