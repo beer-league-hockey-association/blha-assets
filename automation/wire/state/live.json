@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T06:45:43.560012Z",
+  "updated_at": "2026-12-24T09:00:49.811633Z",
   "seen": [
-    {
-      "key": "39fdbbfe08dcde2c336772c3",
-      "url": "https://www.nhl.com/news/connor-bedard-out-four-months-for-chicago-blackhawks-following-shoulder-surgery",
-      "fingerprint": "992840cda57bfef1",
-      "title_norm": "bedard out 4 months following shoulder surgery",
-      "channel": "breaking-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-24T09:00:46.631939Z"
-    },
     {
       "key": "d1308b8978eec61088f589ba",
       "url": "https://www.sportsnet.ca/nhl/article/vilardi-nets-hat-trick-as-jets-power-past-mammoth",
