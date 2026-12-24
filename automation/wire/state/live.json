@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T14:15:55.008662Z",
+  "updated_at": "2026-12-24T14:45:46.707363Z",
   "seen": [
     {
       "key": "c778d843bc057528364db4cc",
@@ -19022,6 +19022,16 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-24T10:30:54.312405Z"
+    },
+    {
+      "key": "c8afbb1872e10f40b57b346d",
+      "url": "https://theahl.com/news/wolf-pack-in-solid-shape-despite-rash-of-injuries-recalls",
+      "fingerprint": "9339f93450addc15",
+      "title_norm": "wolf pack in solid shape despite rash of injuries, recalls",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-24T14:45:46.602302Z"
     }
   ],
   "known_sources": [
