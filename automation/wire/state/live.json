@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T13:15:39.063001Z",
+  "updated_at": "2026-12-24T13:30:49.989540Z",
   "seen": [
-    {
-      "key": "8932c077e0b9e9bcda8bba3d",
-      "url": "https://www.dailyfaceoff.com/players/news/ryan-nugent-hopkins/1733",
-      "fingerprint": "a6b72295f73896d7",
-      "title_norm": "ryan nugent-hopkins (edm) — nugent-hopkins (undisclosed) is cleared to play and will most likely return to the lineup on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-24T13:30:45.878211Z"
-    },
     {
       "key": "caeae54dfee0613f0910229c",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-recall-forward-brett-berard-defenceman-david-reinbacher-from-ahl",
