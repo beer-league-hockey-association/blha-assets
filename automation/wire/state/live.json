@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T17:00:50.624604Z",
+  "updated_at": "2026-12-24T17:15:42.051254Z",
   "seen": [
-    {
-      "key": "22d1890b2e13659690c5ce5e",
-      "url": "https://www.dailyfaceoff.com/players/news/logan-stanley/2652",
-      "fingerprint": "06d8dea701dbe1ac",
-      "title_norm": "logan stanley (nyi) — stanley (maintenance) missed practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-24T17:15:39.516729Z"
-    },
     {
       "key": "65e89621c5b8c3d727658316",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-nugent-hopkins-back-in-lineup-hyman-remains-out-vs-golden-knights",
