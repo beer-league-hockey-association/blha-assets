@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T01:45:41.553497Z",
+  "updated_at": "2026-12-24T02:15:48.925351Z",
   "seen": [
-    {
-      "key": "cf1f1a14007831fa1580d9d8",
-      "url": "https://www.dailyfaceoff.com/players/news/mathieu-olivier/23595",
-      "fingerprint": "5965f87cc40935a9",
-      "title_norm": "mathieu olivier (cbj) — olivier (upper-body) left monday's game vs. new jersey and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-24T02:15:34.622038Z"
-    },
-    {
-      "key": "5247b255fe4eb69beb4742ac",
-      "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
-      "fingerprint": "ce7b633ab04c47bd",
-      "title_norm": "leo carlsson (ana) — carlsson (upper-body) is out vs. seattle on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-24T02:15:34.813907Z"
-    },
-    {
-      "key": "2639c58df8ae5029638fb319",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-receive-extension-on-huberdeaus-ahl-conditioning-loan",
-      "fingerprint": "0cebc1069ad3c234",
-      "title_norm": "flames receive extension on huberdeau's ahl conditioning loan",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T02:15:35.146558Z"
-    },
     {
       "key": "418cb4e150b9f91a3a0ff5ba",
       "url": "https://www.dailyfaceoff.com/players/news/kyle-palmieri/34",
