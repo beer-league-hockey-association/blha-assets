@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T05:01:07.391549Z",
+  "updated_at": "2026-12-24T05:30:41.929976Z",
   "seen": [
-    {
-      "key": "8ceb77eee8f40f319bfc73fb",
-      "url": "https://www.nhl.com/news/gaudreau-parents-help-honor-high-school-captains-at-columbus-blue-jackets-game",
-      "fingerprint": "d599ee464789dfae",
-      "title_norm": "gaudreau parents honor hs players, talk sons' legacy",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-24T05:30:41.517886Z"
-    },
-    {
-      "key": "4f7832516db3059cd4d88c1c",
-      "url": "https://www.nhl.com/news/nhl-staff-writers-rountable-thankful-for-gifts-from-hockey-world-2026",
-      "fingerprint": "4c3fc97ac910a2c9",
-      "title_norm": "nhl.com writers thankful for gifts from hockey world",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-24T05:30:41.692134Z"
-    },
-    {
-      "key": "001b68e0b40c1700abc15148",
-      "url": "https://www.nhl.com/news/mark-stone-epitome-of-being-a-vegas-golden-knights-captain",
-      "fingerprint": "f7b628e464199e0e",
-      "title_norm": "vegas captain 'epitome of being a golden knight'",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-24T05:30:41.836863Z"
-    },
     {
       "key": "2097933872c80be93f3e1314",
       "url": "https://www.nhl.com/news/anaheim-ducks-seattle-kraken-game-recap-november-23-2026",
