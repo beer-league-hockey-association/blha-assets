@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T17:15:42.051254Z",
+  "updated_at": "2026-12-24T17:30:53.722734Z",
   "seen": [
-    {
-      "key": "65e89621c5b8c3d727658316",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-nugent-hopkins-back-in-lineup-hyman-remains-out-vs-golden-knights",
-      "fingerprint": "14822a13765bf8d2",
-      "title_norm": "oilers' nugent-hopkins back in lineup, hyman remains out vs. golden knights",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T17:30:46.575244Z"
-    },
     {
       "key": "408e49242bdd03376209126a",
       "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
