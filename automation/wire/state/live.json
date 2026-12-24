@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T09:30:48.346635Z",
+  "updated_at": "2026-12-24T10:30:54.346608Z",
   "seen": [
-    {
-      "key": "3186816a3c5ac1bfda537b5f",
-      "url": "https://www.sportsnet.ca/nhl/article/larkin-leaves-canadiens-debut-excited-despite-loss-to-kings",
-      "fingerprint": "b82095940a1b5499",
-      "title_norm": "larkin leaves canadiens debut 'excited' despite loss to kings",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T10:15:51.433512Z"
-    },
     {
       "key": "7bcadcf6cd04395768b7acf5",
       "url": "https://dobberprospects.com/2026/11/24/november-shl-report-dubs-of-the-month",
@@ -19052,6 +19042,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-24T04:45:56.213315Z"
+    },
+    {
+      "key": "04ad54dd96a58664f527e703",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-14-Fantasy-Hockey-Waiver-Wire--MUST-ADD-Players--Top-Streamers--Players-to-Drop-e3uuci4",
+      "fingerprint": "77a60b79f9f0ccc2",
+      "title_norm": "week 14 fantasy hockey waiver wire | must-add players, top streamers & players to drop",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-24T10:30:54.312405Z"
     }
   ],
   "known_sources": [
