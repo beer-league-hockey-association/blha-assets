@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T18:30:43.780123Z",
+  "updated_at": "2026-12-24T19:46:06.421924Z",
   "seen": [
-    {
-      "key": "364e89ab60403b8135c9eb52",
-      "url": "https://www.sportsnet.ca/nhl/article/panthers-cole-schwindt-wilds-calvin-pickard-hit-waivers",
-      "fingerprint": "bed341cc1ab35a4d",
-      "title_norm": "panthers' cole schwindt, wild's calvin pickard hit waivers",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T19:30:43.454516Z"
-    },
     {
       "key": "0637185c49a86673ccab184f",
       "url": "https://www.dailyfaceoff.com/players/news/kyle-palmieri/34",
