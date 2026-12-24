@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T15:45:47.472179Z",
+  "updated_at": "2026-12-24T16:15:42.282702Z",
   "seen": [
-    {
-      "key": "4539ed213c01e99e7abf8dfe",
-      "url": "https://www.dailyfaceoff.com/players/news/konsta-helenius/38139",
-      "fingerprint": "e6eb89ebb9401fa3",
-      "title_norm": "konsta helenius (buf) — helenius (upper-body) returned to practice in a non-contact jersey on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-24T16:00:47.985377Z"
-    },
     {
       "key": "5f3e99d4b936a7dc6e4613f0",
       "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
