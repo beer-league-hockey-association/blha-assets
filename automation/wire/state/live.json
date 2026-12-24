@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T09:00:49.811633Z",
+  "updated_at": "2026-12-24T09:30:48.346635Z",
   "seen": [
-    {
-      "key": "d1308b8978eec61088f589ba",
-      "url": "https://www.sportsnet.ca/nhl/article/vilardi-nets-hat-trick-as-jets-power-past-mammoth",
-      "fingerprint": "8e8bdca5d89ab140",
-      "title_norm": "vilardi nets hat trick as jets power past mammoth",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T09:30:43.526539Z"
-    },
     {
       "key": "3186816a3c5ac1bfda537b5f",
       "url": "https://www.sportsnet.ca/nhl/article/larkin-leaves-canadiens-debut-excited-despite-loss-to-kings",
