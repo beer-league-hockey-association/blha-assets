@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T00:30:43.180664Z",
+  "updated_at": "2026-12-24T01:00:57.163956Z",
   "seen": [
     {
       "key": "c82bd027d7f7f0e02658f37c",
@@ -19292,6 +19292,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-23T21:30:39.539825Z"
+    },
+    {
+      "key": "9ec84194761b0a949c1bcb7b",
+      "url": "https://www.nhl.com/news/pwhl-notebook-rookies-laila-edwards-kirsten-simms-start-strong",
+      "fingerprint": "c420fc0164212249",
+      "title_norm": "pwhl notebook: rookies edwards, simms start strong",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-24T01:00:57.039551Z"
     }
   ],
   "known_sources": [
