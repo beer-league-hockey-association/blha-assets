@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T05:30:41.929976Z",
+  "updated_at": "2026-12-24T05:45:52.788526Z",
   "seen": [
-    {
-      "key": "2097933872c80be93f3e1314",
-      "url": "https://www.nhl.com/news/anaheim-ducks-seattle-kraken-game-recap-november-23-2026",
-      "fingerprint": "dbb3fa19dc18c0a1",
-      "title_norm": "kakko scores late, lifts kraken past ducks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-24T05:45:38.745360Z"
-    },
     {
       "key": "fab6fcaa681f2f58a3f79211",
       "url": "https://www.nhl.com/news/minnesota-wild-san-jose-sharks-game-recap-november-23-2026",
