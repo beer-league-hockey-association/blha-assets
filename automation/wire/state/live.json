@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T03:45:45.754909Z",
+  "updated_at": "2026-12-24T04:00:49.543199Z",
   "seen": [
-    {
-      "key": "c917706b089437f16ed89609",
-      "url": "https://www.nhl.com/news/calgary-flames-ottawa-senators-game-recap-november-23-2026",
-      "fingerprint": "9d232ffcf3d70138",
-      "title_norm": "senators edge flames, push point streak to 9",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-24T04:00:47.354123Z"
-    },
-    {
-      "key": "03a7eb53a5a5092165beebe2",
-      "url": "https://www.nhl.com/news/los-angeles-kings-montreal-canadiens-game-recap-november-23-2026",
-      "fingerprint": "81fad4fdd2a6ea35",
-      "title_norm": "kings defeat canadiens to spoil larkin's debut",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-24T04:00:47.630722Z"
-    },
-    {
-      "key": "0514e11db5dd614382a63d35",
-      "url": "https://www.sportsnet.ca/nhl/article/ullmark-leads-senators-to-win-over-flames",
-      "fingerprint": "83e1371a2c22b5e0",
-      "title_norm": "ullmark leads senators to win over flames",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T04:00:47.984632Z"
-    },
     {
       "key": "6711b557dd6e5c60ff75275e",
       "url": "https://www.sportsnet.ca/nhl/article/flames-takeaways-pushback-after-frosts-injury-cant-erase-slow-start",
