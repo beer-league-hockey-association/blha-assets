@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T13:30:49.989540Z",
+  "updated_at": "2026-12-24T14:15:55.008662Z",
   "seen": [
-    {
-      "key": "caeae54dfee0613f0910229c",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-recall-forward-brett-berard-defenceman-david-reinbacher-from-ahl",
-      "fingerprint": "d6960d3673db8a4a",
-      "title_norm": "canadiens recall forward brett berard, defenceman david reinbacher from ahl",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T14:15:46.286027Z"
-    },
     {
       "key": "c778d843bc057528364db4cc",
       "url": "https://www.cleveland.com/entertainment/2026/11/cleveland-monsters-eager-to-showcase-rocket-arena-in-all-star-classic.html",
