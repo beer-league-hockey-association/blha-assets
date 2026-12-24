@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T03:30:51.598295Z",
+  "updated_at": "2026-12-24T03:45:45.754909Z",
   "seen": [
-    {
-      "key": "99021d4f552f86c4021fe3fb",
-      "url": "https://www.nhl.com/news/toronto-maple-leafs-new-york-islanders-game-recap-november-23-2026",
-      "fingerprint": "144982d798aa2abb",
-      "title_norm": "leafs score 4 in row, rally past isles to end skid",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-24T03:45:39.807588Z"
-    },
     {
       "key": "c917706b089437f16ed89609",
       "url": "https://www.nhl.com/news/calgary-flames-ottawa-senators-game-recap-november-23-2026",
