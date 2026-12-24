@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T16:30:45.583434Z",
+  "updated_at": "2026-12-24T17:00:50.624604Z",
   "seen": [
-    {
-      "key": "b8d58bd0628eb8837580d829",
-      "url": "https://www.dailyfaceoff.com/players/news/ryan-nugent-hopkins/1733",
-      "fingerprint": "984efa00e3f8be45",
-      "title_norm": "ryan nugent-hopkins (edm) — nugent-hopkins (undisclosed) will return vs.vegas on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-24T17:00:49.025729Z"
-    },
     {
       "key": "22d1890b2e13659690c5ce5e",
       "url": "https://www.dailyfaceoff.com/players/news/logan-stanley/2652",
