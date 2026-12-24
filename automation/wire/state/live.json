@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T03:16:15.728235Z",
+  "updated_at": "2026-12-24T03:30:51.598295Z",
   "seen": [
-    {
-      "key": "09b4543da309565572ce189e",
-      "url": "https://www.nhl.com/news/utah-mammoth-winnipeg-jets-game-recap-november-23-2026",
-      "fingerprint": "b2c7e2062b3d3b70",
-      "title_norm": "vilardi gets hat trick to lift jets past mammoth",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-24T03:30:36.020811Z"
-    },
     {
       "key": "99021d4f552f86c4021fe3fb",
       "url": "https://www.nhl.com/news/toronto-maple-leafs-new-york-islanders-game-recap-november-23-2026",
