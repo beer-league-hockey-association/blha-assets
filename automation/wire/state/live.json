@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T04:45:56.254115Z",
+  "updated_at": "2026-12-24T05:01:07.391549Z",
   "seen": [
-    {
-      "key": "6711b557dd6e5c60ff75275e",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-takeaways-pushback-after-frosts-injury-cant-erase-slow-start",
-      "fingerprint": "5205f3ac96555f7d",
-      "title_norm": "flames takeaways: pushback after frost's injury can't erase slow start",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-24T05:00:43.760904Z"
-    },
     {
       "key": "8ceb77eee8f40f319bfc73fb",
       "url": "https://www.nhl.com/news/gaudreau-parents-help-honor-high-school-captains-at-columbus-blue-jackets-game",
