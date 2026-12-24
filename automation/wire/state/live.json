@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T04:00:49.543199Z",
+  "updated_at": "2026-12-24T04:45:56.254115Z",
   "seen": [
     {
       "key": "6711b557dd6e5c60ff75275e",
@@ -19142,6 +19142,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-24T01:00:57.039551Z"
+    },
+    {
+      "key": "7e2e56a1b909d946652b783e",
+      "url": "https://www.nhl.com/news/ahl-notebook-calder-cup-title-among-2026-highlights",
+      "fingerprint": "6354ba063a58229b",
+      "title_norm": "ahl notebook: toronto title among 2026 highlights",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-24T04:45:56.213315Z"
     }
   ],
   "known_sources": [
