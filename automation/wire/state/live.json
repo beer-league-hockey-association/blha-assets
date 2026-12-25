@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T06:30:43.165066Z",
+  "updated_at": "2026-12-25T13:45:44.210589Z",
   "seen": [
-    {
-      "key": "3aa0f90eaff497017f26dc4f",
-      "url": "https://www.sportsnet.ca/hockey/article/iihf-to-challenge-russia-ruling-by-cas-at-switzerlands-supreme-court",
-      "fingerprint": "fd83154e1fd748d1",
-      "title_norm": "iihf to challenge russia ruling by cas at switzerland's supreme court",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T13:45:42.797039Z"
-    },
     {
       "key": "bb915dfda1515494fd9f101f",
       "url": "https://theahl.com/news/icehogs-sign-boyd-to-tryout",
