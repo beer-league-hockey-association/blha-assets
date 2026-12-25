@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T01:00:55.566886Z",
+  "updated_at": "2026-12-25T01:31:05.751178Z",
   "seen": [
-    {
-      "key": "6349713d2285fc09494806a9",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-spin-dylan-larkin-montreal-canadiens-trade-2026",
-      "fingerprint": "785523d12d6a4e1a",
-      "title_norm": "fantasy spin: larkin has high ceiling with canadiens",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T01:15:47.204324Z"
-    },
     {
       "key": "42fa78aaa2c04e45fc951d65",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-filip-hallander-exits-vs-golden-knights-with-lower-body-injury",
