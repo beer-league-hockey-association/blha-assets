@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T19:15:55.043584Z",
+  "updated_at": "2026-12-25T20:30:45.295299Z",
   "seen": [
-    {
-      "key": "5dd52d93be1d7bab93486ee1",
-      "url": "https://www.dailyfaceoff.com/players/news/kirill-marchenko/29119",
-      "fingerprint": "797b65985a4997b3",
-      "title_norm": "kirill marchenko (tor) — marchenko (lower-body) is expected to return vs. boston on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-25T20:15:45.624420Z"
-    },
-    {
-      "key": "2da2c597a4ad38058b1f4006",
-      "url": "https://www.sportsnet.ca/nhl/article/friendly-stretch-in-schedule-gives-slumping-oilers-time-to-regroup",
-      "fingerprint": "62965901d7827c31",
-      "title_norm": "friendly stretch in schedule gives slumping oilers time to regroup",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T20:30:44.226459Z"
-    },
     {
       "key": "ebecc474c244a46e7ea553b6",
       "url": "https://www.dailyfaceoff.com/players/news/pavel-buchnevich/2673",
