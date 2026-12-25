@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T14:30:44.340471Z",
+  "updated_at": "2026-12-25T14:45:41.616423Z",
   "seen": [
-    {
-      "key": "225cf54e556b1acd9305289b",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-25-2026",
-      "fingerprint": "ae47734fef07b9d7",
-      "title_norm": "status report: palmieri placed on ir by islanders",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T14:45:38.197605Z"
-    },
     {
       "key": "c4ab33924c6acabd190ca3d2",
       "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-reasons-for-fans-of-all-32-teams-to-be-thankful",
