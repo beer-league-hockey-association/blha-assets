@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T22:30:48.239570Z",
+  "updated_at": "2026-12-25T23:15:37.265748Z",
   "seen": [
     {
       "key": "883bc9d12218ab780bc06399",
@@ -18022,6 +18022,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-25T18:30:48.350385Z"
+    },
+    {
+      "key": "416f564e38bd8140134fe9b1",
+      "url": "https://www.nhl.com/news/nhl-ten-things-to-watch-ahead-of-2027-all-star-weekend",
+      "fingerprint": "ff0893cd9c9a9a81",
+      "title_norm": "10 things to watch in nhl ahead of all-star weekend",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-25T23:15:36.371489Z"
+    },
+    {
+      "key": "0d3fc58e82c015c85c732de6",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-year-in-review-2026-advanced-stats-lineup",
+      "fingerprint": "ac248002b05f1f4e",
+      "title_norm": "nhl edge: advanced stats standouts of 2026",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-25T23:15:36.954485Z"
+    },
+    {
+      "key": "5bb26842052a5b4a0820894e",
+      "url": "https://www.nhl.com/news/2027-world-junior-championship-rosters",
+      "fingerprint": "b4b5fd6c34d39ffa",
+      "title_norm": "predators lead way with nhl-high 7 prospects at wjc",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-25T23:15:37.229371Z"
     }
   ],
   "known_sources": [
