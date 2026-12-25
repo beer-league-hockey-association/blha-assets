@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T19:00:52.568975Z",
+  "updated_at": "2026-12-25T19:15:55.043584Z",
   "seen": [
-    {
-      "key": "2040760f842bdc32a82c4f20",
-      "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
-      "fingerprint": "a9479da1c6163fa9",
-      "title_norm": "leo carlsson (ana) — carlsson (upper-body) will remain out on wednesday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-25T19:15:38.715954Z"
-    },
-    {
-      "key": "66f9020c30c580385582b6ce",
-      "url": "https://www.dailyfaceoff.com/players/news/ryan-poehling/2792",
-      "fingerprint": "28a3d9b29b3ba440",
-      "title_norm": "ryan poehling (ana) — poehling (sprained acl) is hopeful to return this weekend.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-25T19:15:38.951489Z"
-    },
-    {
-      "key": "6a2387adb775d7b5cfe45fa5",
-      "url": "https://www.dailyfaceoff.com/players/news/beckett-sennecke/36637",
-      "fingerprint": "01459200078e949c",
-      "title_norm": "beckett sennecke (ana) — sennecke (upper-body) is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-25T19:15:39.167013Z"
-    },
-    {
-      "key": "361e21a94cf8eb648d7b7eee",
-      "url": "https://www.sportsnet.ca/nhl/article/avalanche-get-cale-makar-back-in-lineup-vs-canadiens",
-      "fingerprint": "b453b315fdc6d6c5",
-      "title_norm": "avalanche get cale makar back in lineup vs. canadiens",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T19:15:39.453691Z"
-    },
     {
       "key": "5dd52d93be1d7bab93486ee1",
       "url": "https://www.dailyfaceoff.com/players/news/kirill-marchenko/29119",
