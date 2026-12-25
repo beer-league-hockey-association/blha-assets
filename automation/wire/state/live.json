@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T20:45:58.205749Z",
+  "updated_at": "2026-12-25T21:15:39.597997Z",
   "seen": [
-    {
-      "key": "7d2be6f318b9ee1eed9e5a62",
-      "url": "https://www.nhl.com/news/nhl-edge-stats-wednesday-night-hockey-amazon-prime-2026-27",
-      "fingerprint": "d393d61b2904e8ca",
-      "title_norm": "edge stats: vancouver-detroit 'wednesday night hockey'",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T21:15:35.730872Z"
-    },
-    {
-      "key": "c08a9d431616044148329746",
-      "url": "https://theahl.com/news/stars-acquire-goaltender-petersen-from-bears",
-      "fingerprint": "cc0afc8817a01ad6",
-      "title_norm": "stars acquire goaltender petersen from bears",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-25T21:15:35.930641Z"
-    },
     {
       "key": "a9649e27474ef1166de672b0",
       "url": "https://dobberprospects.com/2026/11/25/prospect-ramblings-kantserov-keeps-scoring-hughes-opportunity-in-colorado-and-hagens-showing-upside",
