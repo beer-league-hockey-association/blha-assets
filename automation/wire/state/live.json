@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T22:00:45.151968Z",
+  "updated_at": "2026-12-25T22:30:48.239570Z",
   "seen": [
-    {
-      "key": "379bad0e70e31a1da48193f5",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-notebook-marchenko-ready-mckennas-ice-time-bobrovskys-reset",
-      "fingerprint": "4b87217d54e92c3b",
-      "title_norm": "maple leafs notebook: marchenko ready, mckenna's ice time, bobrovsky's reset",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T22:30:39.470549Z"
-    },
     {
       "key": "883bc9d12218ab780bc06399",
       "url": "https://www.dailyfaceoff.com/players/news/calum-ritchie/35084",
