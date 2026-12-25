@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T01:31:05.751178Z",
+  "updated_at": "2026-12-25T03:00:58.301747Z",
   "seen": [
-    {
-      "key": "42fa78aaa2c04e45fc951d65",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-filip-hallander-exits-vs-golden-knights-with-lower-body-injury",
-      "fingerprint": "a990f61d419a93e3",
-      "title_norm": "oilers' filip hallander exits vs. golden knights with lower-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T02:45:44.562423Z"
-    },
-    {
-      "key": "742324fcc17d7db741375138",
-      "url": "https://www.sportsnet.ca/nhl/article/golden-knights-carter-hart-exits-game-vs-oilers",
-      "fingerprint": "d1936bc6e07c43b5",
-      "title_norm": "golden knights' carter hart exits game vs. oilers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T03:00:55.076228Z"
-    },
     {
       "key": "9d5b4259cd617db5a432ea6e",
       "url": "https://www.sportsnet.ca/nhl/article/avalanches-cale-makar-hopes-to-return-vs-canadiens",
