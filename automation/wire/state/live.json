@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T17:30:39.475242Z",
+  "updated_at": "2026-12-25T18:30:48.411809Z",
   "seen": [
-    {
-      "key": "76e23497faafc67c2f573df4",
-      "url": "https://www.dailyfaceoff.com/players/news/kirill-marchenko/29119",
-      "fingerprint": "36862ebd3b3c7d93",
-      "title_norm": "kirill marchenko (tor) — marchenko (lower-body) returned to practice as a full participant on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-25T18:30:43.401703Z"
-    },
     {
       "key": "bc256b0ba2dfdc53e42b6e06",
       "url": "https://www.nhl.com/news/colorado-avalanche-cale-makar-playing-status-report-november-25-2026",
@@ -18172,6 +18162,26 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2026-12-25T15:30:46.737602Z"
+    },
+    {
+      "key": "eb2e1970ceb3b7c594674c82",
+      "url": "https://www.nhl.com/news/topic/winter-classic/2027-nhl-winter-classic-to-be-throwback-for-colorado-avalanche-scott-wedgewood",
+      "fingerprint": "703af77ebe133d7c",
+      "title_norm": "winter classic to be throwback for avs' wedgewood",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-25T18:30:48.143953Z"
+    },
+    {
+      "key": "ef90ad334bf7de55b28451f2",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-26-2026",
+      "fingerprint": "5599a70bb3211da8",
+      "title_norm": "on tap: day 1 of 2027 world juniors tomorrow",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-25T18:30:48.350385Z"
     }
   ],
   "known_sources": [
