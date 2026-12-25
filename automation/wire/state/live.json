@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T05:01:02.234777Z",
+  "updated_at": "2026-12-25T05:15:47.377043Z",
   "seen": [
-    {
-      "key": "94fe91c93320c70b66352422",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-25-2026",
-      "fingerprint": "f5dcdcaf7d858761",
-      "title_norm": "on tap: 14-game feast hits pre-thanksgiving table",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T05:15:33.547514Z"
-    },
-    {
-      "key": "9d3a51da892beed633ed660b",
-      "url": "https://www.nhl.com/news/nhl-to-bring-fan-fest-to-global-series-germany",
-      "fingerprint": "a33ab00e634599b6",
-      "title_norm": "nhl set to bring fan fest to global series germany",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T05:15:33.852522Z"
-    },
     {
       "key": "e3657ab5e439df6b7a5fa532",
       "url": "https://www.nhl.com/news/vegas-golden-knights-topple-edmonton-oilers-in-battle-of-pacific-division-best",
