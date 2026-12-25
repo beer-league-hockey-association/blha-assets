@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T03:00:58.301747Z",
+  "updated_at": "2026-12-25T03:45:57.031981Z",
   "seen": [
-    {
-      "key": "9d5b4259cd617db5a432ea6e",
-      "url": "https://www.sportsnet.ca/nhl/article/avalanches-cale-makar-hopes-to-return-vs-canadiens",
-      "fingerprint": "fce860cb804e811b",
-      "title_norm": "avalanche's cale makar hopes to return vs. canadiens",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T03:30:50.471221Z"
-    },
     {
       "key": "d52a2b4e5d042332fa9fb718",
       "url": "https://www.nhl.com/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026",
