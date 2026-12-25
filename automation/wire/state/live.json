@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T14:45:41.616423Z",
+  "updated_at": "2026-12-25T15:30:46.783005Z",
   "seen": [
     {
       "key": "c4ab33924c6acabd190ca3d2",
@@ -18382,6 +18382,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-24T23:30:46.881043Z"
+    },
+    {
+      "key": "a35d05602c11a23d621733d1",
+      "url": "https://theahl.com/news/stability-helping-admirals-to-another-strong-start",
+      "fingerprint": "d069e2bb39771547",
+      "title_norm": "stability helping admirals to another strong start",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-25T15:30:46.499073Z"
+    },
+    {
+      "key": "d28784fe4ab9791cdc700362",
+      "url": "https://dobberprospects.com/2026/12/24/2027-world-junior-championship-group-b-preview",
+      "fingerprint": "37bead6bc2207111",
+      "title_norm": "2027 world junior championship: group b preview",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-25T15:30:46.737602Z"
     }
   ],
   "known_sources": [
