@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-24T23:30:47.163550Z",
+  "updated_at": "2026-12-25T00:31:05.011777Z",
   "seen": [
-    {
-      "key": "23bd8c5499cddee18b072f36",
-      "url": "https://www.sportsnet.ca/nhl/article/islanders-place-kyle-palmieri-on-injured-reserve-recall-calum-ritchie",
-      "fingerprint": "697fc65452a7f0e0",
-      "title_norm": "islanders place kyle palmieri on injured reserve, recall calum ritchie",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T00:25:46.663165Z"
-    },
     {
       "key": "c9672d08619e8d53569ad29d",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/d1ff1e5e-e29c-4044-a666-1a8e82d44a11",
