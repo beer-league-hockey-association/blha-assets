@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T04:45:44.876924Z",
+  "updated_at": "2026-12-25T05:01:02.234777Z",
   "seen": [
-    {
-      "key": "133c1eb21fdb7f07ac401614",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-show-natural-signs-of-fatigue-in-loss-to-vegas-after-taxing-road-trip",
-      "fingerprint": "a706c86a2be3ba58",
-      "title_norm": "oilers show natural signs of fatigue in loss to vegas after taxing road trip",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T05:00:41.394022Z"
-    },
     {
       "key": "94fe91c93320c70b66352422",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-25-2026",
