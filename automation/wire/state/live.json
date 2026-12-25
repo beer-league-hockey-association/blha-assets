@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T03:45:57.031981Z",
+  "updated_at": "2026-12-25T04:15:59.218997Z",
   "seen": [
-    {
-      "key": "d52a2b4e5d042332fa9fb718",
-      "url": "https://www.nhl.com/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026",
-      "fingerprint": "4fa97a4d564ddeab",
-      "title_norm": "eichel scores twice, golden knights hand oilers fourth straight loss",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T04:15:37.330687Z"
-    },
-    {
-      "key": "6c18735aec49937c69660a5b",
-      "url": "https://www.sportsnet.ca/nhl/video/kypreos-grades-oilers-performance-so-far-this-season-should-be-an-a",
-      "fingerprint": "956ec6deb9ba4f45",
-      "title_norm": "kypreos grades oilers' performance so far this season: 'should be an a'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T04:15:37.516994Z"
-    },
     {
       "key": "f1789fa2ac0c46d0bbf599ab",
       "url": "https://www.sportsnet.ca/nhl/video/whats-next-for-red-wings-after-dealing-larkin-to-canadiens",
