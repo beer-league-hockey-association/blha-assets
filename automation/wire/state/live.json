@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T06:00:45.430026Z",
+  "updated_at": "2026-12-25T06:30:43.165066Z",
   "seen": [
-    {
-      "key": "96f3efef685dc8be9cc4616d",
-      "url": "https://www.sportsnet.ca/nhl/article/babcock-explains-decision-not-to-challenge-possible-oilers-goal-vs-vegas",
-      "fingerprint": "25606bcd599a6dbc",
-      "title_norm": "babcock explains decision not to challenge possible oilers goal vs. vegas",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T06:15:40.813238Z"
-    },
     {
       "key": "3aa0f90eaff497017f26dc4f",
       "url": "https://www.sportsnet.ca/hockey/article/iihf-to-challenge-russia-ruling-by-cas-at-switzerlands-supreme-court",
