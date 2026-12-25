@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T15:30:46.783005Z",
+  "updated_at": "2026-12-25T16:31:02.280287Z",
   "seen": [
-    {
-      "key": "c4ab33924c6acabd190ca3d2",
-      "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-reasons-for-fans-of-all-32-teams-to-be-thankful",
-      "fingerprint": "79a28aec152f3f8c",
-      "title_norm": "rosen: reasons to be thankful for all 32 teams",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T16:30:45.469099Z"
-    },
-    {
-      "key": "914abdd35464ad39061a33ff",
-      "url": "https://www.nhl.com/news/michael-hage-had-ties-to-dylan-larkin-before-trade-between-red-wings-and-canadiens",
-      "fingerprint": "3d32e0a358b5e951",
-      "title_norm": "hage had ties to larkin, wings before trade",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T16:30:45.715286Z"
-    },
-    {
-      "key": "3ffa9fbb5c20322ef72ed156",
-      "url": "https://www.nhl.com/news/stan-wong-dedication-earned-u-s-hall-of-fame-spot",
-      "fingerprint": "8ce0688d7d4e8735",
-      "title_norm": "dedication to players got wong into u.s. hall of fame",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T16:30:45.945300Z"
-    },
-    {
-      "key": "6610a3bbd7934e369319f744",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-recall-goaltender-artur-akhtyamov-from-marlies",
-      "fingerprint": "122644f14304f5bd",
-      "title_norm": "maple leafs recall goaltender artur akhtyamov from marlies",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T16:30:45.972270Z"
-    },
-    {
-      "key": "0ca6bad95cb42a9a5bf0802e",
-      "url": "https://www.sportsnet.ca/nhl/article/panthers-get-barkov-marchand-back-in-lineup-vs-senators",
-      "fingerprint": "1aac1fe36c1e3d39",
-      "title_norm": "panthers get barkov, marchand back from injury vs. senators",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T16:30:46.133243Z"
-    },
     {
       "key": "089a49417499a9f2e77dd194",
       "url": "https://www.dailyfaceoff.com/players/news/morgan-frost/2814",
