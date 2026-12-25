@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T18:46:01.140983Z",
+  "updated_at": "2026-12-25T19:00:52.568975Z",
   "seen": [
-    {
-      "key": "cfd2fece9784944bf2b27eba",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-marchenko-sissons-practised-in-regular-sweaters-wednesday",
-      "fingerprint": "2ff4f841d8686de2",
-      "title_norm": "maple leafs' marchenko, sissons practise in regular sweaters",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T19:00:26.505615Z"
-    },
     {
       "key": "2040760f842bdc32a82c4f20",
       "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
