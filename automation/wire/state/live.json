@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T17:00:48.201922Z",
+  "updated_at": "2026-12-25T17:15:43.227115Z",
   "seen": [
-    {
-      "key": "9e1f5a48f3f0726308248eb1",
-      "url": "https://www.sportsnet.ca/nhl/article/penguins-malkin-in-chinakhov-remains-out-vs-flames",
-      "fingerprint": "f9da1937356f6b2f",
-      "title_norm": "penguins' malkin in, chinakhov remains out vs. flames",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T17:15:37.466501Z"
-    },
     {
       "key": "7334f37093344738fa6f92d5",
       "url": "https://www.dailyfaceoff.com/players/news/k-andre-miller/4812",
