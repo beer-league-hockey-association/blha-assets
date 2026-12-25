@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T18:30:48.411809Z",
+  "updated_at": "2026-12-25T18:46:01.140983Z",
   "seen": [
-    {
-      "key": "bc256b0ba2dfdc53e42b6e06",
-      "url": "https://www.nhl.com/news/colorado-avalanche-cale-makar-playing-status-report-november-25-2026",
-      "fingerprint": "d04531603cbc8c3b",
-      "title_norm": "makar back from injury for avalanche tonight",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T18:45:38.241853Z"
-    },
-    {
-      "key": "fad79cc196851e2536a7409e",
-      "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-how-five-of-the-canucks-top-prospects-are-developing",
-      "fingerprint": "edd6b0a787908c56",
-      "title_norm": "scout's analysis: how five of the canucks' top prospects are developing",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T18:45:38.598614Z"
-    },
     {
       "key": "cfd2fece9784944bf2b27eba",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-marchenko-sissons-practised-in-regular-sweaters-wednesday",
