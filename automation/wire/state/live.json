@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T05:15:47.377043Z",
+  "updated_at": "2026-12-25T06:00:45.430026Z",
   "seen": [
-    {
-      "key": "e3657ab5e439df6b7a5fa532",
-      "url": "https://www.nhl.com/news/vegas-golden-knights-topple-edmonton-oilers-in-battle-of-pacific-division-best",
-      "fingerprint": "c2e707017243661a",
-      "title_norm": "knights topple oilers in battle of pacific's best teams",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-25T06:00:40.555436Z"
-    },
     {
       "key": "96f3efef685dc8be9cc4616d",
       "url": "https://www.sportsnet.ca/nhl/article/babcock-explains-decision-not-to-challenge-possible-oilers-goal-vs-vegas",
