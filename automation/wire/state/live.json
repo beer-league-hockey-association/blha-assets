@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T00:31:05.011777Z",
+  "updated_at": "2026-12-25T01:00:55.566886Z",
   "seen": [
-    {
-      "key": "c9672d08619e8d53569ad29d",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/d1ff1e5e-e29c-4044-a666-1a8e82d44a11",
-      "fingerprint": "c2ed5c9fef854763",
-      "title_norm": "oilers on sportsnet: edmonton vs. vegas",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T01:00:43.568764Z"
-    },
-    {
-      "key": "2361f00ee4df37ba6ad78e51",
-      "url": "https://www.sportsnet.ca/nhl/article/sharks-celebrini-on-bedard-injury-i-feel-for-him",
-      "fingerprint": "5b37dadda88dab0b",
-      "title_norm": "sharks' celebrini on bedard injury: 'i feel for him'",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-25T01:00:43.811518Z"
-    },
     {
       "key": "6349713d2285fc09494806a9",
       "url": "https://www.nhl.com/news/nhl-fantasy-hockey-spin-dylan-larkin-montreal-canadiens-trade-2026",
