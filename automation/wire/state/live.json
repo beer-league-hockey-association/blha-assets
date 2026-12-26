@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T15:16:02.310693Z",
+  "updated_at": "2026-12-26T15:45:42.443760Z",
   "seen": [
     {
       "key": "8b957fd4be47982f9240084e",
@@ -17722,6 +17722,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T15:16:02.248080Z"
+    },
+    {
+      "key": "b9c6b37bce609636f79d3bd9",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
+      "fingerprint": "fe62b7751df83498",
+      "title_norm": "jordan kyrou (wsh) — kyrou is day-to-day with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T15:45:42.378117Z"
     }
   ],
   "known_sources": [
