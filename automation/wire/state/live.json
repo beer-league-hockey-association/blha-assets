@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T18:30:58.171765Z",
+  "updated_at": "2026-12-26T19:01:01.481474Z",
   "seen": [
     {
       "key": "39f96df3f2b5b6772c5079cb",
@@ -17832,6 +17832,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T18:30:58.118988Z"
+    },
+    {
+      "key": "12922cb8ac9f0b4fb3fb7fba",
+      "url": "https://www.dailyfaceoff.com/players/news/pontus-holmberg/29640",
+      "fingerprint": "a9dc2b21ae809203",
+      "title_norm": "pontus holmberg (tbl) — holmberg (undisclosed) will miss at least one more week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T19:01:01.437668Z"
     }
   ],
   "known_sources": [
