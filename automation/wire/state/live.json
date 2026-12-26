@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T20:00:46.031832Z",
+  "updated_at": "2026-12-26T20:16:01.287681Z",
   "seen": [
-    {
-      "key": "3b97f51509b8a5b16e4cd0b8",
-      "url": "https://www.sportsnet.ca/nhl/article/why-maple-leafs-william-nylander-is-getting-a-power-play-demotion",
-      "fingerprint": "a6a9b160739422ed",
-      "title_norm": "why maple leafs' william nylander is getting a power-play demotion",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T20:15:47.699324Z"
-    },
     {
       "key": "0e7cb4663bdb166c1666a1e3",
       "url": "https://thehockeywriters.com/stars-hyrys-late-breakout-gives-finnish-sleeper-prospects-a-blueprint-to-nhl-success",
@@ -17822,6 +17812,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-26T20:00:45.991513Z"
+    },
+    {
+      "key": "58816b4ed104eb082e216d5f",
+      "url": "https://www.nhl.com/news/patrick-kane-returning-for-chicago-blackhawks-against-philadelphia-flyers",
+      "fingerprint": "9db11076a843342e",
+      "title_norm": "kane expected back for blackhawks tomorrow",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-26T20:16:00.919082Z"
+    },
+    {
+      "key": "b13257fbf198d875041b939c",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-notebook-nylander-returns-from-holiday-reset-with-eye-on-building-momentum",
+      "fingerprint": "524d9d373e31c081",
+      "title_norm": "maple leafs notebook: nylander returns from holiday 'reset' with eye on building momentum",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T20:16:01.232629Z"
     }
   ],
   "known_sources": [
