@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T20:16:01.287681Z",
+  "updated_at": "2026-12-26T20:45:44.704523Z",
   "seen": [
-    {
-      "key": "0e7cb4663bdb166c1666a1e3",
-      "url": "https://thehockeywriters.com/stars-hyrys-late-breakout-gives-finnish-sleeper-prospects-a-blueprint-to-nhl-success",
-      "fingerprint": "0e98243573e5a9a8",
-      "title_norm": "stars' hyry's late breakout gives finnish sleeper prospects a blueprint to nhl success",
-      "channel": "prospect-wire",
-      "source_id": "thw_prospects",
-      "tier": 2,
-      "seen_at": "2026-11-26T20:45:43.784293Z"
-    },
     {
       "key": "2713fa8739e0ccdd5fa01eb5",
       "url": "https://www.sportsnet.ca/nhl/article/longtime-canadien-defenceman-jeff-petry-announces-retirement",
@@ -17832,6 +17822,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-26T20:16:01.232629Z"
+    },
+    {
+      "key": "14e0159920dd5ff0fe6980e2",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fantilli/33179",
+      "fingerprint": "12ad2c78f4325483",
+      "title_norm": "adam fantilli (cbj) — fantilli (illness) is expected to remain out of the lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T20:45:44.632822Z"
     }
   ],
   "known_sources": [
