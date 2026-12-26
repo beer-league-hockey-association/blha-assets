@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T15:45:42.443760Z",
+  "updated_at": "2026-12-26T16:15:56.212161Z",
   "seen": [
-    {
-      "key": "8b957fd4be47982f9240084e",
-      "url": "https://www.sportsnet.ca/nhl/article/hockey-hall-of-fame-appoints-zdeno-chara-to-selection-committee",
-      "fingerprint": "dde3a42a4e3ec0ef",
-      "title_norm": "hockey hall of fame appoints zdeno chara to selection committee",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T16:15:46.220221Z"
-    },
     {
       "key": "286e61a7f48a5b8f2398b030",
       "url": "https://www.sportsnet.ca/nhl/article/real-kypers-trade-board-3-0-which-star-player-could-move-next",
@@ -17732,6 +17722,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T15:45:42.378117Z"
+    },
+    {
+      "key": "87e1914db3bafc694e2e1d9d",
+      "url": "https://theahl.com/news/ahl-past-present-future-world-juniors",
+      "fingerprint": "63a7cf0a6c43e772",
+      "title_norm": "ahl'ers past, present and future hit ice at world juniors",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:15:56.054907Z"
+    },
+    {
+      "key": "3e5cacf507d1e8f1fec516f4",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-place-gabriel-vilardi-nico-daws-on-injured-reserve",
+      "fingerprint": "ab4895e93c67060a",
+      "title_norm": "jets place gabriel vilardi, nico daws on injured reserve",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:15:56.193937Z"
     }
   ],
   "known_sources": [
