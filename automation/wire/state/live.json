@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T04:45:54.280149Z",
+  "updated_at": "2026-12-26T05:15:35.065432Z",
   "seen": [
-    {
-      "key": "b3806123c7cb0cefa77987b1",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-kaiden-guhle-exits-vs-avalanche-with-apparent-injury",
-      "fingerprint": "f847173d994e5e56",
-      "title_norm": "canadiens' kaiden guhle exits vs. avalanche with apparent injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T05:00:57.808220Z"
-    },
     {
       "key": "981bdde9acbcc24c39dc0b09",
       "url": "https://www.nhl.com/news/chicago-blackhawks-seattle-kraken-game-recap-november-25-2026",
