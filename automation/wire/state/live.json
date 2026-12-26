@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T18:00:49.580257Z",
+  "updated_at": "2026-12-26T18:15:45.704151Z",
   "seen": [
     {
       "key": "0eb2caf326aa2e5234b859e2",
@@ -17812,6 +17812,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-26T17:46:00.011759Z"
+    },
+    {
+      "key": "ee83ddbf1e933cc4b223b822",
+      "url": "https://www.dailyfaceoff.com/players/news/gabriel-vilardi/2783",
+      "fingerprint": "29c5589867b8ea64",
+      "title_norm": "gabriel vilardi (wpg) — vilardi (undisclosed) will not play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T18:15:45.019991Z"
+    },
+    {
+      "key": "2321d6d89d5eb36c9a96ee4b",
+      "url": "https://www.sportsnet.ca/nhl/article/stars-rantanen-robertson-out-a-few-weeks-with-injuries",
+      "fingerprint": "10dc69eabe9b98cc",
+      "title_norm": "stars' rantanen, robertson out 'a few weeks' with injuries",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T18:15:45.656574Z"
     }
   ],
   "known_sources": [
