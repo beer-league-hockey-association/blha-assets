@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T12:45:59.021075Z",
+  "updated_at": "2026-12-26T13:00:50.668840Z",
   "seen": [
     {
       "key": "8b69b45b92a62755beaa6458",
@@ -17692,6 +17692,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T12:45:58.985524Z"
+    },
+    {
+      "key": "c2cad1fb2e9c8054bf6a15bf",
+      "url": "https://www.dailyfaceoff.com/players/news/gabriel-vilardi/2783",
+      "fingerprint": "bd72be2b3ca7ac4f",
+      "title_norm": "gabriel vilardi (wpg) — the jets placed gabriel vilardi (undisclosed) on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T13:00:50.622776Z"
     }
   ],
   "known_sources": [
