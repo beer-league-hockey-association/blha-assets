@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T06:15:42.871839Z",
+  "updated_at": "2026-12-26T07:00:53.531644Z",
   "seen": [
-    {
-      "key": "543df8fb67ac78fcfd71e784",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-florian-xhekaj-receives-match-penalty-for-slew-foot",
-      "fingerprint": "998a45eb6b75fe7d",
-      "title_norm": "canadiens' florian xhekaj receives match penalty for slew foot",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T07:00:52.348396Z"
-    },
     {
       "key": "14b99d3f4d64f40e2f8f34a0",
       "url": "https://www.nhl.com/news/montreal-canadiens-colorado-avalanche-game-recap-november-25-2026",
