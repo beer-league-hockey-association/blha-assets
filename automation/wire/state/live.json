@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T07:30:42.729196Z",
+  "updated_at": "2026-12-26T09:30:46.678872Z",
   "seen": [
-    {
-      "key": "639dad61b2ac0597519a2f41",
-      "url": "https://www.nhl.com/news/ottawa-senators-florida-panthers-game-recap-november-25-2026",
-      "fingerprint": "192ef0e6d4a9c917",
-      "title_norm": "panthers get past sens in marchand, barkov return",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T09:30:40.877671Z"
-    },
     {
       "key": "6b1227be3876f944af8b7081",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Updated-Rest-of-Season-Expectations--A-Trade-Talks-Special-e3t1vlf",
