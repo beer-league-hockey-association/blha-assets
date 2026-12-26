@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T22:30:43.236883Z",
+  "updated_at": "2026-12-26T22:45:46.581322Z",
   "seen": [
     {
       "key": "e39cc8fb8d07e417d4f475c8",
@@ -17872,6 +17872,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T21:45:40.964044Z"
+    },
+    {
+      "key": "1ac13ac34e80bd16af8df709",
+      "url": "https://www.dailyfaceoff.com/players/news/dmitri-voronkov/31266",
+      "fingerprint": "e8a56fcbf241e46b",
+      "title_norm": "dmitri voronkov (cbj) — voronkov (lower-body) is expected to miss 7-to-10 days.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T22:45:46.259735Z"
+    },
+    {
+      "key": "634676aa85a1cb8a37f478b0",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fantilli/33179",
+      "fingerprint": "bdda244dbd754e8c",
+      "title_norm": "adam fantilli (cbj) — fantilli (illness) will remain out on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T22:45:46.519077Z"
     }
   ],
   "known_sources": [
