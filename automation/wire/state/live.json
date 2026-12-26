@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T20:45:44.704523Z",
+  "updated_at": "2026-12-26T21:00:50.141423Z",
   "seen": [
     {
       "key": "2713fa8739e0ccdd5fa01eb5",
@@ -17832,6 +17832,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T20:45:44.632822Z"
+    },
+    {
+      "key": "cad51dcad0c525b97cffb807",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-bunting/3778",
+      "fingerprint": "ddbe86fe0433780f",
+      "title_norm": "michael bunting (phi) — michkov (lower body) is expected to return on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T21:00:49.824890Z"
+    },
+    {
+      "key": "0e7cb4663bdb166c1666a1e3",
+      "url": "https://thehockeywriters.com/stars-hyrys-late-breakout-gives-finnish-sleeper-prospects-a-blueprint-to-nhl-success",
+      "fingerprint": "0e98243573e5a9a8",
+      "title_norm": "stars' hyry's late breakout gives finnish sleeper prospects a blueprint to nhl success",
+      "channel": "prospect-wire",
+      "source_id": "thw_prospects",
+      "tier": 2,
+      "seen_at": "2026-12-26T21:00:50.138552Z"
     }
   ],
   "known_sources": [
