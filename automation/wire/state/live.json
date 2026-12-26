@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T13:00:50.668840Z",
+  "updated_at": "2026-12-26T13:15:36.235043Z",
   "seen": [
     {
       "key": "8b69b45b92a62755beaa6458",
@@ -17702,6 +17702,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T13:00:50.622776Z"
+    },
+    {
+      "key": "fc2433cecf096b9fb726a15c",
+      "url": "https://www.sportsnet.ca/world-juniors/article/landon-dupont-ready-to-prove-hes-a-man-amongst-boys-at-world-juniors",
+      "fingerprint": "bbbd9907dc297f89",
+      "title_norm": "landon dupont ready to prove he's a man amongst boys at world juniors",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T13:15:36.208169Z"
     }
   ],
   "known_sources": [
