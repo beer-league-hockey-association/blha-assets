@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T19:45:44.733381Z",
+  "updated_at": "2026-12-26T20:00:46.031832Z",
   "seen": [
     {
       "key": "3b97f51509b8a5b16e4cd0b8",
@@ -17812,6 +17812,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-26T19:45:44.683247Z"
+    },
+    {
+      "key": "fddb8dcf18b2a89798158e9e",
+      "url": "https://www.sportsnet.ca/nhl/article/kane-expected-to-return-to-blackhawks-lineup-vs-flyers-byram-remains-out",
+      "fingerprint": "b26527c923119d38",
+      "title_norm": "kane expected to return to blackhawks lineup vs. flyers, byram remains out",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T20:00:45.991513Z"
     }
   ],
   "known_sources": [
