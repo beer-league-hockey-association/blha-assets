@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T14:30:41.232517Z",
+  "updated_at": "2026-12-26T15:16:02.310693Z",
   "seen": [
     {
       "key": "8b957fd4be47982f9240084e",
@@ -17712,6 +17712,16 @@
       "source_id": "thw_prospects",
       "tier": 2,
       "seen_at": "2026-12-26T14:30:41.215038Z"
+    },
+    {
+      "key": "da39b5c8941ece4cd7eb4647",
+      "url": "https://www.dailyfaceoff.com/players/news/samuel-girard/2773",
+      "fingerprint": "a14e62ca67c38fec",
+      "title_norm": "samuel girard (pit) — girard (lower body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T15:16:02.248080Z"
     }
   ],
   "known_sources": [
