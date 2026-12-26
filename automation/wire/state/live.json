@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T05:45:49.165545Z",
+  "updated_at": "2026-12-26T06:15:42.871839Z",
   "seen": [
-    {
-      "key": "742731286f0a35e34a45eeee",
-      "url": "https://www.nhl.com/news/san-jose-sharks-anaheim-ducks-game-recap-november-25-2026",
-      "fingerprint": "cec8e87bde454c17",
-      "title_norm": "gauthier stays hot, ducks cruise past sharks to end 4-game skid",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T06:15:34.896562Z"
-    },
     {
       "key": "543df8fb67ac78fcfd71e784",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-florian-xhekaj-receives-match-penalty-for-slew-foot",
