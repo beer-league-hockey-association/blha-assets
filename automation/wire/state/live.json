@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T21:00:50.141423Z",
+  "updated_at": "2026-12-26T21:15:55.524890Z",
   "seen": [
     {
       "key": "2713fa8739e0ccdd5fa01eb5",
@@ -17852,6 +17852,46 @@
       "source_id": "thw_prospects",
       "tier": 2,
       "seen_at": "2026-12-26T21:00:50.138552Z"
+    },
+    {
+      "key": "01ea3c08fc74d9aa41614f67",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "8fd25515ac1ad347",
+      "title_norm": "patrick kane (chi) — patrick kane (lower body) is expected to return on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T21:15:54.380210Z"
+    },
+    {
+      "key": "c83197ab43c9743a2071a787",
+      "url": "https://www.dailyfaceoff.com/players/news/dan-vladar/3831",
+      "fingerprint": "410aaf312883a1be",
+      "title_norm": "dan vladar (phi) — vladar (lower body) will be an option on the upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T21:15:54.597928Z"
+    },
+    {
+      "key": "e7eb2f06323208337097ad59",
+      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
+      "fingerprint": "a5cd42e3576eefce",
+      "title_norm": "owen tippett (phi) — tippett (lower body) is not expected to travel on the upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T21:15:55.225871Z"
+    },
+    {
+      "key": "2a856a529c77065b604d1262",
+      "url": "https://www.dailyfaceoff.com/players/news/matvey-michkov/33997",
+      "fingerprint": "3d8a424895eb747f",
+      "title_norm": "matvei michkov (phi) — michkov (lower body) is expected to return on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T21:15:55.234485Z"
     }
   ],
   "known_sources": [
