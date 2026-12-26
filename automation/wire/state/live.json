@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-25T23:45:57.164455Z",
+  "updated_at": "2026-12-26T00:01:03.876663Z",
   "seen": [
-    {
-      "key": "84805fde5381ab810094c15a",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/f3c2cc89-e254-4add-8503-e7a837db930a",
-      "fingerprint": "a49b4bc9ea69bb44",
-      "title_norm": "flames on sportsnet: calgary vs. pittsburgh",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T00:00:41.807785Z"
-    },
     {
       "key": "741ffe8fee693c21aac391ca",
       "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
