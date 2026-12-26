@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T03:45:46.218355Z",
+  "updated_at": "2026-12-26T04:00:46.980689Z",
   "seen": [
-    {
-      "key": "31026f64acb2d269ff3d3527",
-      "url": "https://www.nhl.com/news/nashville-predators-dallas-stars-game-recap-november-25-2026",
-      "fingerprint": "4d085365e6c42491",
-      "title_norm": "bourque scores first of season against former team, predators top stars",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T04:00:41.584137Z"
-    },
-    {
-      "key": "d524bd168069b9e2491c1a3e",
-      "url": "https://www.sportsnet.ca/nhl/article/demidov-could-practise-with-canadiens-friday-gm-says",
-      "fingerprint": "a2c36013a9540f64",
-      "title_norm": "demidov could practise with canadiens friday, gm says",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T04:00:41.799588Z"
-    },
     {
       "key": "5aee60d4207c7fac8ece6fc5",
       "url": "https://www.sportsnet.ca/nhl/article/penguins-egor-chinakhov-placed-on-ir-to-be-re-evaluated-next-week",
