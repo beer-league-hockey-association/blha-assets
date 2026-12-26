@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T19:30:42.459221Z",
+  "updated_at": "2026-12-26T19:45:44.733381Z",
   "seen": [
     {
       "key": "3b97f51509b8a5b16e4cd0b8",
@@ -17792,6 +17792,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T19:30:42.414198Z"
+    },
+    {
+      "key": "149f80ece231de19aa4ecec0",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-misa/37508",
+      "fingerprint": "2914994b1c6be8fe",
+      "title_norm": "michael misa (sjs) — misa (upper body) is out day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T19:45:44.340769Z"
+    },
+    {
+      "key": "e4200fcd1cf0cda8fa1950aa",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-back-in-action-sunday-after-nearly-a-week-off-over-the-holidays",
+      "fingerprint": "88ba81dec19587a2",
+      "title_norm": "senators back in action sunday after nearly a week off over the holidays",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T19:45:44.683247Z"
     }
   ],
   "known_sources": [
