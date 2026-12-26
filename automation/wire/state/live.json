@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T17:31:07.902818Z",
+  "updated_at": "2026-12-26T17:46:00.062469Z",
   "seen": [
     {
       "key": "5920aad251d6090190c748ec",
@@ -17782,6 +17782,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-26T17:31:07.869995Z"
+    },
+    {
+      "key": "c0bfe0d00097b3a361a76e34",
+      "url": "https://www.dailyfaceoff.com/players/news/chris-tanev/1494",
+      "fingerprint": "dbd2b53bf0d83939",
+      "title_norm": "chris tanev (tor) — tanev (lower body) is expected to return on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T17:45:59.379718Z"
+    },
+    {
+      "key": "faa128175309cfc3490ec636",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-seguin/139",
+      "fingerprint": "4aaa69e98cb70220",
+      "title_norm": "tyler seguin (dal) — seguin (lower body) is expected to return in 10-14 days.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T17:45:59.575964Z"
+    },
+    {
+      "key": "0ac8d527932f3829d020ef55",
+      "url": "https://www.dailyfaceoff.com/players/news/cody-glass/2785",
+      "fingerprint": "b0db2b1d7d6e03b6",
+      "title_norm": "cody glass (njd) — glass (upper body) will not play on saturday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T17:45:59.766094Z"
+    },
+    {
+      "key": "d6a2b6cce184752f879be9c2",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-william-eklund-two-to-three-weeks-away-from-returning",
+      "fingerprint": "99018b9a6148fccb",
+      "title_norm": "senators' william eklund two to three weeks away from returning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T17:46:00.011759Z"
     }
   ],
   "known_sources": [
