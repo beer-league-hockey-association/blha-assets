@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T22:45:46.581322Z",
+  "updated_at": "2026-12-26T23:42:45.030810Z",
   "seen": [
     {
       "key": "e39cc8fb8d07e417d4f475c8",
@@ -17892,6 +17892,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T22:45:46.519077Z"
+    },
+    {
+      "key": "3099ed28f6ca098ffbdce39c",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-place-defenceman-will-borgen-on-ir-recall-goalie-simon-zajicek",
+      "fingerprint": "aba73d1cd3a3d128",
+      "title_norm": "bruins place defenceman will borgen on ir, recall goalie simon zajicek",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T23:42:44.996355Z"
     }
   ],
   "known_sources": [
