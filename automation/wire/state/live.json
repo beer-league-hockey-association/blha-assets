@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T01:30:47.423980Z",
+  "updated_at": "2026-12-26T03:00:50.213112Z",
   "seen": [
-    {
-      "key": "02f3e10d38fb4cc1d29afdc8",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-tampa-bay-lightning-game-recap-november-25-2026",
-      "fingerprint": "b0433353b5088a45",
-      "title_norm": "hurricanes score three in 3rd, run point streak to 8",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T03:00:44.700823Z"
-    },
-    {
-      "key": "da8049fee37fa4bf6677804e",
-      "url": "https://www.nhl.com/news/winnipeg-jets-boston-bruins-game-recap-november-25-2026",
-      "fingerprint": "486c34ec779e8637",
-      "title_norm": "connor's 3 points help jets get past bruins",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T03:00:44.954325Z"
-    },
-    {
-      "key": "e2884ad2841532987ea5031a",
-      "url": "https://www.nhl.com/news/new-york-rangers-buffalo-sabres-game-recap-november-25-2026",
-      "fingerprint": "a38ae930d0d1170e",
-      "title_norm": "sabres start fast, score five to cruise past rangers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T03:00:45.195009Z"
-    },
-    {
-      "key": "d12324e4d12948ae381f27f1",
-      "url": "https://www.sportsnet.ca/nhl/article/farabee-has-goal-and-assist-to-help-flames-beat-penguins",
-      "fingerprint": "307bb489aa434f51",
-      "title_norm": "farabee has goal and assist to help flames beat penguins",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T03:00:45.234784Z"
-    },
     {
       "key": "90525b6e9a06c1acdc10dddc",
       "url": "https://www.nhl.com/news/calgary-flames-pittsburgh-penguins-game-recap-november-25-2026",
