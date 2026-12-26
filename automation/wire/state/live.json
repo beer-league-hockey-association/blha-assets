@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T10:30:45.646798Z",
+  "updated_at": "2026-12-26T12:45:59.021075Z",
   "seen": [
     {
       "key": "8b69b45b92a62755beaa6458",
@@ -17682,6 +17682,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-25T23:15:37.229371Z"
+    },
+    {
+      "key": "094003047fc4bf54ccb1ec38",
+      "url": "https://www.dailyfaceoff.com/players/news/nico-daws/29186",
+      "fingerprint": "dd885247b1145c57",
+      "title_norm": "nico daws (wpg) — the jets placed nico daws (undisclosed) on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T12:45:58.985524Z"
     }
   ],
   "known_sources": [
