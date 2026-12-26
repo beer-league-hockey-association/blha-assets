@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T17:46:00.062469Z",
+  "updated_at": "2026-12-26T18:00:49.580257Z",
   "seen": [
-    {
-      "key": "5920aad251d6090190c748ec",
-      "url": "https://www.nhl.com/news/charlie-mcavoy-thankful-to-be-healthy-resumes-holiday-pie-delivery-for-boston-bruins",
-      "fingerprint": "395d0c45a34e4125",
-      "title_norm": "mcavoy thankful to resume bruins holiday pie delivery",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T18:00:44.994889Z"
-    },
     {
       "key": "0eb2caf326aa2e5234b859e2",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-27-2026",
