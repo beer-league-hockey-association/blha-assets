@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T17:16:01.039451Z",
+  "updated_at": "2026-12-26T17:31:07.902818Z",
   "seen": [
-    {
-      "key": "d8328f031f65185ac4421f0f",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-scoring-records-to-keep-an-eye-on",
-      "fingerprint": "a0cf0316a1b0b9d4",
-      "title_norm": "nhl power rankings: scoring records to keep an eye on",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T17:30:39.845639Z"
-    },
     {
       "key": "5920aad251d6090190c748ec",
       "url": "https://www.nhl.com/news/charlie-mcavoy-thankful-to-be-healthy-resumes-holiday-pie-delivery-for-boston-bruins",
@@ -17752,6 +17742,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T17:16:00.960835Z"
+    },
+    {
+      "key": "0e53fdb87cca8b05a8802ec7",
+      "url": "https://www.dailyfaceoff.com/players/news/mikko-rantanen/2477",
+      "fingerprint": "abeb388af3d8a06f",
+      "title_norm": "mikko rantanen (dal) — rantanen (hand) underwent surgery and is expected to miss 4-6 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T17:31:06.675184Z"
+    },
+    {
+      "key": "7160fc1289fb516ad690beb0",
+      "url": "https://www.dailyfaceoff.com/players/news/jason-robertson/2793",
+      "fingerprint": "af01ed2aad66b70e",
+      "title_norm": "jason robertson (dal) — robertson (lower body) does not require surgery and will be reevaluated in a few weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T17:31:07.346347Z"
+    },
+    {
+      "key": "021d31addfb08db845c55603",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "ba3cb37f80bc2e68",
+      "title_norm": "brandon hagel (tbl) — hagel (lower body) has been activated from ir and is expected to play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T17:31:07.602650Z"
+    },
+    {
+      "key": "67a77d65f2d5ac6a21ff8a69",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-stolarz-starts-vs-canadiens-alfredsson-returns-behind-bench",
+      "fingerprint": "04baf11a73eb907e",
+      "title_norm": "maple leafs' stolarz starts vs. canadiens, alfredsson returns behind bench",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T17:31:07.869995Z"
     }
   ],
   "known_sources": [
