@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T21:30:43.139019Z",
+  "updated_at": "2026-12-26T21:45:41.039067Z",
   "seen": [
     {
       "key": "0da6bf08f3ff3975dfb3565c",
@@ -17892,6 +17892,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T21:30:43.056193Z"
+    },
+    {
+      "key": "8395f6c6175469e3f77ff1a4",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-1-december-26-2026",
+      "fingerprint": "83b4950b19a1e4ab",
+      "title_norm": "wjc roundup: cihar has 4 points, czechia rolls in opener",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-26T21:45:40.709675Z"
+    },
+    {
+      "key": "eb73e9bda8a686372e95b615",
+      "url": "https://www.dailyfaceoff.com/players/news/josh-manson/2400",
+      "fingerprint": "6ef4a3533153fb23",
+      "title_norm": "josh manson (col) — manson (ankle) is nearing a return and is day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T21:45:40.964044Z"
     }
   ],
   "known_sources": [
