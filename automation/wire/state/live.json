@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T22:00:46.598696Z",
+  "updated_at": "2026-12-26T22:30:43.236883Z",
   "seen": [
-    {
-      "key": "7d737f2cd0402996b5578c2b",
-      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
-      "fingerprint": "7976fb25b03e49d9",
-      "title_norm": "quinn hughes (min) — hughes (upper-body) is doubtful to return vs. colorado on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-26T22:15:40.499724Z"
-    },
-    {
-      "key": "7c37e5159c9db0482c866d91",
-      "url": "https://www.nhl.com/news/phil-kessel-love-of-playing-led-to-us-hockey-hall-of-fame",
-      "fingerprint": "d18e7464c906a503",
-      "title_norm": "kessel's love of playing led to u.s. hockey hall",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T22:15:40.725833Z"
-    },
-    {
-      "key": "59fb9d2476ac02bce50cbf3a",
-      "url": "https://www.nhl.com/news/ahl-notebook-top-teams-through-1st-quarter-of-season",
-      "fingerprint": "8aa27b6da24121ea",
-      "title_norm": "ahl notebook: top teams through 1st quarter of season",
-      "channel": "prospect-wire",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T22:15:40.967682Z"
-    },
     {
       "key": "e39cc8fb8d07e417d4f475c8",
       "url": "https://www.sportsnet.ca/nhl/article/schenn-canucks-aiming-to-revive-effort-level-amid-challenging-stretch",
