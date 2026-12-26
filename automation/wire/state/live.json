@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T21:15:55.524890Z",
+  "updated_at": "2026-12-26T21:30:43.139019Z",
   "seen": [
-    {
-      "key": "2713fa8739e0ccdd5fa01eb5",
-      "url": "https://www.sportsnet.ca/nhl/article/longtime-canadien-defenceman-jeff-petry-announces-retirement",
-      "fingerprint": "a1ab948229c975aa",
-      "title_norm": "longtime canadien defenceman jeff petry announces retirement",
-      "channel": "breaking-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T21:30:37.160143Z"
-    },
     {
       "key": "0da6bf08f3ff3975dfb3565c",
       "url": "https://www.dailyfaceoff.com/players/news/denton-mateychuk/31514",
@@ -17892,6 +17882,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-26T21:15:55.234485Z"
+    },
+    {
+      "key": "0f2dd2672871515ab55176a1",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-o-connor/24994",
+      "fingerprint": "ae3b7b821f683efa",
+      "title_norm": "logan o'connor (col) — o'connor (upper body) has been upgraded to day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T21:30:43.056193Z"
     }
   ],
   "known_sources": [
