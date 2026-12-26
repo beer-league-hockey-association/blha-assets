@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T19:01:01.481474Z",
+  "updated_at": "2026-12-26T19:15:46.178296Z",
   "seen": [
-    {
-      "key": "39f96df3f2b5b6772c5079cb",
-      "url": "https://www.sportsnet.ca/nhl/article/nemec-returns-to-new-jersey-with-no-regrets-improved-play",
-      "fingerprint": "e63bb2d6f3e0106b",
-      "title_norm": "flames' nemec returns to new jersey with no regrets, improved play",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-26T19:15:39.509100Z"
-    },
     {
       "key": "18722812c361cca6196d6f5b",
       "url": "https://www.dailyfaceoff.com/players/news/beckett-sennecke/36637",
