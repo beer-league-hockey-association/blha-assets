@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T18:15:45.704151Z",
+  "updated_at": "2026-12-26T18:30:58.171765Z",
   "seen": [
-    {
-      "key": "0eb2caf326aa2e5234b859e2",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-27-2026",
-      "fingerprint": "906a3d2e44e384cc",
-      "title_norm": "on tap: kantserov, blackhawks face off against rangers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-26T18:30:39.381836Z"
-    },
     {
       "key": "39f96df3f2b5b6772c5079cb",
       "url": "https://www.sportsnet.ca/nhl/article/nemec-returns-to-new-jersey-with-no-regrets-improved-play",
@@ -17832,6 +17822,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-26T18:15:45.656574Z"
+    },
+    {
+      "key": "6a76d05512c9fa9cbca4fcff",
+      "url": "https://www.dailyfaceoff.com/players/news/zayne-parekh/36725",
+      "fingerprint": "12a7bade4ea1bfc4",
+      "title_norm": "zayne parekh (cgy) — parekh (upper body) is expected to practice on sunday and is nearing a return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T18:30:58.118988Z"
     }
   ],
   "known_sources": [
