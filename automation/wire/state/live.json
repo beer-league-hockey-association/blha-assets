@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T16:15:56.212161Z",
+  "updated_at": "2026-12-26T16:45:44.470025Z",
   "seen": [
     {
       "key": "286e61a7f48a5b8f2398b030",
@@ -17742,6 +17742,86 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-26T16:15:56.193937Z"
+    },
+    {
+      "key": "c0316e45c9b6033d8ab4e8b5",
+      "url": "https://www.dailyfaceoff.com/players/news/noah-ostlund/36383",
+      "fingerprint": "5d6f789efb62e176",
+      "title_norm": "noah ostlund (buf) — ostlund (undisclosed) skated ahead of practice on saturday and is \"getting close.\"",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:45:43.436966Z"
+    },
+    {
+      "key": "d918c3034ea16b77c39e9cc6",
+      "url": "https://www.dailyfaceoff.com/players/news/mattias-samuelsson/28792",
+      "fingerprint": "d7be1c02c7530f12",
+      "title_norm": "mattias samuelsson (buf) — samuelsson (lower body) skated on saturday and is \"getting close.\"",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:45:43.682019Z"
+    },
+    {
+      "key": "cfb7c5aa163186ca2fb9b133",
+      "url": "https://www.dailyfaceoff.com/players/news/jiri-kulich/36381",
+      "fingerprint": "b2f610cf89dc7384",
+      "title_norm": "jiri kulich (buf) — kulich (lower body) skated on saturday and remains day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:45:43.902552Z"
+    },
+    {
+      "key": "411ac0bb34920d11aa7634a5",
+      "url": "https://www.dailyfaceoff.com/players/news/ukko-pekka-luukkonen/4783",
+      "fingerprint": "66c4be3b56374dbf",
+      "title_norm": "ukko-pekka luukkonen (buf) — luukkonen (undisclosed) skated on saturday and remains day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:45:43.906712Z"
+    },
+    {
+      "key": "97b59ed3b44e1fe70cf42ada",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "aeef8491cd9eeb49",
+      "title_norm": "brandon hagel (tbl) — hagel (lower body) is expected to play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:45:43.910376Z"
+    },
+    {
+      "key": "bb83a4590b68b653a4f0b79c",
+      "url": "https://www.dailyfaceoff.com/players/news/hampus-lindholm/1947",
+      "fingerprint": "6acb7b23ebabef09",
+      "title_norm": "hampus lindholm (bos) — lindholm (undisclosed) will not play on saturday or sunday and is still expected to miss some time.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:45:43.915033Z"
+    },
+    {
+      "key": "b2e9a6e7b22975fc0b4de64c",
+      "url": "https://www.dailyfaceoff.com/players/news/william-borgen/4680",
+      "fingerprint": "d8b2b75757ac6006",
+      "title_norm": "will borgen (bos) — borgen (undisclosed) will not play on saturday or sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:45:43.918875Z"
+    },
+    {
+      "key": "85df9111b618538305c01d0b",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-texier-draws-into-lineup-dobes-starts-against-maple-leafs",
+      "fingerprint": "307b9cef187ed38b",
+      "title_norm": "canadiens' texier draws into lineup, dobes starts against maple leafs",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-26T16:45:44.213619Z"
     }
   ],
   "known_sources": [
