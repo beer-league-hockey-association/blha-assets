@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T19:30:44.746478Z",
+  "updated_at": "2026-12-27T19:45:44.113216Z",
   "seen": [
     {
       "key": "ca4aea46549513bd6cb8829c",
@@ -18162,6 +18162,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T19:15:42.033998Z"
+    },
+    {
+      "key": "f1507ea6d32869d91d45ca9b",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "3e27f2ee7d318490",
+      "title_norm": "brandon hagel (tbl) — hagel (lower-body) missed practice on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T19:45:43.774341Z"
+    },
+    {
+      "key": "b8e07ebc9865b64850dfb8c8",
+      "url": "https://www.dailyfaceoff.com/players/news/sam-o-reilly/36872",
+      "fingerprint": "57c9a62e0ff060f3",
+      "title_norm": "sam o'reilly (tbl) — o'reilly (undisclosed) did not practice on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T19:45:44.020443Z"
     }
   ],
   "known_sources": [
