@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T18:46:03.253375Z",
+  "updated_at": "2026-12-27T19:00:52.385791Z",
   "seen": [
-    {
-      "key": "a0fde89228379728bdab0d87",
-      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
-      "fingerprint": "4220629c52dcb2ef",
-      "title_norm": "david pastrnak (bos) — pastrnak (lower-body) is unlikely to return to friday's game vs. toronto.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T19:00:51.752304Z"
-    },
-    {
-      "key": "2834f0edabc18e99c08383d8",
-      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
-      "fingerprint": "39c816a5f08146d1",
-      "title_norm": "patrick kane (chi) — the blackhawks have placed patrick kane (undisclosed) on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T19:00:52.124414Z"
-    },
     {
       "key": "32a490a881288bf8b5bf5116",
       "url": "https://www.dailyfaceoff.com/players/news/hayden-hodgson/23173",
@@ -18172,6 +18152,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T18:46:03.184683Z"
+    },
+    {
+      "key": "c4fd9482e1e822074e4675ed",
+      "url": "https://www.dailyfaceoff.com/players/news/marcus-foligno/1689",
+      "fingerprint": "b9c2106db87c2ddb",
+      "title_norm": "marcus foligno (min) — foligno (undisclosed) will be a game-time decision vs. vegas on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T19:00:52.079830Z"
+    },
+    {
+      "key": "2aac7ab1e3626e2ace1acad8",
+      "url": "https://www.dailyfaceoff.com/players/news/zach-bogosian/53",
+      "fingerprint": "b68eb2cfcfcd56d4",
+      "title_norm": "zach bogosian (min) — bogosian (lower-body) will be out vs. vegas on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T19:00:52.295958Z"
     }
   ],
   "known_sources": [
