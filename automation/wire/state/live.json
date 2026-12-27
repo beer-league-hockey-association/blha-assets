@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T06:15:46.588391Z",
+  "updated_at": "2026-12-27T07:00:50.115205Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18232,6 +18232,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T06:15:46.534342Z"
+    },
+    {
+      "key": "f11f9527ddb62ab01d6b1d57",
+      "url": "https://www.sportsnet.ca/nhl/article/nemec-scores-assists-game-winner-as-flames-beat-canucks",
+      "fingerprint": "e5a8f635ce7a97b6",
+      "title_norm": "nemec scores, assists on game-winner as flames beat canucks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T07:00:50.047080Z"
     }
   ],
   "known_sources": [
