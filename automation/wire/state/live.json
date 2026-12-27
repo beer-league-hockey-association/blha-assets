@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T17:00:42.965059Z",
+  "updated_at": "2026-12-27T17:15:43.324993Z",
   "seen": [
-    {
-      "key": "1d31c736cf1391a8261866b6",
-      "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
-      "fingerprint": "cd11f14af97e5e9e",
-      "title_norm": "leo carlsson (ana) — carlsson (upper-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T17:00:45.104017Z"
-    },
-    {
-      "key": "1a9bd1fb89738a12ccc4e6b8",
-      "url": "https://www.dailyfaceoff.com/players/news/hayden-hodgson/23173",
-      "fingerprint": "e3c33d489c62a181",
-      "title_norm": "hayden hodgson (ott) — hodgson (lower-body) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T17:00:45.605529Z"
-    },
-    {
-      "key": "063eca88e281b3519b9c0416",
-      "url": "https://www.dailyfaceoff.com/players/news/filip-hallander/29096",
-      "fingerprint": "fd7f5e8e196b0546",
-      "title_norm": "filip hallander (edm) — hallander (lower-body) is out indefinitely.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T17:00:46.072734Z"
-    },
     {
       "key": "293ff59453055eb0cb538fd1",
       "url": "https://www.dailyfaceoff.com/players/news/connor-mcmichael/29203",
@@ -18202,6 +18172,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T17:00:42.936763Z"
+    },
+    {
+      "key": "01af3c4e63d18e55810e9acd",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
+      "fingerprint": "0faf57be3e7dd9e2",
+      "title_norm": "elias pettersson (van) — pettersson (upper-body) has been placed on ir retroactive to december 16th.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T17:15:41.140831Z"
+    },
+    {
+      "key": "76d0f0e45a96b51342fc2109",
+      "url": "https://www.dailyfaceoff.com/players/news/joshua-norris/28056",
+      "fingerprint": "bcb7034d42775097",
+      "title_norm": "josh norris (buf) — norris (undisclosed) missed practice on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T17:15:42.326570Z"
+    },
+    {
+      "key": "6b6524f1f0d2bceb0596d9d2",
+      "url": "https://www.dailyfaceoff.com/players/news/egor-chinakhov/30655",
+      "fingerprint": "a56d9a783593b3ce",
+      "title_norm": "egor chinakhov (pit) — chinakhov (lower-body) returned to practice on sunday in a regular jersey.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T17:15:42.815085Z"
+    },
+    {
+      "key": "7adc8657e9532636754d8a74",
+      "url": "https://www.dailyfaceoff.com/players/news/mavrik-bourque/29958",
+      "fingerprint": "a2fe631e18464fde",
+      "title_norm": "mavrik bourque (nsh) — bourque (undisclosed) is not practicing on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T17:15:42.829183Z"
     }
   ],
   "known_sources": [
