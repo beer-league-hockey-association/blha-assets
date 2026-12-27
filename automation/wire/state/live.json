@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T02:15:39.627279Z",
+  "updated_at": "2026-12-27T02:31:16.421416Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -17982,6 +17982,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T02:15:39.599970Z"
+    },
+    {
+      "key": "d8a261d8843e753196d44b44",
+      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-canadiens-suzuki-finishes-hutsons-brilliant-setup",
+      "fingerprint": "e387f8f97cd035b6",
+      "title_norm": "gotta see it: canadiens' suzuki finishes hutson's brilliant setup",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T02:31:16.389458Z"
     }
   ],
   "known_sources": [
