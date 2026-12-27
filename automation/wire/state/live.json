@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T19:45:44.113216Z",
+  "updated_at": "2026-12-27T20:00:47.152588Z",
   "seen": [
-    {
-      "key": "ca4aea46549513bd6cb8829c",
-      "url": "https://www.dailyfaceoff.com/players/news/tyson-kozak/32822",
-      "fingerprint": "7e042c344dc314e5",
-      "title_norm": "tyson kozak (buf) — kozak (undisclosed) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T20:00:43.692578Z"
-    },
-    {
-      "key": "81e61e9ba638231949c67f4f",
-      "url": "https://www.dailyfaceoff.com/players/news/noah-ostlund/36383",
-      "fingerprint": "d041248ceb07accb",
-      "title_norm": "noah ostlund (buf) — ostlund (undisclosed) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T20:00:43.910567Z"
-    },
-    {
-      "key": "9fb87fb589fcf5d8ed0364c5",
-      "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
-      "fingerprint": "4e728ad21c4da469",
-      "title_norm": "victor hedman (tbl) — hedman (illness) will return vs. ottawa on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T20:00:44.147304Z"
-    },
-    {
-      "key": "dae0c97e635b504399afcf6b",
-      "url": "https://www.dailyfaceoff.com/players/news/pontus-holmberg/29640",
-      "fingerprint": "dedd53dc1fe8c9d9",
-      "title_norm": "pontus holmberg (tbl) — holmberg (undisclosed) has been placed on ir and will be out for 4 weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T20:00:44.194012Z"
-    },
     {
       "key": "7b6f596b59a2a00ea49ea1ed",
       "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
@@ -18182,6 +18142,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T19:45:44.020443Z"
+    },
+    {
+      "key": "82efb6ad1a21672df8c187af",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/02530c79-ced3-4557-85be-b324faffdefc",
+      "fingerprint": "a08a47a1ffa85da9",
+      "title_norm": "nhl on sportsnet: flyers vs. blackhawks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T20:00:47.105964Z"
     }
   ],
   "known_sources": [
