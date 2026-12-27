@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T16:30:56.621847Z",
+  "updated_at": "2026-12-27T16:46:02.179275Z",
   "seen": [
-    {
-      "key": "628d816ace5dabf114ea6ced",
-      "url": "https://www.dailyfaceoff.com/players/news/andre-burakovsky/2154",
-      "fingerprint": "7bb198daae486a3d",
-      "title_norm": "andre burakovsky (ott) — burakovsky (lower-body) will return to tampa bay on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T16:45:31.360548Z"
-    },
-    {
-      "key": "9d03006fd9cb6ff8627b1482",
-      "url": "https://www.dailyfaceoff.com/players/news/oskar-back/29109",
-      "fingerprint": "cdaf815b75f6924f",
-      "title_norm": "oskar back (dal) — back (broken finger) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T16:45:31.556247Z"
-    },
     {
       "key": "1d31c736cf1391a8261866b6",
       "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
@@ -18182,6 +18162,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T16:30:56.563279Z"
+    },
+    {
+      "key": "9aa3d74dbff6d31235c21ec3",
+      "url": "https://www.dailyfaceoff.com/players/news/connor-dewar/25396",
+      "fingerprint": "0eff94e4a8aa93aa",
+      "title_norm": "connor dewar (pit) — dewar is day-to-day with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T16:46:01.587499Z"
+    },
+    {
+      "key": "6499407cf95d6f39e0e15c99",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
+      "fingerprint": "9d3e0100ab7f11d2",
+      "title_norm": "jordan kyrou (wsh) — kyrou (upper-body) returned to practice in full on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T16:46:01.858916Z"
+    },
+    {
+      "key": "82e0f03f9eefe67a4b000a94",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "3e6798c44b1d3e5e",
+      "title_norm": "patrick kane (chi) — kane (lower-body) has been activated off ir and is expected to return on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T16:46:02.122393Z"
     }
   ],
   "known_sources": [
