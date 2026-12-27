@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T22:15:43.865136Z",
+  "updated_at": "2026-12-27T22:30:58.991406Z",
   "seen": [
     {
       "key": "658b3fafa131d0d0b5a37a7a",
@@ -18002,6 +18002,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T22:15:43.783188Z"
+    },
+    {
+      "key": "553f7fa7b1e6f0608121741d",
+      "url": "https://www.sportsnet.ca/nhl/article/devils-d-brett-pesce-to-have-throat-surgery-out-at-least-four-more-weeks",
+      "fingerprint": "ae58a212f81b5554",
+      "title_norm": "devils d brett pesce to have throat surgery, out at least four more weeks",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T22:30:58.947366Z"
     }
   ],
   "known_sources": [
