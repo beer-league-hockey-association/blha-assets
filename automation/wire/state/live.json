@@ -1,78 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T20:45:44.368641Z",
+  "updated_at": "2026-12-27T21:16:00.588807Z",
   "seen": [
-    {
-      "key": "b29e43d32f94b884802ac33c",
-      "url": "https://www.dailyfaceoff.com/players/news/martin-necas/2804",
-      "fingerprint": "d7859ad68f9f81e2",
-      "title_norm": "martin necas (col) — necas (undisclosed) is a late scratch vs. minnesota on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T21:00:55.151915Z"
-    },
-    {
-      "key": "1c401faa0a8d554b23d73820",
-      "url": "https://www.nhl.com/news/toronto-maple-leafs-boston-bruins-game-recap-november-27-2026",
-      "fingerprint": "815ed1dd97a21491",
-      "title_norm": "rielly's first two goals of season help lift maple leafs past bruins",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T21:00:55.387526Z"
-    },
-    {
-      "key": "6b7d21848ae2b81dcf213bea",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/8716e158-1fd3-4167-95ae-1da3b6cdeb87",
-      "fingerprint": "85f2de2f645f6073",
-      "title_norm": "canucks on sportsnet: vancouver vs. philadelphia",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T21:00:58.383900Z"
-    },
-    {
-      "key": "5433515dd1b2aefd5ecf03ea",
-      "url": "https://www.sportsnet.ca/nhl/article/rielly-scores-twice-to-lead-maple-leafs-past-bruins",
-      "fingerprint": "89334da4f8352471",
-      "title_norm": "rielly scores twice to lead maple leafs past bruins",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T21:00:58.596437Z"
-    },
-    {
-      "key": "7fbfd7410de8e9c07e8768f7",
-      "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
-      "fingerprint": "52251883d8669074",
-      "title_norm": "victor hedman (tbl) — hedman (undisclosed) left friday's game vs. ottawa and is not expected to return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T21:15:36.739986Z"
-    },
-    {
-      "key": "f4fbb6e0e9a5d6b34d987f54",
-      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
-      "fingerprint": "275ce504b1a0f0e9",
-      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) will remain out vs. new york on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T21:15:37.009286Z"
-    },
-    {
-      "key": "23d1ff9c6886b670132c97dd",
-      "url": "https://www.nhl.com/news/calgary-flames-new-jersey-devils-game-recap-november-27-2026",
-      "fingerprint": "1e930758ab7a8be6",
-      "title_norm": "hughes brothers lead devils' comeback against flames",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T21:15:37.332986Z"
-    },
     {
       "key": "9ed49842844ca5c4cdc03d97",
       "url": "https://www.nhl.com/news/utah-mammoth-nashville-predators-game-recap-november-27-2026",
@@ -18102,6 +18032,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T20:00:47.105964Z"
+    },
+    {
+      "key": "d2592290a1f77ddde1d998b3",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-2-december-27-2026",
+      "fingerprint": "740d484e93dbc272",
+      "title_norm": "wjc roundup: czechia eases past latvia to start day 2",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T21:16:00.487881Z"
     }
   ],
   "known_sources": [
