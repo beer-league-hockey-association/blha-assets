@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T18:00:57.951083Z",
+  "updated_at": "2026-12-27T18:15:40.443794Z",
   "seen": [
-    {
-      "key": "a8222ceba290090491096aad",
-      "url": "https://www.sportsnet.ca/nhl/article/flyers-matvei-michkov-wont-play-vs-canucks-after-violating-team-rules",
-      "fingerprint": "1c9e3c13a4176f46",
-      "title_norm": "flyers' matvei michkov won't play vs. canucks after violating team rules",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T18:15:36.344196Z"
-    },
     {
       "key": "6b94fd123b985568ed8bfa48",
       "url": "https://www.sportsnet.ca/nhl/article/who-players-would-pick-to-officiate-an-nhl-game-among-their-teammates",
