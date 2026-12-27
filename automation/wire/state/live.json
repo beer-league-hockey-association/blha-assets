@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T23:30:54.698413Z",
+  "updated_at": "2026-12-27T23:45:44.223788Z",
   "seen": [
-    {
-      "key": "ac787f1f83c5e5fe5d6ddc57",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-fall-to-flyers-for-third-straight-loss",
-      "fingerprint": "dd70e302107821d0",
-      "title_norm": "canucks fall to flyers for third straight loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T23:45:39.369982Z"
-    },
     {
       "key": "e00ace1965e104f42e569223",
       "url": "https://www.dailyfaceoff.com/players/news/mark-stone/1779",
