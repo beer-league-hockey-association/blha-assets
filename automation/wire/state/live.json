@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T03:15:37.185393Z",
+  "updated_at": "2026-12-27T03:30:43.514799Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18082,6 +18082,56 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T03:15:36.892698Z"
+    },
+    {
+      "key": "ec7766cb551ba12061c2c13d",
+      "url": "https://www.sportsnet.ca/nhl/article/bolduc-scores-in-overtime-as-canadiens-send-leafs-to-seventh-straight-loss",
+      "fingerprint": "b95eb5110ae971bc",
+      "title_norm": "bolduc scores in overtime as canadiens top maple leafs",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T03:30:42.624507Z"
+    },
+    {
+      "key": "b6090ae138c9f722e2b451d0",
+      "url": "https://www.sportsnet.ca/nhl/video/canadiens-bolduc-snipes-overtime-winner-off-beauty-feed-from-hutson",
+      "fingerprint": "3bfc14b4b6c57506",
+      "title_norm": "canadiens' bolduc snipes overtime winner off beauty feed from hutson",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T03:30:43.146095Z"
+    },
+    {
+      "key": "93a769f237d0b18f0f2d16cf",
+      "url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon",
+      "fingerprint": "700e127b8100bdd7",
+      "title_norm": "saturday headlines: clarity on canadiens' demidov could be coming soon",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T03:30:43.312806Z"
+    },
+    {
+      "key": "9387392dba53eb7bf67bd7fd",
+      "url": "https://www.sportsnet.ca/nhl/article/morgan-barron-scores-short-handed-goal-to-lift-jets-over-scuffling-wild",
+      "fingerprint": "047ff97445315d4f",
+      "title_norm": "morgan barron scores short-handed goal to lift jets over scuffling wild",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T03:30:43.323625Z"
+    },
+    {
+      "key": "7aa25a604c4d5df9307218f5",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-dylan-larkin-exits-vs-maple-leafs-after-going-hard-into-boards",
+      "fingerprint": "cdb23d2545802ec5",
+      "title_norm": "canadiens' dylan larkin exits vs. maple leafs after going hard into boards",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T03:30:43.331584Z"
     }
   ],
   "known_sources": [
