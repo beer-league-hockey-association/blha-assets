@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T23:00:48.075005Z",
+  "updated_at": "2026-12-27T23:16:02.063336Z",
   "seen": [
-    {
-      "key": "766dd0edba61ffc0dd82a2a3",
-      "url": "https://www.nhl.com/news/vancouver-canucks-philadelphia-flyers-game-recap-november-27-2026",
-      "fingerprint": "c11aae8c5e16b2cb",
-      "title_norm": "foerster, konecny each has 2 points, flyers top canucks",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T23:15:33.317178Z"
-    },
-    {
-      "key": "b775591995e5de260c98d9f1",
-      "url": "https://www.nhl.com/news/florida-panthers-washington-capitals-game-recap-november-27-2026",
-      "fingerprint": "c7f74cce11b31073",
-      "title_norm": "bennett has go-ahead goal late in third period, panthers rally past capitals",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T23:15:33.562456Z"
-    },
-    {
-      "key": "dccf4c346f353c59e33dfcd2",
-      "url": "https://www.nhl.com/news/ottawa-senators-tampa-bay-lightning-game-recap-november-27-2026",
-      "fingerprint": "dcb7e032f4db4108",
-      "title_norm": "stutzle gets two goals, senators score six to cruise past lightning",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T23:15:34.197315Z"
-    },
-    {
-      "key": "88701ff29ff429c8502f46bf",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-rout-lightning-in-historic-win-for-linus-ullmark",
-      "fingerprint": "a39ffbd4bb69ac18",
-      "title_norm": "senators rout lightning in historic win for linus ullmark",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T23:15:34.246236Z"
-    },
     {
       "key": "180285e35e716636764542b3",
       "url": "https://www.sportsnet.ca/nhl/article/lightning-captain-victor-hedman-exits-vs-senators",
@@ -18012,6 +17972,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T23:00:48.030343Z"
+    },
+    {
+      "key": "275c8e7d7618e22950fa35b3",
+      "url": "https://www.dailyfaceoff.com/players/news/juraj-slafkovsky/35721",
+      "fingerprint": "a3ac65de823c946e",
+      "title_norm": "juraj slafkovsky (mtl) — slafkovsky (lower-body) is expected to be out for the next 4-6 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T23:16:01.714214Z"
+    },
+    {
+      "key": "3e81d7492e7fa6b402a83f78",
+      "url": "https://www.dailyfaceoff.com/players/news/dylan-larkin/2522",
+      "fingerprint": "a5f85793fdcef435",
+      "title_norm": "dylan larkin (mtl) — larkin (lower-body) will be out for the next 4-6 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T23:16:01.966083Z"
     }
   ],
   "known_sources": [
