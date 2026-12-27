@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T06:00:46.443318Z",
+  "updated_at": "2026-12-27T06:15:46.588391Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18212,6 +18212,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-27T06:00:46.367224Z"
+    },
+    {
+      "key": "d352825b63e12af4c140a1ee",
+      "url": "https://www.nhl.com/news/vegas-golden-knights-san-jose-sharks-game-recap-december-26-2026",
+      "fingerprint": "045f665134fab1e7",
+      "title_norm": "celebrini pushes point streak to 14, lifts sharks past golden knights in shootout",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T06:15:45.539003Z"
+    },
+    {
+      "key": "544ec388cc2102707be7695e",
+      "url": "https://www.sportsnet.ca/nhl/video/tight-knit-group-flames-pachal-on-win-over-canucks-support-from-team",
+      "fingerprint": "5f5dc7274fa25493",
+      "title_norm": "'tight-knit group': flames' pachal on win over canucks, support from team",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T06:15:46.534342Z"
     }
   ],
   "known_sources": [
