@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T20:00:47.152588Z",
+  "updated_at": "2026-12-27T20:30:44.980899Z",
   "seen": [
-    {
-      "key": "7b6f596b59a2a00ea49ea1ed",
-      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
-      "fingerprint": "e7fbf497f8cf821b",
-      "title_norm": "owen tippett (phi) — tippett (undisclosed) is a late scratch vs. vancouver on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T20:15:38.546512Z"
-    },
-    {
-      "key": "370c3bf0458681acb36217a9",
-      "url": "https://www.nhl.com/news/philadelphia-flyers-matvei-michkov-playing-status-update-november-27-2026",
-      "fingerprint": "221573a36f9dacc5",
-      "title_norm": "michkov out for flyers game due to 'internal' matter",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T20:15:38.767728Z"
-    },
-    {
-      "key": "4f89d2c0904f04cba77a6922",
-      "url": "https://www.dailyfaceoff.com/players/news/chris-tanev/1494",
-      "fingerprint": "52b34396dc6b7ffe",
-      "title_norm": "chris tanev (tor) — tanev (lower-body) will not return vs. boston on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T20:15:39.167759Z"
-    },
-    {
-      "key": "6f3bc117349b2200c4f06c80",
-      "url": "https://www.dailyfaceoff.com/players/news/kaiden-guhle/32947",
-      "fingerprint": "b4429c850b3f649f",
-      "title_norm": "kaiden guhle (mtl) — guhle (lower-body) is out vs. vegas on saturday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T20:30:34.987939Z"
-    },
     {
       "key": "a68d5227feac2daec825780e",
       "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
