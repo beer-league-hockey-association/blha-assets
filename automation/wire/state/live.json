@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T22:45:38.195039Z",
+  "updated_at": "2026-12-27T23:00:48.075005Z",
   "seen": [
-    {
-      "key": "844758f1412c0d49bc8efbc4",
-      "url": "https://www.nhl.com/news/detroit-red-wings-columbus-blue-jackets-game-recap-november-27-2026",
-      "fingerprint": "145f0c623fe641f4",
-      "title_norm": "gibson makes 18 saves, red wings shut out blue jackets",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T23:00:47.534063Z"
-    },
     {
       "key": "766dd0edba61ffc0dd82a2a3",
       "url": "https://www.nhl.com/news/vancouver-canucks-philadelphia-flyers-game-recap-november-27-2026",
@@ -17992,6 +17982,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T22:30:58.947366Z"
+    },
+    {
+      "key": "c023234c1fd55e62e2f77de1",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-recap-december-27-2026",
+      "fingerprint": "b7cc88ba0ed01834",
+      "title_norm": "nazar scores twice late, blackhawks defeat flyers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T23:00:47.305796Z"
+    },
+    {
+      "key": "b620f7c591e668bcdaae3eb3",
+      "url": "https://www.dailyfaceoff.com/players/news/ilya-sorokin/25264",
+      "fingerprint": "1314eaa05b29da05",
+      "title_norm": "ilya sorokin (nyi) — sorokin (tweaked muscle) will remain out on sunday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T23:00:47.569392Z"
+    },
+    {
+      "key": "549bcb599053b14c97433b6a",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/4a67d278-175a-4d60-b665-d8ceddcf3315",
+      "fingerprint": "3082a09b603c459a",
+      "title_norm": "oilers on sportsnet: edmonton vs. columbus",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T23:00:48.030343Z"
     }
   ],
   "known_sources": [
