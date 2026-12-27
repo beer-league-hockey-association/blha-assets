@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T01:45:48.840276Z",
+  "updated_at": "2026-12-27T02:15:39.627279Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -17962,6 +17962,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T01:45:48.814537Z"
+    },
+    {
+      "key": "0a1bbe3448307d7c8da6d087",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-florida-panthers-game-recap-december-26-2026",
+      "fingerprint": "9d1062298f90b0d3",
+      "title_norm": "brady tkachuk scores for 500th nhl point, panthers cruise past lightning",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T02:15:39.362213Z"
+    },
+    {
+      "key": "3deaee10c218a3816bc8b931",
+      "url": "https://www.sportsnet.ca/nhl/article/panthers-roll-past-lightning-in-another-penalty-laden-battle-of-florida",
+      "fingerprint": "37ee41973c9459bb",
+      "title_norm": "panthers roll past lightning in another penalty-laden battle of florida",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T02:15:39.599970Z"
     }
   ],
   "known_sources": [
