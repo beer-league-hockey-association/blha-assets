@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T21:16:00.588807Z",
+  "updated_at": "2026-12-27T21:45:40.959869Z",
   "seen": [
-    {
-      "key": "9ed49842844ca5c4cdc03d97",
-      "url": "https://www.nhl.com/news/utah-mammoth-nashville-predators-game-recap-november-27-2026",
-      "fingerprint": "5f04df1a368ae369",
-      "title_norm": "lee scores twice, mammoth outlast predators in shootout",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T21:30:58.616002Z"
-    },
-    {
-      "key": "530764f259c7e1214c6e1cdc",
-      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-place-patrick-kane-on-ir-with-lower-body-injury",
-      "fingerprint": "186227617dc4a165",
-      "title_norm": "blackhawks place patrick kane on ir with lower-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T21:45:34.914564Z"
-    },
     {
       "key": "3735c054c69367a8c33149de",
       "url": "https://www.nhl.com/news/dallas-stars-st-louis-blues-game-recap-november-27-2026",
