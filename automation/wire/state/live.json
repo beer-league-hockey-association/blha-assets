@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T03:00:48.724816Z",
+  "updated_at": "2026-12-27T03:15:37.185393Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18032,6 +18032,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T03:00:48.690027Z"
+    },
+    {
+      "key": "8d9e2ac075eca60ce85cf7cb",
+      "url": "https://www.nhl.com/news/new-york-islanders-boston-bruins-game-recap-december-26-2026",
+      "fingerprint": "22ea7c74d5033906",
+      "title_norm": "zacha scores twice, bruins stop slide at 4 games",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T03:15:36.259915Z"
+    },
+    {
+      "key": "8a4a6f5f146699290fb2cc41",
+      "url": "https://www.nhl.com/news/pittsburgh-penguins-carolina-hurricanes-game-recap-december-26-2026",
+      "fingerprint": "c3947f332b127fc6",
+      "title_norm": "hurricanes score 6 straight, pull away from penguins",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T03:15:36.454427Z"
+    },
+    {
+      "key": "ae9ef75e692f90766cc2a0ee",
+      "url": "https://www.nhl.com/news/detroit-red-wings-nashville-predators-game-recap-december-26-2026",
+      "fingerprint": "3923452943278428",
+      "title_norm": "forsberg breaks tie in 3rd, preds edge wings",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T03:15:36.718856Z"
+    },
+    {
+      "key": "75848e22526330577f429cb8",
+      "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-26-2026",
+      "fingerprint": "f2ce6f2059edcde1",
+      "title_norm": "barron has go-ahead goal in third period, jets hand wild third-straight loss",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T03:15:36.731594Z"
+    },
+    {
+      "key": "9e58e31c5fc3aacdcdf065a7",
+      "url": "https://www.dailyfaceoff.com/players/news/jeremy-swayman/28098",
+      "fingerprint": "af86a8b01b6ea566",
+      "title_norm": "jeremy swayman (bos) — swayman (illness) will not travel for sunday's game in new jersey.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T03:15:36.892698Z"
     }
   ],
   "known_sources": [
