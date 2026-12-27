@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-26T23:42:45.030810Z",
+  "updated_at": "2026-12-27T00:01:09.541064Z",
   "seen": [
     {
       "key": "e39cc8fb8d07e417d4f475c8",
@@ -17902,6 +17902,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-26T23:42:44.996355Z"
+    },
+    {
+      "key": "f331c4cbde9c0f3183b039cc",
+      "url": "https://www.dailyfaceoff.com/players/news/viktor-arvidsson/2453",
+      "fingerprint": "0534585d7ab51f02",
+      "title_norm": "viktor arvidsson (det) — arvidsson (undisclosed) is listed as a scratch on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T00:01:09.028036Z"
+    },
+    {
+      "key": "d40cb10f3df8d727a9503e9e",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/2a9d1885-81f1-4c61-afd4-749ddca20d68",
+      "fingerprint": "4eb506ed31fe3bec",
+      "title_norm": "saturday night hockey on sportsnet: maple leafs vs. canadiens",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T00:01:09.288199Z"
+    },
+    {
+      "key": "867898aa34b4d6873de15895",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/820c9d0f-ccee-4cc1-ac6d-de4d15673a1d",
+      "fingerprint": "e2083d9315471e4b",
+      "title_norm": "saturday night hockey on sportsnet: jets vs. wild",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T00:01:09.510294Z"
     }
   ],
   "known_sources": [
