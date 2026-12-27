@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T05:15:53.665689Z",
+  "updated_at": "2026-12-27T05:45:39.858019Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18172,6 +18172,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T05:15:53.630777Z"
+    },
+    {
+      "key": "67ed323f5df26333ea5c45eb",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-climb-to-reach-expectations-steeper-with-injuries-to-slafkovsky-larkin",
+      "fingerprint": "236ae1910480df0b",
+      "title_norm": "canadiens' climb to reach expectations steepens with slafkovsky, larkin injuries",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T05:45:39.582421Z"
+    },
+    {
+      "key": "b252577d289a80219378ad08",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-arshdeep-bains-exits-vs-flames-with-apparent-injury",
+      "fingerprint": "8eacbf5c10b46ad2",
+      "title_norm": "canucks' arshdeep bains exits vs. flames with apparent injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T05:45:39.817148Z"
     }
   ],
   "known_sources": [
