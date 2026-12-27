@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T17:15:43.324993Z",
+  "updated_at": "2026-12-27T17:30:48.628507Z",
   "seen": [
     {
       "key": "293ff59453055eb0cb538fd1",
@@ -18212,6 +18212,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T17:15:42.829183Z"
+    },
+    {
+      "key": "5dcee5a60d991fc66bc53d35",
+      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
+      "fingerprint": "4e61cd3eb7287910",
+      "title_norm": "evgeni malkin (pit) — malkin (upper-body) returned to practice on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T17:30:48.539668Z"
     }
   ],
   "known_sources": [
