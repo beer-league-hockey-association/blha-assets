@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T00:01:09.541064Z",
+  "updated_at": "2026-12-27T00:15:48.465337Z",
   "seen": [
     {
       "key": "e39cc8fb8d07e417d4f475c8",
@@ -17932,6 +17932,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T00:01:09.510294Z"
+    },
+    {
+      "key": "b359b4f64522b4be63ca5bd8",
+      "url": "https://www.nhl.com/news/dallas-stars-jason-robertson-mikko-rantanen-injury-status-update-december-26-2026",
+      "fingerprint": "47cfebd335eaceb7",
+      "title_norm": "robertson, rantanen each out 'weeks' for stars",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T00:15:48.362728Z"
     }
   ],
   "known_sources": [
