@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T15:00:44.176184Z",
+  "updated_at": "2026-12-27T15:15:41.349373Z",
   "seen": [
-    {
-      "key": "c26d4da228bb197f58734a5a",
-      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
-      "fingerprint": "4f4cc3e6d90e1c9f",
-      "title_norm": "jordan kyrou (wsh) — kyrou (upper-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T15:15:33.442458Z"
-    },
-    {
-      "key": "2af772667365df360cf632de",
-      "url": "https://www.nhl.com/news/jeff-petry-retires-from-nhl-after-16-seasons",
-      "fingerprint": "a9d308ecebd39d39",
-      "title_norm": "petry retires from nhl after 16 seasons",
-      "channel": "breaking-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T15:15:33.699306Z"
-    },
-    {
-      "key": "01bfe829febe2ecad05276fb",
-      "url": "https://www.dailyfaceoff.com/players/news/vincent-desharnais/25716",
-      "fingerprint": "8b23ca6f24971517",
-      "title_norm": "vincent desharnais (wsh) — desharnais (appendectomy surgery) has been activated from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T15:15:33.951358Z"
-    },
     {
       "key": "9ea966097d4720a8c8fcff4b",
       "url": "https://www.dailyfaceoff.com/players/news/kyle-palmieri/34",
@@ -18252,6 +18222,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T15:00:44.150498Z"
+    },
+    {
+      "key": "a7d8b737380a94f4365355d6",
+      "url": "https://www.dailyfaceoff.com/players/news/juraj-slafkovsky/35721",
+      "fingerprint": "9e1bac080fcacf47",
+      "title_norm": "juraj slafkovsky (mtl) — slafkovsky left saturday's game with a lower-body injury and is doubtful to play sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T15:15:40.666107Z"
+    },
+    {
+      "key": "f4301679b3c14b34de043e0f",
+      "url": "https://www.dailyfaceoff.com/players/news/arshdeep-bains/28969",
+      "fingerprint": "518c60961befbd6e",
+      "title_norm": "arshdeep bains (van) — bains (undisclosed) left saturday's game vs. calgary and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T15:15:41.056510Z"
+    },
+    {
+      "key": "d3bcdd64860aaecabb4c5902",
+      "url": "https://www.dailyfaceoff.com/players/news/dylan-larkin/2522",
+      "fingerprint": "a66161e92d9002c2",
+      "title_norm": "dylan larkin (mtl) — larkin left saturday's game with an undisclosed injury and is doubtful to play sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T15:15:41.299114Z"
     }
   ],
   "known_sources": [
