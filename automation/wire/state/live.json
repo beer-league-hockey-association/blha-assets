@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T03:45:40.271543Z",
+  "updated_at": "2026-12-27T04:15:52.190441Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18152,6 +18152,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-27T03:45:40.219876Z"
+    },
+    {
+      "key": "c722078fc5b6bb9b162700a7",
+      "url": "https://www.nhl.com/news/columbus-blue-jackets-washington-capitals-game-recap-december-26-2026",
+      "fingerprint": "3e8178c1bfa1b971",
+      "title_norm": "tuch has hat trick, caps rally 4 goals in 2nd period",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T04:15:52.129768Z"
     }
   ],
   "known_sources": [
