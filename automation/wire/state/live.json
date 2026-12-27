@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T14:45:46.744660Z",
+  "updated_at": "2026-12-27T15:00:44.176184Z",
   "seen": [
     {
       "key": "c26d4da228bb197f58734a5a",
@@ -18232,6 +18232,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T07:45:42.777372Z"
+    },
+    {
+      "key": "0fe7fa1101f2632ac9efb54c",
+      "url": "https://www.sportsnet.ca/nhl/article/q-and-a-flames-gm-craig-conroy-on-standout-prospects-roster-decisions",
+      "fingerprint": "667cb6cb97170152",
+      "title_norm": "q and a: flames gm craig conroy on standout prospects, roster decisions",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T15:00:43.859585Z"
+    },
+    {
+      "key": "0d85fdb11e3510ecd767c5cc",
+      "url": "https://www.sportsnet.ca/nhl/article/norway-player-stable-in-hospital-with-serious-neck-injury",
+      "fingerprint": "50d379b393056ff4",
+      "title_norm": "norway player stable in hospital with 'serious' neck injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T15:00:44.150498Z"
     }
   ],
   "known_sources": [
