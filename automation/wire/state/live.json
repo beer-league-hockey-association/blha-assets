@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T19:15:42.110951Z",
+  "updated_at": "2026-12-27T19:30:44.746478Z",
   "seen": [
-    {
-      "key": "a0167712ffa1995564596f9f",
-      "url": "https://www.nhl.com/news/unmasked-shorter-goalies-enjoying-some-advantages",
-      "fingerprint": "0eb6b12ca29b910a",
-      "title_norm": "unmasked: shorter goalies enjoy some advantages",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-27T19:30:37.441722Z"
-    },
-    {
-      "key": "baaf3d4e6fd870efd6b5704e",
-      "url": "https://www.dailyfaceoff.com/players/news/pontus-holmberg/29640",
-      "fingerprint": "50fe5679ddfb5511",
-      "title_norm": "pontus holmberg (tbl) — holmberg (undisclosed) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T19:30:37.796991Z"
-    },
-    {
-      "key": "11b6024735f64a490bc19319",
-      "url": "https://www.dailyfaceoff.com/players/news/kaiden-guhle/32947",
-      "fingerprint": "c9ecefdf96dc09fb",
-      "title_norm": "kaiden guhle (mtl) — guhle is day-to-day with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T19:30:38.118780Z"
-    },
     {
       "key": "ca4aea46549513bd6cb8829c",
       "url": "https://www.dailyfaceoff.com/players/news/tyson-kozak/32822",
