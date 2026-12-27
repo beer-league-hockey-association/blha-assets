@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T17:30:48.628507Z",
+  "updated_at": "2026-12-27T17:45:58.369356Z",
   "seen": [
     {
       "key": "293ff59453055eb0cb538fd1",
@@ -18222,6 +18222,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T17:30:48.539668Z"
+    },
+    {
+      "key": "1020bb2b7f6d14db9761b105",
+      "url": "https://www.dailyfaceoff.com/players/news/cole-reinhardt/28385",
+      "fingerprint": "b7efa9494183785d",
+      "title_norm": "cole reinhardt (van) — reinhardt is week-to-week after undergoing an appendectomy procedure.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T17:45:58.036098Z"
+    },
+    {
+      "key": "44bc159e5b86f1c9fec8a226",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-place-pettersson-on-injured-reserve-recall-fix-wolansky-from-ahl",
+      "fingerprint": "5839f498b7d9ffda",
+      "title_norm": "canucks place pettersson on injured reserve, recall fix-wolansky from ahl",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T17:45:58.338259Z"
     }
   ],
   "known_sources": [
