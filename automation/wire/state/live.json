@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T07:00:50.115205Z",
+  "updated_at": "2026-12-27T07:45:42.821885Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18242,6 +18242,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T07:00:50.047080Z"
+    },
+    {
+      "key": "7bfcebe4493ad0f38b8b5892",
+      "url": "https://www.sportsnet.ca/nhl/article/takeaways-canucks-fall-to-flames-in-fiercely-contested-game",
+      "fingerprint": "e97a1573e98ae7db",
+      "title_norm": "takeaways: canucks fall to flames in fiercely contested game",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T07:45:42.777372Z"
     }
   ],
   "known_sources": [
