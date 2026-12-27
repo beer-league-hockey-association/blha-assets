@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T01:00:43.347934Z",
+  "updated_at": "2026-12-27T01:45:48.840276Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -17942,6 +17942,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T01:00:43.308679Z"
+    },
+    {
+      "key": "1e87f659da8c2180dc0bdaaa",
+      "url": "https://www.sportsnet.ca/nhl/article/lightnings-scott-sabourin-receives-major-penalty-misconduct-vs-panthers",
+      "fingerprint": "33f96f91859e0e71",
+      "title_norm": "lightning's scott sabourin receives major penalty, misconduct vs. panthers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T01:45:48.554915Z"
+    },
+    {
+      "key": "447eccab821d1a51b15ee25b",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-juraj-slafkovsky-exits-vs-maple-leafs-with-lower-body-injury",
+      "fingerprint": "a61bf634035c5dcd",
+      "title_norm": "canadiens' juraj slafkovsky exits vs. maple leafs with lower-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T01:45:48.814537Z"
     }
   ],
   "known_sources": [
