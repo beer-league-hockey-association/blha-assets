@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T00:15:48.465337Z",
+  "updated_at": "2026-12-27T01:00:43.347934Z",
   "seen": [
-    {
-      "key": "e39cc8fb8d07e417d4f475c8",
-      "url": "https://www.sportsnet.ca/nhl/article/schenn-canucks-aiming-to-revive-effort-level-amid-challenging-stretch",
-      "fingerprint": "7f9fc17c13a0d5dd",
-      "title_norm": "schenn, canucks aiming to revive effort level amid challenging stretch",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T01:00:38.703750Z"
-    },
     {
       "key": "e5860755602b40a10d8f98ae",
       "url": "https://www.sportsnet.ca/nhl/article/friday-four-whats-behind-capitals-slow-start",
@@ -17942,6 +17932,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-27T00:15:48.362728Z"
+    },
+    {
+      "key": "29de6efe6b1b363dbccb0dd2",
+      "url": "https://www.sportsnet.ca/nhl/video/maple-leafs-joshua-ties-it-after-kapanen-opens-scoring-for-canadiens",
+      "fingerprint": "3bd24408fc8fef69",
+      "title_norm": "maple leafs' joshua ties it after kapanen opens scoring for canadiens",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T01:00:43.308679Z"
     }
   ],
   "known_sources": [
