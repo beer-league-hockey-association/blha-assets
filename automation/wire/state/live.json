@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T20:30:44.980899Z",
+  "updated_at": "2026-12-27T20:45:44.368641Z",
   "seen": [
-    {
-      "key": "a68d5227feac2daec825780e",
-      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
-      "fingerprint": "b5821c04c6507ef2",
-      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower-body) will remain out vs. chicago on friday but is close to returning.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T20:45:33.455952Z"
-    },
     {
       "key": "b29e43d32f94b884802ac33c",
       "url": "https://www.dailyfaceoff.com/players/news/martin-necas/2804",
