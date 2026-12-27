@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T02:45:43.313531Z",
+  "updated_at": "2026-12-27T03:00:48.724816Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18002,6 +18002,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-27T02:45:43.203765Z"
+    },
+    {
+      "key": "bed319b19a5d7c436276c361",
+      "url": "https://www.dailyfaceoff.com/players/news/rasmus-andersson/2762",
+      "fingerprint": "3ede739cbf6d8d01",
+      "title_norm": "rasmus andersson (vgk) — andersson (lower-body) will remain out on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T03:00:47.811919Z"
+    },
+    {
+      "key": "723f11ca8e6a8037d2b15348",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/d743321d-2032-4835-9314-49eb065e1f80",
+      "fingerprint": "52871f476054d091",
+      "title_norm": "saturday night hockey on sportsnet: canucks vs. flames",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T03:00:48.138840Z"
+    },
+    {
+      "key": "b34ee0257863be13896c4f8f",
+      "url": "https://www.sportsnet.ca/nhl/article/thompson-doan-lead-sabres-past-devils-for-seventh-straight-win",
+      "fingerprint": "7dbdf5bed6c0efeb",
+      "title_norm": "thompson, doan lead sabres past devils for seventh straight win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T03:00:48.690027Z"
     }
   ],
   "known_sources": [
