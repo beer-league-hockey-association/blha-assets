@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T03:30:43.514799Z",
+  "updated_at": "2026-12-27T03:45:40.271543Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18132,6 +18132,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T03:30:43.331584Z"
+    },
+    {
+      "key": "49a546762b820805f4a720a5",
+      "url": "https://www.nhl.com/news/topic/winter-classic/utah-mammoth-vincent-trocheck-cannot-wait-for-nhl-winter-classic-against-colorado-avalanche",
+      "fingerprint": "efc99b4fbff005f3",
+      "title_norm": "trocheck can't wait for winter classic with mammoth",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T03:45:40.019972Z"
+    },
+    {
+      "key": "2f051c39be847b07356e9b9b",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-montreal-canadiens-game-recap-december-26-2026",
+      "fingerprint": "7a9a4779a052bb57",
+      "title_norm": "canadiens recover, top maple leafs in ot after matthews ties it late",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T03:45:40.219876Z"
     }
   ],
   "known_sources": [
