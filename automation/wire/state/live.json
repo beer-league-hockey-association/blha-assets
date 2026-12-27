@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T19:00:52.385791Z",
+  "updated_at": "2026-12-27T19:15:42.110951Z",
   "seen": [
-    {
-      "key": "32a490a881288bf8b5bf5116",
-      "url": "https://www.dailyfaceoff.com/players/news/hayden-hodgson/23173",
-      "fingerprint": "e6902284160004a9",
-      "title_norm": "hayden hodgson (ott) — hodgson (lower-body) will return vs. tampa bay on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T19:15:29.722222Z"
-    },
     {
       "key": "a0167712ffa1995564596f9f",
       "url": "https://www.nhl.com/news/unmasked-shorter-goalies-enjoying-some-advantages",
@@ -18172,6 +18162,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T19:00:52.295958Z"
+    },
+    {
+      "key": "990167f99907112761bb918a",
+      "url": "https://www.dailyfaceoff.com/players/news/darcy-kuemper/1692",
+      "fingerprint": "ae48e07d83393f1b",
+      "title_norm": "darcy kuemper (lak) — kuemper (lower-body) returned to practice on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T19:15:41.560870Z"
+    },
+    {
+      "key": "6c823ef05b229930069a9082",
+      "url": "https://www.dailyfaceoff.com/players/news/mikey-anderson/25509",
+      "fingerprint": "267fd52371a53936",
+      "title_norm": "mikey anderson (lak) — anderson (lower-body) missed practice on sunday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T19:15:41.807422Z"
+    },
+    {
+      "key": "4b6c0bb28ca27151c8245998",
+      "url": "https://www.dailyfaceoff.com/players/news/ryker-evans/32988",
+      "fingerprint": "57f1225cf8e4f86f",
+      "title_norm": "ryker evans (sea) — evans (upper-body) has been placed on ir and is considered week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T19:15:42.033998Z"
     }
   ],
   "known_sources": [
