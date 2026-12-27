@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T02:31:16.421416Z",
+  "updated_at": "2026-12-27T02:45:43.313531Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -17992,6 +17992,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T02:31:16.389458Z"
+    },
+    {
+      "key": "7a498fd11a3edb0c218b7bcd",
+      "url": "https://www.nhl.com/news/new-jersey-devils-buffalo-sabres-game-recap-december-26-2026",
+      "fingerprint": "449cbe3c43e48645",
+      "title_norm": "thompson has 4 points, sabres win 7th straight",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T02:45:43.203765Z"
     }
   ],
   "known_sources": [
