@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T05:45:39.858019Z",
+  "updated_at": "2026-12-27T06:00:46.443318Z",
   "seen": [
     {
       "key": "e5860755602b40a10d8f98ae",
@@ -18192,6 +18192,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-27T05:45:39.817148Z"
+    },
+    {
+      "key": "3bbdaa5c2dbf419bc88258d9",
+      "url": "https://www.nhl.com/news/vancouver-canucks-calgary-flames-game-recap-december-26-2026",
+      "fingerprint": "fc7b2762f8ddfb1c",
+      "title_norm": "middleton's go-ahead goal helps flames top canucks to end five-game skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T06:00:46.054520Z"
+    },
+    {
+      "key": "e8008c8176bad4ccc71049c5",
+      "url": "https://www.nhl.com/news/utah-mammoth-los-angeles-kings-game-recap-december-26-2026",
+      "fingerprint": "046c28067fee8aae",
+      "title_norm": "forsberg makes 31 saves, kings blank mammoth",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-27T06:00:46.367224Z"
     }
   ],
   "known_sources": [
