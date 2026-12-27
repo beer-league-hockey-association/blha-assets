@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T07:45:42.821885Z",
+  "updated_at": "2026-12-27T14:30:55.094583Z",
   "seen": [
-    {
-      "key": "e5860755602b40a10d8f98ae",
-      "url": "https://www.sportsnet.ca/nhl/article/friday-four-whats-behind-capitals-slow-start",
-      "fingerprint": "c38782edbad9edf5",
-      "title_norm": "friday four: what's behind capitals' slow start?",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T14:15:50.443751Z"
-    },
     {
       "key": "a96f99cd950744ec14d711a1",
       "url": "https://dobberprospects.com/2026/11/27/november-liiga-report-thanksgiving-edition",
