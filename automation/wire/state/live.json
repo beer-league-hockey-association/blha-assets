@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T16:00:51.240061Z",
+  "updated_at": "2026-12-27T16:15:43.215403Z",
   "seen": [
-    {
-      "key": "32f54f60165672084bcc9f82",
-      "url": "https://www.sportsnet.ca/nhl/article/sam-cosentinos-2027-nhl-draft-rankings-november-edition",
-      "fingerprint": "c5b65de1829c02eb",
-      "title_norm": "sam cosentino's 2027 nhl draft rankings: november edition",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T16:15:37.436011Z"
-    },
     {
       "key": "1ce96b7512088daae2cb192e",
       "url": "https://www.dailyfaceoff.com/players/news/noah-ostlund/36383",
