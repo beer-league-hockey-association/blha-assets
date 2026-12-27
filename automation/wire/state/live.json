@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T16:15:43.215403Z",
+  "updated_at": "2026-12-27T16:30:56.621847Z",
   "seen": [
-    {
-      "key": "1ce96b7512088daae2cb192e",
-      "url": "https://www.dailyfaceoff.com/players/news/noah-ostlund/36383",
-      "fingerprint": "79b0a7b8667c07b8",
-      "title_norm": "noah ostlund (buf) — ostlund (undisclosed) will be out vs. pittsburgh on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T16:30:40.895015Z"
-    },
-    {
-      "key": "df635f7d0843c599ee0d2127",
-      "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
-      "fingerprint": "6d3ddf7f612266c6",
-      "title_norm": "zach benson (buf) — benson (upper-body) is out vs. pittsburgh on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T16:30:41.121304Z"
-    },
-    {
-      "key": "63baa357348f3a81315e3dd5",
-      "url": "https://www.sportsnet.ca/nhl/article/islanders-kyle-palmieri-out-six-to-eight-months-due-to-torn-acl-meniscus",
-      "fingerprint": "f15c7e4c746fabed",
-      "title_norm": "islanders' kyle palmieri out six to eight months due to torn acl, meniscus",
-      "channel": "breaking-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-27T16:30:44.796582Z"
-    },
-    {
-      "key": "c1ce8855fc2edbc90c48ed8e",
-      "url": "https://www.dailyfaceoff.com/players/news/justin-danforth/28122",
-      "fingerprint": "ad4019013ff3b8bc",
-      "title_norm": "justin danforth (buf) — danforth (lower-body) is expected to return vs. pittsburgh on friday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T16:30:45.035172Z"
-    },
     {
       "key": "628d816ace5dabf114ea6ced",
       "url": "https://www.dailyfaceoff.com/players/news/andre-burakovsky/2154",
@@ -18202,6 +18162,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T15:31:18.752785Z"
+    },
+    {
+      "key": "0428312ab83c0434e1a627fa",
+      "url": "https://www.dailyfaceoff.com/players/news/juraj-slafkovsky/35721",
+      "fingerprint": "2c6c3ed5bcad808e",
+      "title_norm": "juraj slafkovsky (mtl) — slafkovsky (lower-body) will not play vs. dallas on sunday and is considered out indefinitely.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T16:30:56.112318Z"
+    },
+    {
+      "key": "ba0b962ffd31cc11817484be",
+      "url": "https://www.dailyfaceoff.com/players/news/dylan-larkin/2522",
+      "fingerprint": "d352aefc151609b7",
+      "title_norm": "dylan larkin (mtl) — larkin (lower-body) will miss sunday's game vs. dallas and is out indefinitely.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T16:30:56.563279Z"
     }
   ],
   "known_sources": [
