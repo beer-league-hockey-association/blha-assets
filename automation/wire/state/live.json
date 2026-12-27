@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T22:00:55.354885Z",
+  "updated_at": "2026-12-27T22:15:43.865136Z",
   "seen": [
-    {
-      "key": "3b069427414ef1d8252d2993",
-      "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
-      "fingerprint": "716dd641870e8b93",
-      "title_norm": "filip chytil (van) — chytil (undisclosed) left friday's game in philadelphia and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-27T22:15:30.948998Z"
-    },
     {
       "key": "658b3fafa131d0d0b5a37a7a",
       "url": "https://www.sportsnet.ca/nhl/article/connor-browns-third-period-goal-lifts-devils-to-comeback-win-over-flames",
@@ -18002,6 +17992,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-27T21:16:00.487881Z"
+    },
+    {
+      "key": "cb86846710473e90d8a0fc32",
+      "url": "https://www.dailyfaceoff.com/players/news/brett-pesce/2541",
+      "fingerprint": "2c24c4e9272ab297",
+      "title_norm": "brett pesce (njd) — pesce (throat) is expected to miss the next 4 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-27T22:15:43.783188Z"
     }
   ],
   "known_sources": [
