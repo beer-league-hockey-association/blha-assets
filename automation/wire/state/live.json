@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T16:46:02.179275Z",
+  "updated_at": "2026-12-27T17:00:42.965059Z",
   "seen": [
     {
       "key": "1d31c736cf1391a8261866b6",
@@ -18192,6 +18192,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T16:46:02.122393Z"
+    },
+    {
+      "key": "0d9a6d170f72fcf459cdd3b2",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-juraj-slafkovsky-dylan-larkin-out-indefinitely",
+      "fingerprint": "d11fee3e6592250a",
+      "title_norm": "canadiens' juraj slafkovsky, dylan larkin out indefinitely",
+      "channel": "breaking-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-27T17:00:42.936763Z"
     }
   ],
   "known_sources": [
