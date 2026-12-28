@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T22:15:43.272397Z",
+  "updated_at": "2026-12-28T22:30:42.776722Z",
   "seen": [
     {
       "key": "6a920c31ca5308771f8fed39",
@@ -18112,6 +18112,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-28T22:15:43.172839Z"
+    },
+    {
+      "key": "0babfeb8def3166a6fc93ddc",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-players-react-to-jim-hiller-being-fired",
+      "fingerprint": "f2d57ec9fd9b91b8",
+      "title_norm": "maple leafs players react to jim hiller being fired",
+      "channel": "breaking-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T22:30:42.734452Z"
     }
   ],
   "known_sources": [
