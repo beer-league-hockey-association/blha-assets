@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T17:30:45.815210Z",
+  "updated_at": "2026-12-28T17:45:54.914368Z",
   "seen": [
-    {
-      "key": "c90dd096fe3479836657a2ce",
-      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
-      "fingerprint": "231b6d8ac566d2f4",
-      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) is questionable to return vs. minnesota on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:45:39.058925Z"
-    },
-    {
-      "key": "a073f0fa978f2a1997ac92a2",
-      "url": "https://www.dailyfaceoff.com/players/news/jordan-greenway/4644",
-      "fingerprint": "3450de1147f1714a",
-      "title_norm": "jordan greenway (chi) — greenway (undisclosed) is unsure if he'll be able to return vs. minnesota on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:45:39.294833Z"
-    },
     {
       "key": "57660c866e3f3ef952fc640e",
       "url": "https://www.dailyfaceoff.com/players/news/ryan-poehling/2792",
@@ -17992,6 +17972,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-28T17:30:45.741378Z"
+    },
+    {
+      "key": "2e70e57a89c4b6c11a3c0d88",
+      "url": "https://www.sportsnet.ca/nhl/article/which-nhl-stars-could-be-moved-in-2027",
+      "fingerprint": "b86dd4ea6e5d82f7",
+      "title_norm": "which nhl stars could be moved in 2027?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T17:45:54.887690Z"
     }
   ],
   "known_sources": [
