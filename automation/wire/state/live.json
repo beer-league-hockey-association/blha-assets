@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T18:00:54.112571Z",
+  "updated_at": "2026-12-28T18:15:44.374027Z",
   "seen": [
-    {
-      "key": "57660c866e3f3ef952fc640e",
-      "url": "https://www.dailyfaceoff.com/players/news/ryan-poehling/2792",
-      "fingerprint": "47ec5f278eafdc1a",
-      "title_norm": "ryan poehling (ana) — poehling (mcl sprain) has been activated from ltir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T18:15:38.663262Z"
-    },
     {
       "key": "c3dad39af8c1a079b1d8c78f",
       "url": "https://www.sportsnet.ca/nhl/article/hockey-is-emotional-flyers-matvei-michkov-addresses-benching",
@@ -18062,6 +18052,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T18:00:53.817398Z"
+    },
+    {
+      "key": "a22777668fd34cf896724636",
+      "url": "https://www.nhl.com/news/kempe-gauthier-dipietro-named-nhl-3-stars-of-week-december-21-2026",
+      "fingerprint": "d47034e9449ee1a7",
+      "title_norm": "kempe, gauthier, dipietro named 3 stars of week",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T18:15:43.158470Z"
+    },
+    {
+      "key": "8f43e5c3cd54ca3faf1bdd8b",
+      "url": "https://www.sportsnet.ca/nhl/article/jim-hiller-poorly-played-a-bad-hand-for-maple-leafs-gerard-gallant-now-gets-the-same-cards",
+      "fingerprint": "ca5b90fea392ff83",
+      "title_norm": "jim hiller poorly played a bad hand for maple leafs. gerard gallant now gets the same cards",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:15:44.103324Z"
+    },
+    {
+      "key": "f439ffc3f1b8e8c90274a1c8",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fire-assistant-coach-brad-werenka",
+      "fingerprint": "d70101b7d7db4925",
+      "title_norm": "maple leafs fire assistant coach brad werenka",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:15:44.338572Z"
     }
   ],
   "known_sources": [
