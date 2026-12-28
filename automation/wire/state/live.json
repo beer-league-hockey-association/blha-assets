@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T04:45:48.659875Z",
+  "updated_at": "2026-12-28T05:01:03.579393Z",
   "seen": [
     {
       "key": "aee4714e3219c0c449c1e9fd",
@@ -17952,6 +17952,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-28T04:45:48.541683Z"
+    },
+    {
+      "key": "35b148508ffad3f28fb8a9b4",
+      "url": "https://www.sportsnet.ca/nhl/video/seravalli-spotlight-on-chayka-sundin-after-hiller-firing",
+      "fingerprint": "33a788b6a746fe48",
+      "title_norm": "seravalli: spotlight on chayka, sundin after hiller firing",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T05:01:03.287779Z"
+    },
+    {
+      "key": "1def867b7b55cd99e96f45ab",
+      "url": "https://www.sportsnet.ca/nhl/article/nazar-scores-twice-in-third-period-as-blackhawks-beat-flyers",
+      "fingerprint": "b98b470f272aeda4",
+      "title_norm": "nazar scores twice in third period as blackhawks beat flyers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T05:01:03.549565Z"
     }
   ],
   "known_sources": [
