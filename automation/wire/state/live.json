@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T22:00:48.515200Z",
+  "updated_at": "2026-12-28T22:15:43.272397Z",
   "seen": [
     {
       "key": "6a920c31ca5308771f8fed39",
@@ -18102,6 +18102,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-28T22:00:48.383260Z"
+    },
+    {
+      "key": "fcd87b8207de2212700bc3cf",
+      "url": "https://www.nhl.com/news/vegas-golden-knights-minnesota-wild-game-recap-december-28-2026",
+      "fingerprint": "4661fe98124b1f78",
+      "title_norm": "boldy, wild recover for ot win against golden knights",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T22:15:43.172839Z"
     }
   ],
   "known_sources": [
