@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T11:30:45.332783Z",
+  "updated_at": "2026-12-28T15:15:42.638332Z",
   "seen": [
     {
       "key": "166d8b44a5ab44b145451cc3",
@@ -18032,6 +18032,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T11:30:45.292103Z"
+    },
+    {
+      "key": "251f487d794a3d5a21bcadc8",
+      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-december-28",
+      "fingerprint": "12eb9f15ea94fb00",
+      "title_norm": "nhl nationally televised games for week of dec. 28",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T15:15:42.550468Z"
     }
   ],
   "known_sources": [
