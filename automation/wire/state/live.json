@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T23:01:10.435358Z",
+  "updated_at": "2026-12-28T23:16:11.811742Z",
   "seen": [
-    {
-      "key": "6a920c31ca5308771f8fed39",
-      "url": "https://www.sportsnet.ca/nhl/article/lightnings-hedman-hagel-out-vs-panthers",
-      "fingerprint": "bc877aac012439cd",
-      "title_norm": "lightning's hedman, hagel out vs. panthers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T23:15:36.878097Z"
-    },
     {
       "key": "952ee636245453e6131c7e63",
       "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
