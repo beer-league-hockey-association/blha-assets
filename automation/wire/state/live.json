@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T02:00:41.973600Z",
+  "updated_at": "2026-12-28T02:15:57.120348Z",
   "seen": [
     {
       "key": "59776739dba5b694b531133b",
@@ -17922,6 +17922,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T02:00:41.926569Z"
+    },
+    {
+      "key": "db33c44d9797f042766a39b7",
+      "url": "https://www.nhl.com/news/nhl-com-writers-share-best-goals-of-2026",
+      "fingerprint": "6abb04feb1c5ab18",
+      "title_norm": "nhl.com writers share best goals of 2026",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T02:15:57.036216Z"
     }
   ],
   "known_sources": [
