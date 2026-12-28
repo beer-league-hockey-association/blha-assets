@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T10:30:37.541621Z",
+  "updated_at": "2026-12-28T11:30:45.332783Z",
   "seen": [
     {
       "key": "166d8b44a5ab44b145451cc3",
@@ -18012,6 +18012,26 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-28T10:30:37.514011Z"
+    },
+    {
+      "key": "eebc92a313cd738257491467",
+      "url": "https://www.nhl.com/news/dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens",
+      "fingerprint": "2864eadd2192794d",
+      "title_norm": "larkin, slafkovsky each out 4-6 weeks for canadiens",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T11:30:44.922583Z"
+    },
+    {
+      "key": "c8943d37d29615810cb99846",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-juraj-slafkovsky-dylan-larkin-both-out-four-to-six-weeks",
+      "fingerprint": "f0707952cc68d840",
+      "title_norm": "canadiens' juraj slafkovsky, dylan larkin both out four to six weeks",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T11:30:45.292103Z"
     }
   ],
   "known_sources": [
