@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T15:45:42.963675Z",
+  "updated_at": "2026-12-28T16:00:55.788917Z",
   "seen": [
-    {
-      "key": "8c21144e9fe8229cfcd5656b",
-      "url": "https://www.dailyfaceoff.com/players/news/nick-blankenburg/36299",
-      "fingerprint": "790e8f0bf2c50fdb",
-      "title_norm": "nick blankenburg (tor) — blankenburg (undisclosed) has been activated off ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:00:40.904454Z"
-    },
     {
       "key": "73c4efe2bd148c5bdee3c656",
       "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
@@ -18022,6 +18012,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-28T15:45:42.913340Z"
+    },
+    {
+      "key": "9a8dc3c9c4ce113a59735271",
+      "url": "https://www.dailyfaceoff.com/players/news/ukko-pekka-luukkonen/4783",
+      "fingerprint": "2dcbf702030f2274",
+      "title_norm": "ukko-pekka luukkonen (buf) — luukkonen (undisclosed) could be an option to return vs. florida on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:00:55.282751Z"
+    },
+    {
+      "key": "616ab9a837f1c35b67fef96b",
+      "url": "https://www.dailyfaceoff.com/players/news/jason-zucker/1898",
+      "fingerprint": "7a08fea50fb5a0c4",
+      "title_norm": "jason zucker (buf) — zucker (upper-body) will be a game-time decision vs. detroit on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:00:55.546119Z"
+    },
+    {
+      "key": "c51d6f8fcac1714c7637d537",
+      "url": "https://www.dailyfaceoff.com/players/news/jiri-kulich/36381",
+      "fingerprint": "04d435bb64f48815",
+      "title_norm": "jiri kulich (buf) — kulich (lower-body) is a game-time decision vs. detroit on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:00:55.716750Z"
     }
   ],
   "known_sources": [
