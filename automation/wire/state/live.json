@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T05:01:03.579393Z",
+  "updated_at": "2026-12-28T05:15:41.915205Z",
   "seen": [
-    {
-      "key": "aee4714e3219c0c449c1e9fd",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-top-power-play-unit-not-good-enough-in-fifth-straight-loss",
-      "fingerprint": "61bedfc40997a1c1",
-      "title_norm": "oilers' top power-play unit 'not good enough' in fifth straight loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T05:15:40.963142Z"
-    },
     {
       "key": "dbe2398c16fddd1b926f6c79",
       "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-10-Waiver-Wire-Must-Add-Players--Elite-Streaming-Options--Who-to-Drop--Fantasy-Hockey-e3t5h32",
