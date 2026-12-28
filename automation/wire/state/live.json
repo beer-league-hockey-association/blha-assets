@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T00:30:46.529007Z",
+  "updated_at": "2026-12-28T01:00:51.379283Z",
   "seen": [
-    {
-      "key": "ccdbb5eb9d861b9edd999f57",
-      "url": "https://www.sportsnet.ca/nhl/article/golden-knights-captain-mark-stone-exits-vs-sharks-with-injury",
-      "fingerprint": "e68fee19e7b486f7",
-      "title_norm": "golden knights captain mark stone exits vs. sharks with injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T00:45:44.335759Z"
-    },
-    {
-      "key": "183c158bb97636b8e2af98dd",
-      "url": "https://www.sportsnet.ca/nhl/article/its-coming-maple-leafs-get-swagger-back-in-win-over-bruins",
-      "fingerprint": "41e1256517b49643",
-      "title_norm": "'it's coming': maple leafs get swagger back in win over bruins",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T00:45:44.613380Z"
-    },
     {
       "key": "582b21ceedf9e968ed69cc9a",
       "url": "https://www.sportsnet.ca/nhl/article/sources-flyers-michkov-scratched-after-another-altercation-with-teammates",
@@ -17932,6 +17912,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-28T00:00:45.736813Z"
+    },
+    {
+      "key": "cafcd0e86c3fa94337de2011",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/3d121b3d-c8bd-4bc7-9825-b967ba54d276",
+      "fingerprint": "38724855fcc8af27",
+      "title_norm": "nhl on sportsnet: avalanche vs. ducks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T01:00:51.316830Z"
     }
   ],
   "known_sources": [
