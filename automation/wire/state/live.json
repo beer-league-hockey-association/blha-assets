@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T17:16:07.700009Z",
+  "updated_at": "2026-12-28T17:30:45.815210Z",
   "seen": [
-    {
-      "key": "30873e557d40da22e94c2df2",
-      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
-      "fingerprint": "ea1eab0b6669925d",
-      "title_norm": "jack roslovic (tor) — roslovic (undisclosed) will be a game-time decision in pittsburgh on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:30:40.275806Z"
-    },
-    {
-      "key": "76635a3598269cc251aa357e",
-      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
-      "fingerprint": "5c571274df246eda",
-      "title_norm": "quinn hughes (min) — hughes (upper-body) has a chance to return on sunday in chicago.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:30:40.539828Z"
-    },
-    {
-      "key": "32f024c2c6aae638e8cf60da",
-      "url": "https://www.dailyfaceoff.com/players/news/brennan-othmann/30831",
-      "fingerprint": "ba932cdf4368a618",
-      "title_norm": "brennan othmann (cgy) — othmann (undisclosed) is out vs. new york on saturday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:30:40.910203Z"
-    },
-    {
-      "key": "c9f916ddd1ca1bc08c3a62a8",
-      "url": "https://www.dailyfaceoff.com/players/news/olli-maatta/1792",
-      "fingerprint": "fdd5d08521271e22",
-      "title_norm": "olli maatta (min) — maatta (upper-body) will travel on minnesota's upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:30:40.958405Z"
-    },
     {
       "key": "c90dd096fe3479836657a2ce",
       "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
@@ -18012,6 +17972,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-28T17:16:07.622507Z"
+    },
+    {
+      "key": "06732db58a2695a550d176cb",
+      "url": "https://theahl.com/news/petersen-earns-nhl-deal-with-dallas",
+      "fingerprint": "1520f8e246a80c83",
+      "title_norm": "petersen earns nhl deal with dallas",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-28T17:30:45.150295Z"
+    },
+    {
+      "key": "2374a6c5208a541059118ed7",
+      "url": "https://www.dailyfaceoff.com/players/news/jakob-chychrun/2643",
+      "fingerprint": "57397d0bcd400d75",
+      "title_norm": "jakob chychrun (wsh) — chychrun (upper-body) has been activated off ir and is a game-time decision vs. edmonton.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T17:30:45.741378Z"
     }
   ],
   "known_sources": [
