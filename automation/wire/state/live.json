@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T16:15:43.203449Z",
+  "updated_at": "2026-12-28T16:30:46.556892Z",
   "seen": [
-    {
-      "key": "e3394abd3f0ec440844e5bd8",
-      "url": "https://www.dailyfaceoff.com/players/news/k-andre-miller/4812",
-      "fingerprint": "359b85201421fa52",
-      "title_norm": "k'andre miller (car) — miller (illness) will return vs. ottawa on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:30:36.789191Z"
-    },
     {
       "key": "1c04061cc8f57d60e4b3cb77",
       "url": "https://www.dailyfaceoff.com/players/news/james-hagens/37375",
@@ -18012,6 +18002,76 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-28T16:15:43.108436Z"
+    },
+    {
+      "key": "34a98e9c42e9142074ab0c27",
+      "url": "https://www.dailyfaceoff.com/players/news/zayne-parekh/36725",
+      "fingerprint": "66143dfc31e4867e",
+      "title_norm": "zayne parekh (cgy) — parekh (upper-body) returned to practice on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:30:45.328012Z"
+    },
+    {
+      "key": "7d020a81947c50c3aea06d44",
+      "url": "https://www.dailyfaceoff.com/players/news/vladislav-namestnikov/1865",
+      "fingerprint": "c40483e780ed42c4",
+      "title_norm": "vladislav namestnikov (wpg) — namestnikov (undisclosed) will be a game-time decision vs. san jose on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:30:45.557244Z"
+    },
+    {
+      "key": "ceec70ecbb2c013bc02265f2",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
+      "fingerprint": "af8ba854a8b5ad79",
+      "title_norm": "jordan kyrou (wsh) — kyrou (upper-body) will remain out monday vs. edmonton.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:30:45.811777Z"
+    },
+    {
+      "key": "b7cbdd0d9c6acd6957ad8bd8",
+      "url": "https://www.dailyfaceoff.com/players/news/matt-roy/4512",
+      "fingerprint": "bf63ed8264b151be",
+      "title_norm": "matt roy (wsh) — roy (undisclosed) will be a game-time decision on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:30:45.829616Z"
+    },
+    {
+      "key": "9da181110ad16e21853b481e",
+      "url": "https://www.dailyfaceoff.com/players/news/jakob-chychrun/2643",
+      "fingerprint": "d40b7ab6af9c5925",
+      "title_norm": "jakob chychrun (wsh) — chychrun (upper-body) is a possibility to play monday vs. the oilers.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:30:45.847718Z"
+    },
+    {
+      "key": "6afa44c66af96ddad0c2c482",
+      "url": "https://www.dailyfaceoff.com/players/news/sam-o-reilly/36872",
+      "fingerprint": "f7b1dd0cac7e6fcb",
+      "title_norm": "sam o'reilly (tbl) — o'reilly is week-to-week with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:30:45.862876Z"
+    },
+    {
+      "key": "f0c8e0937cff15f4889c4fc4",
+      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/hiller-out",
+      "fingerprint": "508bab0f96c5ccb4",
+      "title_norm": "32 thoughts podcast: jim hiller out as maple leafs coach",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:30:46.311521Z"
     }
   ],
   "known_sources": [
