@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T00:15:43.473626Z",
+  "updated_at": "2026-12-28T00:30:46.529007Z",
   "seen": [
-    {
-      "key": "56950ac24528f5d1d7ec560f",
-      "url": "https://www.nhl.com/news/colorado-avalanche-minnesota-wild-game-recap-november-27-2026",
-      "fingerprint": "374beea3a5e16c7b",
-      "title_norm": "avalanche rally from down three late in third, defeat wild in shootout",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-28T00:30:35.877608Z"
-    },
     {
       "key": "ccdbb5eb9d861b9edd999f57",
       "url": "https://www.sportsnet.ca/nhl/article/golden-knights-captain-mark-stone-exits-vs-sharks-with-injury",
