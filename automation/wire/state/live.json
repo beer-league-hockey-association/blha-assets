@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T05:30:54.357341Z",
+  "updated_at": "2026-12-28T06:31:00.238149Z",
   "seen": [
     {
       "key": "dbe2398c16fddd1b926f6c79",
@@ -17972,6 +17972,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T05:30:54.314105Z"
+    },
+    {
+      "key": "d5837a08e9705af498ead4a1",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-merciful-firing-of-jim-hiller-puts-focus-on-john-chayka",
+      "fingerprint": "8a83804e60879e3c",
+      "title_norm": "maple leafs' merciful firing of jim hiller puts focus on john chayka",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T06:30:59.936452Z"
+    },
+    {
+      "key": "74aa8f641543a96c2dc0de4e",
+      "url": "https://www.sportsnet.ca/nhl/video/what-interim-coach-gerard-gallant-brings-to-maple-leafs",
+      "fingerprint": "b17e8c5266894885",
+      "title_norm": "what interim coach gerard gallant brings to maple leafs",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T06:31:00.203423Z"
     }
   ],
   "known_sources": [
