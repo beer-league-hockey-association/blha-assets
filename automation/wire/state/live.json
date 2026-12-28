@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T15:15:42.638332Z",
+  "updated_at": "2026-12-28T15:45:42.963675Z",
   "seen": [
-    {
-      "key": "166d8b44a5ab44b145451cc3",
-      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
-      "fingerprint": "7edcfbe863a9249c",
-      "title_norm": "jack roslovic (tor) — roslovic (upper-body) has been activated off ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T15:45:36.576546Z"
-    },
-    {
-      "key": "88c3c2a3c9dcc01953a8be55",
-      "url": "https://www.dailyfaceoff.com/players/news/chris-tanev/1494",
-      "fingerprint": "d1d41582292d8bb3",
-      "title_norm": "chris tanev (tor) — tanev (lower-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T15:45:36.928151Z"
-    },
-    {
-      "key": "8be9fe295771aebe6954aac2",
-      "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-maple-leafs-in-tricky-spot-with-no-3-goalie-akhtyamov",
-      "fingerprint": "79573ae3121f5c4e",
-      "title_norm": "quick shifts: maple leafs in tricky spot with no. 3 goalie akhtyamov",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T15:45:37.199457Z"
-    },
     {
       "key": "8c21144e9fe8229cfcd5656b",
       "url": "https://www.dailyfaceoff.com/players/news/nick-blankenburg/36299",
@@ -18042,6 +18012,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-28T15:15:42.550468Z"
+    },
+    {
+      "key": "c3f9657e8a01e880dd6a06f3",
+      "url": "https://www.dailyfaceoff.com/players/news/dylan-demelo/2033",
+      "fingerprint": "bf8313b9bf81bed8",
+      "title_norm": "dylan demelo (wpg) — demelo (lower-body) will return vs. san jose on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T15:45:42.913340Z"
     }
   ],
   "known_sources": [
