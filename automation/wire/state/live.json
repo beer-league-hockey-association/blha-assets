@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T05:15:41.915205Z",
+  "updated_at": "2026-12-28T05:30:54.357341Z",
   "seen": [
     {
       "key": "dbe2398c16fddd1b926f6c79",
@@ -17962,6 +17962,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T05:01:03.549565Z"
+    },
+    {
+      "key": "7e3defba5d97d63c83aea256",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-veterans-step-up-to-pass-first-test-without-larkin-slafkovsky",
+      "fingerprint": "3b780992402afe1e",
+      "title_norm": "canadiens veterans step up to pass first test without larkin, slafkovsky",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T05:30:54.314105Z"
     }
   ],
   "known_sources": [
