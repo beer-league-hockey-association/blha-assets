@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T01:00:51.379283Z",
+  "updated_at": "2026-12-28T01:15:29.146381Z",
   "seen": [
     {
       "key": "582b21ceedf9e968ed69cc9a",
@@ -17922,6 +17922,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T01:00:51.316830Z"
+    },
+    {
+      "key": "8cb4e6cf0ecc1b2279ab1734",
+      "url": "https://www.nhl.com/news/new-york-rangers-st-louis-blues-game-recap-december-27-2026",
+      "fingerprint": "cbfb721d9a65144d",
+      "title_norm": "lafreniere, miller each has goal, assist, rangers cool off blues",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T01:15:29.036900Z"
     }
   ],
   "known_sources": [
