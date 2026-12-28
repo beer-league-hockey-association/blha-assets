@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T01:15:29.146381Z",
+  "updated_at": "2026-12-28T01:31:08.274655Z",
   "seen": [
-    {
-      "key": "582b21ceedf9e968ed69cc9a",
-      "url": "https://www.sportsnet.ca/nhl/article/sources-flyers-michkov-scratched-after-another-altercation-with-teammates",
-      "fingerprint": "1a92158f90dd7b63",
-      "title_norm": "sources: flyers' michkov scratched after another altercation with teammates",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T01:30:48.449067Z"
-    },
     {
       "key": "3de6b8fb8987e5fe0b60b2f5",
       "url": "https://www.nhl.com/news/new-york-rangers-chicago-blackhawks-game-recap-november-27-2026",
