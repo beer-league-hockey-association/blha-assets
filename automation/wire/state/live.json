@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T22:30:42.776722Z",
+  "updated_at": "2026-12-28T23:01:10.435358Z",
   "seen": [
     {
       "key": "6a920c31ca5308771f8fed39",
@@ -18122,6 +18122,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T22:30:42.734452Z"
+    },
+    {
+      "key": "cfeb0eba7a6601586cd75dd7",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-28-2026",
+      "fingerprint": "9cd9d1385b89e47c",
+      "title_norm": "on tap: ovi, mcdavid enter last regular-season clash",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T23:01:10.334643Z"
     }
   ],
   "known_sources": [
