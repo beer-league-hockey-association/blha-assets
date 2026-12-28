@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T23:16:11.811742Z",
+  "updated_at": "2026-12-28T23:46:22.943817Z",
   "seen": [
-    {
-      "key": "952ee636245453e6131c7e63",
-      "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
-      "fingerprint": "6c4770dc1e8b5b1b",
-      "title_norm": "jack roslovic (tor) — roslovic (undisclosed) will return vs. pittsburgh on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T23:45:32.885316Z"
-    },
     {
       "key": "b65166a22fcac6ef720689d6",
       "url": "https://www.dailyfaceoff.com/players/news/martin-necas/2804",
@@ -18122,6 +18112,46 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-28T23:01:10.334643Z"
+    },
+    {
+      "key": "d2ba8814c768dfa72149ec74",
+      "url": "https://www.dailyfaceoff.com/players/news/jason-zucker/1898",
+      "fingerprint": "93edfdf83b2d0560",
+      "title_norm": "jason zucker (buf) — zucker (upper-body) will not play on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T23:46:22.142463Z"
+    },
+    {
+      "key": "3ecb5e7363f07370b46c2cb5",
+      "url": "https://www.dailyfaceoff.com/players/news/jiri-kulich/36381",
+      "fingerprint": "3cae82fd7556846a",
+      "title_norm": "jiri kulich (buf) — kulich (lower-body) is on the ice for warmups and is expected to play monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T23:46:22.400688Z"
+    },
+    {
+      "key": "4c4e18f5aaa46aca7db685b2",
+      "url": "https://www.dailyfaceoff.com/players/news/matt-roy/4512",
+      "fingerprint": "a7dd843d781011cd",
+      "title_norm": "matt roy (wsh) — roy (undisclosed) is on the ice for warmups and is expected to play vs. the oilers.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T23:46:22.637245Z"
+    },
+    {
+      "key": "3adb26736a8db8ef00659a00",
+      "url": "https://www.dailyfaceoff.com/players/news/jakob-chychrun/2643",
+      "fingerprint": "5ca43f758b9cf610",
+      "title_norm": "jakob chychrun (wsh) — chychrun (upper-body) is on the ice for warmups and is expected to play vs. the oilers.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T23:46:22.653310Z"
     }
   ],
   "known_sources": [
