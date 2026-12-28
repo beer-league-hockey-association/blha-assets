@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T16:30:46.556892Z",
+  "updated_at": "2026-12-28T16:45:45.483104Z",
   "seen": [
-    {
-      "key": "1c04061cc8f57d60e4b3cb77",
-      "url": "https://www.dailyfaceoff.com/players/news/james-hagens/37375",
-      "fingerprint": "69080538ac9c302c",
-      "title_norm": "james hagens (bos) — hagens (back) has a chance to return on sunday vs. vancouver.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:45:31.589988Z"
-    },
-    {
-      "key": "05148a1e998ff12ee1e2799a",
-      "url": "https://www.dkpittsburghsports.com/team/penguins/feed",
-      "fingerprint": "ec2391186ac912b1",
-      "title_norm": "calvert 'did his job' in nhl debut with penguins",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:45:31.840280Z"
-    },
-    {
-      "key": "84a7d520cb6c488ba89c04c4",
-      "url": "https://www.dailyfaceoff.com/players/news/oskar-back/29109",
-      "fingerprint": "3225679d335b7d22",
-      "title_norm": "oskar back (dal) — back (back) will return to the lineup vs. utah on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:45:32.148777Z"
-    },
-    {
-      "key": "092ef2ce7ac7f1230e6f9194",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-place-chris-tanev-on-ir-activate-nick-blankenburg",
-      "fingerprint": "9a5488caa7feadd5",
-      "title_norm": "maple leafs place chris tanev on ir, activate nick blankenburg",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:45:32.402656Z"
-    },
     {
       "key": "9b12a091c5a687d46067cc62",
       "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
@@ -18072,6 +18032,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T16:30:46.311521Z"
+    },
+    {
+      "key": "1bee1319e908ffb21e990031",
+      "url": "https://audioboom.com/posts/8999110",
+      "fingerprint": "0a90e9a4c7e97b82",
+      "title_norm": "leafs' coaching change; week 14 pickups",
+      "channel": "media",
+      "source_id": "pod_nhl_fantasy_on_ice",
+      "tier": 2,
+      "seen_at": "2026-12-28T16:45:45.456173Z"
     }
   ],
   "known_sources": [
