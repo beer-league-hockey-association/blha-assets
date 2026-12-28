@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-27T23:45:44.223788Z",
+  "updated_at": "2026-12-28T00:00:45.803713Z",
   "seen": [
     {
       "key": "e00ace1965e104f42e569223",
@@ -17962,6 +17962,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-27T23:16:01.966083Z"
+    },
+    {
+      "key": "abdc828ad2dc8b3e65a07cac",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-27-2026",
+      "fingerprint": "ca5c4b9db67d71c3",
+      "title_norm": "status report: swayman out for bruins with illness",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T00:00:45.736813Z"
     }
   ],
   "known_sources": [
