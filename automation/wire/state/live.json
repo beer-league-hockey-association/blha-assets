@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T21:45:37.585881Z",
+  "updated_at": "2026-12-28T22:00:48.515200Z",
   "seen": [
-    {
-      "key": "0bb14c45c76c1948e7ede5ff",
-      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
-      "fingerprint": "c9167d36192cb93d",
-      "title_norm": "brandon hagel (tbl) — hagel (undisclosed) will not play on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T21:45:41.980626Z"
-    },
-    {
-      "key": "ef9c8cabde03e566c89c5e3e",
-      "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
-      "fingerprint": "5e2b023c40286b71",
-      "title_norm": "victor hedman (tbl) — hedman (undisclosed) will not play on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T21:45:42.445905Z"
-    },
-    {
-      "key": "1f9bc8cbae24134511b66a18",
-      "url": "https://www.dailyfaceoff.com/players/news/rickard-rakell/1682",
-      "fingerprint": "cf68f8d5c3ddda0c",
-      "title_norm": "rickard rakell (pit) — rakell (lower body) will not play on saturday and is day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T21:45:42.668419Z"
-    },
-    {
-      "key": "9d2fb7cb15a9f30a7704e809",
-      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
-      "fingerprint": "3ccd84a76ab7e2e2",
-      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower body) will remain out of the lineup on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T22:00:37.850234Z"
-    },
-    {
-      "key": "4e2ab4ea78da312da961533a",
-      "url": "https://www.sportsnet.ca/nhl/video/canadiens-slafkovsky-ends-17-game-goal-drought-vs-golden-knights",
-      "fingerprint": "4bc7a3fc44230d57",
-      "title_norm": "canadiens' slafkovsky ends 17-game goal drought vs. golden knights",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T22:00:41.266636Z"
-    },
     {
       "key": "6a920c31ca5308771f8fed39",
       "url": "https://www.sportsnet.ca/nhl/article/lightnings-hedman-hagel-out-vs-panthers",
@@ -18142,6 +18092,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T21:45:37.555313Z"
+    },
+    {
+      "key": "85cdfdc729c8b9dabfb5855f",
+      "url": "https://www.nhl.com/news/nhl-utah-mammoth-winter-classic-legacy-project",
+      "fingerprint": "4cd2a4c925953d80",
+      "title_norm": "nhl, mammoth legacy project to support amateur hockey",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T22:00:48.383260Z"
     }
   ],
   "known_sources": [
