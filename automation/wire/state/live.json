@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T08:00:42.974440Z",
+  "updated_at": "2026-12-28T10:15:55.470202Z",
   "seen": [
     {
       "key": "dbe2398c16fddd1b926f6c79",
@@ -18002,6 +18002,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T08:00:42.947257Z"
+    },
+    {
+      "key": "07eaf30897d25b387b7a0661",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-carlssons-three-points-power-ducks-over-avalanche",
+      "fingerprint": "b39c0c87c3f0ecfa",
+      "title_norm": "nhl roundup: carlsson's three points power ducks over avalanche",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T10:15:55.431526Z"
     }
   ],
   "known_sources": [
