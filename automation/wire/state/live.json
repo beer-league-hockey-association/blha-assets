@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T06:31:00.238149Z",
+  "updated_at": "2026-12-28T08:00:42.974440Z",
   "seen": [
     {
       "key": "dbe2398c16fddd1b926f6c79",
@@ -17992,6 +17992,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T06:31:00.203423Z"
+    },
+    {
+      "key": "88928ece73c7455dd160d788",
+      "url": "https://www.sportsnet.ca/nhl/article/mcdavid-scores-ot-winner-extends-points-streak-as-oilers-beat-blue-jackets",
+      "fingerprint": "faa2df2edcbbe9db",
+      "title_norm": "mcdavid scores ot winner, extends point streak as oilers beat blue jackets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T08:00:42.947257Z"
     }
   ],
   "known_sources": [
