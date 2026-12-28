@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T16:00:55.788917Z",
+  "updated_at": "2026-12-28T16:15:43.203449Z",
   "seen": [
-    {
-      "key": "73c4efe2bd148c5bdee3c656",
-      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
-      "fingerprint": "f1ed2b300237155a",
-      "title_norm": "elias pettersson (van) — pettersson (upper-body) has been placed on ir retroactive to nov. 19th.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:15:34.691396Z"
-    },
-    {
-      "key": "b9b1033c9abdaeb7a23a2f09",
-      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
-      "fingerprint": "b593b97b2fce4c8c",
-      "title_norm": "owen tippett (phi) — tippett (lower-body) will be a game-time decision vs. the islanders on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:15:34.920759Z"
-    },
-    {
-      "key": "b4724ff41477b7471b307592",
-      "url": "https://theahl.com/news/amerks-showing-tenacity-while-developing-identity",
-      "fingerprint": "c8a76a0843e3b735",
-      "title_norm": "amerks showing tenacity while developing identity",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:15:35.204017Z"
-    },
-    {
-      "key": "7f7feb61bbad931a63e9964e",
-      "url": "https://www.dailyfaceoff.com/players/news/garnet-hathaway/2561",
-      "fingerprint": "49b7fc3fc1b71f71",
-      "title_norm": "garnet hathaway (fla) — hathaway (lower-body) is expected to be out vs. tampa bay on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T16:15:35.428591Z"
-    },
     {
       "key": "e3394abd3f0ec440844e5bd8",
       "url": "https://www.dailyfaceoff.com/players/news/k-andre-miller/4812",
@@ -18042,6 +18002,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-28T16:00:55.716750Z"
+    },
+    {
+      "key": "aa4e7feb3e4d90e9419e2d68",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "10df916114b1748c",
+      "title_norm": "brandon hagel (tbl) — hagel is day-to-day with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T16:15:43.108436Z"
     }
   ],
   "known_sources": [
