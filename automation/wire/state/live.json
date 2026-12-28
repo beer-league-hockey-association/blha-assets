@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T16:45:45.483104Z",
+  "updated_at": "2026-12-28T17:00:52.023448Z",
   "seen": [
-    {
-      "key": "9b12a091c5a687d46067cc62",
-      "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
-      "fingerprint": "274da3e21c294d75",
-      "title_norm": "david pastrnak (bos) — pastrnak (lower-body) is out vs. vancouver on sunday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:00:49.736253Z"
-    },
-    {
-      "key": "79ce7d4f2b18b6624f3c254e",
-      "url": "https://www.dailyfaceoff.com/players/news/noah-ostlund/36383",
-      "fingerprint": "e8e45b12c3a8608e",
-      "title_norm": "noah ostlund (buf) — ostlund (undisclosed) is expected to miss at least a month.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:00:49.986038Z"
-    },
     {
       "key": "5c218a3f5d20975b460e2e90",
       "url": "https://www.dailyfaceoff.com/players/news/philipp-grubauer/2065",
