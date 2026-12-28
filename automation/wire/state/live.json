@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T20:01:01.775544Z",
+  "updated_at": "2026-12-28T20:30:45.901086Z",
   "seen": [
     {
       "key": "eddd49964d1cb23d5bb420e8",
@@ -18152,6 +18152,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-28T20:01:01.680003Z"
+    },
+    {
+      "key": "9273545108eb9e36e0fe165d",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fantilli/33179",
+      "fingerprint": "facff25211fabba1",
+      "title_norm": "adam fantilli (cbj) — fantilli (illness) is travelling with columbus on their road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T20:30:45.417514Z"
+    },
+    {
+      "key": "52925706d57af0167a5f83db",
+      "url": "https://www.dailyfaceoff.com/players/news/mavrik-bourque/29958",
+      "fingerprint": "5c192172a9f91096",
+      "title_norm": "mavrik bourque (nsh) — bourque (upper-body) is expected to miss the remainder of the week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T20:30:45.823059Z"
     }
   ],
   "known_sources": [
