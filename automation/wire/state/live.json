@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T04:15:41.631200Z",
+  "updated_at": "2026-12-28T04:45:48.659875Z",
   "seen": [
     {
       "key": "aee4714e3219c0c449c1e9fd",
@@ -17942,6 +17942,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T04:15:41.582917Z"
+    },
+    {
+      "key": "6b212a1a18155024e1d7afdb",
+      "url": "https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant",
+      "fingerprint": "0eea6d639ed1e81b",
+      "title_norm": "hiller fired as maple leafs coach, replaced by gallant",
+      "channel": "breaking-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T04:45:48.541683Z"
     }
   ],
   "known_sources": [
