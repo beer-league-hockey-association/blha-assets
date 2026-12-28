@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T18:30:42.326417Z",
+  "updated_at": "2026-12-28T18:45:41.764846Z",
   "seen": [
-    {
-      "key": "c3dad39af8c1a079b1d8c78f",
-      "url": "https://www.sportsnet.ca/nhl/article/hockey-is-emotional-flyers-matvei-michkov-addresses-benching",
-      "fingerprint": "4a6ceed980b5ef7d",
-      "title_norm": "'hockey is emotional': flyers' matvei michkov addresses benching",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T18:30:46.387736Z"
-    },
     {
       "key": "71ce2af56a78b70b3f1f19f9",
       "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
@@ -18092,6 +18082,86 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-28T18:30:42.282365Z"
+    },
+    {
+      "key": "2961e850fe3ae0298bba5c46",
+      "url": "https://www.dailyfaceoff.com/players/news/erik-haula/2135",
+      "fingerprint": "4600a56c50ac136c",
+      "title_norm": "erik haula (lak) — haula (undisclosed) will be a game-time decision vs. vancouver on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:45:40.326700Z"
+    },
+    {
+      "key": "cf5e59ac09a300c270a36bc9",
+      "url": "https://www.dailyfaceoff.com/players/news/victor-olofsson/4718",
+      "fingerprint": "2049e6eba88449af",
+      "title_norm": "victor olofsson (vgk) — olofsson (undisclosed) will remain out vs. minnesota on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:45:40.637939Z"
+    },
+    {
+      "key": "84d22dbac9684fd4546816b8",
+      "url": "https://www.dailyfaceoff.com/players/news/rasmus-andersson/2762",
+      "fingerprint": "e5a62e229d9f6107",
+      "title_norm": "rasmus andersson (vgk) — andersson (lower-body) will remain out vs. minnesota on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:45:40.923635Z"
+    },
+    {
+      "key": "8600ce3be8247fdabed8ee88",
+      "url": "https://www.dailyfaceoff.com/players/news/marcus-foligno/1689",
+      "fingerprint": "1efe53db70a27a74",
+      "title_norm": "marcus foligno (min) — foligno (undisclosed) will play vs. vegas on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:45:40.942045Z"
+    },
+    {
+      "key": "44df2e9e6d8414a58c7aad12",
+      "url": "https://www.dailyfaceoff.com/players/news/bowen-byram/28523",
+      "fingerprint": "82e7c2cc8d4d7806",
+      "title_norm": "bowen byram (chi) — byram (upper-body) practiced in a regular jersey on monday but will remain out vs. vegas on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:45:40.966882Z"
+    },
+    {
+      "key": "8b1c92c4467db12868173ec2",
+      "url": "https://www.dailyfaceoff.com/players/news/mikey-anderson/25509",
+      "fingerprint": "80d74834333858ec",
+      "title_norm": "mikey anderson (lak) — anderson (lower-body) has been placed on ir and is considered week-to-week.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:45:41.012382Z"
+    },
+    {
+      "key": "3040d4660c145313dc36034e",
+      "url": "https://www.sportsnet.ca/nhl/video/what-makes-gallant-the-right-fit-for-a-struggling-maple-leafs-team",
+      "fingerprint": "9a337f7afe1133ba",
+      "title_norm": "what makes gallant the right fit for a struggling maple leafs team?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:45:41.218470Z"
+    },
+    {
+      "key": "322404d78571bca947421f2f",
+      "url": "https://www.sportsnet.ca/nhl/video/why-maple-leafs-were-proactive-with-timing-of-hillers-firing",
+      "fingerprint": "4aca23b57d6157c9",
+      "title_norm": "why maple leafs were proactive with timing of hiller's firing",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:45:41.559048Z"
     }
   ],
   "known_sources": [
