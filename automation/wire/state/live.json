@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T10:15:55.470202Z",
+  "updated_at": "2026-12-28T10:30:37.541621Z",
   "seen": [
-    {
-      "key": "dbe2398c16fddd1b926f6c79",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-10-Waiver-Wire-Must-Add-Players--Elite-Streaming-Options--Who-to-Drop--Fantasy-Hockey-e3t5h32",
-      "fingerprint": "2a436aa58835b6c5",
-      "title_norm": "week 10 waiver wire: must-add players, elite streaming options & who to drop | fantasy hockey",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-28T10:30:32.448242Z"
-    },
     {
       "key": "166d8b44a5ab44b145451cc3",
       "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
@@ -18012,6 +18002,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T10:15:55.431526Z"
+    },
+    {
+      "key": "771cdbbb8b45e2a019d06008",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-14-e3v6uhp",
+      "fingerprint": "e25b6bd7dda18e5c",
+      "title_norm": "puzzling players: what do we do with these guys? | fantasy hockey week 14",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-28T10:30:37.514011Z"
     }
   ],
   "known_sources": [
