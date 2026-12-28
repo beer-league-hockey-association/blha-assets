@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T17:00:52.023448Z",
+  "updated_at": "2026-12-28T17:16:07.700009Z",
   "seen": [
-    {
-      "key": "5c218a3f5d20975b460e2e90",
-      "url": "https://www.dailyfaceoff.com/players/news/philipp-grubauer/2065",
-      "fingerprint": "01cf88752f38b17f",
-      "title_norm": "philipp grubauer (sea) — grubauer (upper-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:15:35.826622Z"
-    },
-    {
-      "key": "c46930db9ad1977161d62a58",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-28-2026",
-      "fingerprint": "6c05ba14ef3576da",
-      "title_norm": "status report: hedman questionable for lightning today",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-28T17:15:36.036909Z"
-    },
-    {
-      "key": "673078650aa144c129549e10",
-      "url": "https://www.dailyfaceoff.com/players/news/martin-pospisil/28414",
-      "fingerprint": "22de882594e523df",
-      "title_norm": "martin pospisil (cgy) — pospisil (concussion) will return in new york on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T17:15:36.308410Z"
-    },
     {
       "key": "30873e557d40da22e94c2df2",
       "url": "https://www.dailyfaceoff.com/players/news/jack-roslovic/2499",
@@ -18022,6 +17992,26 @@
       "source_id": "pod_nhl_fantasy_on_ice",
       "tier": 2,
       "seen_at": "2026-12-28T16:45:45.456173Z"
+    },
+    {
+      "key": "df5ca748689946b5bda18474",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-28-2026",
+      "fingerprint": "d88f4640abaf0402",
+      "title_norm": "status report: pesce out at least 4 weeks for devils",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T17:16:07.107869Z"
+    },
+    {
+      "key": "334b129c7c19a84f4f1f0de6",
+      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-in-utah-should-be-picturesque-says-nate-schmidt",
+      "fingerprint": "8d892bb0612e41f5",
+      "title_norm": "schmidt talks winter classic, loving life in utah",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T17:16:07.622507Z"
     }
   ],
   "known_sources": [
