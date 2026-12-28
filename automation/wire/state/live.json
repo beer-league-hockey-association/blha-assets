@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T01:31:08.274655Z",
+  "updated_at": "2026-12-28T01:45:44.074100Z",
   "seen": [
-    {
-      "key": "3de6b8fb8987e5fe0b60b2f5",
-      "url": "https://www.nhl.com/news/new-york-rangers-chicago-blackhawks-game-recap-november-27-2026",
-      "fingerprint": "22b685c89fb3fe0f",
-      "title_norm": "mangiapane scores 1st 2 goals of season in hawks win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-28T01:45:42.354365Z"
-    },
-    {
-      "key": "ea195f34d858e03a9a27cac4",
-      "url": "https://www.sportsnet.ca/nhl/article/struggling-penalty-kill-sinks-canucks-in-loss-to-flyers",
-      "fingerprint": "ed1d4694f06380a4",
-      "title_norm": "struggling penalty kill sinks canucks in loss to flyers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T01:45:42.783206Z"
-    },
     {
       "key": "59776739dba5b694b531133b",
       "url": "https://www.sportsnet.ca/nhl/article/flames-squander-lead-against-devils-as-jack-hughes-steals-spotlight",
