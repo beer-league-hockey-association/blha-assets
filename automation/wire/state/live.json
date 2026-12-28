@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T03:15:56.666046Z",
+  "updated_at": "2026-12-28T03:31:11.978071Z",
   "seen": [
-    {
-      "key": "7448472fa3a9bf9cef7493b2",
-      "url": "https://www.dailyfaceoff.com/players/news/philipp-grubauer/2065",
-      "fingerprint": "1b5d521609ff7027",
-      "title_norm": "philipp grubauer (sea) — grubauer (upper-body) left friday's game vs. edmonton and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-28T03:30:35.522713Z"
-    },
-    {
-      "key": "8f1c39a283a4b9691c6ce405",
-      "url": "https://www.nhl.com/news/florida-panthers-building-momentum-with-aleksander-barkov-brad-marchand-back",
-      "fingerprint": "02c32bb15271daf9",
-      "title_norm": "panthers building momentum with barkov, marchand back",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-28T03:30:35.696537Z"
-    },
-    {
-      "key": "bbb83e31de1368d63377ab05",
-      "url": "https://www.nhl.com/news/winnipeg-jets-new-york-islanders-game-recap-november-27-2026",
-      "fingerprint": "5c942a013c4d28fb",
-      "title_norm": "connor scores 2, jets top islanders for 3rd straight win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-28T03:30:35.879264Z"
-    },
     {
       "key": "cb8b6dc79339e5f4646fc021",
       "url": "https://www.sportsnet.ca/nhl/article/krakens-philipp-grubauer-exits-vs-oilers-with-upper-body-injury",
@@ -17952,6 +17922,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T03:15:56.629522Z"
+    },
+    {
+      "key": "e14070f72c368dd5b006e90c",
+      "url": "https://www.nhl.com/news/ottawa-senators-new-york-islanders-game-recap-december-27-2026",
+      "fingerprint": "5b72981450b400ca",
+      "title_norm": "varlamov makes 30 saves, islanders edge senators",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T03:31:11.591790Z"
+    },
+    {
+      "key": "1db11fd0737f49f9922b2047",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-lose-to-islanders-in-first-game-since-german-trip",
+      "fingerprint": "de91f08b00fde939",
+      "title_norm": "senators lose to islanders in first game since german trip",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T03:31:11.945047Z"
     }
   ],
   "known_sources": [
