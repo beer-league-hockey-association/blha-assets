@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T01:45:44.074100Z",
+  "updated_at": "2026-12-28T02:00:41.973600Z",
   "seen": [
     {
       "key": "59776739dba5b694b531133b",
@@ -17902,6 +17902,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-28T01:15:29.036900Z"
+    },
+    {
+      "key": "d94aa421cb651d23a0ea033c",
+      "url": "https://www.nhl.com/news/edmonton-oilers-columbus-blue-jackets-game-recap-december-27-2026",
+      "fingerprint": "596c53f81ae927a5",
+      "title_norm": "mcdavid scores in ot to lift oilers past blue jackets, pushes point streak to 16",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T02:00:41.708779Z"
+    },
+    {
+      "key": "04b1342713e156113190cf86",
+      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-oilers-mcdavid-makes-slick-move-to-fire-home-backhand-ot-winner",
+      "fingerprint": "60d5f4a19af02f8c",
+      "title_norm": "gotta see it: oilers' mcdavid makes slick move to fire home backhand ot-winner",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T02:00:41.926569Z"
     }
   ],
   "known_sources": [
