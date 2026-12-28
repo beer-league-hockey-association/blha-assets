@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T17:45:54.914368Z",
+  "updated_at": "2026-12-28T18:00:54.112571Z",
   "seen": [
     {
       "key": "57660c866e3f3ef952fc640e",
@@ -17982,6 +17982,86 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T17:45:54.887690Z"
+    },
+    {
+      "key": "5de03ee7eb146771a83dc1bc",
+      "url": "https://www.dailyfaceoff.com/players/news/zach-bogosian/53",
+      "fingerprint": "55eabc1cc33fd179",
+      "title_norm": "zach bogosian (min) — bogosian is week-to-week with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:00:53.031965Z"
+    },
+    {
+      "key": "fc1196b698d8de99b688b86e",
+      "url": "https://www.dailyfaceoff.com/players/news/viktor-arvidsson/2453",
+      "fingerprint": "43f8faf8de43dd7b",
+      "title_norm": "viktor arvidsson (det) — arvidsson (upper-body) is out vs. buffalo on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:00:53.282241Z"
+    },
+    {
+      "key": "ca88ccdac8680cbc601df86c",
+      "url": "https://www.dailyfaceoff.com/players/news/teuvo-teravainen/2128",
+      "fingerprint": "6741f12f3c5bd8d1",
+      "title_norm": "teuvo teravainen (chi) — teravainen (undisclosed) is questionable vs. vegas on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:00:53.510009Z"
+    },
+    {
+      "key": "b4e29877626c7019f6ecbe41",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "4943bcd977f343d9",
+      "title_norm": "patrick kane (chi) — kane (undisclosed) missed practice on monday and is questionable vs. vegas on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:00:53.534975Z"
+    },
+    {
+      "key": "cd7a3af9f42738cece761b57",
+      "url": "https://www.dailyfaceoff.com/players/news/samuel-girard/2773",
+      "fingerprint": "07544cf6ebcdeb55",
+      "title_norm": "samuel girard (pit) — girard (lower-body) was a full participant in practice on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:00:53.556287Z"
+    },
+    {
+      "key": "24d28b8f343e7cac49524466",
+      "url": "https://www.dailyfaceoff.com/players/news/mikey-anderson/25509",
+      "fingerprint": "4fe3f14b5b128cb2",
+      "title_norm": "mikey anderson (lak) — anderson (lower-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:00:53.573366Z"
+    },
+    {
+      "key": "6102365f63abdeff2a793d63",
+      "url": "https://www.dailyfaceoff.com/players/news/evgeni-malkin/1236",
+      "fingerprint": "e0f78a247d47876a",
+      "title_norm": "evgeni malkin (pit) — malkin (upper-body) is expected to return vs. carolina on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:00:53.594497Z"
+    },
+    {
+      "key": "807aa1b125a902bc8c6312e5",
+      "url": "https://www.sportsnet.ca/nhl/article/capitals-roy-chychrun-game-time-decisions-against-oilers",
+      "fingerprint": "14fd4e758c661893",
+      "title_norm": "capitals' roy, chychrun game-time decisions against oilers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:00:53.817398Z"
     }
   ],
   "known_sources": [
