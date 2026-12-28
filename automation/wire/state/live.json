@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T03:45:44.760812Z",
+  "updated_at": "2026-12-28T04:15:41.631200Z",
   "seen": [
-    {
-      "key": "40f1c985bb27e5a32568428b",
-      "url": "https://www.nhl.com/news/pittsburgh-penguins-buffalo-sabres-game-recap-november-27-2026",
-      "fingerprint": "612388a4e593814d",
-      "title_norm": "penguins score 6 to top sabres, end slide at 5",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-28T04:15:35.319751Z"
-    },
-    {
-      "key": "b2324f8223b8bb4a3a5a1dbf",
-      "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
-      "fingerprint": "9c27bb798db5d6ed",
-      "title_norm": "kakko scores 2 in 3rd, kraken rally past oilers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-28T04:15:35.549295Z"
-    },
-    {
-      "key": "e7c9d182d74425a010f5f5b0",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-drop-fifth-straight-as-kraken-rally-with-two-third-period-goals",
-      "fingerprint": "91378b76353b0538",
-      "title_norm": "oilers drop fifth straight as kraken rally with three third-period goals",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T04:15:35.790622Z"
-    },
     {
       "key": "aee4714e3219c0c449c1e9fd",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-top-power-play-unit-not-good-enough-in-fifth-straight-loss",
@@ -17932,6 +17902,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T03:31:11.945047Z"
+    },
+    {
+      "key": "d5a874bacfcece0ac554c003",
+      "url": "https://www.nhl.com/news/colorado-avalanche-anaheim-ducks-game-recap-december-27-2026",
+      "fingerprint": "2dc4eaa54a1ae329",
+      "title_norm": "carlsson has 3 points, lifts ducks past avalanche",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T04:15:40.656824Z"
+    },
+    {
+      "key": "739ff173ee3a2f8b7fe36e9f",
+      "url": "https://www.dailyfaceoff.com/players/news/ville-husso/3837",
+      "fingerprint": "a3eaec51e03d7e4c",
+      "title_norm": "ville husso (ana) — husso (lower-body) left sunday's game vs. colorado and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T04:15:40.829119Z"
+    },
+    {
+      "key": "aeeebb64b92502402a4d6811",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fire-jim-hiller-name-gerard-gallant-interim-coach",
+      "fingerprint": "9794d8b6285b50e0",
+      "title_norm": "maple leafs fire jim hiller, name gerard gallant interim coach",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T04:15:41.165189Z"
+    },
+    {
+      "key": "fc4cc4a1b9fde863ff2ae339",
+      "url": "https://www.sportsnet.ca/nhl/article/stars-incensed-after-missed-high-stick-call-in-overtime-loss-to-canadiens",
+      "fingerprint": "9de12e870dea97fd",
+      "title_norm": "stars incensed after missed high-stick call in overtime loss to canadiens",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T04:15:41.582917Z"
     }
   ],
   "known_sources": [
