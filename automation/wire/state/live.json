@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T18:15:44.374027Z",
+  "updated_at": "2026-12-28T18:30:42.326417Z",
   "seen": [
     {
       "key": "c3dad39af8c1a079b1d8c78f",
@@ -18082,6 +18082,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-28T18:15:44.338572Z"
+    },
+    {
+      "key": "73acdaa3a2655a344360cb3f",
+      "url": "https://www.dailyfaceoff.com/players/news/zack-ostapchuk/34545",
+      "fingerprint": "6bb6d3d87ebb1a31",
+      "title_norm": "zack ostapchuk (sjs) — ostapchuk is week-to-week with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-28T18:30:42.282365Z"
     }
   ],
   "known_sources": [
