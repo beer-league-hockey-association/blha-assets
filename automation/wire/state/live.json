@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T02:15:57.120348Z",
+  "updated_at": "2026-12-28T03:15:56.666046Z",
   "seen": [
-    {
-      "key": "59776739dba5b694b531133b",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-squander-lead-against-devils-as-jack-hughes-steals-spotlight",
-      "fingerprint": "5dbee3cd9ddcc26b",
-      "title_norm": "flames squander lead against devils as jack hughes steals spotlight",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-28T03:15:39.817204Z"
-    },
     {
       "key": "7448472fa3a9bf9cef7493b2",
       "url": "https://www.dailyfaceoff.com/players/news/philipp-grubauer/2065",
@@ -17932,6 +17922,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-28T02:15:57.036216Z"
+    },
+    {
+      "key": "d14650b90f4cb3fedab1c8ef",
+      "url": "https://www.nhl.com/news/boston-bruins-new-jersey-devils-game-recap-december-27-2026",
+      "fingerprint": "035e95b5bfb259de",
+      "title_norm": "dipietro, bruins hand slumping devils 4th straight loss",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T03:15:56.042874Z"
+    },
+    {
+      "key": "f30ef6d965a01bcace95eb5f",
+      "url": "https://www.nhl.com/news/dallas-stars-montreal-canadiens-game-recap-december-27-2026",
+      "fingerprint": "3c657a621e37b279",
+      "title_norm": "bolduc scores in ot again, canadiens top stars to push point streak to eight",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-28T03:15:56.375323Z"
+    },
+    {
+      "key": "c3519912ca302fc268879cff",
+      "url": "https://www.sportsnet.ca/nhl/article/bolduc-plays-ot-hero-again-as-canadiens-squeeze-past-stars",
+      "fingerprint": "b3af8909d19c9eb1",
+      "title_norm": "bolduc plays ot hero again as canadiens squeeze past stars",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-28T03:15:56.629522Z"
     }
   ],
   "known_sources": [
