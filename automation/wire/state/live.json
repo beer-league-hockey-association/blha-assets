@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T17:15:45.817732Z",
+  "updated_at": "2026-12-29T17:30:46.875249Z",
   "seen": [
     {
       "key": "9b6aed9021c21a370043ef1c",
@@ -18052,6 +18052,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T17:15:45.716032Z"
+    },
+    {
+      "key": "165ed8f46633a893540fa2e8",
+      "url": "https://www.dailyfaceoff.com/players/news/ukko-pekka-luukkonen/4783",
+      "fingerprint": "2ade36c445976632",
+      "title_norm": "ukko-pekka luukkonen (buf) — luuukkonen (undisclosed) is available vs. florida on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T17:30:46.067521Z"
+    },
+    {
+      "key": "d3630cec86498cff8efbd3b9",
+      "url": "https://www.dailyfaceoff.com/players/news/noah-ostlund/36383",
+      "fingerprint": "8e81c54f9ee8259f",
+      "title_norm": "noah ostlund (buf) — ostlund (undisclosed) has a chance to travel on buffalo's upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T17:30:46.777681Z"
     }
   ],
   "known_sources": [
