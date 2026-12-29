@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T15:30:49.496016Z",
+  "updated_at": "2026-12-29T15:45:45.379190Z",
   "seen": [
-    {
-      "key": "643a87c7dfe647fc1099b69f",
-      "url": "https://theahl.com/news/marlies-sign-kunin-to-tryout",
-      "fingerprint": "7d42f0cc31e7eb28",
-      "title_norm": "marlies sign kunin to tryout",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-29T15:45:39.584930Z"
-    },
     {
       "key": "f0d14e4157710bc12734453d",
       "url": "https://www.dailyfaceoff.com/players/news/conor-garland/3791",
@@ -17952,6 +17942,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T15:30:49.459645Z"
+    },
+    {
+      "key": "66c736dd6770bf03c0abd3c4",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-29-2026",
+      "fingerprint": "5759dcc77bf54c04",
+      "title_norm": "on tap: day 4 of 2027 world junior championship",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T15:45:45.065074Z"
+    },
+    {
+      "key": "1ad0d48c5da082a6c5b7f0f4",
+      "url": "https://www.sportsnet.ca/nhl/article/bold-nhl-predictions-for-2027-superstar-carousel-spins-but-where-will-players-land",
+      "fingerprint": "1b678f28bf0c7baa",
+      "title_norm": "bold nhl predictions for 2027: superstar carousel spins … but where will players land?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T15:45:45.327876Z"
     }
   ],
   "known_sources": [
