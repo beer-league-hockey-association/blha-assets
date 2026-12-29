@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T14:45:50.203894Z",
+  "updated_at": "2026-12-29T15:15:36.456459Z",
   "seen": [
     {
       "key": "d8dc04a29be21950eb85c0d2",
@@ -17912,6 +17912,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T07:15:50.072175Z"
+    },
+    {
+      "key": "97ff77002a21ff6612faee3a",
+      "url": "https://www.nhl.com/news/alex-ovechkin-shown-respect-by-edmonton-oilers-after-getting-1-700th-point",
+      "fingerprint": "b3bbba46b9dec492",
+      "title_norm": "ovi shown respect by oilers after getting 1,700th point",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T15:15:36.121375Z"
+    },
+    {
+      "key": "64c3a254919c47e77a3db4ee",
+      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
+      "fingerprint": "fd32aedc1a37bed5",
+      "title_norm": "ivan demidov (mtl) — demidov has right ankle surgery and is expected to resume skating in four weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T15:15:36.403837Z"
     }
   ],
   "known_sources": [
