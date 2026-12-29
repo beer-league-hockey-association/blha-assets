@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T04:01:09.132232Z",
+  "updated_at": "2026-12-29T04:15:58.940830Z",
   "seen": [
     {
       "key": "45eb604d2072fce96d7bb6ab",
@@ -17972,6 +17972,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T04:01:09.083881Z"
+    },
+    {
+      "key": "31d27b0bdbc1a8a8a62d15fa",
+      "url": "https://www.sportsnet.ca/nhl/article/boldy-scores-in-ot-as-wild-pace-golden-knights",
+      "fingerprint": "86b02ea886fa1431",
+      "title_norm": "nhl roundup: boldy scores in ot as wild pace golden knights",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T04:15:58.915756Z"
     }
   ],
   "known_sources": [
