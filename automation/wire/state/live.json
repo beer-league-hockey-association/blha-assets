@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T15:15:36.456459Z",
+  "updated_at": "2026-12-29T15:30:49.496016Z",
   "seen": [
-    {
-      "key": "d8dc04a29be21950eb85c0d2",
-      "url": "https://www.texasstars.com/news/detail/trust-your-instincts-ellis-rickwoods-journey-to-texas",
-      "fingerprint": "30c49aa39146c402",
-      "title_norm": "rickwood still trusting instincts as pro career begins",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-29T15:15:37.486789Z"
-    },
     {
       "key": "643a87c7dfe647fc1099b69f",
       "url": "https://theahl.com/news/marlies-sign-kunin-to-tryout",
@@ -17932,6 +17922,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T15:15:36.403837Z"
+    },
+    {
+      "key": "46c8ff3e24cce093b5ab410d",
+      "url": "https://www.dailyfaceoff.com/players/news/jeremy-swayman/28098",
+      "fingerprint": "e4ce0be2d6058baf",
+      "title_norm": "jeremy swayman (bos) — swayman (illness) returned to practice on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T15:30:49.110325Z"
+    },
+    {
+      "key": "6fc21d44bcbdd0015f4abefd",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-demidov-undergoes-ankle-procedure-expected-to-skate-in-four-weeks",
+      "fingerprint": "ea98c470eb60784b",
+      "title_norm": "canadiens' demidov undergoes ankle procedure, expected to skate in four weeks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T15:30:49.456888Z"
+    },
+    {
+      "key": "9ea081155d0dad4e7efd4288",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-guhle-returns-to-practice-as-xhekaj-engstrom-recalled-from-ahl",
+      "fingerprint": "814a834641f4fcf9",
+      "title_norm": "canadiens' guhle returns to practice as xhekaj, engstrom recalled from ahl",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T15:30:49.459645Z"
     }
   ],
   "known_sources": [
