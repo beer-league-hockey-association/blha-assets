@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T17:45:47.695459Z",
+  "updated_at": "2026-12-29T18:00:52.534573Z",
   "seen": [
     {
       "key": "c4237f72bb95de51d922fabe",
@@ -18052,6 +18052,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T17:30:46.777681Z"
+    },
+    {
+      "key": "ecc6e87b239c6f7c93209c8d",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
+      "fingerprint": "e34a9a1283388878",
+      "title_norm": "ryan pulock (nyi) — pulock (shoulder) has been activated off ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T18:00:51.890495Z"
+    },
+    {
+      "key": "301b5b6c6b55877792557451",
+      "url": "https://www.dailyfaceoff.com/players/news/josh-manson/2400",
+      "fingerprint": "d8fac0c246b90465",
+      "title_norm": "josh manson (col) — manson (ankle) will return vs. st. louis on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T18:00:52.217762Z"
+    },
+    {
+      "key": "72a1e8b7e36c8c23dae5f252",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-fantilli/33179",
+      "fingerprint": "4020c7b91f2e9227",
+      "title_norm": "adam fantilli (cbj) — fantilli (illness) will return in montreal on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T18:00:52.434740Z"
     }
   ],
   "known_sources": [
