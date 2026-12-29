@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T09:01:08.492365Z",
+  "updated_at": "2026-12-29T12:15:41.612035Z",
   "seen": [
-    {
-      "key": "c5ba3268bae5b45a5d5b7af7",
-      "url": "https://www.sportsnet.ca/nhl/article/draisaitl-scores-winner-after-oilers-force-ot-with-late-rally-vs-kraken",
-      "fingerprint": "b167363488be9656",
-      "title_norm": "draisaitl scores winner after oilers force ot with late rally vs. kraken",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T12:15:35.099288Z"
-    },
     {
       "key": "218927e60d6a1f3e35ba97b7",
       "url": "https://www.sportsnet.ca/nhl/article/report-longtime-minor-leaguer-chase-wouters-set-for-nhl-debut-with-canucks",
