@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T03:00:59.382285Z",
+  "updated_at": "2026-12-29T03:15:42.050173Z",
   "seen": [
     {
       "key": "c7045ff34d2e949fe563de26",
@@ -17952,6 +17952,66 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T03:00:59.336625Z"
+    },
+    {
+      "key": "7ade5bb140a886a20cb4111f",
+      "url": "https://www.nhl.com/news/nashville-predators-florida-panthers-game-recap-december-28-2026",
+      "fingerprint": "d75ec0d92962a941",
+      "title_norm": "lundell's ot winner lifts panthers past predators",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T03:15:41.238153Z"
+    },
+    {
+      "key": "55de7212e16eba757be0860f",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-carolina-hurricanes-game-recap-december-28-2026",
+      "fingerprint": "1d1cd8df72413f48",
+      "title_norm": "hurricanes score six, cruise past lightning",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T03:15:41.500218Z"
+    },
+    {
+      "key": "1cb2c90c80ab3178e9900b7d",
+      "url": "https://www.nhl.com/news/san-jose-sharks-winnipeg-jets-game-recap-december-28-2026",
+      "fingerprint": "1a79210a32981432",
+      "title_norm": "celebrini pushes point streak to 15, sharks shut out jets",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T03:15:41.763542Z"
+    },
+    {
+      "key": "4d064014071d4d0298c34fb4",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/6a5f4a2e-821c-44ab-a308-e263d3a01c23",
+      "fingerprint": "e088924fa741a605",
+      "title_norm": "monday night hockey: canucks vs. kings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T03:15:41.795791Z"
+    },
+    {
+      "key": "28349ee5b1a0a2ea49abdc6f",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-fall-to-celebrini-streaking-sharks",
+      "fingerprint": "621ac93897b0f66d",
+      "title_norm": "jets fall to celebrini, streaking sharks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T03:15:41.803637Z"
+    },
+    {
+      "key": "81d98499636b0a111c07d33a",
+      "url": "https://www.sportsnet.ca/nhl/article/macklin-celebrini-sets-sharks-record-for-longest-point-streak",
+      "fingerprint": "01b4fccdf7332a63",
+      "title_norm": "macklin celebrini sets sharks record for longest point streak",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T03:15:41.812498Z"
     }
   ],
   "known_sources": [
