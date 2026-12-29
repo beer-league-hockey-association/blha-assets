@@ -1,88 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T03:15:42.050173Z",
+  "updated_at": "2026-12-29T03:45:46.207244Z",
   "seen": [
-    {
-      "key": "c7045ff34d2e949fe563de26",
-      "url": "https://www.nhl.com/news/toronto-maple-leafs-pittsburgh-penguins-game-recap-november-28-2026",
-      "fingerprint": "f32dfd3e2bfc2221",
-      "title_norm": "lapierre wins it in ot, penguins rally past maple leafs",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-29T03:15:42.072156Z"
-    },
-    {
-      "key": "119803062cf257a1c7142e43",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/5ae1bb3a-352d-49d8-9fc5-f8359cf29175",
-      "fingerprint": "59251e1595c72be2",
-      "title_norm": "saturday night hockey on sportsnet: oilers vs. kraken",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T03:15:42.384689Z"
-    },
-    {
-      "key": "b55c8885fd3f007b3fe5e05c",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-drop-playoff-rematch-to-hurricanes",
-      "fingerprint": "a8d21f3b8eb49065",
-      "title_norm": "senators drop playoff rematch to hurricanes",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T03:15:42.599850Z"
-    },
-    {
-      "key": "a142a0b150e175bb9d2198bf",
-      "url": "https://www.sportsnet.ca/nhl/article/hellebuyck-stands-tall-against-old-team-devils-edge-jets",
-      "fingerprint": "c9132293d4e80054",
-      "title_norm": "hellebuyck stands tall against old team, devils edge jets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T03:15:42.613492Z"
-    },
-    {
-      "key": "9ad0d7370a174412cd4fb789",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-special-teams-prove-costly-in-slump-extending-loss",
-      "fingerprint": "1f58835809dfa61a",
-      "title_norm": "canadiens' special teams prove costly in slump-extending loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T03:15:42.626566Z"
-    },
-    {
-      "key": "ce1c57750afca81f9b068d7e",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-shut-out-by-korpisalo-in-loss-to-rangers",
-      "fingerprint": "b694edcaf7d4a2f7",
-      "title_norm": "flames shut out by korpisalo in loss to rangers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T03:15:42.640587Z"
-    },
-    {
-      "key": "3762c80ed622b7ec86a884da",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-cant-hold-late-lead-in-bobrovskys-return-lose-to-penguins-in-ot",
-      "fingerprint": "5ec89bd60920c037",
-      "title_norm": "maple leafs can't hold late lead in bobrovsky's return, lose to penguins in ot",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T03:30:35.352111Z"
-    },
-    {
-      "key": "a83da666c5aef9eee7ff7856",
-      "url": "https://www.nhl.com/news/new-york-islanders-philadelphia-flyers-game-recap-november-28-2026",
-      "fingerprint": "00ce7ef1278dfef9",
-      "title_norm": "sorokin makes 21 saves, isles hold off flyers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-29T03:45:41.158635Z"
-    },
     {
       "key": "dad366fc633a45179594f985",
       "url": "https://www.dailyfaceoff.com/players/news/roope-hintz/2863",
@@ -18012,6 +17932,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T03:15:41.812498Z"
+    },
+    {
+      "key": "8ddc8d64371558163894a8a1",
+      "url": "https://www.nhl.com/news/year-in-review-best-moments-of-2026",
+      "fingerprint": "0e063454a2f2794b",
+      "title_norm": "nhl.com writers share best moments from 2026",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T03:45:45.499003Z"
+    },
+    {
+      "key": "f19c387feda151a04f6c18bf",
+      "url": "https://www.nhl.com/news/topic/winter-classic/colorado-avalanche-devon-toews-hoping-for-snow-at-nhl-winter-classic-against-utah-mammoth",
+      "fingerprint": "66b3d3dce6c7d91f",
+      "title_norm": "toews wants 'snow on the ground' for winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T03:45:45.686318Z"
+    },
+    {
+      "key": "b05762a0a6e963bc29f81586",
+      "url": "https://www.nhl.com/news/detroit-red-wings-buffalo-sabres-game-recap-december-28-2026",
+      "fingerprint": "48a5600c98a9f163",
+      "title_norm": "raymond, red wings end sabres' winning streak at seven",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T03:45:45.955756Z"
+    },
+    {
+      "key": "15f2cbc7aad41c2c9a5b0375",
+      "url": "https://www.sportsnet.ca/nhl/article/sabres-josh-norris-out-at-least-a-month",
+      "fingerprint": "be04b233d6137815",
+      "title_norm": "sabres' josh norris out at least a month",
+      "channel": "breaking-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T03:45:46.169536Z"
     }
   ],
   "known_sources": [
