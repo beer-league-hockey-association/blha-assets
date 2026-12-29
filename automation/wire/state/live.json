@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T00:45:45.686973Z",
+  "updated_at": "2026-12-29T01:15:44.229040Z",
   "seen": [
-    {
-      "key": "bc13efdcf7ad24c34dde98ea",
-      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
-      "fingerprint": "3259424b5c414498",
-      "title_norm": "nikita kucherov (tbl) — kucherov (undisclosed) left saturday's game vs. florida and is unlikely to return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T01:15:43.600741Z"
-    },
     {
       "key": "add8a6e390ac375a947ea3ab",
       "url": "https://www.sportsnet.ca/nhl/article/lightnings-kucherov-leaves-vs-panthers-with-apparent-injury",
@@ -18072,6 +18062,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T00:15:59.239009Z"
+    },
+    {
+      "key": "345b21d7c3f318ca74012118",
+      "url": "https://www.nhl.com/news/auston-matthews-maple-leafs-players-to-blame-for-jim-hiller-firing",
+      "fingerprint": "b2088a6bf73480f2",
+      "title_norm": "matthews says hiller firing is on leafs players",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T01:15:44.105474Z"
     }
   ],
   "known_sources": [
