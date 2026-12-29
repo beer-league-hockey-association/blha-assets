@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T17:00:46.590169Z",
+  "updated_at": "2026-12-29T17:15:45.817732Z",
   "seen": [
-    {
-      "key": "e31f7491ebc17d60155a9c42",
-      "url": "https://www.nhl.com/news/rick-bowness-away-from-columbus-blue-jackets-after-setback-in-recovery",
-      "fingerprint": "3a78e3dc42d1073a",
-      "title_norm": "bowness away from blue jackets again after setback",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-29T17:15:38.826182Z"
-    },
-    {
-      "key": "1b4f040cafcb5a73a3d8b971",
-      "url": "https://www.nhl.com/news/ryan-suter-followed-father-uncle-on-way-to-us-hall-of-fame",
-      "fingerprint": "828b4bb82aedf6f0",
-      "title_norm": "suter followed father, uncle's path to u.s. hall",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-29T17:15:39.115353Z"
-    },
     {
       "key": "9b6aed9021c21a370043ef1c",
       "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
@@ -18032,6 +18012,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T17:00:46.494481Z"
+    },
+    {
+      "key": "7281612dcd7c10abe3763442",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-29-2026",
+      "fingerprint": "12740c968b317806",
+      "title_norm": "status report: fantilli could return for blue jackets",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T17:15:44.735232Z"
+    },
+    {
+      "key": "696548a61faab713bbba7b72",
+      "url": "https://www.nhl.com/news/topic/fantasy/fantasy-hockey-breakout-players-of-the-2026-calendar-year",
+      "fingerprint": "a9e52b2218ccee82",
+      "title_norm": "fantasy breakout players of 2026 calendar year",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T17:15:45.186382Z"
+    },
+    {
+      "key": "366ebcdca26e96f51a2c0f73",
+      "url": "https://www.dailyfaceoff.com/players/news/mattias-samuelsson/28792",
+      "fingerprint": "89c6a82b17c68070",
+      "title_norm": "mattias samuelsson (buf) — samuelsson (lower-body) will travel on buffalo's upcoming road trip.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T17:15:45.524828Z"
+    },
+    {
+      "key": "897fcc03922cbf5bbf43b758",
+      "url": "https://www.dailyfaceoff.com/players/news/victor-eklund/38469",
+      "fingerprint": "33a45e767bce1c59",
+      "title_norm": "victor eklund (nyi) — eklund (maintenance) missed practice on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T17:15:45.716032Z"
     }
   ],
   "known_sources": [
