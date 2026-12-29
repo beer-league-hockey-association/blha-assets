@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T05:30:48.987203Z",
+  "updated_at": "2026-12-29T05:45:44.422386Z",
   "seen": [
-    {
-      "key": "83b3d8cf84a6471db535a73e",
-      "url": "https://www.dailyfaceoff.com/players/news/berkly-catton/36542",
-      "fingerprint": "763ebf95862f4c07",
-      "title_norm": "berkly catton (sea) — catton (lower-body) left saturday's game vs. edmonton and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T05:45:32.244902Z"
-    },
     {
       "key": "18afa6469a37491fd3888b8a",
       "url": "https://www.dailyfaceoff.com/players/news/bobby-mcmann/32922",
@@ -17972,6 +17962,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T05:30:48.934879Z"
+    },
+    {
+      "key": "68524e30d7bd726bf010d492",
+      "url": "https://www.nhl.com/news/topic/winter-classic/avalanche-coach-jared-bednar-fell-in-love-with-game-playing-outdoors-winter-classic-mammoth",
+      "fingerprint": "4c005223980cb362",
+      "title_norm": "bednar 'fell in love with the game' playing outdoors",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T05:45:44.117355Z"
+    },
+    {
+      "key": "fcd3477b4d40bb5ead75bae4",
+      "url": "https://www.nhl.com/news/los-angeles-kings-vancouver-canucks-game-recap-december-28-2026",
+      "fingerprint": "21be95611d1ff4c7",
+      "title_norm": "doughty breaks tie in third period, kings edge canucks",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T05:45:44.346204Z"
     }
   ],
   "known_sources": [
