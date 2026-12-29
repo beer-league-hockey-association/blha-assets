@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T01:15:44.229040Z",
+  "updated_at": "2026-12-29T01:30:45.708414Z",
   "seen": [
-    {
-      "key": "add8a6e390ac375a947ea3ab",
-      "url": "https://www.sportsnet.ca/nhl/article/lightnings-kucherov-leaves-vs-panthers-with-apparent-injury",
-      "fingerprint": "1245d1bccadbc91f",
-      "title_norm": "lightning's kucherov leaves vs. panthers with apparent injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T01:30:35.240225Z"
-    },
     {
       "key": "bb573050473282322f468ea5",
       "url": "https://www.dailyfaceoff.com/players/news/ryan-poehling/2792",
