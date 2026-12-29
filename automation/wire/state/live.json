@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T18:15:43.310087Z",
+  "updated_at": "2026-12-29T18:30:46.365299Z",
   "seen": [
     {
       "key": "c4237f72bb95de51d922fabe",
@@ -18092,6 +18092,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T18:15:43.258686Z"
+    },
+    {
+      "key": "6f8416b63798e8ebdc54d8c3",
+      "url": "https://www.dailyfaceoff.com/players/news/mackie-samoskevich/31226",
+      "fingerprint": "8526284df2f46616",
+      "title_norm": "mackie samoskevich (sea) — samoskevich (upper-body) is a game-time decision vs. philadelphia on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T18:30:46.263004Z"
     }
   ],
   "known_sources": [
