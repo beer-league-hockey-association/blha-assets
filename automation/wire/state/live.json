@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T16:15:45.049085Z",
+  "updated_at": "2026-12-29T16:31:13.581678Z",
   "seen": [
-    {
-      "key": "3bac28f39634b29589920d12",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026",
-      "fingerprint": "9c51d30be20e1730",
-      "title_norm": "status report: hughes expected back on wild road trip",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-29T16:30:59.842740Z"
-    },
-    {
-      "key": "bf7aae3008dfc303a7067bbc",
-      "url": "https://www.sportsnet.ca/nhl/article/marlies-sign-veteran-c-luke-kunin-to-pto-contract",
-      "fingerprint": "c507dba9f6eecffa",
-      "title_norm": "marlies sign veteran c luke kunin to pto contract",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T16:30:59.880803Z"
-    },
     {
       "key": "1eb79f52c3cbd27c5a3fef34",
       "url": "https://www.sportsnet.ca/nhl/article/blue-jackets-coach-rick-bowness-has-setback-will-miss-another-game",
@@ -18022,6 +18002,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T16:15:44.746180Z"
+    },
+    {
+      "key": "bfb0a24ea67b24d57922902e",
+      "url": "https://www.dailyfaceoff.com/players/news/jake-guentzel/2707",
+      "fingerprint": "888a600220ae21d8",
+      "title_norm": "jake guentzel (tbl) — guentzel (undisclosed) is a game-time decision vs. nashville on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T16:31:13.230980Z"
+    },
+    {
+      "key": "3e931f6c1b4c84265984f161",
+      "url": "https://www.sportsnet.ca/nhl/article/one-wish-for-every-canadian-club-in-2027",
+      "fingerprint": "8c46e003760fe1e7",
+      "title_norm": "one wish for every canadian club in 2027",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T16:31:13.543878Z"
     }
   ],
   "known_sources": [
