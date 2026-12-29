@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T06:31:03.741960Z",
+  "updated_at": "2026-12-29T07:15:50.122313Z",
   "seen": [
     {
       "key": "0875415becc0b9693d122276",
@@ -17942,6 +17942,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T06:00:50.445788Z"
+    },
+    {
+      "key": "ae3bd300e1c899e7376dba1b",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-sunk-by-offensive-shortcomings-in-loss-to-kings",
+      "fingerprint": "7deb1d92156a9fee",
+      "title_norm": "canucks sunk by offensive shortcomings in loss to kings",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T07:15:50.072175Z"
     }
   ],
   "known_sources": [
