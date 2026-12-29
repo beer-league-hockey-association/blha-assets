@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T16:00:48.978847Z",
+  "updated_at": "2026-12-29T16:15:45.049085Z",
   "seen": [
-    {
-      "key": "f0d14e4157710bc12734453d",
-      "url": "https://www.dailyfaceoff.com/players/news/conor-garland/3791",
-      "fingerprint": "2dcf6aed88ad4886",
-      "title_norm": "conor garland (cbj) — garland (upper body) was at practice in a non-contact jersey on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T16:15:43.360616Z"
-    },
     {
       "key": "3bac28f39634b29589920d12",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026",
@@ -17982,6 +17972,56 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T16:00:48.883863Z"
+    },
+    {
+      "key": "443d55593986759dfa817529",
+      "url": "https://www.nhl.com/news/topic/winter-classic/usa-olympic-heroes-set-stage-for-winter-classic-with-ceremonial-torch-lighting",
+      "fingerprint": "72c63c04a530e94f",
+      "title_norm": "u.s. olympic heroes set stage for winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T16:15:43.855306Z"
+    },
+    {
+      "key": "7d15a83971996178dd955cf2",
+      "url": "https://www.dailyfaceoff.com/players/news/trevor-van-riemsdyk/2383",
+      "fingerprint": "ef3de4e3340f344e",
+      "title_norm": "trevor van riemsdyk (pit) — van riemsdyk (upper-body) will return vs. carolina on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T16:15:44.095186Z"
+    },
+    {
+      "key": "22b1f4d7ebcbd5f535267649",
+      "url": "https://www.dailyfaceoff.com/players/news/connor-dewar/25396",
+      "fingerprint": "804072601298320d",
+      "title_norm": "connor dewar (pit) — dewar (lower-body) will draw back into the lineup vs. carolina on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T16:15:44.313500Z"
+    },
+    {
+      "key": "6d6a2f67658c7d5cd59ebae1",
+      "url": "https://www.dailyfaceoff.com/players/news/ross-colton/27086",
+      "fingerprint": "50dc29ba84b7a141",
+      "title_norm": "ross colton (nsh) — colton (upper-body) left monday's game vs. florida and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T16:15:44.705731Z"
+    },
+    {
+      "key": "f889ffb4a144bacd1cc7bdd2",
+      "url": "https://www.sportsnet.ca/nhl/article/jets-activate-goalie-nico-daws-off-injured-reserve",
+      "fingerprint": "e590d64b8255add8",
+      "title_norm": "jets activate goalie nico daws off injured reserve",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T16:15:44.746180Z"
     }
   ],
   "known_sources": [
