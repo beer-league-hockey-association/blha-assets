@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T04:15:58.940830Z",
+  "updated_at": "2026-12-29T04:30:45.279264Z",
   "seen": [
-    {
-      "key": "45eb604d2072fce96d7bb6ab",
-      "url": "https://www.nhl.com/news/utah-mammoth-dallas-stars-game-recap-november-28-2026",
-      "fingerprint": "04a1caebe9b35a86",
-      "title_norm": "heiskanen has career-high 5 points in stars win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-29T04:30:43.094830Z"
-    },
     {
       "key": "1fd7e40555813c20fad9f095",
       "url": "https://www.nhl.com/news/ottawa-senators-carolina-hurricanes-game-recap-november-28-2026",
@@ -17982,6 +17972,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T04:15:58.915756Z"
+    },
+    {
+      "key": "64f9a5015f329bb58c3b1ca9",
+      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-2027-venue-coming-to-life-says-steve-mayer",
+      "fingerprint": "010a1edd1c05f1d5",
+      "title_norm": "winter classic venue 'coming to life,' mayer says",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T04:30:44.698075Z"
+    },
+    {
+      "key": "d58b52d7e3e414bce8aaf4e3",
+      "url": "https://www.sportsnet.ca/nhl/article/ovechkin-caps-last-scheduled-meeting-with-mcdavid-by-reaching-1700-points",
+      "fingerprint": "74656a97d6a7d347",
+      "title_norm": "ovechkin caps last scheduled meeting with mcdavid by reaching 1,700 points",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T04:30:45.230273Z"
     }
   ],
   "known_sources": [
