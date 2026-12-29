@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T12:15:41.612035Z",
+  "updated_at": "2026-12-29T14:15:45.970113Z",
   "seen": [
-    {
-      "key": "218927e60d6a1f3e35ba97b7",
-      "url": "https://www.sportsnet.ca/nhl/article/report-longtime-minor-leaguer-chase-wouters-set-for-nhl-debut-with-canucks",
-      "fingerprint": "0c86836f6bd58ede",
-      "title_norm": "report: longtime minor-leaguer chase wouters set for nhl debut with canucks",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T14:15:32.799690Z"
-    },
     {
       "key": "b79dd729025e5104e46d017c",
       "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-time-for-nhl-to-finally-change-playoff-format",
