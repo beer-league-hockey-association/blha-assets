@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T15:45:45.379190Z",
+  "updated_at": "2026-12-29T16:00:48.978847Z",
   "seen": [
     {
       "key": "f0d14e4157710bc12734453d",
@@ -17962,6 +17962,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T15:45:45.327876Z"
+    },
+    {
+      "key": "95906ea359374cc73b0938e8",
+      "url": "https://www.dailyfaceoff.com/players/news/nico-daws/29186",
+      "fingerprint": "f75c8aa89a73ca03",
+      "title_norm": "nico daws (wpg) — daws (undisclosed) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T16:00:48.628988Z"
+    },
+    {
+      "key": "71beb63bb5fc1c2391b834e8",
+      "url": "https://www.dailyfaceoff.com/players/news/mitchell-chaffee/32923",
+      "fingerprint": "5f027cebdf3a65c5",
+      "title_norm": "mitchell chaffee (nyi) — chaffee (lower-body) is doubtful to return vs. washington on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T16:00:48.883863Z"
     }
   ],
   "known_sources": [
