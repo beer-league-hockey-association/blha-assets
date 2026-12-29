@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T16:31:13.581678Z",
+  "updated_at": "2026-12-29T16:46:00.843232Z",
   "seen": [
-    {
-      "key": "1eb79f52c3cbd27c5a3fef34",
-      "url": "https://www.sportsnet.ca/nhl/article/blue-jackets-coach-rick-bowness-has-setback-will-miss-another-game",
-      "fingerprint": "182b6800c9f737b0",
-      "title_norm": "blue jackets coach rick bowness has setback, will miss another game",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T16:45:38.463637Z"
-    },
     {
       "key": "5ae266ec67c342140d89af9b",
       "url": "https://www.sportsnet.ca/nhl/article/oilers-remain-overly-reliant-on-stars-despite-comeback-over-kraken",
@@ -18022,6 +18012,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T16:31:13.543878Z"
+    },
+    {
+      "key": "f2e1173314a68afecfb820c9",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
+      "fingerprint": "a0c0ece2217d5651",
+      "title_norm": "jordan kyrou (wsh) — kyrou (upper-body) will travel on washington's road trip but is still considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T16:46:00.784123Z"
     }
   ],
   "known_sources": [
