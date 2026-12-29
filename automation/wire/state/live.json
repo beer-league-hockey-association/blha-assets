@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T18:00:52.534573Z",
+  "updated_at": "2026-12-29T18:15:43.310087Z",
   "seen": [
     {
       "key": "c4237f72bb95de51d922fabe",
@@ -18082,6 +18082,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T18:00:52.434740Z"
+    },
+    {
+      "key": "bd07fe8ca5214c9c63162212",
+      "url": "https://www.sportsnet.ca/nhl/article/bruins-jeremy-swayman-says-he-had-cardiac-scare",
+      "fingerprint": "f198b821ccd67e83",
+      "title_norm": "bruins' jeremy swayman says he had cardiac scare",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T18:15:43.258686Z"
     }
   ],
   "known_sources": [
