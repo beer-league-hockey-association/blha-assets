@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T01:46:03.799056Z",
+  "updated_at": "2026-12-29T02:00:50.390408Z",
   "seen": [
-    {
-      "key": "0f661fd60cfbe7564c4e9ecb",
-      "url": "https://www.dailyfaceoff.com/players/news/martin-necas/2804",
-      "fingerprint": "a8d81a0bfa823d27",
-      "title_norm": "martin necas (col) — necas (lower-body) will not play on saturday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T02:00:38.301285Z"
-    },
-    {
-      "key": "065b9f7174c43c563038c6e2",
-      "url": "https://www.sportsnet.ca/nhl/article/capitals-chychrun-exits-game-with-upper-body-injury",
-      "fingerprint": "ce8e8999d385d413",
-      "title_norm": "capitals' chychrun exits game with upper-body injury",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T02:00:38.518222Z"
-    },
     {
       "key": "88787c2d9c5dee87788e9f23",
       "url": "https://www.nhl.com/news/tampa-bay-lightning-florida-panthers-game-recap-november-28-2026",
@@ -18022,6 +18002,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-29T01:15:44.105474Z"
+    },
+    {
+      "key": "ca635638a63e51122de7fed1",
+      "url": "https://www.nhl.com/news/gerard-gallant-aiming-to-turn-around-toronto-maple-leafs",
+      "fingerprint": "8bb91bf6ec95d19b",
+      "title_norm": "gallant aiming to turn around maple leafs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T02:00:49.819230Z"
+    },
+    {
+      "key": "1ffb3005489cec989d07dffd",
+      "url": "https://www.sportsnet.ca/nhl/article/why-gerard-gallant-and-maple-leafs-are-a-match",
+      "fingerprint": "bb7f2cf4c97acbbf",
+      "title_norm": "why gerard gallant and maple leafs are a match",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T02:00:50.113128Z"
+    },
+    {
+      "key": "51889a482a4c7e6cf2ae1aa2",
+      "url": "https://www.sportsnet.ca/nhl/article/lightnings-jake-guentzel-ruled-out-vs-hurricanes-after-taking-puck-to-head",
+      "fingerprint": "abb59782079399c5",
+      "title_norm": "lightning's jake guentzel ruled out vs. hurricanes after taking puck to head",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T02:00:50.337265Z"
     }
   ],
   "known_sources": [
