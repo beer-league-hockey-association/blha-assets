@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T20:00:50.528078Z",
+  "updated_at": "2026-12-29T20:15:42.491512Z",
   "seen": [
-    {
-      "key": "bb355eda16c3a26c4f35b2ec",
-      "url": "https://www.dailyfaceoff.com/players/news/james-hagens/37375",
-      "fingerprint": "e0bd32cfc8a7984a",
-      "title_norm": "james hagens (bos) — hagens (back) will return to the lineup on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T20:15:35.287347Z"
-    },
     {
       "key": "4a39479e3bc24129b903fe79",
       "url": "https://www.sportsnet.ca/nhl/article/bruins-activate-rookie-james-hagens-from-injured-reserve-ahead-of-canucks-game",
