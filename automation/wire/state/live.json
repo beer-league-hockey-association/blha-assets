@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T19:30:52.341723Z",
+  "updated_at": "2026-12-29T19:45:51.233669Z",
   "seen": [
     {
       "key": "b799ff977629bf1aab36d782",
@@ -18082,6 +18082,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T19:30:52.318325Z"
+    },
+    {
+      "key": "64562e582619e9bb444267a7",
+      "url": "https://www.dailyfaceoff.com/players/news/johnathan-kovacevic/28131",
+      "fingerprint": "ef7a78f45d8a7b22",
+      "title_norm": "johnathan kovacevic (njd) — kovacevic (ankle) will draw back into the lineup in utah on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T19:45:50.896270Z"
+    },
+    {
+      "key": "0ef659ca681e32c5c25ef15a",
+      "url": "https://www.dailyfaceoff.com/players/news/luke-hughes/31110",
+      "fingerprint": "28eba7a6abcf6beb",
+      "title_norm": "luke hughes (njd) — hughes (lower-body) is out vs. utah on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T19:45:51.145946Z"
     }
   ],
   "known_sources": [
