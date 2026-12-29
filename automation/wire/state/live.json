@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T03:45:46.207244Z",
+  "updated_at": "2026-12-29T04:01:09.132232Z",
   "seen": [
-    {
-      "key": "dad366fc633a45179594f985",
-      "url": "https://www.dailyfaceoff.com/players/news/roope-hintz/2863",
-      "fingerprint": "06260477ecbb75bb",
-      "title_norm": "roope hintz (dal) — hintz (upper-body) left saturday's game vs. utah and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T04:00:38.515487Z"
-    },
     {
       "key": "45eb604d2072fce96d7bb6ab",
       "url": "https://www.nhl.com/news/utah-mammoth-dallas-stars-game-recap-november-28-2026",
@@ -17972,6 +17962,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T03:45:46.169536Z"
+    },
+    {
+      "key": "adf4c75347f5fa7f62985619",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-lack-of-physicality-exposed-in-loss-to-capitals",
+      "fingerprint": "90b4cf3de09a681c",
+      "title_norm": "oilers' lack of physicality exposed in loss to capitals",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T04:01:09.083881Z"
     }
   ],
   "known_sources": [
