@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T05:45:44.422386Z",
+  "updated_at": "2026-12-29T06:00:50.505302Z",
   "seen": [
-    {
-      "key": "18afa6469a37491fd3888b8a",
-      "url": "https://www.dailyfaceoff.com/players/news/bobby-mcmann/32922",
-      "fingerprint": "7065e3b1e3fcbaf0",
-      "title_norm": "bobby mcmann (sea) — mcmann (upper-body) left saturday's game vs. edmonton and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T06:00:37.713363Z"
-    },
-    {
-      "key": "af4c057eb69170181fb4cde4",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-cant-finish-the-job-for-bobrovsky-lose-to-penguins-in-ot",
-      "fingerprint": "8cbce486f4f649b4",
-      "title_norm": "maple leafs can't finish the job for bobrovsky, lose to penguins in ot",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T06:00:38.192926Z"
-    },
     {
       "key": "e6ad370eceb22af682780164",
       "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
@@ -17982,6 +17962,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-29T05:45:44.346204Z"
+    },
+    {
+      "key": "b9adca4b8759d1cd5cb23d28",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-fall-to-kings-as-doughty-nets-winner",
+      "fingerprint": "896c891f101f4077",
+      "title_norm": "canucks fall to kings as doughty nets winner",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T06:00:50.445788Z"
     }
   ],
   "known_sources": [
