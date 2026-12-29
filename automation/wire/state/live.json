@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T22:00:59.574314Z",
+  "updated_at": "2026-12-29T22:30:47.091655Z",
   "seen": [
-    {
-      "key": "9b7b008095d09ca68846dfdf",
-      "url": "https://www.sportsnet.ca/article/kaisers-late-goal-lifts-blackhawks-past-wild-for-fifth-straight-win",
-      "fingerprint": "26b6265348d5946e",
-      "title_norm": "kaiser's late goal lifts blackhawks past wild for fifth straight win",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T22:30:38.464009Z"
-    },
     {
       "key": "0d3f5082ea3d4a2419fe3734",
       "url": "https://www.dailyfaceoff.com/players/news/elias-lindholm/2133",
