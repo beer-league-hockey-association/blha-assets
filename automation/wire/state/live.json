@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T18:45:46.592646Z",
+  "updated_at": "2026-12-29T19:00:50.924462Z",
   "seen": [
     {
       "key": "4dc09ec0b40d2aa2695e1fac",
@@ -18092,6 +18092,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T18:45:46.495776Z"
+    },
+    {
+      "key": "0178d4a7c3ae81eff979655c",
+      "url": "https://www.dailyfaceoff.com/players/news/ville-husso/3837",
+      "fingerprint": "cea8b6a980aa2eb4",
+      "title_norm": "ville husso (ana) — husso (lower-body) will be out for the next 4-6 weeks.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T19:00:50.828393Z"
     }
   ],
   "known_sources": [
