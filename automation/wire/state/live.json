@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T20:46:04.723822Z",
+  "updated_at": "2026-12-29T21:00:50.408797Z",
   "seen": [
-    {
-      "key": "4a39479e3bc24129b903fe79",
-      "url": "https://www.sportsnet.ca/nhl/article/bruins-activate-rookie-james-hagens-from-injured-reserve-ahead-of-canucks-game",
-      "fingerprint": "c8a8d485540aaac1",
-      "title_norm": "bruins activate rookie james hagens from injured reserve ahead of canucks game",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T21:00:39.336507Z"
-    },
     {
       "key": "0e7fa3592bade561683e432e",
       "url": "https://www.nhl.com/news/winnipeg-jets-thriving-after-season-turning-comeback-hellebuyck-saga",
