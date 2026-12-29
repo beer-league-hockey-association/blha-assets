@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T21:00:50.408797Z",
+  "updated_at": "2026-12-29T21:16:22.631484Z",
   "seen": [
     {
       "key": "0e7fa3592bade561683e432e",
@@ -18092,6 +18092,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T20:46:04.662736Z"
+    },
+    {
+      "key": "d26d3933e9f9306c6cffe4ad",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-29-2026",
+      "fingerprint": "fcdd442b17fb45ea",
+      "title_norm": "on tap: mammoth seek franchise home point streak",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T21:16:22.281474Z"
+    },
+    {
+      "key": "16fd8ae772ce5df2d28772d0",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-4-december-29-2026",
+      "fingerprint": "f06afefc6e5256e1",
+      "title_norm": "wjc roundup: nestrasil, czechia remain undefeated",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T21:16:22.558498Z"
     }
   ],
   "known_sources": [
