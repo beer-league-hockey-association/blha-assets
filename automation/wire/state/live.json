@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T07:15:50.122313Z",
+  "updated_at": "2026-12-29T09:01:08.492365Z",
   "seen": [
-    {
-      "key": "0875415becc0b9693d122276",
-      "url": "https://www.nhl.com/news/anaheim-ducks-los-angeles-kings-game-recap-november-28-2026",
-      "fingerprint": "3874e6cf6450dd4e",
-      "title_norm": "gauthier ties nhl record for goals in calendar month, ducks fall to kings",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-29T09:00:47.369793Z"
-    },
     {
       "key": "c5ba3268bae5b45a5d5b7af7",
       "url": "https://www.sportsnet.ca/nhl/article/draisaitl-scores-winner-after-oilers-force-ot-with-late-rally-vs-kraken",
