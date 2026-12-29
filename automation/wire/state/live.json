@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-28T23:46:22.943817Z",
+  "updated_at": "2026-12-29T00:00:49.087181Z",
   "seen": [
-    {
-      "key": "b65166a22fcac6ef720689d6",
-      "url": "https://www.dailyfaceoff.com/players/news/martin-necas/2804",
-      "fingerprint": "2a11ee4beb27448f",
-      "title_norm": "martin necas (col) — necas (lower-body) will not play on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:00:49.011997Z"
-    },
     {
       "key": "5da8d2af299ab636461718d2",
       "url": "https://www.dailyfaceoff.com/players/news/matvey-michkov/33997",
@@ -18152,6 +18142,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-28T23:46:22.653310Z"
+    },
+    {
+      "key": "bbb4d791b22c2e21afbb500b",
+      "url": "https://www.nhl.com/news/2027-iihf-wjc-roundup-day-3-december-28-2026",
+      "fingerprint": "1e1ed2abb40fbe41",
+      "title_norm": "wjc roundup: cullen breaks tie late in 3rd for u.s.",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T00:00:48.544954Z"
+    },
+    {
+      "key": "7173dfdd7a2aa279b5a73101",
+      "url": "https://www.dailyfaceoff.com/players/news/vladislav-namestnikov/1865",
+      "fingerprint": "b09c584c9a7c5e14",
+      "title_norm": "vladislav namestnikov (wpg) — namestnikov (undisclosed) will play on monday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T00:00:48.992915Z"
     }
   ],
   "known_sources": [
