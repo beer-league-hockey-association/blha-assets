@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T17:30:46.875249Z",
+  "updated_at": "2026-12-29T17:45:47.695459Z",
   "seen": [
-    {
-      "key": "9b6aed9021c21a370043ef1c",
-      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
-      "fingerprint": "867d18a804a933ad",
-      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) will not play on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T17:45:36.018405Z"
-    },
-    {
-      "key": "fa129077bcb1b5f538230984",
-      "url": "https://www.dailyfaceoff.com/players/news/jordan-greenway/4644",
-      "fingerprint": "bcade50851d908e4",
-      "title_norm": "jordan greenway (chi) — greenway (upper body) will not play on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T17:45:36.468893Z"
-    },
     {
       "key": "c4237f72bb95de51d922fabe",
       "url": "https://www.dailyfaceoff.com/players/news/danila-yurov/36363",
