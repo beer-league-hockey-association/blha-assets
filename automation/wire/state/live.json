@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T02:15:49.667402Z",
+  "updated_at": "2026-12-29T02:30:51.525500Z",
   "seen": [
     {
       "key": "ca3c919f85c37b42876a358e",
@@ -18022,6 +18022,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-29T02:00:50.337265Z"
+    },
+    {
+      "key": "a8721da00083751e743aa294",
+      "url": "https://www.dailyfaceoff.com/players/news/erik-haula/2135",
+      "fingerprint": "37537b9518e13ed9",
+      "title_norm": "erik haula (lak) — haula (undisclosed) is on the ice for warmups and is expected to play in vancouver.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T02:30:51.412837Z"
     }
   ],
   "known_sources": [
