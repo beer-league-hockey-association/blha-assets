@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T16:46:00.843232Z",
+  "updated_at": "2026-12-29T17:00:46.590169Z",
   "seen": [
-    {
-      "key": "5ae266ec67c342140d89af9b",
-      "url": "https://www.sportsnet.ca/nhl/article/oilers-remain-overly-reliant-on-stars-despite-comeback-over-kraken",
-      "fingerprint": "9bcc7091a0deb1e4",
-      "title_norm": "oilers remain overly reliant on stars despite comeback over kraken",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T17:00:39.650199Z"
-    },
     {
       "key": "e31f7491ebc17d60155a9c42",
       "url": "https://www.nhl.com/news/rick-bowness-away-from-columbus-blue-jackets-after-setback-in-recovery",
@@ -18022,6 +18012,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T16:46:00.784123Z"
+    },
+    {
+      "key": "4fddfaff8de3f4d9a08853cd",
+      "url": "https://www.dailyfaceoff.com/players/news/teuvo-teravainen/2128",
+      "fingerprint": "66e88bbd0d7c8caa",
+      "title_norm": "teuvo teravainen (chi) — teravainen (undisclosed) is likely to play vs. vegas on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T17:00:46.329930Z"
+    },
+    {
+      "key": "ad0c781453d766f43d739f67",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "3c9cdb9d28e24621",
+      "title_norm": "patrick kane (chi) — kane (swelling) is out vs. vegas on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T17:00:46.494481Z"
     }
   ],
   "known_sources": [
