@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T19:00:50.924462Z",
+  "updated_at": "2026-12-29T19:16:02.221802Z",
   "seen": [
-    {
-      "key": "4dc09ec0b40d2aa2695e1fac",
-      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
-      "fingerprint": "4cdb16ba949bf026",
-      "title_norm": "ivan demidov (mtl) — demidov (lower body) was a full participant at practice on sunday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T19:15:31.548778Z"
-    },
     {
       "key": "16ad10824b5811a5caef0259",
       "url": "https://www.sportsnet.ca/wp-content/uploads/2026/09/kaprizov.jpg",
@@ -18102,6 +18092,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T19:00:50.828393Z"
+    },
+    {
+      "key": "76d3d8ff1703ca6106499d0d",
+      "url": "https://www.nhl.com/news/jeremy-swayman-back-at-boston-bruins-practice-after-heart-scare",
+      "fingerprint": "d1d2910386d326d7",
+      "title_norm": "swayman back at bruins practice after heart scare",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-29T19:16:01.934930Z"
+    },
+    {
+      "key": "d9f564deae57ddbfc7876671",
+      "url": "https://www.sportsnet.ca/nhl/video/what-are-realistic-expectations-for-maple-leafs-under-gallant",
+      "fingerprint": "25d4412ad3bdeee7",
+      "title_norm": "what are realistic expectations for maple leafs under gallant?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T19:16:02.173482Z"
     }
   ],
   "known_sources": [
