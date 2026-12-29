@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T06:00:50.505302Z",
+  "updated_at": "2026-12-29T06:15:40.197662Z",
   "seen": [
-    {
-      "key": "e6ad370eceb22af682780164",
-      "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
-      "fingerprint": "d5a19faa66ac010f",
-      "title_norm": "oilers stun kraken with rally, win on draisaitl ot goal",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-29T06:15:33.571204Z"
-    },
-    {
-      "key": "a251a5fada58fac501cb6a3b",
-      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-draisaitl-pots-ot-winner-after-bouchards-last-second-tying-goal",
-      "fingerprint": "dd08570247c397ad",
-      "title_norm": "gotta see it: draisaitl pots ot winner after bouchard's last-second tying goal",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T06:15:33.925775Z"
-    },
     {
       "key": "3af065a31aad2581a20f58e3",
       "url": "https://www.sportsnet.ca/nhl/video/you-see-why-theyre-special-players-hellebuyck-on-playing-former-team",
