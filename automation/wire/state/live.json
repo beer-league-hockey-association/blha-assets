@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T00:15:59.283304Z",
+  "updated_at": "2026-12-29T00:30:46.295683Z",
   "seen": [
-    {
-      "key": "e3faf79414bfa8721e10f4cf",
-      "url": "https://www.sportsnet.ca/nhl/article/jets-josh-morrissey-late-scratch-vs-devils",
-      "fingerprint": "5f59c1bc006bc6fa",
-      "title_norm": "jets' josh morrissey late scratch vs. devils",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:30:37.281549Z"
-    },
     {
       "key": "579fa72536af312b310cfe47",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-losing-streak-hits-four-games-with-setback-against-golden-knights",
