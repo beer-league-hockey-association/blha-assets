@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T20:15:42.491512Z",
+  "updated_at": "2026-12-29T20:46:04.723822Z",
   "seen": [
     {
       "key": "4a39479e3bc24129b903fe79",
@@ -18082,6 +18082,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T19:45:51.145946Z"
+    },
+    {
+      "key": "05470a9d02b955ce05575146",
+      "url": "https://www.dailyfaceoff.com/players/news/viktor-arvidsson/2453",
+      "fingerprint": "a4c2655f8290474a",
+      "title_norm": "viktor arvidsson (det) — arvidsson (upper-body) has been placed on ir retroactive to december 22nd.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-29T20:46:04.371601Z"
+    },
+    {
+      "key": "bcc125e0ec370d439a2a0e32",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-hughes-sets-clear-expectation-for-second-half-of-season",
+      "fingerprint": "b353a562bf8589f3",
+      "title_norm": "canadiens' hughes sets clear expectation for second half of season",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T20:46:04.662736Z"
     }
   ],
   "known_sources": [
