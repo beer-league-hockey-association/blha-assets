@@ -1,108 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T00:00:49.087181Z",
+  "updated_at": "2026-12-29T00:15:59.283304Z",
   "seen": [
-    {
-      "key": "5da8d2af299ab636461718d2",
-      "url": "https://www.dailyfaceoff.com/players/news/matvey-michkov/33997",
-      "fingerprint": "cc0d3ec4df5beac8",
-      "title_norm": "matvei michkov (phi) — michkov (illness) is out vs. new york on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:00:49.232685Z"
-    },
-    {
-      "key": "d2264ef17c2a4be0c47eaf90",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/ecbf9886-ad96-45d0-87fd-b580695ecfc8",
-      "fingerprint": "15ca647e6913d38e",
-      "title_norm": "saturday night hockey on sportsnet: maple leafs vs. penguins",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:00:49.565029Z"
-    },
-    {
-      "key": "e485f9f3452c94211653e055",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/a26e8155-b196-4e7e-a5ff-c0800df4f6dd",
-      "fingerprint": "e5d76e1c2857f024",
-      "title_norm": "saturday night hockey on sportsnet: devils, hellebuyck vs. jets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:00:49.877452Z"
-    },
-    {
-      "key": "d3610d46a08bec01d843a18b",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/5dba0901-3957-4e03-bb40-e38d54fb40f9",
-      "fingerprint": "c55bf79206272ba7",
-      "title_norm": "saturday night hockey on sportsnet: senators vs. hurricanes",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:00:50.276560Z"
-    },
-    {
-      "key": "2ee4bf320d98564f8a17486f",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/1c4eb116-dd3e-4549-8b7f-9a38dc307eb6",
-      "fingerprint": "412dc46bdcbd85a9",
-      "title_norm": "saturday night hockey on sportsnet: flames vs. rangers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:00:50.283913Z"
-    },
-    {
-      "key": "16bf9f1be5019a2aaa96c6ac",
-      "url": "https://www.dailyfaceoff.com/players/news/mackenzie-blackwood/3792",
-      "fingerprint": "8d996a72f943546b",
-      "title_norm": "mackenzie blackwood (col) — blackwood (lower-body) is out vs. san jose on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:15:35.670379Z"
-    },
-    {
-      "key": "c647438b5eefa3b034695541",
-      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
-      "fingerprint": "1452758b39b95ab8",
-      "title_norm": "owen tippett (phi) — tippett (lower-body) will be out vs. new york on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:15:35.882369Z"
-    },
-    {
-      "key": "336e2309e93f3f20b71d9d8c",
-      "url": "https://www.dailyfaceoff.com/players/news/joshua-morrissey/2144",
-      "fingerprint": "52b7f2c0f5f263c6",
-      "title_norm": "josh morrissey (wpg) — morrissey (undisclosed) is a late scratch vs. new jersey on saturday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:15:36.165932Z"
-    },
-    {
-      "key": "49d748ae98237a38ea9c8eaf",
-      "url": "https://www.sportsnet.ca/nhl/article/flyers-matvei-michkov-out-vs-islanders-with-illness",
-      "fingerprint": "b4eae7a39b6dbe88",
-      "title_norm": "flyers' matvei michkov out vs. islanders with illness",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-29T00:15:36.439377Z"
-    },
-    {
-      "key": "448dea4fa5c13a622c805aae",
-      "url": "https://www.nhl.com/news/montreal-canadiens-vegas-golden-knights-game-recap-november-28-2026",
-      "fingerprint": "2abb1d6426afe5f6",
-      "title_norm": "karlsson scores hat trick, vegas defeats canadiens",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-29T00:15:36.665650Z"
-    },
     {
       "key": "e3faf79414bfa8721e10f4cf",
       "url": "https://www.sportsnet.ca/nhl/article/jets-josh-morrissey-late-scratch-vs-devils",
@@ -18162,6 +18062,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-29T00:00:48.992915Z"
+    },
+    {
+      "key": "7e1351766201f364f020ddea",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/845191c8-fdd9-4109-903b-81c13fc3857d",
+      "fingerprint": "12fea5b275c755df",
+      "title_norm": "monday night hockey: oilers vs. capitals",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T00:15:58.654639Z"
+    },
+    {
+      "key": "d8a4a84ba075bbc76b6aedd9",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-chayka-gallant-outline-goals-for-rest-of-season",
+      "fingerprint": "2adcb2ea22839504",
+      "title_norm": "maple leafs' chayka, gallant outline goals for rest of season",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T00:15:58.953202Z"
+    },
+    {
+      "key": "d1e9096d295eb9eb71be3176",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/56ea92d2-a8cc-4104-a74f-82133205d658",
+      "fingerprint": "59f418e3b3eb250b",
+      "title_norm": "monday night hockey: jets vs. sharks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-29T00:15:59.239009Z"
     }
   ],
   "known_sources": [
