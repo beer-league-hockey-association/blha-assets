@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T05:45:40.928951Z",
+  "updated_at": "2026-12-30T06:00:50.527480Z",
   "seen": [
     {
       "key": "41a7b54103c9953b7b2de090",
@@ -18222,6 +18222,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T05:45:40.888219Z"
+    },
+    {
+      "key": "0cab568827f2d8585da886b7",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-recap-december-29-2026",
+      "fingerprint": "f460ebe300abd7af",
+      "title_norm": "maple leafs top ducks in gallant's debut as coach, end seven-game slide",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T06:00:50.189256Z"
+    },
+    {
+      "key": "a8800d5fd98f5b23f7e43996",
+      "url": "https://www.dailyfaceoff.com/players/news/anton-silayev/38914",
+      "fingerprint": "736875d4573c03f8",
+      "title_norm": "anton silaev (njd) — silaev (undisclosed) left tuesday's game vs utah and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T06:00:50.415468Z"
     }
   ],
   "known_sources": [
