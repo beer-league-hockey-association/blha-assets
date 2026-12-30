@@ -1,78 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T18:15:49.854555Z",
+  "updated_at": "2026-12-30T18:45:39.551907Z",
   "seen": [
-    {
-      "key": "dc031aca582aef207c896d6e",
-      "url": "https://www.dailyfaceoff.com/players/news/justin-hryckowian/31798",
-      "fingerprint": "08a9f8988708a982",
-      "title_norm": "justin hryckowian (dal) — hryckowian (maintenance) missed practice on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:30:50.266750Z"
-    },
-    {
-      "key": "4ea794b7a7fa4ed46f226c90",
-      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
-      "fingerprint": "d07184287f497f64",
-      "title_norm": "logan cooley (uta) — cooley (undisclosed) is expected to be out vs. montreal on monday and is considered day-to-day.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:30:50.840320Z"
-    },
-    {
-      "key": "016344347aadfa721a623178",
-      "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
-      "fingerprint": "80ab30817fa879dd",
-      "title_norm": "mikhail sergachev (uta) — sergachev (lower-body) is considered week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:30:51.133522Z"
-    },
-    {
-      "key": "6ba753753e25cac9ac60fb1f",
-      "url": "https://www.nhl.com/news/elias-lindholm-injury-status-update-november-30-2026",
-      "fingerprint": "f786b8ccddcd0d0f",
-      "title_norm": "e. lindholm out 'long term' for bruins with injury",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-30T18:30:51.142470Z"
-    },
-    {
-      "key": "ef03ec9971b6d29d5381712c",
-      "url": "https://www.sportsnet.ca/nhl/article/its-intense-william-nylander-offers-unique-take-on-simon-edvinsson-deadline",
-      "fingerprint": "5f418cfb59a99bf8",
-      "title_norm": "'it's intense': william nylander offers unique take on simon edvinsson deadline",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:45:38.802744Z"
-    },
-    {
-      "key": "9a4f719b9af77e99725bdb3b",
-      "url": "https://www.dailyfaceoff.com/players/news/laurent-brossoit/2101",
-      "fingerprint": "b8159607525d585c",
-      "title_norm": "laurent brossoit (ana) — brossoit (illness) missed practice on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:45:39.110100Z"
-    },
-    {
-      "key": "fad57805d5051676dec7445d",
-      "url": "https://www.dailyfaceoff.com/players/news/roope-hintz/2863",
-      "fingerprint": "223c183a38c8b5f3",
-      "title_norm": "roope hintz (dal) — hintz (upper-body) missed practice on monday but will travel on dallas' upcoming road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:45:39.417081Z"
-    },
     {
       "key": "457f6ebe6cf96b458ed3ec3a",
       "url": "https://www.dailyfaceoff.com/players/news/jacob-trouba/2099",
