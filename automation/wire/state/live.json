@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T00:30:41.915461Z",
+  "updated_at": "2026-12-30T00:45:59.113890Z",
   "seen": [
     {
       "key": "807e26e56e673b684fcb6255",
@@ -18042,6 +18042,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T00:30:41.880252Z"
+    },
+    {
+      "key": "928ba48bfa1b90362a5a0c14",
+      "url": "https://www.dailyfaceoff.com/players/news/zayne-parekh/36725",
+      "fingerprint": "2bc7d93650bf2f84",
+      "title_norm": "zayne parekh (cgy) — parekh (upper-body) will return to the flames lineup on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T00:45:59.058098Z"
     }
   ],
   "known_sources": [
