@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T06:00:50.527480Z",
+  "updated_at": "2026-12-30T06:31:06.007167Z",
   "seen": [
     {
       "key": "41a7b54103c9953b7b2de090",
@@ -18242,6 +18242,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-30T06:00:50.415468Z"
+    },
+    {
+      "key": "d3fcb3e30bb49e34724b7c61",
+      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-utah-mammoth-mackenzie-weegar-december-29-2026",
+      "fingerprint": "b054b9f036d621fc",
+      "title_norm": "winter classic blog: mackenzie weegar",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T06:31:05.713355Z"
+    },
+    {
+      "key": "4f168902c7ed98481923e37d",
+      "url": "https://www.sportsnet.ca/article/nhl-roundup-hurricanes-overcome-crosbys-two-goals-to-beat-penguins",
+      "fingerprint": "91dcc6d683677d30",
+      "title_norm": "nhl roundup: hurricanes overcome crosby's two goals to beat penguins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T06:31:05.963396Z"
     }
   ],
   "known_sources": [
