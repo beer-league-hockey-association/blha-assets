@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T03:15:35.589683Z",
+  "updated_at": "2026-12-30T03:30:45.833407Z",
   "seen": [
     {
       "key": "5aced8807655921ff38b423f",
@@ -18132,6 +18132,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T03:15:35.357525Z"
+    },
+    {
+      "key": "6b12b907234c3e518651b870",
+      "url": "https://www.nhl.com/news/ivan-demidov-injury-status-update-december-29-2026",
+      "fingerprint": "71e6d4bfe6fc4fcf",
+      "title_norm": "demidov has ankle surgery, out at least 4 weeks",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T03:30:44.194335Z"
+    },
+    {
+      "key": "266c108d322c3fa2dcd87697",
+      "url": "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-recap-december-29-2026",
+      "fingerprint": "0eca611555c5319c",
+      "title_norm": "predators defeat lightning in shootout after tying game in final seconds",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T03:30:44.440533Z"
+    },
+    {
+      "key": "0e08e68503912f8d77e76890",
+      "url": "https://www.sportsnet.ca/nhl/article/forsberg-scores-late-in-regulation-adds-shootout-winner-as-predators-top-lightning",
+      "fingerprint": "fb244df20dd72570",
+      "title_norm": "forsberg scores late in regulation, adds shootout winner as predators top lightning",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T03:30:45.795001Z"
     }
   ],
   "known_sources": [
