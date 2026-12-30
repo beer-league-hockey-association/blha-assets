@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T20:30:41.281472Z",
+  "updated_at": "2026-12-30T20:45:55.547070Z",
   "seen": [
     {
       "key": "9a93da9bca57db325b65fc1f",
@@ -17862,6 +17862,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-30T19:45:46.210355Z"
+    },
+    {
+      "key": "1377bcc608443ec41f7e2630",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
+      "fingerprint": "5d85656f76e299a8",
+      "title_norm": "jordan kyrou (wsh) — kyrou (upper-body) will return vs. new york on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T20:45:55.446704Z"
     }
   ],
   "known_sources": [
