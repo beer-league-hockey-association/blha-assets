@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T04:00:48.536411Z",
+  "updated_at": "2026-12-30T04:15:44.097839Z",
   "seen": [
     {
       "key": "a65a7369f466c63a369fb66f",
@@ -18162,6 +18162,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-30T04:00:48.429103Z"
+    },
+    {
+      "key": "ae63b238cac89b97ba3d5409",
+      "url": "https://www.nhl.com/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026",
+      "fingerprint": "e36fd46ef2b3a716",
+      "title_norm": "coronato scores 2, flames end sharks' winning streak at 7",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T04:15:43.685557Z"
+    },
+    {
+      "key": "9e4a1e6bd375d7a13a1ed5aa",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-set-obscure-nhl-record-with-win-over-sharks",
+      "fingerprint": "a8b223916705ab39",
+      "title_norm": "flames set obscure nhl record with win over sharks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T04:15:44.030536Z"
     }
   ],
   "known_sources": [
