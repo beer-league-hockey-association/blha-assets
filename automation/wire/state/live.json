@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T22:00:47.923328Z",
+  "updated_at": "2026-12-30T22:16:05.049655Z",
   "seen": [
-    {
-      "key": "5a11295a223cfbbb312f268c",
-      "url": "https://www.nhl.com/news/goalie-jaroslav-halak-hoping-for-nhl-return-at-age-41",
-      "fingerprint": "9bdae7a6c449b05e",
-      "title_norm": "'flame is back' for halak, hoping to play again",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-30T22:15:49.135756Z"
-    },
-    {
-      "key": "1a17bc56a1820a5cad00542f",
-      "url": "https://www.sportsnet.ca/nhl/article/adam-henrique-announces-retirement-after-16-nhl-seasons",
-      "fingerprint": "e8a38032748082cb",
-      "title_norm": "adam henrique announces retirement after 16 nhl seasons",
-      "channel": "breaking-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T22:15:49.413068Z"
-    },
     {
       "key": "5fee6c3f7428ca10e16a00fa",
       "url": "https://www.sportsnet.ca/nhl/article/reports-sean-higgins-pleads-guilty-in-deaths-of-gaudreau-brothers",
@@ -17872,6 +17852,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-30T21:15:52.227313Z"
+    },
+    {
+      "key": "3062358b84c416cf54ac037c",
+      "url": "https://www.sportsnet.ca/nhl/video/lightnings-cooper-speaks-on-kucherovs-repeated-shootout-absence",
+      "fingerprint": "ff2ed17b56fc7e17",
+      "title_norm": "lightning's cooper speaks on kucherov's repeated shootout absence",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T22:16:04.981245Z"
     }
   ],
   "known_sources": [
