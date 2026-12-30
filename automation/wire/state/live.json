@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T05:15:43.418965Z",
+  "updated_at": "2026-12-30T05:31:11.478918Z",
   "seen": [
     {
       "key": "41a7b54103c9953b7b2de090",
@@ -18182,6 +18182,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-30T05:15:43.323595Z"
+    },
+    {
+      "key": "6c1551e1239ef417ea431996",
+      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-jaden-schwartz-december-29-2026",
+      "fingerprint": "f32ca0885e2f001b",
+      "title_norm": "winter classic blog: jaden schwartz",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T05:31:11.403727Z"
     }
   ],
   "known_sources": [
