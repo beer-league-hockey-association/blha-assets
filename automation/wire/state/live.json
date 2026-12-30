@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T19:00:50.559448Z",
+  "updated_at": "2026-12-30T19:15:43.694735Z",
   "seen": [
-    {
-      "key": "4128ed11a8f30261962a141a",
-      "url": "https://www.dailyfaceoff.com/players/news/bobby-mcmann/32922",
-      "fingerprint": "8333c9560f7f1072",
-      "title_norm": "bobby mcmann (sea) — mcmann (upper body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T19:15:38.523962Z"
-    },
-    {
-      "key": "8c7f8bb1324acf4cdbcd4e31",
-      "url": "https://www.dailyfaceoff.com/players/news/berkly-catton/36542",
-      "fingerprint": "32a0fb6aaf9d7894",
-      "title_norm": "berkly catton (sea) — catton (lower body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T19:15:38.736761Z"
-    },
-    {
-      "key": "001c03eb0553129f5a9930f3",
-      "url": "https://www.dailyfaceoff.com/players/news/ivan-demidov/38445",
-      "fingerprint": "03a56fc011a0e6f0",
-      "title_norm": "ivan demidov (mtl) — demidov (lower body) will return to the lineup on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T19:15:39.091983Z"
-    },
-    {
-      "key": "5e798c596ff66e7510de72f1",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-ivan-demidov-to-return-vs-mammoth",
-      "fingerprint": "958b3f31fae38a9c",
-      "title_norm": "canadiens' ivan demidov to return vs. mammoth",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T19:15:39.436993Z"
-    },
-    {
-      "key": "49bc110f28064a5bc1244477",
-      "url": "https://www.dailyfaceoff.com/players/news/zachary-bolduc/31240",
-      "fingerprint": "7d637792af9612fb",
-      "title_norm": "zack bolduc (mtl) — bolduc (undisclosed) will not play on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T19:15:39.490277Z"
-    },
     {
       "key": "0fc74a3cffa2fb7df0be3e2b",
       "url": "https://www.nhl.com/news/simon-edvinsson-contract-saga-over-already-for-detroit-despite-no-deal",
@@ -17932,6 +17882,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T19:00:50.504958Z"
+    },
+    {
+      "key": "c66541f915ff657e6adf2066",
+      "url": "https://www.dailyfaceoff.com/players/news/joseph-veleno/26350",
+      "fingerprint": "051400ec1b4ab6c2",
+      "title_norm": "joe veleno (nyr) — veleno (lower-body) has a chance to return vs. dallas on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T19:15:43.594596Z"
     }
   ],
   "known_sources": [
