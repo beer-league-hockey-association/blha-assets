@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T08:15:41.826415Z",
+  "updated_at": "2026-12-30T10:15:59.239123Z",
   "seen": [
-    {
-      "key": "41a7b54103c9953b7b2de090",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Puzzling-Players-What-Do-We-Do-With-These-Guys---Fantasy-Hockey-Week-10-e3t8c8s",
-      "fingerprint": "775c1c2c7358b075",
-      "title_norm": "puzzling players: what do we do with these guys? | fantasy hockey week 10",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-11-30T10:15:37.888236Z"
-    },
     {
       "key": "fcc8040e1f88e2b84664e644",
       "url": "https://www.sportsnet.ca/nhl/article/flyers-navigating-tightrope-with-matvei-michkov-situation",
