@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T22:30:52.793213Z",
+  "updated_at": "2026-12-30T22:45:41.737377Z",
   "seen": [
     {
       "key": "5fee6c3f7428ca10e16a00fa",
@@ -17892,6 +17892,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T22:30:52.735015Z"
+    },
+    {
+      "key": "aa76d2faecb2cb9a0fd84c7f",
+      "url": "https://www.nhl.com/news/topic/winter-classic/utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic",
+      "fingerprint": "12d244646a3bdf7c",
+      "title_norm": "utah ready for 'once-in-a-lifetime experience' at wc",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T22:45:41.489161Z"
+    },
+    {
+      "key": "e0fe02ec3e8ce0c33210b42c",
+      "url": "https://www.sportsnet.ca/nhl/article/islanders-pulock-hutton-eklund-exit-vs-capitals-with-upper-body-injuries",
+      "fingerprint": "c9644d8caa9d6543",
+      "title_norm": "islanders' pulock, hutton, eklund exit vs. capitals with upper-body injuries",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T22:45:41.696121Z"
     }
   ],
   "known_sources": [
