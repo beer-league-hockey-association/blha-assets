@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T01:45:39.355169Z",
+  "updated_at": "2026-12-30T02:30:47.966308Z",
   "seen": [
     {
       "key": "8621d46d41f1e415d51274e1",
@@ -18062,6 +18062,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-30T01:45:39.305710Z"
+    },
+    {
+      "key": "4a985ed01587954c7fadd1ac",
+      "url": "https://www.dailyfaceoff.com/players/news/mackie-samoskevich/31226",
+      "fingerprint": "73d501758cdfbb8d",
+      "title_norm": "mackie samoskevich (sea) — samoskevich (upper-body) will return to the kraken lineup on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T02:30:47.877556Z"
     }
   ],
   "known_sources": [
