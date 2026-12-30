@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T05:31:11.478918Z",
+  "updated_at": "2026-12-30T05:45:40.928951Z",
   "seen": [
     {
       "key": "41a7b54103c9953b7b2de090",
@@ -18192,6 +18192,36 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-30T05:31:11.403727Z"
+    },
+    {
+      "key": "c69043de04e6114da4f5478b",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-seattle-kraken-game-recap-december-29-2026",
+      "fingerprint": "db57cc467411f6b5",
+      "title_norm": "eberle stays hot, kraken defeat flyers to end four-game skid",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T05:45:40.232935Z"
+    },
+    {
+      "key": "fb1919431d14f5e1409fdc1e",
+      "url": "https://www.sportsnet.ca/nhl/article/young-cornerstones-shine-as-flames-set-obscure-nhl-record",
+      "fingerprint": "c488e86222b28c26",
+      "title_norm": "young cornerstones shine as flames set obscure nhl record",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T05:45:40.633165Z"
+    },
+    {
+      "key": "308d9ac420e75b7ffccbfadd",
+      "url": "https://www.sportsnet.ca/nhl/article/devils-anton-silaev-taken-to-hospital-after-hit-from-mammoths-jack-mcbain",
+      "fingerprint": "e6a134bf5e6a723d",
+      "title_norm": "devils' anton silaev taken to hospital after hit from mammoth's jack mcbain",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T05:45:40.888219Z"
     }
   ],
   "known_sources": [
