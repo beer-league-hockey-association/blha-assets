@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T03:01:05.135646Z",
+  "updated_at": "2026-12-30T03:15:35.589683Z",
   "seen": [
     {
       "key": "5aced8807655921ff38b423f",
@@ -18072,6 +18072,66 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-30T03:01:05.074487Z"
+    },
+    {
+      "key": "eb1d2c9c20375a9c00fad876",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-pittsburgh-penguins-game-recap-december-29-2026",
+      "fingerprint": "6905b3b9824e39c3",
+      "title_norm": "canes build early lead, recover in 3rd against pens",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T03:15:34.439029Z"
+    },
+    {
+      "key": "d5740527df17e2cffc0486af",
+      "url": "https://www.nhl.com/news/detroit-red-wings-new-york-rangers-game-recap-december-29-2026",
+      "fingerprint": "8c2e87b19053c7f9",
+      "title_norm": "tarasenko, rangers top red wings, win 3rd straight",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T03:15:34.680181Z"
+    },
+    {
+      "key": "4d560732709fd920591f0afb",
+      "url": "https://www.nhl.com/news/columbus-blue-jackets-montreal-canadiens-game-recap-december-29-2026",
+      "fingerprint": "3e13a98d0edfb77c",
+      "title_norm": "greaves makes 35 saves, blue jackets hold off canadiens",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T03:15:35.310023Z"
+    },
+    {
+      "key": "1265a1812fb9ea587e9eb3ac",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-late-push-comes-up-short-in-loss-to-blue-jackets",
+      "fingerprint": "9404b5a4287ab5e0",
+      "title_norm": "canadiens' late push comes up short in loss to blue jackets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T03:15:35.339663Z"
+    },
+    {
+      "key": "88a5af5f45902a8b460a2774",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-jump-on-stars-with-three-early-goals-en-route-to-win",
+      "fingerprint": "3a2a86afb97be59b",
+      "title_norm": "senators jump on stars with three early goals en route to win",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T03:15:35.349893Z"
+    },
+    {
+      "key": "927fce4c57175bb75c281ec4",
+      "url": "https://www.sportsnet.ca/nhl/article/sharks-dellandrea-gets-match-penalty-for-hit-to-head-of-flames-castagna",
+      "fingerprint": "88b6cc015bb0ecb8",
+      "title_norm": "sharks' dellandrea gets match penalty for hit to head of flames' castagna",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T03:15:35.357525Z"
     }
   ],
   "known_sources": [
