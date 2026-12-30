@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T21:01:08.576057Z",
+  "updated_at": "2026-12-30T21:15:52.286883Z",
   "seen": [
-    {
-      "key": "7646dacdc84a79945eb3b076",
-      "url": "https://www.nhl.com/news/sitting-down-with-andrew-ladd-talks-post-hockey-career-heritage-classic-appearance",
-      "fingerprint": "a4c0b5de702ff7d0",
-      "title_norm": "ladd's mental health initiative helping youth thrive",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-30T21:15:36.481794Z"
-    },
-    {
-      "key": "602a283eff5a26f9aa8ddc37",
-      "url": "https://www.nhl.com/news/ottawa-senators-nashville-predators-game-recap-november-30-2026",
-      "fingerprint": "3c6da35c52df3c23",
-      "title_norm": "matinpalo scores late in third period, senators rally past predators",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-30T21:15:36.719309Z"
-    },
-    {
-      "key": "4d65266ff0409d013347a47d",
-      "url": "https://www.sportsnet.ca/nhl/article/matinpalos-late-goal-seals-senators-comeback-win-over-predators",
-      "fingerprint": "9e9a1a80c5d65c19",
-      "title_norm": "matinpalo's late goal seals senators' comeback win over predators",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T21:15:37.002002Z"
-    },
     {
       "key": "4d0383b05d182b373539faff",
       "url": "https://www.nhl.com/news/adam-henrique-retires-from-nhl-after-15-seasons",
@@ -17882,6 +17852,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T21:01:08.542961Z"
+    },
+    {
+      "key": "1aac16040c7120d59ac0e196",
+      "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
+      "fingerprint": "fda10b22241a8134",
+      "title_norm": "kucherov suspended by lightning, will be traded",
+      "channel": "nhl-transactions",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T21:15:51.676832Z"
+    },
+    {
+      "key": "7d2be6f318b9ee1eed9e5a62",
+      "url": "https://www.nhl.com/news/nhl-edge-stats-wednesday-night-hockey-amazon-prime-2026-27",
+      "fingerprint": "076599baab7aed4c",
+      "title_norm": "edge stats: oilers-bruins 'wednesday night hockey'",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T21:15:51.908883Z"
+    },
+    {
+      "key": "77bfdea7dd4057e318c19dfa",
+      "url": "https://www.dailyfaceoff.com/players/news/quinton-byfield/29855",
+      "fingerprint": "8df89590a6926fc6",
+      "title_norm": "quinton byfield (lak) — byfield (maintenance) is a game-time decision vs. toronto on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T21:15:52.227313Z"
     }
   ],
   "known_sources": [
