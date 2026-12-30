@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T17:45:43.080759Z",
+  "updated_at": "2026-12-30T18:15:49.854555Z",
   "seen": [
-    {
-      "key": "3230331ff21c4d10883bcd66",
-      "url": "https://www.dailyfaceoff.com/players/news/zach-hyman/2468",
-      "fingerprint": "eb98b2740ddf4bfb",
-      "title_norm": "zach hyman (edm) — hyman (migraine) is out indefinitely.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:15:39.873392Z"
-    },
-    {
-      "key": "36da96236af70b2623d5174c",
-      "url": "https://www.nhl.com/news/topic/3-stars/knight-connor-nelson-named-nhl-3-stars-of-week-november-30-2026",
-      "fingerprint": "bc9be26e6d128615",
-      "title_norm": "knight, connor, nelson named 3 stars of week",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-30T18:15:40.260444Z"
-    },
-    {
-      "key": "9184df0ac41a0e802ff38dda",
-      "url": "https://theahl.com/news/seminoff-ahl-player-week",
-      "fingerprint": "1a34accdb19e4b60",
-      "title_norm": "stars' seminoff named ahl player of the week",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:15:40.534823Z"
-    },
-    {
-      "key": "2ff7dedfb2e1bc77579c5238",
-      "url": "https://www.sportsnet.ca/nhl/article/hes-going-to-get-traded-red-wings-mclellan-on-disgruntled-d-edvinsson",
-      "fingerprint": "a8b232077816726e",
-      "title_norm": "'he's going to get traded': red wings' mclellan on disgruntled d edvinsson",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:15:40.573853Z"
-    },
-    {
-      "key": "ca37a25a534f3a69d67af695",
-      "url": "https://www.sportsnet.ca/nhl/article/flyers-joseph-woll-wont-start-against-maple-leafs",
-      "fingerprint": "3cfa6e93ab030d68",
-      "title_norm": "flyers' joseph woll won't start against maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T18:15:40.855524Z"
-    },
     {
       "key": "dc031aca582aef207c896d6e",
       "url": "https://www.dailyfaceoff.com/players/news/justin-hryckowian/31798",
