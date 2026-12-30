@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T20:45:55.547070Z",
+  "updated_at": "2026-12-30T21:01:08.576057Z",
   "seen": [
-    {
-      "key": "9a93da9bca57db325b65fc1f",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-picks-props-daily-fantasy-hockey-projections-for-2026-27-season",
-      "fingerprint": "a25f8fc39de3784d",
-      "title_norm": "fantasy picks; foerster has strong advanced stats",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-30T21:00:42.967092Z"
-    },
     {
       "key": "7646dacdc84a79945eb3b076",
       "url": "https://www.nhl.com/news/sitting-down-with-andrew-ladd-talks-post-hockey-career-heritage-classic-appearance",
@@ -17872,6 +17862,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-30T20:45:55.446704Z"
+    },
+    {
+      "key": "f2199b4bd7e2d77b702e601c",
+      "url": "https://www.sportsnet.ca/nhl/article/lightning-suspending-kucherov-after-interaction-with-head-coach-cooper",
+      "fingerprint": "943f6f7993b24920",
+      "title_norm": "lightning suspending kucherov after interaction with head coach cooper",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T21:01:08.251102Z"
+    },
+    {
+      "key": "4762bf87ce0c90a43dae76d9",
+      "url": "https://www.sportsnet.ca/nhl/article/islanders-sorokin-to-return-vs-capitals-following-three-game-absence",
+      "fingerprint": "789373a0b3140314",
+      "title_norm": "islanders' sorokin to return vs. capitals following three-game absence",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T21:01:08.542961Z"
     }
   ],
   "known_sources": [
