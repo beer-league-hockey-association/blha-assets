@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T10:15:59.239123Z",
+  "updated_at": "2026-12-30T14:01:03.469659Z",
   "seen": [
-    {
-      "key": "fcc8040e1f88e2b84664e644",
-      "url": "https://www.sportsnet.ca/nhl/article/flyers-navigating-tightrope-with-matvei-michkov-situation",
-      "fingerprint": "a230a1181d849b0f",
-      "title_norm": "flyers navigating tightrope with matvei michkov situation",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T14:00:57.070380Z"
-    },
     {
       "key": "17207c072e9d95d79c514ee2",
       "url": "https://theahl.com/news/wouters-makes-nhl-debut-after-six-ahl-seasons",
