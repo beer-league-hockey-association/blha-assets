@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T17:00:56.465261Z",
+  "updated_at": "2026-12-30T17:15:38.004326Z",
   "seen": [
     {
       "key": "f52ce24ce50e8a17352964c4",
@@ -18102,6 +18102,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-30T17:00:56.373790Z"
+    },
+    {
+      "key": "1325c59ae6248e2ccdad0daa",
+      "url": "https://www.dailyfaceoff.com/players/news/jack-quinn/29241",
+      "fingerprint": "d16342d6881880b0",
+      "title_norm": "jack quinn (buf) — quinn (undisclosed) is out vs. florida on wednesday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T17:15:37.922874Z"
     }
   ],
   "known_sources": [
