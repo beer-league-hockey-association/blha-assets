@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T04:45:42.351071Z",
+  "updated_at": "2026-12-30T05:01:03.888451Z",
   "seen": [
     {
       "key": "41a7b54103c9953b7b2de090",
@@ -18162,6 +18162,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T04:45:42.293621Z"
+    },
+    {
+      "key": "dfd1054bc5ee9edc29fab14d",
+      "url": "https://www.nhl.com/news/new-jersey-devils-utah-mammoth-game-recap-december-29-2026",
+      "fingerprint": "b10961eb508d78f5",
+      "title_norm": "mammoth rally with 4 goals in 3rd, defeat devils in final game before winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T05:01:03.814988Z"
     }
   ],
   "known_sources": [
