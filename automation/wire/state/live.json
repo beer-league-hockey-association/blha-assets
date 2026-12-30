@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T02:45:40.265816Z",
+  "updated_at": "2026-12-30T03:01:05.135646Z",
   "seen": [
     {
       "key": "5aced8807655921ff38b423f",
@@ -18062,6 +18062,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-30T02:30:47.877556Z"
+    },
+    {
+      "key": "3db757cd1354f7afa16c2313",
+      "url": "https://www.nhl.com/news/dallas-stars-ottawa-senators-game-recap-december-29-2026",
+      "fingerprint": "eca068d9521ca18e",
+      "title_norm": "senators score four goals in first to cruise past stars",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T03:01:05.074487Z"
     }
   ],
   "known_sources": [
