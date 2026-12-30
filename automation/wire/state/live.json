@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T01:31:01.991441Z",
+  "updated_at": "2026-12-30T01:45:39.355169Z",
   "seen": [
     {
       "key": "8621d46d41f1e415d51274e1",
@@ -18052,6 +18052,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T01:31:01.951736Z"
+    },
+    {
+      "key": "d0e4942d85d4ca50ddd32ac5",
+      "url": "https://www.dailyfaceoff.com/players/news/logan-o-connor/24994",
+      "fingerprint": "2cd97424d4a522fc",
+      "title_norm": "logan o'connor (col) — o'connor (upper-body) will be back in the colorado lineup on tuesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T01:45:39.305710Z"
     }
   ],
   "known_sources": [
