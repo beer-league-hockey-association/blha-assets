@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T16:31:01.610455Z",
+  "updated_at": "2026-12-30T16:45:46.393951Z",
   "seen": [
-    {
-      "key": "9833fe15f0e70390765a2df7",
-      "url": "https://www.dailyfaceoff.com/players/news/joshua-morrissey/2144",
-      "fingerprint": "6a5c189bf52c6333",
-      "title_norm": "josh morrissey (wpg) — morrissey (undisclosed) will return vs. chicago on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T16:45:36.571261Z"
-    },
-    {
-      "key": "0b3839b9a51c00b2d1a3b178",
-      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
-      "fingerprint": "fd13cb9e2bc24e7b",
-      "title_norm": "pavel dorofeyev (nyr) — dorofeyev (lower-body) is a game-time decision vs. carolina on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T16:45:36.832173Z"
-    },
-    {
-      "key": "3f0b954b8cade48ffca12255",
-      "url": "https://www.dailyfaceoff.com/players/news/logan-stankoven/34617",
-      "fingerprint": "16b12ff429835b77",
-      "title_norm": "logan stankoven (car) — stankoven (undisclosed) will be a game-time decision vs. new york on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T16:45:37.064392Z"
-    },
-    {
-      "key": "e98df7c6956ad59a42096be0",
-      "url": "https://www.dailyfaceoff.com/players/news/chris-tanev/1494",
-      "fingerprint": "85f00a09191d62bd",
-      "title_norm": "chris tanev (tor) — tanev is out week-to-week with a lower-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T16:45:37.101269Z"
-    },
     {
       "key": "8cc77c85aa4224ba9def062f",
       "url": "https://www.sportsnet.ca/nhl/article/jets-josh-morrissey-to-return-against-blackhawks",
@@ -18102,6 +18062,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-30T15:45:42.015766Z"
+    },
+    {
+      "key": "4221f63e421bf3f5aef1b618",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-recall-josh-brown-from-ahl-place-shakir-mukhamadullin-on-ir",
+      "fingerprint": "45381dd9ec44248a",
+      "title_norm": "oilers recall josh brown from ahl, place shakir mukhamadullin on ir",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T16:45:46.342616Z"
     }
   ],
   "known_sources": [
