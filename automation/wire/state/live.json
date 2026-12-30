@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T15:30:51.227901Z",
+  "updated_at": "2026-12-30T15:45:42.143500Z",
   "seen": [
     {
       "key": "7b316f2c3178f6674ec55598",
@@ -18202,6 +18202,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T08:15:41.784354Z"
+    },
+    {
+      "key": "8894c9a078f7770f6e8ac872",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-30-2026",
+      "fingerprint": "6ae8c3acc3492a56",
+      "title_norm": "status report: sorokin, pulock expected back for isles",
+      "channel": "injury-report",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T15:45:42.015766Z"
     }
   ],
   "known_sources": [
