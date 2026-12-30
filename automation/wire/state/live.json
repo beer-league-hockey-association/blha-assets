@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T06:31:06.007167Z",
+  "updated_at": "2026-12-30T08:15:41.826415Z",
   "seen": [
     {
       "key": "41a7b54103c9953b7b2de090",
@@ -18262,6 +18262,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T06:31:05.963396Z"
+    },
+    {
+      "key": "4d3884f2c5dd10552549d2a3",
+      "url": "https://www.sportsnet.ca/nhl/article/thats-what-we-needed-maple-leafs-soar-in-gerard-gallants-debut",
+      "fingerprint": "6c5f6a0b641aae17",
+      "title_norm": "'that's what we needed': maple leafs soar in gerard gallant's debut",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T08:15:41.784354Z"
     }
   ],
   "known_sources": [
