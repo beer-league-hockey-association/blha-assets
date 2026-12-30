@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T17:15:38.004326Z",
+  "updated_at": "2026-12-30T17:30:52.217239Z",
   "seen": [
-    {
-      "key": "f52ce24ce50e8a17352964c4",
-      "url": "https://www.dailyfaceoff.com/players/news/matvey-michkov/33997",
-      "fingerprint": "2264ac0207e366dc",
-      "title_norm": "matvei michkov (phi) — michkov (illness) is expected to return vs. toronto on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T17:15:49.846167Z"
-    },
-    {
-      "key": "7334f02e51ddcdbfdf24d942",
-      "url": "https://www.nhl.com/news/seattle-kraken-prospect-chase-reid-tops-us-2027-world-junior-selection-camp-roster",
-      "fingerprint": "29ae9be486e8bae0",
-      "title_norm": "kraken prospect reid tops u.s. wjc camp roster",
-      "channel": "prospect-wire",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-30T17:15:50.075192Z"
-    },
-    {
-      "key": "3e3b2dcfc0aef7289e0882ef",
-      "url": "https://www.dailyfaceoff.com/players/news/owen-tippett/2786",
-      "fingerprint": "a260c96831e07e1f",
-      "title_norm": "owen tippett (phi) — tippett (lower-body) will be a game-time decision vs. toronto on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T17:30:39.324922Z"
-    },
-    {
-      "key": "e0b466033cf530311185017c",
-      "url": "https://www.sportsnet.ca/nhl/article/flyers-matvei-michkov-says-hell-play-vs-maple-leafs",
-      "fingerprint": "46241eeca168c71b",
-      "title_norm": "flyers' matvei michkov says he'll play vs. maple leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T17:30:39.535506Z"
-    },
-    {
-      "key": "abdf310ad2d9c2272ffe21ef",
-      "url": "https://www.dailyfaceoff.com/players/news/artem-duda/36382",
-      "fingerprint": "319394237beb51e2",
-      "title_norm": "artem duda (uta) — duda (lower-body) returned to practice in a full contact jersey on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T17:30:39.840037Z"
-    },
     {
       "key": "81400f635f42f1485f1a292f",
       "url": "https://www.dailyfaceoff.com/players/news/elias-lindholm/2133",
