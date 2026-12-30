@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T15:15:45.898757Z",
+  "updated_at": "2026-12-30T15:30:51.227901Z",
   "seen": [
-    {
-      "key": "ecc70e2926227cfe78d17885",
-      "url": "https://www.sportsnet.ca/nhl/article/capitals-place-jakob-chychrun-on-ir-recall-justin-holl",
-      "fingerprint": "6c28c1167ab3df43",
-      "title_norm": "capitals place jakob chychrun on ir, recall justin holl",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T15:30:40.089762Z"
-    },
     {
       "key": "7b316f2c3178f6674ec55598",
       "url": "https://www.dailyfaceoff.com/players/news/david-pastrnak/2376",
