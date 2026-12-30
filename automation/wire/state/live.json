@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T16:15:51.097631Z",
+  "updated_at": "2026-12-30T16:31:01.610455Z",
   "seen": [
-    {
-      "key": "d96879e07e8c971829085555",
-      "url": "https://www.dailyfaceoff.com/players/news/danila-yurov/36363",
-      "fingerprint": "82452414732382ab",
-      "title_norm": "danila yurov (min) — yurov (upper-body) is expected to be out for 1-2 weeks.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T16:30:47.531599Z"
-    },
-    {
-      "key": "c22b08db11173d6d59c6011e",
-      "url": "https://www.dailyfaceoff.com/players/news/rickard-rakell/1682",
-      "fingerprint": "2cb90f3a5406c234",
-      "title_norm": "rickard rakell (pit) — rakell (lower-body) will be a game-time decision vs. columbus on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T16:30:47.979448Z"
-    },
-    {
-      "key": "13f4d08054e3617e592546dd",
-      "url": "https://www.dailyfaceoff.com/players/news/bryan-rust/2407",
-      "fingerprint": "8918829a31635de6",
-      "title_norm": "bryan rust (pit) — rust (lower-body) is a game-time decision vs. columbus on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T16:30:48.756163Z"
-    },
-    {
-      "key": "743353f758b7cca19c91c5ec",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-adviser-mats-sundin-talks-mckenna-nylander-hiller",
-      "fingerprint": "d1e0ba48961e85be",
-      "title_norm": "maple leafs adviser mats sundin talks mckenna, nylander, hiller",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T16:30:49.061892Z"
-    },
-    {
-      "key": "9af62237956969e1184d09e6",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-place-filip-chytil-on-injured-reserve-recall-kirill-kudryavtsev",
-      "fingerprint": "f11f09bc3420e1b4",
-      "title_norm": "canucks place filip chytil on injured reserve, recall kirill kudryavtsev",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T16:30:49.076790Z"
-    },
     {
       "key": "9833fe15f0e70390765a2df7",
       "url": "https://www.dailyfaceoff.com/players/news/joshua-morrissey/2144",
