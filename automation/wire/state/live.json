@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T22:16:05.049655Z",
+  "updated_at": "2026-12-30T22:30:52.793213Z",
   "seen": [
     {
       "key": "5fee6c3f7428ca10e16a00fa",
@@ -17862,6 +17862,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T22:16:04.981245Z"
+    },
+    {
+      "key": "9e8fd7b5547536e16b95f868",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-5-december-30-2026",
+      "fingerprint": "15d21544056397c7",
+      "title_norm": "wjc roundup: latvia scores late, edges norway",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T22:30:50.946466Z"
+    },
+    {
+      "key": "5a7b99f13bda21d829740f6e",
+      "url": "https://www.dailyfaceoff.com/players/news/anton-silayev/38914",
+      "fingerprint": "a4c4ea5226054aba",
+      "title_norm": "anton silaev (njd) — silaev (concussion) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T22:30:52.424133Z"
+    },
+    {
+      "key": "05db1c6c704d42dea6d3fc62",
+      "url": "https://www.sportsnet.ca/nhl/article/devil-place-anton-silaev-on-injured-reserve-recall-ethan-edwards",
+      "fingerprint": "c38db7a8004441f9",
+      "title_norm": "devils place anton silaev on injured reserve, recall ethan edwards",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T22:30:52.735015Z"
     }
   ],
   "known_sources": [
