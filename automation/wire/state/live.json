@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T17:30:52.217239Z",
+  "updated_at": "2026-12-30T17:45:43.080759Z",
   "seen": [
-    {
-      "key": "81400f635f42f1485f1a292f",
-      "url": "https://www.dailyfaceoff.com/players/news/elias-lindholm/2133",
-      "fingerprint": "23d5b08827bcf254",
-      "title_norm": "elias lindholm (bos) — lindholm (lower-body) has been placed on ir and is expected to be out long term.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T17:45:36.995579Z"
-    },
-    {
-      "key": "1ee78ed0a4e5d61f246bd941",
-      "url": "https://www.dailyfaceoff.com/players/news/nate-schmidt/2093",
-      "fingerprint": "706ba8d4831ed746",
-      "title_norm": "nate schmidt (uta) — schmidt (upper-body) returned to practice in a full contact jersey on monday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T17:45:37.242401Z"
-    },
     {
       "key": "3230331ff21c4d10883bcd66",
       "url": "https://www.dailyfaceoff.com/players/news/zach-hyman/2468",
@@ -18062,6 +18042,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-30T17:15:37.922874Z"
+    },
+    {
+      "key": "fb7565b1506c62f9350df625",
+      "url": "https://www.sportsnet.ca/podcasts/32-thoughts/a-conversation-with-utah-mammoth-owner-ryan-smith",
+      "fingerprint": "ee21e7244828e099",
+      "title_norm": "32 thoughts podcast: a chat with mammoth owner ryan smith ahead of winter classic",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T17:45:43.032104Z"
     }
   ],
   "known_sources": [
