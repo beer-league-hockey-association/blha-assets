@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T21:15:52.286883Z",
+  "updated_at": "2026-12-30T22:00:47.923328Z",
   "seen": [
-    {
-      "key": "4d0383b05d182b373539faff",
-      "url": "https://www.nhl.com/news/adam-henrique-retires-from-nhl-after-15-seasons",
-      "fingerprint": "c9f344c49ec3a83f",
-      "title_norm": "henrique retires from nhl after 15 seasons",
-      "channel": "breaking-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-11-30T21:45:43.354877Z"
-    },
     {
       "key": "5a11295a223cfbbb312f268c",
       "url": "https://www.nhl.com/news/goalie-jaroslav-halak-hoping-for-nhl-return-at-age-41",
