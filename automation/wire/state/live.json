@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T05:01:03.888451Z",
+  "updated_at": "2026-12-30T05:15:43.418965Z",
   "seen": [
     {
       "key": "41a7b54103c9953b7b2de090",
@@ -18172,6 +18172,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-30T05:01:03.814988Z"
+    },
+    {
+      "key": "6d85fe7fc9ae46528d5c527a",
+      "url": "https://www.nhl.com/news/st-louis-blues-colorado-avalanche-game-recap-december-29-2026",
+      "fingerprint": "90199db86170dbbf",
+      "title_norm": "avs edge blues in final game before winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T05:15:43.323595Z"
     }
   ],
   "known_sources": [
