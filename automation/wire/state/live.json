@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T18:45:39.551907Z",
+  "updated_at": "2026-12-30T19:00:50.559448Z",
   "seen": [
-    {
-      "key": "457f6ebe6cf96b458ed3ec3a",
-      "url": "https://www.dailyfaceoff.com/players/news/jacob-trouba/2099",
-      "fingerprint": "50674c18f9b61a2e",
-      "title_norm": "jacob trouba (sjs) — trouba (lower-body) will be a game-time decision in new jersey on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-11-30T19:00:45.934371Z"
-    },
-    {
-      "key": "ca21a5035004ebb52302081a",
-      "url": "https://www.sportsnet.ca/nhl/article/flames-prospect-wyttenbach-creating-chances-like-crazy-en-route-to-nhl",
-      "fingerprint": "5030c32b750c7406",
-      "title_norm": "flames prospect wyttenbach 'creating chances like crazy' en route to nhl",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T19:00:46.550970Z"
-    },
-    {
-      "key": "11a6bbca588fb4f4f41bc73e",
-      "url": "https://www.sportsnet.ca/nhl/article/penguins-bryan-rust-back-from-ir-andrei-kuzmenko-waived",
-      "fingerprint": "9947efd8c4f67368",
-      "title_norm": "penguins' bryan rust back from ir, andrei kuzmenko waived",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T19:00:46.561542Z"
-    },
     {
       "key": "4128ed11a8f30261962a141a",
       "url": "https://www.dailyfaceoff.com/players/news/bobby-mcmann/32922",
@@ -17932,6 +17902,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T17:45:43.032104Z"
+    },
+    {
+      "key": "9825a0a705da9fbab9503206",
+      "url": "https://www.dailyfaceoff.com/players/news/jordan-kyrou/3867",
+      "fingerprint": "14db79e88c05d125",
+      "title_norm": "jordan kyrou (wsh) — kyrou (upper-body) will be a game-time decision on long island on wednesday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T19:00:49.646941Z"
+    },
+    {
+      "key": "0be1364109d8b87974a2cec8",
+      "url": "https://www.sportsnet.ca/nhl/article/first-impressions-for-a-night-maple-leafs-looked-like-what-we-expected-this-year",
+      "fingerprint": "a494204be694d120",
+      "title_norm": "first impressions: for a night, maple leafs looked like what we expected this year",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T19:00:50.120957Z"
+    },
+    {
+      "key": "6f0adc8896c734ba0e97fd69",
+      "url": "https://www.sportsnet.ca/world-juniors/article/flames-prospect-wyttenbachs-parallels-to-gaudreau-go-beyond-the-ice",
+      "fingerprint": "355df130cd85677a",
+      "title_norm": "flames prospect wyttenbach's parallels to gaudreau go beyond the ice",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-30T19:00:50.504958Z"
     }
   ],
   "known_sources": [
