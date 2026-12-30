@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T22:45:41.737377Z",
+  "updated_at": "2026-12-30T23:00:39.113330Z",
   "seen": [
     {
       "key": "5fee6c3f7428ca10e16a00fa",
@@ -17912,6 +17912,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T22:45:41.696121Z"
+    },
+    {
+      "key": "f9c689189d2c65ab9cc3ad6b",
+      "url": "https://www.dailyfaceoff.com/players/news/ben-hutton/2508",
+      "fingerprint": "e2394bc7af4da7b5",
+      "title_norm": "ben hutton (nyi) — hutton left wednesday's game vs. washington with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T23:00:38.480675Z"
+    },
+    {
+      "key": "b8d9dfd8dfa39a0c813f8f63",
+      "url": "https://www.dailyfaceoff.com/players/news/victor-eklund/38469",
+      "fingerprint": "429169142261711c",
+      "title_norm": "victor eklund (nyi) — eklund (upper-body) left wednesday's game vs. washington and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T23:00:38.781862Z"
+    },
+    {
+      "key": "a3b80aa4944e3d092b3818a8",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
+      "fingerprint": "dd963b27c52c8f80",
+      "title_norm": "ryan pulock (nyi) — pulock (upper-body) left wednesday's game vs. washington and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-30T23:00:39.049593Z"
     }
   ],
   "known_sources": [
