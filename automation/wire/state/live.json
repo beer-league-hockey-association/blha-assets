@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-30T03:30:45.833407Z",
+  "updated_at": "2026-12-30T04:00:48.536411Z",
   "seen": [
-    {
-      "key": "5aced8807655921ff38b423f",
-      "url": "https://www.sportsnet.ca/nhl/article/canucks-use-bits-of-positivity-to-get-first-point-of-road-trip",
-      "fingerprint": "34fd8e88d89bd51d",
-      "title_norm": "canucks use bits of positivity to get first point of road trip",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-11-30T04:00:40.657882Z"
-    },
     {
       "key": "a65a7369f466c63a369fb66f",
       "url": "https://www.nhl.com/news/shootout-specialist-tj-oshie-brought-joy-to-game-on-way-to-us-hockey-hall-of-fame",
@@ -18162,6 +18152,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T03:30:45.795001Z"
+    },
+    {
+      "key": "80f37bb67448de220aee4f63",
+      "url": "https://www.nhl.com/news/vegas-golden-knights-chicago-blackhawks-game-recap-december-29-2026",
+      "fingerprint": "e03da3596005b9c0",
+      "title_norm": "rondbjerg gets 1st multigoal game in golden knights win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-30T04:00:48.429103Z"
     }
   ],
   "known_sources": [
