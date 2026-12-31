@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T22:15:48.044843Z",
+  "updated_at": "2026-12-31T22:30:42.349640Z",
   "seen": [
     {
       "key": "9de1cbb1874c90c36a291bf6",
@@ -17862,6 +17862,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-31T22:15:47.969314Z"
+    },
+    {
+      "key": "7eb2ba7d1dc5d4928629f7bf",
+      "url": "https://www.sportsnet.ca/nhl/article/sights-and-sounds-from-2027-winter-classic-in-salt-lake-city",
+      "fingerprint": "52d984efad7b09fe",
+      "title_norm": "sights and sounds from 2027 winter classic in salt lake city",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T22:30:42.287845Z"
     }
   ],
   "known_sources": [
