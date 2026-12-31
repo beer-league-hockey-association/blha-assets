@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T00:45:40.563759Z",
+  "updated_at": "2026-12-31T01:15:43.402130Z",
   "seen": [
-    {
-      "key": "e823779000e18a6209a94f5b",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-give-anthem-singer-another-shot-after-flubbing-o-canada",
-      "fingerprint": "e78a3ba505026257",
-      "title_norm": "maple leafs give anthem singer another shot after flubbing o canada",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T01:00:48.784482Z"
-    },
     {
       "key": "1366861e791f43a707f9ff9c",
       "url": "https://www.nhl.com/news/tj-oshie-finds-home-game-as-ushhof-induction-has-capital-flavor",
@@ -17912,6 +17902,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-31T00:45:40.501680Z"
+    },
+    {
+      "key": "e6aadeeab69dfbfdcde6dea9",
+      "url": "https://www.sportsnet.ca/nhl/article/prospect-of-kucherov-joining-canadiens-grows-more-plausible-after-suspension",
+      "fingerprint": "4e62c21fde486499",
+      "title_norm": "prospect of kucherov joining canadiens grows more plausible after suspension",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T01:15:42.949897Z"
+    },
+    {
+      "key": "1dfe09e8a5af0c285241e449",
+      "url": "https://www.sportsnet.ca/nhl/article/panthers-balinskis-scores-second-fastest-penalty-shot-goal-in-nhl-history",
+      "fingerprint": "2fdc45a5cafaedc1",
+      "title_norm": "panthers' balinskis scores second-fastest penalty shot goal in nhl history",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T01:15:43.357158Z"
     }
   ],
   "known_sources": [
