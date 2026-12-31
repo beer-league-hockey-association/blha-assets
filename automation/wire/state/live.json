@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T16:00:52.898573Z",
+  "updated_at": "2026-12-31T16:15:38.376785Z",
   "seen": [
     {
       "key": "d3a6f0346b74f2138f31e658",
@@ -17942,6 +17942,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-31T16:00:52.820247Z"
+    },
+    {
+      "key": "d5d7954d58d1993f5ff223f4",
+      "url": "https://www.dailyfaceoff.com/players/news/samuel-girard/2773",
+      "fingerprint": "6a113c5a006a1630",
+      "title_norm": "samuel girard (pit) — girard (lower-body) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T16:15:38.300245Z"
     }
   ],
   "known_sources": [
