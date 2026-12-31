@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T02:30:39.728798Z",
+  "updated_at": "2026-12-31T03:01:11.008877Z",
   "seen": [
-    {
-      "key": "0d659db24d9d46c387864df7",
-      "url": "https://www.nhl.com/news/columbus-blue-jackets-pittsburgh-penguins-game-recap-november-30-2026",
-      "fingerprint": "a3d5e4463860e246",
-      "title_norm": "werenski has three points late, blue jackets rally past penguins",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-01T03:00:49.982089Z"
-    },
     {
       "key": "b9b82fb9451ba075a273f967",
       "url": "https://www.nhl.com/news/capitals-alex-ovechkin-presents-grant-for-pediatric-cancer-research",
@@ -17922,6 +17912,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T02:30:39.680195Z"
+    },
+    {
+      "key": "c3a6b8081da4808fcadcb5b1",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/8f1374e6-610c-4555-be7f-9f96ae5ff311",
+      "fingerprint": "c28e544c0050e6c0",
+      "title_norm": "maple leafs on sportsnet: toronto vs. los angeles",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T03:01:10.966971Z"
     }
   ],
   "known_sources": [
