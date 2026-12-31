@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T21:00:52.363958Z",
+  "updated_at": "2026-12-31T21:15:38.446863Z",
   "seen": [
     {
       "key": "f5657064781a6125954bbc9c",
@@ -17832,6 +17832,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-31T21:00:52.304443Z"
+    },
+    {
+      "key": "020af2f17e7ea83441342133",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-6-december-31-2026",
+      "fingerprint": "7079465fd57bc976",
+      "title_norm": "wjc roundup: switzerland clinches 3rd place in group b",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T21:15:38.380146Z"
     }
   ],
   "known_sources": [
