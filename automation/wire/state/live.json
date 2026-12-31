@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T03:45:53.568249Z",
+  "updated_at": "2026-12-31T04:00:54.930648Z",
   "seen": [
     {
       "key": "86bb4d7a8b880bd6373f4b25",
@@ -17892,6 +17892,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T03:45:53.500895Z"
+    },
+    {
+      "key": "5db529e8feacf76b7335edc0",
+      "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-recap-december-30-2026",
+      "fingerprint": "df9f4ad2b1d06a6a",
+      "title_norm": "mcdavid pushes point streak to 18, oilers defeat bruins",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T04:00:54.813590Z"
     }
   ],
   "known_sources": [
