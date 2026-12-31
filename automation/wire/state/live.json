@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T04:00:54.930648Z",
+  "updated_at": "2026-12-31T04:15:38.593478Z",
   "seen": [
     {
       "key": "86bb4d7a8b880bd6373f4b25",
@@ -17902,6 +17902,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-31T04:00:54.813590Z"
+    },
+    {
+      "key": "6ce475ccac217ebb7f4699d9",
+      "url": "https://www.nhl.com/news/utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic",
+      "fingerprint": "06b20511300b876b",
+      "title_norm": "cooley gets all-stars skills call on winter classic eve",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T04:15:38.287984Z"
+    },
+    {
+      "key": "b562893ed6f6bfe506e2e88d",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-nick-paul-exits-vs-kings-with-lower-body-injury",
+      "fingerprint": "997d0e7fe3d6c6f8",
+      "title_norm": "maple leafs' nick paul exits vs. kings with lower-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T04:15:38.531581Z"
     }
   ],
   "known_sources": [
