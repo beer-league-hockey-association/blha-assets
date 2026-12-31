@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T17:45:47.730176Z",
+  "updated_at": "2026-12-31T18:01:08.787510Z",
   "seen": [
     {
       "key": "aed0c09557f1774d52e4b8ac",
@@ -17852,6 +17852,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-31T17:30:45.759444Z"
+    },
+    {
+      "key": "d006ec83ea3185db41e12e6b",
+      "url": "https://www.dailyfaceoff.com/players/news/charle-edouard-d-astous/26500",
+      "fingerprint": "5ed7aea837849b7f",
+      "title_norm": "charle-edouard d'astous (tbl) — d'astous (undisclosed) will return vs. montreal on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T18:01:08.200758Z"
+    },
+    {
+      "key": "6e62f2a59be77d3b4cf2c342",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "ffaf77bf8466de8d",
+      "title_norm": "brandon hagel (tbl) — hagel (lower-body) will remain out vs. montreal on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T18:01:08.473985Z"
+    },
+    {
+      "key": "bd48678cee979b0f331767c2",
+      "url": "https://www.dailyfaceoff.com/players/news/jake-guentzel/2707",
+      "fingerprint": "075c8f83d915f575",
+      "title_norm": "jake guentzel (tbl) — guentzel (head) will return vs. montreal on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T18:01:08.725053Z"
     }
   ],
   "known_sources": [
