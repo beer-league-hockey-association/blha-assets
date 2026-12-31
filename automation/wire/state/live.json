@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T00:30:49.595424Z",
+  "updated_at": "2026-12-31T00:45:40.563759Z",
   "seen": [
-    {
-      "key": "3a5b9dff2262e2c49b24e87a",
-      "url": "https://www.sportsnet.ca/nhl/article/how-chase-wouters-earned-canucks-debut-through-hard-work-perseverance",
-      "fingerprint": "059e879db029e605",
-      "title_norm": "how chase wouters earned canucks debut through hard work, perseverance",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T00:45:36.197395Z"
-    },
     {
       "key": "e823779000e18a6209a94f5b",
       "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-give-anthem-singer-another-shot-after-flubbing-o-canada",
@@ -17902,6 +17892,26 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2026-12-31T00:15:42.935810Z"
+    },
+    {
+      "key": "d83fcc6c4206ba8d30021f54",
+      "url": "https://www.nhl.com/news/topic/winter-classic/nhl-edge-stats-winter-classic-utah-mammoth-colorado-avalanche-2027",
+      "fingerprint": "c653ca8dcb6d5711",
+      "title_norm": "edge stats: avs-mammoth in winter classic tomorrow",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T00:45:40.165053Z"
+    },
+    {
+      "key": "515e797a14b6600813e0d70e",
+      "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-top-players-in-2026",
+      "fingerprint": "244f08084a2d7b91",
+      "title_norm": "national hockey list: top players in 2026",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T00:45:40.501680Z"
     }
   ],
   "known_sources": [
