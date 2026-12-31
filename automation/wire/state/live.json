@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T19:01:05.893100Z",
+  "updated_at": "2026-12-31T19:15:41.884666Z",
   "seen": [
     {
       "key": "fb841e2cdfdb54b7c5123c09",
@@ -17882,6 +17882,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-31T18:45:50.780423Z"
+    },
+    {
+      "key": "f60540964ae69d0faffc9e59",
+      "url": "https://www.dailyfaceoff.com/players/news/darcy-kuemper/1692",
+      "fingerprint": "fd9a0a696ea3720e",
+      "title_norm": "darcy kuemper (lak) — kuemper (lower-body) has been activated from ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T19:15:41.337286Z"
+    },
+    {
+      "key": "24d2c8c2735cf15edc074480",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-texier-out-vs-lightning-fowler-to-start-in-net",
+      "fingerprint": "0e9a4229b0be27ab",
+      "title_norm": "canadiens' texier out vs. lightning, fowler to start in net",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T19:15:41.835471Z"
     }
   ],
   "known_sources": [
