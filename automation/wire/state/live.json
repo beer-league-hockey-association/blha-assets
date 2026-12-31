@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T09:31:05.536754Z",
+  "updated_at": "2026-12-31T10:16:08.318325Z",
   "seen": [
     {
       "key": "16078e266af02153be442d61",
@@ -17932,6 +17932,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T09:31:05.477489Z"
+    },
+    {
+      "key": "496263fe38b35424ee6cc4fe",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Trade-Talks-Week-14--Kucherov-Suspension--Trade-Targets-and-More-e3vfgv4",
+      "fingerprint": "a2a050f8bc08dcf1",
+      "title_norm": "trade talks week 14 | kucherov suspension, trade targets and more",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2026-12-31T10:16:08.293992Z"
     }
   ],
   "known_sources": [
