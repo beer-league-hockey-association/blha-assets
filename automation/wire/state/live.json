@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T06:31:05.200771Z",
+  "updated_at": "2026-12-31T07:46:00.045901Z",
   "seen": [
-    {
-      "key": "b765b6a58034056ca4cd82f8",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-regain-some-confidence-still-searching-for-swagger-after-ot-loss",
-      "fingerprint": "9b194b32c6a18b2d",
-      "title_norm": "canadiens regain some confidence, still searching for swagger after ot loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T07:30:39.818769Z"
-    },
     {
       "key": "b3a5337403f9ab020fe28979",
       "url": "https://www.sportsnet.ca/nhl/article/surging-blackhawks-beat-jets-for-sixth-straight-win",
