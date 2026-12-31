@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T18:30:44.238708Z",
+  "updated_at": "2026-12-31T18:45:50.835513Z",
   "seen": [
     {
       "key": "d093c7f7d77ad41f367c1c1f",
@@ -17862,6 +17862,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T18:15:34.675327Z"
+    },
+    {
+      "key": "5820078ab38b4a230d5326b8",
+      "url": "https://www.dailyfaceoff.com/players/news/alexandre-texier/4759",
+      "fingerprint": "f16df8f0153cb4de",
+      "title_norm": "alexandre texier (mtl) — texier (upper-body) is out vs. tampa bay on thursday and is considered day-to-day.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T18:45:50.396482Z"
+    },
+    {
+      "key": "4ee52bae4c62bd5293bebb14",
+      "url": "https://www.dailyfaceoff.com/players/news/devin-cooley/32944",
+      "fingerprint": "9740378f1b29b411",
+      "title_norm": "devin cooley (cgy) — cooley is day-to-day with an undisclosed injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T18:45:50.617235Z"
+    },
+    {
+      "key": "9bb4bc1d2d544b5e386e00bc",
+      "url": "https://www.dailyfaceoff.com/players/news/joseph-veleno/26350",
+      "fingerprint": "41e299608bb5e1c7",
+      "title_norm": "joe veleno (nyr) — veleno (lower-body) will return in dallas on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T18:45:50.780423Z"
     }
   ],
   "known_sources": [
