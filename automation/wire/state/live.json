@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T17:15:57.800238Z",
+  "updated_at": "2026-12-31T17:30:45.847318Z",
   "seen": [
     {
       "key": "db524838989a5c53d8a30920",
@@ -17852,6 +17852,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-31T17:15:57.735630Z"
+    },
+    {
+      "key": "409cee3128c80f8e815d20c7",
+      "url": "https://www.dailyfaceoff.com/players/news/arttu-hyry/38114",
+      "fingerprint": "778b861a5c1a30d6",
+      "title_norm": "arttu hyry (dal) — hyry (lower body) will be a game-time decision on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T17:30:45.581562Z"
+    },
+    {
+      "key": "7ea92528cc463e74871b6303",
+      "url": "https://www.dailyfaceoff.com/players/news/tyler-seguin/139",
+      "fingerprint": "3f6f9abf7c3adfb0",
+      "title_norm": "tyler seguin (dal) — seguin (lower body) will return on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T17:30:45.759444Z"
     }
   ],
   "known_sources": [
