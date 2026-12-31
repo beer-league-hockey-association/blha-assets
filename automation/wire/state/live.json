@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T01:15:43.402130Z",
+  "updated_at": "2026-12-31T01:31:03.194136Z",
   "seen": [
-    {
-      "key": "1366861e791f43a707f9ff9c",
-      "url": "https://www.nhl.com/news/tj-oshie-finds-home-game-as-ushhof-induction-has-capital-flavor",
-      "fingerprint": "f33eac88ac98e126",
-      "title_norm": "ushhof induction has capital flavor with oshie, leonsis",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-01T01:30:43.827772Z"
-    },
     {
       "key": "0d659db24d9d46c387864df7",
       "url": "https://www.nhl.com/news/columbus-blue-jackets-pittsburgh-penguins-game-recap-november-30-2026",
