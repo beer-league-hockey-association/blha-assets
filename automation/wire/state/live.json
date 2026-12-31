@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T20:00:43.511192Z",
+  "updated_at": "2026-12-31T20:15:32.122475Z",
   "seen": [
-    {
-      "key": "feca0d93c9addf47acfef20a",
-      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
-      "fingerprint": "f9639adaeaaafcc4",
-      "title_norm": "quinn hughes (min) — hughes (upper-body) is close to returning but will remain out on tuesday in anaheim.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T20:00:43.967588Z"
-    },
     {
       "key": "36e2b9f65b52d6af0987f317",
       "url": "https://www.nhl.com/news/simon-edvinsson-signs-two-year-offer-sheet-with-seattle-kraken",
@@ -17852,6 +17842,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T19:30:46.253365Z"
+    },
+    {
+      "key": "0661e84351eed8dca09e536e",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-misa/37508",
+      "fingerprint": "a2d8a5b8c4719841",
+      "title_norm": "michael misa (sjs) — misa (upper-body) appears ready to return vs. philadelphia on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T20:15:32.029475Z"
     }
   ],
   "known_sources": [
