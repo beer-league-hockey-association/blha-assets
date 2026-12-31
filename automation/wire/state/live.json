@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T20:45:37.849179Z",
+  "updated_at": "2026-12-31T21:00:52.363958Z",
   "seen": [
-    {
-      "key": "0022d25f10bc7785128fc744",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-linus-ullmark-ottawa-senators-2026-27",
-      "fingerprint": "c409f99c6497c32e",
-      "title_norm": "edge stats: ullmark emerges as vezina contender",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-01T20:45:48.927896Z"
-    },
-    {
-      "key": "f9c0fb015e658f60116c7228",
-      "url": "https://www.sportsnet.ca/nhl/video/what-does-kraken-offer-sheet-mean-for-edvinsson-and-red-wings",
-      "fingerprint": "4736a14b3fcc65e6",
-      "title_norm": "what does kraken offer sheet mean for edvinsson and red wings?",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T20:45:49.213643Z"
-    },
-    {
-      "key": "06601d07ccc6e6ce4b4cffe8",
-      "url": "https://www.sportsnet.ca/juniors/article/nine-players-to-watch-at-the-chl-usa-prospects-challenge",
-      "fingerprint": "619fa18f56c31e29",
-      "title_norm": "nine players to watch at the chl-usa prospects challenge",
-      "channel": "prospect-wire",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T20:45:49.532657Z"
-    },
     {
       "key": "f5657064781a6125954bbc9c",
       "url": "https://theahl.com/news/patera-ahl-goaltender-month",
@@ -17842,6 +17812,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T20:45:37.802212Z"
+    },
+    {
+      "key": "4f2469cd3cbb7c12d8ddd99e",
+      "url": "https://www.nhl.com/news/topic/winter-classic/colorado-avalanche-nathan-mackinnon-makes-it-back-for-winter-classic",
+      "fingerprint": "81eaaee40978c652",
+      "title_norm": "mackinnon beats timetable, makes it to winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T21:00:51.989740Z"
+    },
+    {
+      "key": "1831ebcb94e33b2e631b5ba8",
+      "url": "https://www.dailyfaceoff.com/players/news/yaroslav-askarov/33018",
+      "fingerprint": "0c3f24600f6e5fb4",
+      "title_norm": "yaroslav askarov (sjs) — askarov (hand) has progressed to a day-to-day injury status.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T21:00:52.304443Z"
     }
   ],
   "known_sources": [
