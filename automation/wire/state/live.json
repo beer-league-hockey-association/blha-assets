@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T05:15:42.000234Z",
+  "updated_at": "2026-12-31T05:31:08.387397Z",
   "seen": [
     {
       "key": "34da55e9c4e7f58076dde13b",
@@ -17902,6 +17902,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T04:15:38.531581Z"
+    },
+    {
+      "key": "de9e5c1b1e8515ade7665ccd",
+      "url": "https://www.nhl.com/news/topic/winter-classic/utah-mammoth-karel-vejmelka-drive-carries-him-to-winter-classic-spotlight",
+      "fingerprint": "8fe0379549609a32",
+      "title_norm": "vejmelka's drive carries him to winter classic spotlight",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T05:31:07.695191Z"
+    },
+    {
+      "key": "e5d5b3631c8bf5d14a827f97",
+      "url": "https://www.nhl.com/news/seattle-kraken-vancouver-canucks-game-recap-december-30-2026",
+      "fingerprint": "b9d673dec814c65f",
+      "title_norm": "merilainen makes 28 saves, canucks shut down kraken",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T05:31:07.921778Z"
+    },
+    {
+      "key": "450a0535d9450d9e5e63faa6",
+      "url": "https://www.sportsnet.ca/nhl/article/oilers-grind-down-bruins-for-seventh-straight-win-in-boston",
+      "fingerprint": "9b753ae4b356b107",
+      "title_norm": "oilers grind down bruins for seventh straight win in boston",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T05:31:08.344165Z"
     }
   ],
   "known_sources": [
