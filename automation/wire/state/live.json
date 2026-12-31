@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T07:46:00.045901Z",
+  "updated_at": "2026-12-31T08:00:38.542390Z",
   "seen": [
     {
       "key": "b3a5337403f9ab020fe28979",
@@ -17922,6 +17922,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T06:01:02.197094Z"
+    },
+    {
+      "key": "2b15f9bf9d8667fadaea1332",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-bobrovsky-experiences-same-old-problems-in-first-start-under-gallant",
+      "fingerprint": "b293121b6401ec94",
+      "title_norm": "maple leafs' bobrovsky experiences same old problems in first start under gallant",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T08:00:38.485656Z"
     }
   ],
   "known_sources": [
