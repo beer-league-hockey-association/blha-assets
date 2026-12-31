@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T00:00:47.111073Z",
+  "updated_at": "2026-12-31T00:15:43.021085Z",
   "seen": [
-    {
-      "key": "5543020d853e880bd5957dd3",
-      "url": "https://www.dailyfaceoff.com/players/news/mikhail-sergachev/2639",
-      "fingerprint": "70e8cc08398e2a87",
-      "title_norm": "mikhail sergachev (uta) — the mammoth have placed mikhail sergachev (lower-body) on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T00:15:39.526115Z"
-    },
-    {
-      "key": "ab1926492c660741508a931e",
-      "url": "https://www.dailyfaceoff.com/players/news/artem-duda/36382",
-      "fingerprint": "07f9fe9b4c00159e",
-      "title_norm": "artem duda (uta) — the mammoth have activated artem duda (lower-body) from ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T00:15:39.847925Z"
-    },
     {
       "key": "fcbf48b491234e95657f7f19",
       "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
@@ -17932,6 +17912,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-30T23:30:46.597182Z"
+    },
+    {
+      "key": "0d6b9a7c3b299718778816fb",
+      "url": "https://www.nhl.com/news/washington-capitals-new-york-islanders-game-recap-december-30-2026",
+      "fingerprint": "594d17aaf5a621a5",
+      "title_norm": "dubois gets three points, capitals rally past islanders for fourth straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T00:15:42.756424Z"
+    },
+    {
+      "key": "7936e28a78f73c338c683628",
+      "url": "https://www.nhl.com/redwings/news/he-handled-himself-well-dylan-james-takes-in-every-moment-of-nhl-debut-with-red-wings",
+      "fingerprint": "e5a0f8cab33a1d8a",
+      "title_norm": "james takes in every moment of nhl debut",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-31T00:15:42.935810Z"
     }
   ],
   "known_sources": [
