@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T21:30:39.862988Z",
+  "updated_at": "2026-12-31T21:45:37.466946Z",
   "seen": [
-    {
-      "key": "55385666dc855dbf0a52ad95",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-reinbacher-asserting-himself-building-confidence-with-each-game",
-      "fingerprint": "8bc30c51327109ae",
-      "title_norm": "canadiens' reinbacher asserting himself, building confidence with each game",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T21:30:46.945656Z"
-    },
     {
       "key": "9de1cbb1874c90c36a291bf6",
       "url": "https://www.dailyfaceoff.com/players/news/ze-ev-buium/33153",
