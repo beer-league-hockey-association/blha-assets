@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T03:01:11.008877Z",
+  "updated_at": "2026-12-31T03:30:50.405308Z",
   "seen": [
-    {
-      "key": "b9b82fb9451ba075a273f967",
-      "url": "https://www.nhl.com/news/capitals-alex-ovechkin-presents-grant-for-pediatric-cancer-research",
-      "fingerprint": "41f6df543d2c672d",
-      "title_norm": "ovechkin presents grant for pediatric cancer research",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-01T03:15:49.794374Z"
-    },
-    {
-      "key": "c6ee7a518aa7017cdc2bece3",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-new-york-rangers-game-recap-november-30-2026",
-      "fingerprint": "f282ff645df4eedc",
-      "title_norm": "hurricanes win fifth straight, push point streak to 10 with shutout of rangers",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-01T03:15:50.035694Z"
-    },
-    {
-      "key": "58e7df2c9040d8c0b29b7960",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-leading-hurricanes-shut-out-rangers",
-      "fingerprint": "bc05621b6b1dd647",
-      "title_norm": "nhl-leading hurricanes shut out rangers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T03:15:50.331839Z"
-    },
-    {
-      "key": "c672c1cc1e06debe8ec61211",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-recap-november-30-2026",
-      "fingerprint": "22f48a86ea214156",
-      "title_norm": "frondell has two points, blackhawks edge jets for sixth straight win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-01T03:30:44.068195Z"
-    },
     {
       "key": "32c95e59556d25f2a1e684c3",
       "url": "https://www.nhl.com/news/philadelphia-flyers-toronto-maple-leafs-game-recap-november-30-2026",
@@ -17922,6 +17882,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T03:01:10.966971Z"
+    },
+    {
+      "key": "d41c2f89da252f524718c49e",
+      "url": "https://www.nhl.com/news/topic/winter-classic/olympic-figure-skater-nathan-chen-checks-out-winter-classic-rink",
+      "fingerprint": "faceb2c499d6c0b3",
+      "title_norm": "figure skater chen tries out winter classic rink",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T03:30:49.863498Z"
+    },
+    {
+      "key": "a4eed7cf6458e4a05eb5c079",
+      "url": "https://www.nhl.com/news/buffalo-sabres-florida-panthers-game-recap-december-30-2026",
+      "fingerprint": "50c0a529510d34c0",
+      "title_norm": "panthers rally, top sabres in shootout for third straight win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T03:30:50.340999Z"
     }
   ],
   "known_sources": [
