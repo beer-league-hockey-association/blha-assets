@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T15:45:41.919607Z",
+  "updated_at": "2026-12-31T16:00:52.898573Z",
   "seen": [
-    {
-      "key": "b5b520af473ac5b078baed1a",
-      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
-      "fingerprint": "82b7fa2777143365",
-      "title_norm": "nikita kucherov (tbl) — kucherov (undisclosed) will likely miss wednesday's game vs. montreal.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T16:00:50.430101Z"
-    },
-    {
-      "key": "8011a548bc1b2c5a6ad46629",
-      "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
-      "fingerprint": "8b5628eaff84cdc4",
-      "title_norm": "anthony cirelli (tbl) — cirelli (undisclosed) left practice early on tuesday and is questionable for wednesday vs. montreal.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T16:00:51.575837Z"
-    },
-    {
-      "key": "f36ad2deba9a673a5b4d7b1f",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-1-2026",
-      "fingerprint": "7e90967107ddd0ac",
-      "title_norm": "status report: hughes could return for wild tonight",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-01T16:00:51.814443Z"
-    },
     {
       "key": "d3a6f0346b74f2138f31e658",
       "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
@@ -17952,6 +17922,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T15:30:42.388632Z"
+    },
+    {
+      "key": "2cfb88f525df3fd9907067e9",
+      "url": "https://www.dailyfaceoff.com/players/news/ben-hutton/2508",
+      "fingerprint": "7eebab6fdb694a15",
+      "title_norm": "ben hutton (nyi) — hutton (upper-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T16:00:52.380408Z"
+    },
+    {
+      "key": "2cb1209d597d78ca5d3e15a7",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-pulock/2146",
+      "fingerprint": "c131fc2cb2b50739",
+      "title_norm": "ryan pulock (nyi) — pulock (upper-body) has been placed on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T16:00:52.820247Z"
     }
   ],
   "known_sources": [
