@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T06:01:02.252868Z",
+  "updated_at": "2026-12-31T06:31:05.200771Z",
   "seen": [
-    {
-      "key": "0a921562c8fb3c9c56ab39d3",
-      "url": "https://www.sportsnet.ca/nhl/article/skidding-canadiens-fall-to-mammoth-in-overtime",
-      "fingerprint": "bcfc528ef62be38c",
-      "title_norm": "skidding canadiens fall to mammoth in overtime",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T06:30:43.660193Z"
-    },
     {
       "key": "b765b6a58034056ca4cd82f8",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-regain-some-confidence-still-searching-for-swagger-after-ot-loss",
