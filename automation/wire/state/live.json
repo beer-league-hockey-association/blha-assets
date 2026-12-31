@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T23:15:33.574094Z",
+  "updated_at": "2026-12-31T23:31:01.251628Z",
   "seen": [
     {
       "key": "9de1cbb1874c90c36a291bf6",
@@ -17912,6 +17912,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-31T23:15:33.509431Z"
+    },
+    {
+      "key": "e9136b8918dd095e0fc2c8d7",
+      "url": "https://www.sportsnet.ca/nhl/article/protas-strome-score-twice-each-as-capitals-dominate-blue-jackets",
+      "fingerprint": "43134c8d965a78d2",
+      "title_norm": "protas, strome score twice each as capitals dominate blue jackets",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T23:31:01.211807Z"
     }
   ],
   "known_sources": [
