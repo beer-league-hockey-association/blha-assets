@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T18:45:50.835513Z",
+  "updated_at": "2026-12-31T19:01:05.893100Z",
   "seen": [
-    {
-      "key": "d093c7f7d77ad41f367c1c1f",
-      "url": "https://www.sportsnet.ca/nhl/article/real-kyper-vs-bourne-should-mckenna-be-on-matthews-line-for-maple-leafs",
-      "fingerprint": "0b2a1576deb59e4c",
-      "title_norm": "real kyper vs. bourne: should mckenna be on matthews' line for maple leafs?",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T19:00:51.719803Z"
-    },
     {
       "key": "fb841e2cdfdb54b7c5123c09",
       "url": "https://www.nhl.com/news/gauthier-kaprizov-draisaitl-named-3-stars-of-month-for-november-2026",
