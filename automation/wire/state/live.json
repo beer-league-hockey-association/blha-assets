@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T21:45:37.466946Z",
+  "updated_at": "2026-12-31T22:00:37.753652Z",
   "seen": [
     {
       "key": "9de1cbb1874c90c36a291bf6",
@@ -17822,6 +17822,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T21:30:39.826764Z"
+    },
+    {
+      "key": "9c9b3f7b88daea694d243063",
+      "url": "https://www.nhl.com/news/pittsburgh-penguins-ottawa-senators-game-recap-december-31-2026",
+      "fingerprint": "e7cac69e9b5abaf2",
+      "title_norm": "giroux scores twice, senators hand penguins fourth loss in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T22:00:37.381778Z"
+    },
+    {
+      "key": "0075948f3af241db83153791",
+      "url": "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-recap-december-31-2026",
+      "fingerprint": "dbdb2123e9c6161e",
+      "title_norm": "capitals score eight, surge past blue jackets for eighth straight road win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T22:00:37.643779Z"
     }
   ],
   "known_sources": [
