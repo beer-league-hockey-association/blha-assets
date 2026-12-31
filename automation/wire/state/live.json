@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T18:01:08.787510Z",
+  "updated_at": "2026-12-31T18:15:34.744515Z",
   "seen": [
     {
       "key": "aed0c09557f1774d52e4b8ac",
@@ -17882,6 +17882,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-31T18:01:08.725053Z"
+    },
+    {
+      "key": "df50b8ed837201e51cc8cf35",
+      "url": "https://www.dailyfaceoff.com/players/news/mavrik-bourque/29958",
+      "fingerprint": "e3734f552e32cbb7",
+      "title_norm": "mavrik bourque (nsh) — bourque is week-to-week with an upper-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T18:15:34.324031Z"
+    },
+    {
+      "key": "b9906d3aaeaf18d409ebf3d8",
+      "url": "https://www.sportsnet.ca/nhl/article/senators-gm-steve-staios-wont-make-a-move-just-to-make-a-move",
+      "fingerprint": "ffa0acab4d35bd6e",
+      "title_norm": "senators gm steve staios won't 'make a move just to make a move'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T18:15:34.675327Z"
     }
   ],
   "known_sources": [
