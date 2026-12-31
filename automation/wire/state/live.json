@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T16:30:43.456493Z",
+  "updated_at": "2026-12-31T16:45:41.197215Z",
   "seen": [
-    {
-      "key": "3c3e66ad9cf67a933440d95e",
-      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson-d/36406",
-      "fingerprint": "e66dbffe8bf56326",
-      "title_norm": "elias nils pettersson (van) — elias (d) pettersson is a game-time decision in washington with an undisclosed injury on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T16:30:47.586432Z"
-    },
-    {
-      "key": "dd387af79abca51e2047bb0b",
-      "url": "https://www.dailyfaceoff.com/players/news/mason-appleton/4582",
-      "fingerprint": "839929f9da12dddc",
-      "title_norm": "mason appleton (det) — appleton (undisclosed) will be out vs. calgary on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T16:30:47.917234Z"
-    },
     {
       "key": "36a7296b4f792cea39b986dd",
       "url": "https://www.nhl.com/news/devon-levi-thriving-for-edmonton-oilers-after-long-road-back-to-nhl",
@@ -17902,6 +17882,46 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-31T16:15:38.300245Z"
+    },
+    {
+      "key": "72ecdf86ee3ee3c48be95c78",
+      "url": "https://theahl.com/news/monsters-looking-to-climb-back-into-playoff-picture",
+      "fingerprint": "232c0553dcfa068a",
+      "title_norm": "monsters looking to climb back into playoff picture",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2026-12-31T16:45:40.341080Z"
+    },
+    {
+      "key": "3f251fcab2ac7e63dc945e63",
+      "url": "https://www.dailyfaceoff.com/players/news/ross-colton/27086",
+      "fingerprint": "e4f257abf335c4e4",
+      "title_norm": "ross colton (nsh) — colton (upper body) returned to practice on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T16:45:40.637544Z"
+    },
+    {
+      "key": "ec2e7655244552b5ee4391e4",
+      "url": "https://www.sportsnet.ca/nhl/article/nikita-kucherov-prefers-rental-trade-not-interested-in-extension",
+      "fingerprint": "bc7960e842b1e572",
+      "title_norm": "nikita kucherov prefers rental trade, not interested in extension",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T16:45:40.908780Z"
+    },
+    {
+      "key": "7d178544f6139fe9054f2e65",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-close-out-painful-year-with-some-solid-hockey",
+      "fingerprint": "c98cced1c3108dab",
+      "title_norm": "canucks close out painful year with some 'solid hockey'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T16:45:41.142762Z"
     }
   ],
   "known_sources": [
