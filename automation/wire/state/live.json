@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T20:30:42.314462Z",
+  "updated_at": "2026-12-31T20:45:37.849179Z",
   "seen": [
     {
       "key": "0022d25f10bc7785128fc744",
@@ -17832,6 +17832,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2026-12-31T20:15:32.029475Z"
+    },
+    {
+      "key": "a5c4d5a29b397882bb88587c",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gm-john-chayka-send-letter-to-season-ticket-holders",
+      "fingerprint": "4fe1756e3901d0f7",
+      "title_norm": "maple leafs, gm john chayka send letter to season-ticket holders",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T20:45:37.802212Z"
     }
   ],
   "known_sources": [
