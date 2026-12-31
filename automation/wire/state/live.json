@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T05:45:54.682280Z",
+  "updated_at": "2026-12-31T06:01:02.252868Z",
   "seen": [
     {
       "key": "0a921562c8fb3c9c56ab39d3",
@@ -17912,6 +17912,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T05:45:54.615830Z"
+    },
+    {
+      "key": "a167c2b104f9e0523fb5b026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/colorado-avalanche-brock-nelson-brings-olympic-pride-into-nhl-winter-classic",
+      "fingerprint": "82c5cadd5ea3bf78",
+      "title_norm": "nelson brings olympic pride into winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T06:01:01.670634Z"
+    },
+    {
+      "key": "eb7e115cfbc5c8728723a158",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-los-angeles-kings-game-recap-december-30-2026",
+      "fingerprint": "bb29e46ad77fc395",
+      "title_norm": "panarin gets 1,000th point, kings top gallant, leafs",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T06:01:01.928772Z"
+    },
+    {
+      "key": "b5eacbfc17e19f882ca2e11f",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-cant-hold-lead-lose-to-kings-in-gallants-second-game",
+      "fingerprint": "8ad7f91e29e2fc9b",
+      "title_norm": "maple leafs can't hold lead, lose to kings in gallant's second game",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T06:01:02.197094Z"
     }
   ],
   "known_sources": [
