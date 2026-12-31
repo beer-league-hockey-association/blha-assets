@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T04:15:38.593478Z",
+  "updated_at": "2026-12-31T05:15:42.000234Z",
   "seen": [
-    {
-      "key": "86bb4d7a8b880bd6373f4b25",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-blue-jackets-down-penguins-to-snap-three-game-skid",
-      "fingerprint": "6a576149a8285578",
-      "title_norm": "nhl roundup: blue jackets down penguins to snap three-game skid",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T05:00:47.814280Z"
-    },
-    {
-      "key": "e5fab5910b0219dd30736d92",
-      "url": "https://www.nhl.com/news/devils-jack-hughes-sharks-macklin-celebrini-first-meeting-since-olympics",
-      "fingerprint": "1681003347c42b83",
-      "title_norm": "hughes faces celebrini in olympic rematch tonight",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-01T05:15:38.948619Z"
-    },
     {
       "key": "34da55e9c4e7f58076dde13b",
       "url": "https://www.nhl.com/news/montreal-canadiens-utah-mammoth-game-recap-november-30-2026",
