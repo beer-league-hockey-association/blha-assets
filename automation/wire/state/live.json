@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T21:15:38.446863Z",
+  "updated_at": "2026-12-31T21:30:39.862988Z",
   "seen": [
-    {
-      "key": "f5657064781a6125954bbc9c",
-      "url": "https://theahl.com/news/patera-ahl-goaltender-month",
-      "fingerprint": "fb5d671721aefcaf",
-      "title_norm": "bruins' patera named ahl goaltender of the month for november",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-12-01T21:15:42.235334Z"
-    },
-    {
-      "key": "96b51b8d520cae6f13e1a5c3",
-      "url": "https://www.sportsnet.ca/nhl/article/how-the-simon-edvinsson-saga-ended-with-an-offer-sheet-and-what-comes-next",
-      "fingerprint": "6405761c9a2a6ce0",
-      "title_norm": "how the simon edvinsson saga ended with an offer sheet and what comes next",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T21:15:42.509077Z"
-    },
     {
       "key": "55385666dc855dbf0a52ad95",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-reinbacher-asserting-himself-building-confidence-with-each-game",
@@ -17842,6 +17822,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-31T21:15:38.380146Z"
+    },
+    {
+      "key": "6a6a30f6e3c60f39e7cdb452",
+      "url": "https://www.sportsnet.ca/nhl/video/what-would-be-most-appealing-landing-spots-for-lightnings-kucherov",
+      "fingerprint": "f3884807d50892a8",
+      "title_norm": "what would be most appealing landing spots for lightning's kucherov?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T21:30:39.826764Z"
     }
   ],
   "known_sources": [
