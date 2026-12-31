@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T22:00:37.753652Z",
+  "updated_at": "2026-12-31T22:15:48.044843Z",
   "seen": [
     {
       "key": "9de1cbb1874c90c36a291bf6",
@@ -17842,6 +17842,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2026-12-31T22:00:37.643779Z"
+    },
+    {
+      "key": "2c0e16c0c11d604c0374dc59",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-detroit-red-wings-game-recap-december-31-2026",
+      "fingerprint": "19785c560dc6f72c",
+      "title_norm": "hurricanes recover in 3rd period, defeat red wings",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T22:15:47.724615Z"
+    },
+    {
+      "key": "eb9d64ee40eb0d34e02c5523",
+      "url": "https://www.nhl.com/news/montreal-canadiens-tampa-bay-lightning-game-recap-december-31-2026",
+      "fingerprint": "fab44332a38ea476",
+      "title_norm": "hutson, caufield help habs top kucherov-less bolts",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T22:15:47.969314Z"
     }
   ],
   "known_sources": [
