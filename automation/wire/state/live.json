@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T22:30:42.349640Z",
+  "updated_at": "2026-12-31T22:45:34.304739Z",
   "seen": [
     {
       "key": "9de1cbb1874c90c36a291bf6",
@@ -17872,6 +17872,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T22:30:42.287845Z"
+    },
+    {
+      "key": "1aecbd5e15998a03bfdecb1d",
+      "url": "https://www.sportsnet.ca/nhl/article/claude-giroux-scores-twice-senators-beat-penguins-to-close-out-2026",
+      "fingerprint": "992cf7654a397093",
+      "title_norm": "claude giroux scores twice, senators beat penguins to close out 2026",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T22:45:34.256505Z"
     }
   ],
   "known_sources": [
