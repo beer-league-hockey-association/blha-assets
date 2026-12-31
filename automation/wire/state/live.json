@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T10:16:08.318325Z",
+  "updated_at": "2026-12-31T13:30:41.783129Z",
   "seen": [
     {
       "key": "16078e266af02153be442d61",
@@ -17942,6 +17942,16 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2026-12-31T10:16:08.293992Z"
+    },
+    {
+      "key": "4e62137bcdc8df9bf7c868ba",
+      "url": "https://www.sportsnet.ca/nhl/article/winter-classic-just-the-start-for-surging-mammoth",
+      "fingerprint": "9bf70e4c53b3f370",
+      "title_norm": "winter classic just the start for surging mammoth",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T13:30:41.711627Z"
     }
   ],
   "known_sources": [
