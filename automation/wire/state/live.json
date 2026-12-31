@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T17:00:55.818222Z",
+  "updated_at": "2026-12-31T17:15:57.800238Z",
   "seen": [
-    {
-      "key": "d32bba28716a49d6f5d64c6a",
-      "url": "https://www.dailyfaceoff.com/players/news/james-snuggerud/31706",
-      "fingerprint": "c962f189850b06ee",
-      "title_norm": "jimmy snuggerud (stl) — snuggerud (upper-body) returned to practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T17:15:44.930277Z"
-    },
-    {
-      "key": "98da54550d780ded8aece4ae",
-      "url": "https://theahl.com/news/griffins-leonard-ahl-player-month",
-      "fingerprint": "08ae22e17201776d",
-      "title_norm": "griffins' leonard named ahl player of the month for november",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-12-01T17:15:45.134405Z"
-    },
-    {
-      "key": "a00e469f1c02a20d132dc5fb",
-      "url": "https://www.dailyfaceoff.com/players/news/brandon-carlo/2692",
-      "fingerprint": "c409ecbfd8af9c27",
-      "title_norm": "brandon carlo (stl) — carlo (lower-body) returned to practice on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T17:15:45.432357Z"
-    },
     {
       "key": "db524838989a5c53d8a30920",
       "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
@@ -17842,6 +17812,46 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T17:00:55.743872Z"
+    },
+    {
+      "key": "a8e3782885c003ad216890d9",
+      "url": "https://www.nhl.com/news/topic/winter-classic/2027-nhl-winter-classic-will-be-milestone-moment-for-utah-mammoth",
+      "fingerprint": "828425d081c29102",
+      "title_norm": "winter classic will be milestone moment for utah",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T17:15:56.979611Z"
+    },
+    {
+      "key": "c7546d0c2d4f762aa5aa1c5c",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-31-2026",
+      "fingerprint": "3a838d7e508ce35f",
+      "title_norm": "nhl on tap: lafreniere, rangers look to keep rolling",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T17:15:57.221602Z"
+    },
+    {
+      "key": "1c4127a2fd046f7d45749b9f",
+      "url": "https://www.nhl.com/news/topic/super-16/super-16-nhl-power-rankings-december-31-2026",
+      "fingerprint": "ea975f8f413c3a91",
+      "title_norm": "power rankings: resolutions to contend in 2027",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T17:15:57.477420Z"
+    },
+    {
+      "key": "73a8ae4b5c021d0d8feadd3d",
+      "url": "https://www.dailyfaceoff.com/players/news/samuel-girard/2773",
+      "fingerprint": "82822a3e423c6f40",
+      "title_norm": "samuel girard (pit) — girard (lower body) will return on thursday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2026-12-31T17:15:57.735630Z"
     }
   ],
   "known_sources": [
