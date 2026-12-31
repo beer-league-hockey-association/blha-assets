@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T13:30:41.783129Z",
+  "updated_at": "2026-12-31T15:30:42.431837Z",
   "seen": [
     {
       "key": "16078e266af02153be442d61",
@@ -17952,6 +17952,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T13:30:41.711627Z"
+    },
+    {
+      "key": "39537a3d8a9f97857e39e124",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-every-teams-reason-for-optimism-in-2027",
+      "fingerprint": "fb3ccafdda25c3cb",
+      "title_norm": "nhl power rankings: every team's reason for optimism in 2027",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T15:30:42.388632Z"
     }
   ],
   "known_sources": [
