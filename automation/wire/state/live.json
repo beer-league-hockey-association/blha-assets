@@ -1,58 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T19:15:41.884666Z",
+  "updated_at": "2026-12-31T19:30:46.279388Z",
   "seen": [
-    {
-      "key": "fb841e2cdfdb54b7c5123c09",
-      "url": "https://www.nhl.com/news/gauthier-kaprizov-draisaitl-named-3-stars-of-month-for-november-2026",
-      "fingerprint": "bc25e9d2abfdbdc9",
-      "title_norm": "gauthier, kaprizov, draisaitl named 3 stars of month",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-01T19:15:43.396550Z"
-    },
-    {
-      "key": "3e1784e34484ca1c58c595f4",
-      "url": "https://theahl.com/news/bear-ahl-rookie-month",
-      "fingerprint": "4e19e538060cf744",
-      "title_norm": "griffins' bear named ahl rookie of the month for november",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-12-01T19:15:43.630401Z"
-    },
-    {
-      "key": "f4e30728cd696d67f08d809d",
-      "url": "https://www.dailyfaceoff.com/players/news/roger-mcqueen/37324",
-      "fingerprint": "d2d5fb209252a52b",
-      "title_norm": "roger mcqueen (ana) — mcqueen (illness) is out vs. minnesota on tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-01T19:15:43.844263Z"
-    },
-    {
-      "key": "1841913b02ab3d00cd0afa3e",
-      "url": "https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet",
-      "fingerprint": "b30ed9447764125a",
-      "title_norm": "kraken sign red wings' simon edvinsson to offer sheet",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T19:15:43.865817Z"
-    },
-    {
-      "key": "160339c531e831906ec26afe",
-      "url": "https://www.sportsnet.ca/nhl/article/compensation-thresholds-for-2026-nhl-offer-sheets-revealed",
-      "fingerprint": "5cc34cc644adcdb1",
-      "title_norm": "compensation thresholds for 2026 nhl offer sheets",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T19:30:40.664384Z"
-    },
     {
       "key": "b19f15f73f091edf68032e10",
       "url": "https://www.dailyfaceoff.com/players/news/elias-lindholm/2133",
@@ -17902,6 +17852,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T19:15:41.835471Z"
+    },
+    {
+      "key": "8859fba4ec9729763b8935db",
+      "url": "https://www.nhl.com/news/topic/winter-classic/wayne-gretzky-would-have-loved-to-see-1980s-edmonton-oilers-play-outdoors",
+      "fingerprint": "537ef5dd83e13234",
+      "title_norm": "'80s oilers would have been outdoor hit, gretzky says",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T19:30:45.924661Z"
+    },
+    {
+      "key": "7736ad37371d1d573f6d1ab3",
+      "url": "https://www.sportsnet.ca/nhl/article/gm-steve-staios-likes-senators-progress-but-will-keep-pushing-forward",
+      "fingerprint": "57f1489c5de93ab6",
+      "title_norm": "gm steve staios likes senators' progress but will 'keep pushing forward'",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T19:30:46.095994Z"
+    },
+    {
+      "key": "ebca2f8ea6db78b7c0a89c00",
+      "url": "https://www.sportsnet.ca/nhl/article/matthew-tkachuk-backs-protect-college-sports-act-for-ncaa-major-juniors",
+      "fingerprint": "54ea30735639f169",
+      "title_norm": "matthew tkachuk backs protect college sports act for ncaa, major juniors",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T19:30:46.253365Z"
     }
   ],
   "known_sources": [
