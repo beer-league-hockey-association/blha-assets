@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T01:31:03.194136Z",
+  "updated_at": "2026-12-31T02:30:39.728798Z",
   "seen": [
     {
       "key": "0d659db24d9d46c387864df7",
@@ -17912,6 +17912,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T01:15:43.357158Z"
+    },
+    {
+      "key": "816bdc0688609d9c4dd09624",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/d51840cb-c07f-491d-add2-33d9fdebdcb6",
+      "fingerprint": "b2f0ca5fedf82639",
+      "title_norm": "canucks on sportsnet: vancouver vs. seattle",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T02:30:39.680195Z"
     }
   ],
   "known_sources": [
