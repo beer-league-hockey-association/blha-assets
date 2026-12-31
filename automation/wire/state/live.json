@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T23:00:49.645381Z",
+  "updated_at": "2026-12-31T23:15:33.574094Z",
   "seen": [
     {
       "key": "9de1cbb1874c90c36a291bf6",
@@ -17902,6 +17902,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T23:00:49.575407Z"
+    },
+    {
+      "key": "26a8747d0fcc81fb3f0533d7",
+      "url": "https://www.nhl.com/news/st-louis-blues-vegas-golden-knights-game-recap-december-31-2026",
+      "fingerprint": "0e49138105ee6178",
+      "title_norm": "holloway has two points, blues defeat golden knights",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2026-12-31T23:15:33.509431Z"
     }
   ],
   "known_sources": [
