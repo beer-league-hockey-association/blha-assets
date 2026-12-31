@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T08:00:38.542390Z",
+  "updated_at": "2026-12-31T09:31:05.536754Z",
   "seen": [
-    {
-      "key": "b3a5337403f9ab020fe28979",
-      "url": "https://www.sportsnet.ca/nhl/article/surging-blackhawks-beat-jets-for-sixth-straight-win",
-      "fingerprint": "492c0e46376c6bfa",
-      "title_norm": "surging blackhawks beat jets for sixth straight win",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-01T09:30:47.630571Z"
-    },
     {
       "key": "16078e266af02153be442d61",
       "url": "https://www.dailyfaceoff.com/players/news/martin-necas/2804",
@@ -17932,6 +17922,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T08:00:38.485656Z"
+    },
+    {
+      "key": "6413c93b66056b40f7c79fe2",
+      "url": "https://www.sportsnet.ca/nhl/article/matthew-tkachuk-gets-winner-panthers-rally-to-top-sabres-in-shootout",
+      "fingerprint": "c54b4d5c373fc5c3",
+      "title_norm": "matthew tkachuk gets winner, panthers rally to top sabres in shootout",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2026-12-31T09:31:05.477489Z"
     }
   ],
   "known_sources": [
