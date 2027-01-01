@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T06:30:34.273050Z",
+  "updated_at": "2027-01-01T06:45:49.686398Z",
   "seen": [
-    {
-      "key": "5e0cff82422b8b3b77de28fe",
-      "url": "https://www.nhl.com/news/topic/game-recap/vegas-golden-knights-los-angeles-kings-game-recap-december-1-2026",
-      "fingerprint": "867bea3c291c3a18",
-      "title_norm": "kings edge vegas in shootout for 4th straight win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T06:30:46.625621Z"
-    },
-    {
-      "key": "d536adb2364a382b48bedb2e",
-      "url": "https://www.nhl.com/news/minnesota-wild-anaheim-ducks-game-recap-december-1-2026",
-      "fingerprint": "72e265cc66b3bff7",
-      "title_norm": "kaprizov scores in ot, wild recover against ducks in back-and-forth game",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T06:30:47.221910Z"
-    },
     {
       "key": "b27b30d0b93a119ec7203259",
       "url": "https://www.sportsnet.ca/nhl/article/senators-ullmark-celebrates-mental-health-journey-with-custom-jacket",
@@ -17742,6 +17722,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2027-01-01T05:45:33.318948Z"
+    },
+    {
+      "key": "73193f8b2f5b2471c8abad23",
+      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-mammoths-trocheck-scores-dramatic-late-winter-classic-winner",
+      "fingerprint": "6483c4aa49dcdaf9",
+      "title_norm": "gotta see it: mammoth's trocheck scores dramatic late winter classic winner",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T06:45:49.631298Z"
     }
   ],
   "known_sources": [
