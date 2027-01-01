@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T02:16:13.089905Z",
+  "updated_at": "2027-01-01T02:30:45.550532Z",
   "seen": [
     {
       "key": "06892080d469c654ee6cff94",
@@ -17912,6 +17912,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T02:16:13.059706Z"
+    },
+    {
+      "key": "5b01e0e63e85c24bd0832c67",
+      "url": "https://www.nhl.com/news/topic/winter-classic/nhl-pregame-winter-classic-fan-fest-huge-hit-in-utah",
+      "fingerprint": "f195ebf170b8eb65",
+      "title_norm": "fans love 'really fun' nhl pregame before classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T02:30:45.418407Z"
     }
   ],
   "known_sources": [
