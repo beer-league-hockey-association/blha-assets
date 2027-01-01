@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T18:30:53.848073Z",
+  "updated_at": "2027-01-01T19:00:37.597092Z",
   "seen": [
     {
       "key": "817733da8680c96e4ffbe890",
@@ -17552,6 +17552,76 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T18:30:53.765401Z"
+    },
+    {
+      "key": "7b68ba8a8883874e5891d877",
+      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
+      "fingerprint": "0a946c454c29201f",
+      "title_norm": "brandon hagel (tbl) — hagel (lower-body) practiced on friday but will not play on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:00:36.704296Z"
+    },
+    {
+      "key": "d28e65a0369ff1f58aa1f424",
+      "url": "https://www.dailyfaceoff.com/players/news/luke-hughes/31110",
+      "fingerprint": "9a4949b9076ea56a",
+      "title_norm": "luke hughes (njd) — hughes (lower-body) is expected to play friday in anaheim.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:00:36.958421Z"
+    },
+    {
+      "key": "cfe4a32c1047a8727b7dc98b",
+      "url": "https://www.dailyfaceoff.com/players/news/patrick-kane/305",
+      "fingerprint": "d406a3fc2d2ccd7c",
+      "title_norm": "patrick kane (chi) — kane (foot) will be back in the blackhawks lineup on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:00:37.235223Z"
+    },
+    {
+      "key": "9f54f223ea4ce8dbda662753",
+      "url": "https://www.dailyfaceoff.com/players/news/ross-colton/27086",
+      "fingerprint": "b01d66796df148d1",
+      "title_norm": "ross colton (nsh) — colton (upper-body) will be back in the predators lineup on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:00:37.241334Z"
+    },
+    {
+      "key": "67f702dea26f0d680c5a3e6b",
+      "url": "https://www.dailyfaceoff.com/players/news/ryan-o-reilly/362",
+      "fingerprint": "78781e9686ca3a3c",
+      "title_norm": "ryan o'reilly (nsh) — o'reilly (undisclosed) will not play friday vs. the panthers.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:00:37.247149Z"
+    },
+    {
+      "key": "2f5e532fc337b4dca082596c",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-misa/37508",
+      "fingerprint": "a599ff4b1cf08b85",
+      "title_norm": "michael misa (sjs) — misa (upper-body) will be a game-time decision on friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:00:37.252708Z"
+    },
+    {
+      "key": "80397df0d6dd937d696203eb",
+      "url": "https://www.dailyfaceoff.com/players/news/macklin-celebrini/37106",
+      "fingerprint": "9f4e5e07dd550620",
+      "title_norm": "macklin celebrini (sjs) — celebrini (maintenance) will play friday vs. the flyers.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:00:37.258804Z"
     }
   ],
   "known_sources": [
