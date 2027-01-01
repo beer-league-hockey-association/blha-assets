@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T02:30:45.550532Z",
+  "updated_at": "2027-01-01T03:00:35.629734Z",
   "seen": [
-    {
-      "key": "06892080d469c654ee6cff94",
-      "url": "https://www.dailyfaceoff.com/players/news/casey-mittelstadt/2782",
-      "fingerprint": "130477946e512e29",
-      "title_norm": "casey mittelstadt (bos) — mittelstadt left tuesday's game with a lower-body injury and is not expected to return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T02:45:40.627770Z"
-    },
     {
       "key": "af6f2c63f4a6a53a57935e41",
       "url": "https://www.nhl.com/news/vancouver-canucks-washington-capitals-game-recap-december-1-2026",
