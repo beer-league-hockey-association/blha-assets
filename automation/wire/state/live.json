@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T05:00:38.230627Z",
+  "updated_at": "2027-01-01T05:15:35.911162Z",
   "seen": [
-    {
-      "key": "c0d7ced3e268831032d449be",
-      "url": "https://www.dailyfaceoff.com/players/news/trevor-connelly/36773",
-      "fingerprint": "62139ad7d6b6f31e",
-      "title_norm": "trevor connelly (vgk) — connelly (lower-body) left wednesday's game vs. los angeles and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T05:00:46.815714Z"
-    },
-    {
-      "key": "0aae5e20cd02f2eb7954d7d6",
-      "url": "https://www.nhl.com/news/flames-jonathan-huberdeau-return-from-hip-surgery-delayed",
-      "fingerprint": "ab0b07730d0f9cee",
-      "title_norm": "huberdeau return to flames delayed due to injury",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T05:00:49.032055Z"
-    },
-    {
-      "key": "7aef10c87ab339f0d514dafb",
-      "url": "https://www.dailyfaceoff.com/players/news/radek-faksa/1989",
-      "fingerprint": "5450ab4e49509b3f",
-      "title_norm": "radek faksa (dal) — faksa (lower-body) left tuesday's game vs. seattle and will not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T05:00:49.298446Z"
-    },
     {
       "key": "1a7e82242d5ac533753e0d7a",
       "url": "https://www.nhl.com/news/brady-tkachuk-finds-right-place-right-time-for-florida-panthers",
@@ -17822,6 +17792,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T05:00:38.146714Z"
+    },
+    {
+      "key": "f0e0ec4bfa5edb342dd91765",
+      "url": "https://www.nhl.com/news/new-york-rangers-dallas-stars-game-recap-december-31-2026",
+      "fingerprint": "cc5fdf91cb11fb5e",
+      "title_norm": "lafreniere, kartye each score twice in rangers win",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T05:15:35.776662Z"
     }
   ],
   "known_sources": [
