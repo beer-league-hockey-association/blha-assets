@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T19:00:37.597092Z",
+  "updated_at": "2027-01-01T19:15:35.872369Z",
   "seen": [
-    {
-      "key": "817733da8680c96e4ffbe890",
-      "url": "https://www.dailyfaceoff.com/players/news/berkly-catton/36542",
-      "fingerprint": "40405981d3b7ffc1",
-      "title_norm": "berkly catton (sea) — catton (fractured patella) will be out for the next 5+ months as he recovers from a successful surgery.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T19:00:59.999033Z"
-    },
-    {
-      "key": "dc98e2e6015cc522742388de",
-      "url": "https://theahl.com/news/barracuda-sharks-joe-will-hockey-fights-cancer",
-      "fingerprint": "4e317c021ce0f8dc",
-      "title_norm": "will thankful for early diagnosis, second chance",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-12-02T19:01:00.260669Z"
-    },
     {
       "key": "e6a8582e5035315916e0dadb",
       "url": "https://www.dailyfaceoff.com/players/news/daniil-but/38459",
@@ -17622,6 +17602,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-01T19:00:37.258804Z"
+    },
+    {
+      "key": "6229311e7a8d9d7c9bf62c27",
+      "url": "https://www.nhl.com/news/mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026",
+      "fingerprint": "ee5b7e2173e379d2",
+      "title_norm": "mcdavid, johnston, celebrini named 3 stars of month",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T19:15:35.418077Z"
+    },
+    {
+      "key": "244583831956e595a984ad0e",
+      "url": "https://www.dailyfaceoff.com/players/news/pontus-holmberg/29640",
+      "fingerprint": "aa5845a2cce5bec1",
+      "title_norm": "pontus holmberg (tbl) — holmberg (undisclosed) is expected to return to the lightning lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:15:35.752292Z"
     }
   ],
   "known_sources": [
