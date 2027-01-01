@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T23:45:58.451902Z",
+  "updated_at": "2027-01-01T00:14:53.329148Z",
   "seen": [
-    {
-      "key": "c4c7b015483564b303a42c93",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/7c5ca220-2e7d-4714-be4a-c93002cb8839",
-      "fingerprint": "2790977091194806",
-      "title_norm": "canucks on sportsnet: vancouver vs. washington",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T00:00:54.893376Z"
-    },
-    {
-      "key": "225c3cca574805d46f430b4a",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/cd78f0d1-03fe-4fb1-abd7-84ad464ad045",
-      "fingerprint": "536ec9d356c507fb",
-      "title_norm": "flames on sportsnet: calgary vs. detroit",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T00:00:55.150425Z"
-    },
     {
       "key": "b6fdf981cc0a464e2342de5d",
       "url": "https://www.dailyfaceoff.com/players/news/jacob-trouba/2099",
