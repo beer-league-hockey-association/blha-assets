@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T21:30:36.087982Z",
+  "updated_at": "2027-01-01T22:30:33.390303Z",
   "seen": [
     {
       "key": "ff2cb12e23049e87fcdb3360",
@@ -17622,6 +17622,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T21:30:36.029271Z"
+    },
+    {
+      "key": "6c8626c429c20a913f94d9fc",
+      "url": "https://www.nhl.com/news/florida-panthers-nashville-predators-game-recap-january-1-2027",
+      "fingerprint": "fff190ea11729636",
+      "title_norm": "annunen, predators top panthers in shootout to extend point streak",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T22:30:33.260254Z"
     }
   ],
   "known_sources": [
