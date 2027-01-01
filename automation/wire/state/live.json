@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T00:30:40.743596Z",
+  "updated_at": "2027-01-01T01:00:52.214949Z",
   "seen": [
-    {
-      "key": "aba583303f1234da6f5ae1e4",
-      "url": "https://www.dailyfaceoff.com/players/news/colton-dach/32903",
-      "fingerprint": "dd2b4ad2b3245e2a",
-      "title_norm": "colton dach (edm) — dach (undisclosed) is on the ice for warmups and is expected to play tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T00:45:40.803933Z"
-    },
     {
       "key": "6ef98f22271e76950018311f",
       "url": "https://www.sportsnet.ca/hockey/nhl/games/1b1c85b1-8aa1-4c54-833c-a52b011910be",
@@ -17872,6 +17862,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T00:30:40.703498Z"
+    },
+    {
+      "key": "68811b537303bc0c5073e6b5",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "fingerprint": "c8fcac593ede61d7",
+      "title_norm": "fantasy hockey top 100 forward rankings for 2026-27",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T01:00:51.745734Z"
+    },
+    {
+      "key": "3cf9d04b8b6e81d82ca8d62f",
+      "url": "https://www.sportsnet.ca/nhl/article/canucks-newcomers-savour-priceless-nhl-opportunity-amid-difficult-season",
+      "fingerprint": "d744993d7e21f634",
+      "title_norm": "canucks newcomers savour priceless nhl opportunity amid difficult season",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T01:00:51.976664Z"
+    },
+    {
+      "key": "94f7c651419ec2e828dce2ed",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/5adf1ebe-e951-4311-aeae-21197452e5ba",
+      "fingerprint": "211752eb0964509c",
+      "title_norm": "flames on sportsnet: calgary vs. winnipeg",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T01:00:52.168674Z"
     }
   ],
   "known_sources": [
