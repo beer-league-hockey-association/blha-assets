@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T12:45:50.765237Z",
+  "updated_at": "2027-01-01T14:15:47.733942Z",
   "seen": [
-    {
-      "key": "b27b30d0b93a119ec7203259",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-ullmark-celebrates-mental-health-journey-with-custom-jacket",
-      "fingerprint": "58b1ccadf5f2d8a2",
-      "title_norm": "senators' ullmark celebrates mental-health journey with custom jacket",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T14:15:42.815972Z"
-    },
     {
       "key": "af9b3a0e57aeebc8182d85ea",
       "url": "https://www.sportsnet.ca/world-juniors/article/canucks-prospect-adam-novotny-headlines-czechias-world-juniors-roster",
@@ -17742,6 +17732,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2027-01-01T12:45:50.677779Z"
+    },
+    {
+      "key": "ef64b357176bd347f1f7da08",
+      "url": "https://www.sportsnet.ca/nhl/article/friday-four-what-should-maple-leafs-try-to-accomplish-in-lost-season",
+      "fingerprint": "e1b9180df1b32ee3",
+      "title_norm": "friday four: what should maple leafs try to accomplish in lost season?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T14:15:47.672032Z"
     }
   ],
   "known_sources": [
