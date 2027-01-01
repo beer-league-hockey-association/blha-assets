@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T23:00:38.153751Z",
+  "updated_at": "2027-01-01T23:15:32.949109Z",
   "seen": [
     {
       "key": "ff2cb12e23049e87fcdb3360",
@@ -17642,6 +17642,36 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T23:00:38.098039Z"
+    },
+    {
+      "key": "2acc380d244d42740d83dc42",
+      "url": "https://www.nhl.com/news/boston-bruins-chicago-blackhawks-game-recap-january-1-2027",
+      "fingerprint": "a9e168a0097cbca2",
+      "title_norm": "moore scores twice, blackhawks hold off bruins",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T23:15:32.416213Z"
+    },
+    {
+      "key": "d4c18629d3c31dafd1b2a92c",
+      "url": "https://www.sportsnet.ca/hockey/nhl/games/8454def6-972f-4ee8-8aa3-7a82dbcb20ed",
+      "fingerprint": "847939a662a1fdde",
+      "title_norm": "nhl on sportsnet: wild vs. penguins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:15:32.623003Z"
+    },
+    {
+      "key": "e08e963d7417ed7970a50bbb",
+      "url": "https://www.sportsnet.ca/nhl/article/oliver-moore-drew-commesso-help-blackhawks-beat-bruins",
+      "fingerprint": "bda3592a76e37e36",
+      "title_norm": "oliver moore, drew commesso help blackhawks beat bruins",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:15:32.875049Z"
     }
   ],
   "known_sources": [
