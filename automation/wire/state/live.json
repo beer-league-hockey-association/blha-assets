@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T23:30:44.326332Z",
+  "updated_at": "2027-01-01T23:45:39.115582Z",
   "seen": [
     {
       "key": "ff2cb12e23049e87fcdb3360",
@@ -17722,6 +17722,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T23:30:44.047523Z"
+    },
+    {
+      "key": "183b4601140bbe1d14d0762c",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-to-put-adam-klapka-on-injured-reserve",
+      "fingerprint": "13cf42327cb34bd8",
+      "title_norm": "flames to put adam klapka on injured reserve",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:45:39.042717Z"
     }
   ],
   "known_sources": [
