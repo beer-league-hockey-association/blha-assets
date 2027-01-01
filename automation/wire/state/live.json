@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T18:00:58.732706Z",
+  "updated_at": "2027-01-01T18:15:32.651209Z",
   "seen": [
     {
       "key": "235db4550c290cd7e9002840",
@@ -17552,6 +17552,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2027-01-01T18:00:58.648296Z"
+    },
+    {
+      "key": "a144f5f450805b66cf7ef4a9",
+      "url": "https://www.nhl.com/news/cole-hutson-named-nhl-rookie-of-the-month-for-december-2026",
+      "fingerprint": "55c108f5c3a8b12a",
+      "title_norm": "capitals defenseman hutson named rookie of month",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T18:15:32.549940Z"
     }
   ],
   "known_sources": [
