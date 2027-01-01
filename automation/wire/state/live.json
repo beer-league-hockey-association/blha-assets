@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T04:45:46.028943Z",
+  "updated_at": "2027-01-01T05:00:38.230627Z",
   "seen": [
     {
       "key": "c0d7ced3e268831032d449be",
@@ -17802,6 +17802,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T04:00:56.529152Z"
+    },
+    {
+      "key": "c8f5168e2c198efbf18b8cc3",
+      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-an-amazing-night-for-utah-mammoth-and-fans",
+      "fingerprint": "c25a3ee8314804db",
+      "title_norm": "utah winter classic 'freaking amazing'",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T05:00:37.861239Z"
+    },
+    {
+      "key": "2df3e24b46c9b9dce1766af5",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-beat-jets-in-fitting-send-off-for-saddledomes-new-years-eve-tradition",
+      "fingerprint": "30b61d5a8efd0339",
+      "title_norm": "flames beat jets in fitting send-off for saddledome's new year's eve tradition",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T05:00:38.146714Z"
     }
   ],
   "known_sources": [
