@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T17:45:53.653063Z",
+  "updated_at": "2027-01-01T18:00:58.732706Z",
   "seen": [
-    {
-      "key": "2309b4317bacbea3b2c31ab4",
-      "url": "https://www.dailyfaceoff.com/players/news/william-eklund/34666",
-      "fingerprint": "ebed849c29b4c4dd",
-      "title_norm": "william eklund (ott) — eklund (ankle) resumed skating and is hopeful to return after christmas.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T18:00:56.211255Z"
-    },
-    {
-      "key": "f6ee6d861f24c0afd3bd38f1",
-      "url": "https://www.dailyfaceoff.com/players/news/logan-cooley/33387",
-      "fingerprint": "b95b0b12b932683e",
-      "title_norm": "logan cooley (uta) — cooley (undisclosed) is expected to return vs. winnipeg on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T18:00:56.371747Z"
-    },
     {
       "key": "235db4550c290cd7e9002840",
       "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
@@ -17562,6 +17542,16 @@
       "source_id": "ahl_official",
       "tier": 1,
       "seen_at": "2027-01-01T17:30:36.972310Z"
+    },
+    {
+      "key": "832707fbf98c29f123334081",
+      "url": "https://www.nhl.com/news/john-gibson-placed-on-waivers-by-detroit-red-wings",
+      "fingerprint": "270bc42e9e9896f7",
+      "title_norm": "gibson placed on waivers by red wings",
+      "channel": "nhl-transactions",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T18:00:58.648296Z"
     }
   ],
   "known_sources": [
