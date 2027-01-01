@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T06:00:35.567383Z",
+  "updated_at": "2027-01-01T06:15:40.054813Z",
   "seen": [
-    {
-      "key": "3f7d6253cb28c5ded770bc16",
-      "url": "https://www.sportsnet.ca/nhl/article/lankinen-finds-his-footing-in-return-to-crease-despite-canucks-loss",
-      "fingerprint": "a52b7dd7656534a8",
-      "title_norm": "lankinen impresses in return to crease despite canucks' loss",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T06:00:58.252842Z"
-    },
     {
       "key": "0965bcce4a43b7d0ec7064ed",
       "url": "https://www.sportsnet.ca/nhl/article/red-wings-kraken-players-react-to-edvinsson-offer-sheet-well-see-what-happens",
