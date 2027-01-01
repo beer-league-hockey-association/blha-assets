@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T04:00:56.579227Z",
+  "updated_at": "2027-01-01T04:30:35.789676Z",
   "seen": [
-    {
-      "key": "5d8e931174d962a7e395dab8",
-      "url": "https://www.nhl.com/news/colorado-avalanche-boston-bruins-game-recap-december-1-2026",
-      "fingerprint": "da47de4fb9504f74",
-      "title_norm": "makar, landeskog propel avalanche past bruins for fifth straight win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T04:15:37.984158Z"
-    },
-    {
-      "key": "fb3c539e68bcf0b8fa3e0f11",
-      "url": "https://www.sportsnet.ca/nhl/article/golden-knights-rookie-connelly-injured-in-collision-with-kings-kempe",
-      "fingerprint": "86a2792fe66261e8",
-      "title_norm": "golden knights rookie connelly injured in collision with kings' kempe",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T04:15:38.169590Z"
-    },
     {
       "key": "c11257ad78765570f59c75a1",
       "url": "https://www.nhl.com/news/teammates-say-return-of-simon-edvinsson-would-improve-detroit-red-wings",
