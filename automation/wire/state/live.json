@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T03:30:53.043475Z",
+  "updated_at": "2027-01-01T04:00:56.579227Z",
   "seen": [
-    {
-      "key": "4b21bac9798f5352a6a8bc73",
-      "url": "https://www.nhl.com/news/boston-bruins-retire-patrice-bergeron-number-37",
-      "fingerprint": "d1f87bf0ae8d1c18",
-      "title_norm": "emotional bergeron has number retired by bruins",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T04:00:47.615794Z"
-    },
     {
       "key": "5d8e931174d962a7e395dab8",
       "url": "https://www.nhl.com/news/colorado-avalanche-boston-bruins-game-recap-december-1-2026",
@@ -17862,6 +17852,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2027-01-01T02:30:45.418407Z"
+    },
+    {
+      "key": "41f1472cbb81e5d643a8b195",
+      "url": "https://www.nhl.com/news/winnipeg-jets-calgary-flames-game-recap-december-31-2026",
+      "fingerprint": "f14006d432cd5ca8",
+      "title_norm": "backlund has three points, flames defeat jets for third win in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T04:00:56.085511Z"
+    },
+    {
+      "key": "7114d58de2e0992af802457c",
+      "url": "https://www.sportsnet.ca/nhl/article/backlunds-three-points-lead-flames-past-jets-on-new-years-eve",
+      "fingerprint": "1f1db756c54eec63",
+      "title_norm": "backlund's three points lead flames past jets on new year's eve",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T04:00:56.529152Z"
     }
   ],
   "known_sources": [
