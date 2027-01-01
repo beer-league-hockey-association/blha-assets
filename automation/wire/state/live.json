@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T06:15:40.054813Z",
+  "updated_at": "2027-01-01T06:30:34.273050Z",
   "seen": [
-    {
-      "key": "0965bcce4a43b7d0ec7064ed",
-      "url": "https://www.sportsnet.ca/nhl/article/red-wings-kraken-players-react-to-edvinsson-offer-sheet-well-see-what-happens",
-      "fingerprint": "5b46c674b4a1a5a1",
-      "title_norm": "red wings, kraken players react to edvinsson offer sheet: 'we'll see what happens'",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T06:15:44.080585Z"
-    },
     {
       "key": "5e0cff82422b8b3b77de28fe",
       "url": "https://www.nhl.com/news/topic/game-recap/vegas-golden-knights-los-angeles-kings-game-recap-december-1-2026",
