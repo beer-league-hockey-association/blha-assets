@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T06:45:49.686398Z",
+  "updated_at": "2027-01-01T12:45:50.765237Z",
   "seen": [
     {
       "key": "b27b30d0b93a119ec7203259",
@@ -17732,6 +17732,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T06:45:49.631298Z"
+    },
+    {
+      "key": "5fddd69483c76d679d5ce174",
+      "url": "https://www.nhl.com/news/topic/winter-classic/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026",
+      "fingerprint": "d1b07f240fd4feb0",
+      "title_norm": "trocheck, mammoth stun avalanche late in winter classic",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T12:45:50.677779Z"
     }
   ],
   "known_sources": [
