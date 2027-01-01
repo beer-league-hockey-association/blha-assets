@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T20:45:52.739545Z",
+  "updated_at": "2027-01-01T21:15:54.225548Z",
   "seen": [
-    {
-      "key": "e40881dc62eb07d1ccbbfcd8",
-      "url": "https://www.dailyfaceoff.com/players/news/radek-faksa/1989",
-      "fingerprint": "1a2683f4c041e251",
-      "title_norm": "radek faksa (dal) — faksa (lower-body) is out week-to-week.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T21:01:00.203060Z"
-    },
     {
       "key": "ff2cb12e23049e87fcdb3360",
       "url": "https://www.nhl.com/news/sergei-bobrovsky-to-face-florida-panthers-for-first-time-since-joining-toronto-maple-leafs",
