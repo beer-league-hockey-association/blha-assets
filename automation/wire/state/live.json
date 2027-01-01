@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T05:30:51.394604Z",
+  "updated_at": "2027-01-01T05:45:33.428493Z",
   "seen": [
     {
       "key": "04a25d4af05ea725e62267da",
@@ -17782,6 +17782,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2027-01-01T05:15:35.776662Z"
+    },
+    {
+      "key": "45521ca86b1f4abf920bd04a",
+      "url": "https://www.nhl.com/news/topic/winter-classic/utah-mammoth-mackenzie-weegar-ignites-late-winter-classic-rally",
+      "fingerprint": "83212aa4079b9481",
+      "title_norm": "utah's 'rock' weegar ignites late winter classic rally",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T05:45:33.318948Z"
     }
   ],
   "known_sources": [
