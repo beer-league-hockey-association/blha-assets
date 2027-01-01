@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T19:45:56.450472Z",
+  "updated_at": "2027-01-01T20:00:58.557237Z",
   "seen": [
-    {
-      "key": "949be13e54ad40b75ca7a4a7",
-      "url": "https://www.sportsnet.ca/nhl/video/why-red-wings-should-match-krakens-offer-sheet-for-edvinsson",
-      "fingerprint": "271be3011b05bfee",
-      "title_norm": "why red wings should match kraken's offer sheet for edvinsson",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T20:00:54.362330Z"
-    },
     {
       "key": "e40881dc62eb07d1ccbbfcd8",
       "url": "https://www.dailyfaceoff.com/players/news/radek-faksa/1989",
@@ -17602,6 +17592,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T19:45:56.411645Z"
+    },
+    {
+      "key": "a48e4647efe46601461e9096",
+      "url": "https://www.dailyfaceoff.com/players/news/nick-paul/2357",
+      "fingerprint": "0344d7cc265b24b6",
+      "title_norm": "nick paul (tor) — the maple leafs have placed nick paul (lower-body) on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T20:00:58.489093Z"
     }
   ],
   "known_sources": [
