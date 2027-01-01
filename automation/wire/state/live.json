@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T19:30:38.011641Z",
+  "updated_at": "2027-01-01T19:45:56.450472Z",
   "seen": [
-    {
-      "key": "af2c8b57e4407b7fdbb6ba84",
-      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
-      "fingerprint": "eea488ae624acc77",
-      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) has a chance to return on thursday vs. nashville.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T19:30:51.774525Z"
-    },
-    {
-      "key": "9db1279c60afc672c43c1f56",
-      "url": "https://www.sportsnet.ca/nhl/article/senators-johansson-clears-waivers-after-contract-termination-agreement",
-      "fingerprint": "af1cde54b39a0b7a",
-      "title_norm": "senators' johansson clears waivers after contract termination agreement",
-      "channel": "nhl-transactions",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T19:45:37.382228Z"
-    },
     {
       "key": "949be13e54ad40b75ca7a4a7",
       "url": "https://www.sportsnet.ca/nhl/video/why-red-wings-should-match-krakens-offer-sheet-for-edvinsson",
@@ -17592,6 +17572,36 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-01T19:15:35.752292Z"
+    },
+    {
+      "key": "e19882ae3372bd9c4291e449",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-need-health-better-power-play-to-make-stanley-cup-wish-come-true",
+      "fingerprint": "be82c0dab8c3dc66",
+      "title_norm": "canadiens need health, better power play to make stanley cup wish come true",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:45:55.929087Z"
+    },
+    {
+      "key": "f39a5eacc88d0069e1e59743",
+      "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-headlines-nhls-three-stars-of-december",
+      "fingerprint": "2b600eaf74c94376",
+      "title_norm": "connor mcdavid headlines nhl's three stars of december",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:45:56.143426Z"
+    },
+    {
+      "key": "d0af854b153da67a62e7282f",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-place-nick-paul-on-ir-recall-aatu-raty-from-ahl",
+      "fingerprint": "2854493b2109b37d",
+      "title_norm": "maple leafs place nick paul on ir, recall aatu raty from ahl",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:45:56.411645Z"
     }
   ],
   "known_sources": [
