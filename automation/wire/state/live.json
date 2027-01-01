@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T21:15:54.225548Z",
+  "updated_at": "2027-01-01T21:30:36.087982Z",
   "seen": [
     {
       "key": "ff2cb12e23049e87fcdb3360",
@@ -17602,6 +17602,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-01T20:45:52.672559Z"
+    },
+    {
+      "key": "6c6a5e7fff73093ca36dc8a8",
+      "url": "https://www.dailyfaceoff.com/players/news/scott-mayfield/2350",
+      "fingerprint": "8d6fde35305b2fd9",
+      "title_norm": "scott mayfield (nyi) — mayfield is day-to-day with a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T21:30:35.856287Z"
+    },
+    {
+      "key": "11e4e880a7ea61bd8f192191",
+      "url": "https://www.sportsnet.ca/nhl/article/evgeni-malkin-scratched-by-penguins-for-missing-team-meeting",
+      "fingerprint": "2c74fdac5a00704e",
+      "title_norm": "evgeni malkin scratched by penguins for missing team meeting",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T21:30:36.029271Z"
     }
   ],
   "known_sources": [
