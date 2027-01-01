@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T15:45:48.580063Z",
+  "updated_at": "2027-01-01T16:15:31.099020Z",
   "seen": [
-    {
-      "key": "2ba685530fb0eac3cd302136",
-      "url": "https://www.dailyfaceoff.com/players/news/victor-hedman/1369",
-      "fingerprint": "962300a68bfefd31",
-      "title_norm": "victor hedman (tbl) — hedman (undisclosed) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T16:00:53.994927Z"
-    },
     {
       "key": "c9e0e9639a37913775ae9564",
       "url": "https://www.dailyfaceoff.com/players/news/nikolaj-ehlers/2370",
