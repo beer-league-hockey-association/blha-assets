@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T20:00:58.557237Z",
+  "updated_at": "2027-01-01T20:45:52.739545Z",
   "seen": [
     {
       "key": "e40881dc62eb07d1ccbbfcd8",
@@ -17602,6 +17602,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-01T20:00:58.489093Z"
+    },
+    {
+      "key": "1ae317b7ce709853b0a22e5e",
+      "url": "https://www.dailyfaceoff.com/players/news/michael-misa/37508",
+      "fingerprint": "b9aa03ca02f49854",
+      "title_norm": "michael misa (sjs) — misa (upper-body) is on the ice for warmups and is expected to play friday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T20:45:52.672559Z"
     }
   ],
   "known_sources": [
