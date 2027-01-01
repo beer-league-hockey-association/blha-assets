@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T22:30:33.390303Z",
+  "updated_at": "2027-01-01T23:00:38.153751Z",
   "seen": [
     {
       "key": "ff2cb12e23049e87fcdb3360",
@@ -17632,6 +17632,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2027-01-01T22:30:33.260254Z"
+    },
+    {
+      "key": "7c08d2cf4ec168354abaa352",
+      "url": "https://www.sportsnet.ca/nhl/article/steven-stamkos-scores-shootout-winner-as-predators-defeat-panthers",
+      "fingerprint": "051382e202516608",
+      "title_norm": "steven stamkos scores shootout winner as predators defeat panthers",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:00:38.098039Z"
     }
   ],
   "known_sources": [
