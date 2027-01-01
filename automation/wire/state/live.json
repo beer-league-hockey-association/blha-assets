@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T00:14:53.329148Z",
+  "updated_at": "2027-01-01T00:30:40.743596Z",
   "seen": [
-    {
-      "key": "b6fdf981cc0a464e2342de5d",
-      "url": "https://www.dailyfaceoff.com/players/news/jacob-trouba/2099",
-      "fingerprint": "fc4f561cd05e7ad0",
-      "title_norm": "jacob trouba (sjs) — trouba (lower-body) is on the ice for warmups and is expected to play tuesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T00:15:37.162045Z"
-    },
     {
       "key": "aba583303f1234da6f5ae1e4",
       "url": "https://www.dailyfaceoff.com/players/news/colton-dach/32903",
@@ -17872,6 +17862,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2026-12-31T23:31:01.211807Z"
+    },
+    {
+      "key": "49f329885774ad5c6fc0da2f",
+      "url": "https://www.sportsnet.ca/nhl/article/canadiens-lightning-head-into-new-year-finally-on-divergent-paths",
+      "fingerprint": "0af0384733ebf4ec",
+      "title_norm": "canadiens, lightning begin new year on divergent paths",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T00:30:40.703498Z"
     }
   ],
   "known_sources": [
