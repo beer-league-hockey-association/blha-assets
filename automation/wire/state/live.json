@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T03:16:00.435690Z",
+  "updated_at": "2027-01-01T03:30:53.043475Z",
   "seen": [
-    {
-      "key": "e931d4efa60ccd935c643f4c",
-      "url": "https://www.nhl.com/news/san-jose-sharks-new-jersey-devils-game-recap-december-1-2026",
-      "fingerprint": "285576ef497b12c6",
-      "title_norm": "brown, hischier each has two points, devils defeat sharks to win fifth straight",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T03:30:44.929139Z"
-    },
     {
       "key": "4b21bac9798f5352a6a8bc73",
       "url": "https://www.nhl.com/news/boston-bruins-retire-patrice-bergeron-number-37",
