@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T18:15:32.651209Z",
+  "updated_at": "2027-01-01T18:30:53.848073Z",
   "seen": [
-    {
-      "key": "235db4550c290cd7e9002840",
-      "url": "https://www.dailyfaceoff.com/players/news/brandon-hagel/27046",
-      "fingerprint": "d7f055318cd3805f",
-      "title_norm": "brandon hagel (tbl) — hagel (lower-body) will remain out in montreal on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T18:26:11.805230Z"
-    },
-    {
-      "key": "b9c7e3baeb52ef430a42c471",
-      "url": "https://www.dailyfaceoff.com/players/news/nikita-kucherov/2031",
-      "fingerprint": "fa184c3dc8e21b9a",
-      "title_norm": "nikita kucherov (tbl) — kucherov (undisclosed) is out vs. montreal on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T18:26:12.078889Z"
-    },
     {
       "key": "817733da8680c96e4ffbe890",
       "url": "https://www.dailyfaceoff.com/players/news/berkly-catton/36542",
@@ -17562,6 +17542,16 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2027-01-01T18:15:32.549940Z"
+    },
+    {
+      "key": "1b3fd95c8a4ed44a7d6ef899",
+      "url": "https://www.sportsnet.ca/nhl/article/cole-hutson-named-nhls-rookie-of-the-month-for-december",
+      "fingerprint": "f7aaae8ea557530a",
+      "title_norm": "cole hutson named nhl's rookie of the month for december",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T18:30:53.765401Z"
     }
   ],
   "known_sources": [
