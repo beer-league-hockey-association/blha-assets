@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T16:45:55.446382Z",
+  "updated_at": "2027-01-01T17:15:31.734099Z",
   "seen": [
-    {
-      "key": "3fe3cfdc1de2ecc5f498e9fb",
-      "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
-      "fingerprint": "957aff5df941fc66",
-      "title_norm": "anthony cirelli (tbl) — cirelli (undisclosed) will be a game-time decision in montreal on wednesday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-02T17:01:02.216093Z"
-    },
-    {
-      "key": "fb75faae2c8f0f6d2b630e9f",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-2-2026",
-      "fingerprint": "896b553091290ad1",
-      "title_norm": "status report: kucherov, hagel, hedman likely out",
-      "channel": "injury-report",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T17:01:02.569863Z"
-    },
-    {
-      "key": "eea6c3e86ccb7da619733cc5",
-      "url": "https://www.nhl.com/news/jamie-glance-impresses-at-2026-chl-usa-prospects-challenge-once-again",
-      "fingerprint": "120ba71f1db5eb09",
-      "title_norm": "glance impresses at prospects challenge once again",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T17:01:02.814560Z"
-    },
-    {
-      "key": "e305e6dee83a6a15178df693",
-      "url": "https://www.nhl.com/news/nhl-fanatics-to-open-duesseldorf-for-global-series",
-      "fingerprint": "2bd1459c845fc0af",
-      "title_norm": "nhl, fanatics to open dusseldorf pop-up store",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T17:01:03.131446Z"
-    },
-    {
-      "key": "0a5841b3cde38539c12a3c2a",
-      "url": "https://www.sportsnet.ca/nhl/article/why-difficult-start-to-2026-27-season-means-end-of-penguins-era",
-      "fingerprint": "d3b752664a382247",
-      "title_norm": "why difficult start to 2026-27 season means end of penguins era",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T17:01:03.419353Z"
-    },
-    {
-      "key": "14fb511f1a39ee16620b864b",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-josh-anderson-set-to-return-against-lightning",
-      "fingerprint": "17a52a11d8f13149",
-      "title_norm": "canadiens' josh anderson set to return against lightning",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T17:01:03.449109Z"
-    },
     {
       "key": "e31a1507808a597b04dc7bf8",
       "url": "https://www.dailyfaceoff.com/players/news/radek-faksa/1989",
@@ -17662,6 +17602,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T16:45:55.398577Z"
+    },
+    {
+      "key": "f8e9da38c9b781b7d21b9dfa",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-january-1-2027",
+      "fingerprint": "59f3ddda74c22724",
+      "title_norm": "on tap: celebrini looks to push point streak to 17",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T17:15:30.931630Z"
+    },
+    {
+      "key": "eaf001473c898765cfa5b749",
+      "url": "https://www.nhl.com/news/nhl-bold-predictions-for-2027",
+      "fingerprint": "e877cc865bd0a1a9",
+      "title_norm": "nhl.com writers offer bold predictions for 2027",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T17:15:31.091710Z"
+    },
+    {
+      "key": "1b8b17f2cd2fe4dc08fbebfa",
+      "url": "https://www.nhl.com/news/devin-cooley-of-calgary-flames-named-unmasked-goalie-of-year",
+      "fingerprint": "b7823caefccb723f",
+      "title_norm": "cooley of flames named unmasked goalie of year",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T17:15:31.414070Z"
+    },
+    {
+      "key": "a801ffabcd8da49f13eaa8a9",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-nhl-draft-notebook-landon-dupont-elite-talent-turning-heads-at-wjc",
+      "fingerprint": "b5d21e3f4e707131",
+      "title_norm": "draft notebook: dupont turning heads at wjc",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-01T17:15:31.632439Z"
+    },
+    {
+      "key": "ff98862a5fba67e7cd2be962",
+      "url": "https://www.sportsnet.ca/nhl/article/red-wings-place-john-gibson-on-waivers-call-up-montembeault",
+      "fingerprint": "8a4659058dc1f9ae",
+      "title_norm": "red wings place john gibson on waivers, call up montembeault",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T17:15:31.673542Z"
     }
   ],
   "known_sources": [
