@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T01:00:52.214949Z",
+  "updated_at": "2027-01-01T01:30:30.749517Z",
   "seen": [
-    {
-      "key": "6ef98f22271e76950018311f",
-      "url": "https://www.sportsnet.ca/hockey/nhl/games/1b1c85b1-8aa1-4c54-833c-a52b011910be",
-      "fingerprint": "bd0242280baba484",
-      "title_norm": "oilers on sportsnet: edmonton vs. buffalo",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-02T01:15:47.856347Z"
-    },
     {
       "key": "4332f303dbc8d3b94874ab69",
       "url": "https://www.sportsnet.ca/nhl/article/bruins-legend-patrice-bergeron-has-no-37-raised-to-td-garden-rafters",
