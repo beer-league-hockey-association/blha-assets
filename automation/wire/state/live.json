@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T02:00:40.107681Z",
+  "updated_at": "2027-01-01T02:16:13.089905Z",
   "seen": [
     {
       "key": "06892080d469c654ee6cff94",
@@ -17892,6 +17892,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-01T02:00:40.025361Z"
+    },
+    {
+      "key": "072674a5dc6982638d4cc039",
+      "url": "https://www.sportsnet.ca/nhl/article/mammoth-stun-avalanche-with-late-comeback-to-win-winter-classic",
+      "fingerprint": "fdc806d8993a7b8a",
+      "title_norm": "mammoth stun avalanche with late comeback to win winter classic",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T02:16:12.855584Z"
+    },
+    {
+      "key": "50864daab4513fa98e7a1a28",
+      "url": "https://www.sportsnet.ca/nhl/article/flames-adam-klapka-ruled-out-vs-jets-after-fight-with-tyrel-bauer",
+      "fingerprint": "27dd31c570a6680d",
+      "title_norm": "flames' adam klapka ruled out vs. jets after fight with tyrel bauer",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T02:16:13.059706Z"
     }
   ],
   "known_sources": [
