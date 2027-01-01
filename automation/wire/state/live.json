@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T23:15:32.949109Z",
+  "updated_at": "2027-01-01T23:30:44.326332Z",
   "seen": [
     {
       "key": "ff2cb12e23049e87fcdb3360",
@@ -17672,6 +17672,56 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T23:15:32.875049Z"
+    },
+    {
+      "key": "253f2566132aa1b56f2df164",
+      "url": "https://www.dailyfaceoff.com/players/news/anton-frondell/38471",
+      "fingerprint": "b63dae31c8d86ccc",
+      "title_norm": "anton frondell (chi) — frondell (undisclosed) left friday's game but will travel to dallas.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:30:43.262326Z"
+    },
+    {
+      "key": "5de0cef373d492b7d0e379a6",
+      "url": "https://www.dailyfaceoff.com/players/news/mitchell-chaffee/32923",
+      "fingerprint": "2886955f47f07c84",
+      "title_norm": "mitchell chaffee (nyi) — chaffee (lower-body) will return to the islanders lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:30:43.566697Z"
+    },
+    {
+      "key": "8f37f56d24cf354a94a08526",
+      "url": "https://www.dailyfaceoff.com/players/news/travis-konecny/2498",
+      "fingerprint": "b3c243e6268a76d5",
+      "title_norm": "travis konecny (phi) — konecny left friday's game with a lower-body injury and will not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:30:43.750907Z"
+    },
+    {
+      "key": "9b6b60d570a1a568f5f4b8f2",
+      "url": "https://www.sportsnet.ca/nhl/article/flyers-konecny-exits-vs-sharks-with-lower-body-injury",
+      "fingerprint": "039f64257227face",
+      "title_norm": "flyers' konecny exits vs. sharks with lower-body injury",
+      "channel": "injury-report",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:30:43.795934Z"
+    },
+    {
+      "key": "ef7135bf8842c780ad9a3a27",
+      "url": "https://www.sportsnet.ca/nhl/article/blackhawks-bowen-byram-travelling-with-team-on-road-trip",
+      "fingerprint": "3a6d1826c58f0c96",
+      "title_norm": "blackhawks' bowen byram travelling with team on road trip",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:30:44.047523Z"
     }
   ],
   "known_sources": [
