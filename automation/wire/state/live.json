@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T17:30:40.706549Z",
+  "updated_at": "2027-01-02T17:45:33.942537Z",
   "seen": [
-    {
-      "key": "8fa02d32fad0fb584f432b84",
-      "url": "https://www.dailyfaceoff.com/players/news/jesper-bratt/2845",
-      "fingerprint": "fd52ddf49a1fa1bf",
-      "title_norm": "jesper bratt (njd) — bratt (upper-body) is out on thursday and will miss the remainder of the road trip.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T17:30:59.419011Z"
-    },
-    {
-      "key": "05ae4b1b233c2220d1203bbd",
-      "url": "https://www.dailyfaceoff.com/players/news/fyodor-svechkov/34353",
-      "fingerprint": "8d56e492e124a9b6",
-      "title_norm": "fedor svechkov (col) — svechkov (undisclosed) is out vs. detroit on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T17:30:59.876486Z"
-    },
     {
       "key": "3ba67d5651478842588b245e",
       "url": "https://www.dailyfaceoff.com/players/news/mackenzie-blackwood/3792",
@@ -17572,6 +17552,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-02T17:30:40.622233Z"
+    },
+    {
+      "key": "6c4d07d5b5eaab1847bc4683",
+      "url": "https://www.dailyfaceoff.com/players/news/mattias-samuelsson/28792",
+      "fingerprint": "7fca8be378e16ae9",
+      "title_norm": "mattias samuelsson (buf) — samuelsson (lower body) won't play saturday in tampa bay, but the sabres are hopeful he can return in the next couple of days.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T17:45:33.655238Z"
+    },
+    {
+      "key": "66a0b7a63e64e1853084438b",
+      "url": "https://www.dailyfaceoff.com/players/news/jack-quinn/29241",
+      "fingerprint": "0e2ec9d4f7312fd1",
+      "title_norm": "jack quinn (buf) — quinn (undisclosed) is expected to be back in the sabres lineup on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T17:45:33.883415Z"
     }
   ],
   "known_sources": [
