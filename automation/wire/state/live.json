@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T05:01:02.491667Z",
+  "updated_at": "2027-01-02T05:15:52.876136Z",
   "seen": [
-    {
-      "key": "9cd8dee8dd81de9444627d31",
-      "url": "https://www.nhl.com/news/healthy-mats-zuccarello-healthy-helping-kings-turn-season-around",
-      "fingerprint": "b9392d92224e07e5",
-      "title_norm": "healthy zuccarello 'game changer' for surging kings",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-03T05:15:35.493254Z"
-    },
-    {
-      "key": "4a48308158819205de84317d",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-3-2026",
-      "fingerprint": "cbd22c59e425a400",
-      "title_norm": "on tap: devils, hurricanes each after 6th straight win",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-03T05:15:35.879710Z"
-    },
     {
       "key": "2cc265d1646adc872c3d28f6",
       "url": "https://www.nhl.com/news/winnipeg-jets-utah-mammoth-game-recap-december-2-2026",
