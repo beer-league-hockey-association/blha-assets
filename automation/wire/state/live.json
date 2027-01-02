@@ -1,68 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T18:45:32.886994Z",
+  "updated_at": "2027-01-02T19:00:58.392175Z",
   "seen": [
-    {
-      "key": "44ea5413f89e299d5fd13c88",
-      "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
-      "fingerprint": "000da17932feca8b",
-      "title_norm": "leo carlsson (ana) — carlsson (upper-body) returned to practice on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T18:45:51.533580Z"
-    },
-    {
-      "key": "ed61f236835b0fe09859ce9e",
-      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson/2801",
-      "fingerprint": "2aeac40b292450ba",
-      "title_norm": "elias pettersson (van) — pettersson (upper-body) will remain out this weekend and has no timeline to return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T18:45:54.700429Z"
-    },
-    {
-      "key": "a58ab7cfc5c9bfc3f23e3474",
-      "url": "https://www.dailyfaceoff.com/players/news/filip-chytil/2811",
-      "fingerprint": "556ac3d52d9d50f5",
-      "title_norm": "filip chytil (van) — chytil is out indefinitely with an upper-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T18:45:55.125935Z"
-    },
-    {
-      "key": "6a9797f17e0999dbf855952b",
-      "url": "https://www.dailyfaceoff.com/players/news/noah-hanifin/2473",
-      "fingerprint": "4fe883ea5853218e",
-      "title_norm": "noah hanifin (vgk) — hanifin (undisclosed) returned to practice in a non-contact jersey on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T19:00:47.917282Z"
-    },
-    {
-      "key": "f0c8f376072fcb49aa916e00",
-      "url": "https://www.dailyfaceoff.com/players/news/mackenzie-blackwood/3792",
-      "fingerprint": "d6bdb4f33b7f0ba9",
-      "title_norm": "mackenzie blackwood (col) — blackwood is dealing with a lower-body injury ahead of colorado's game vs. detroit on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T19:00:48.202071Z"
-    },
-    {
-      "key": "37ae3c0ec2fcc09d10cd96bb",
-      "url": "https://www.sportsnet.ca/nhl/video/best-market-in-the-world-marchand-wasnt-surprised-bobrovsky-chose-toronto",
-      "fingerprint": "b49f776f97f93b1b",
-      "title_norm": "'best market in the world': why marchand wasn't surprised bobrovsky chose leafs",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-03T19:00:48.598855Z"
-    },
     {
       "key": "839e545bd72b9cde07c1c6da",
       "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
@@ -17552,6 +17492,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-02T18:45:32.835889Z"
+    },
+    {
+      "key": "1833601f6b0032eb7da5293a",
+      "url": "https://www.dailyfaceoff.com/players/news/quinton-byfield/29855",
+      "fingerprint": "f1be4e6706dcc934",
+      "title_norm": "quinton byfield (lak) — byfield (illness) missed the morning skate and is questionable to play saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T19:00:58.327362Z"
     }
   ],
   "known_sources": [
