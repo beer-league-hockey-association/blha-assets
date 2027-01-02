@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T00:00:40.040000Z",
+  "updated_at": "2027-01-02T00:15:37.008267Z",
   "seen": [
     {
       "key": "3d4f645f94b89d2045b4fb89",
@@ -17732,6 +17732,26 @@
       "source_id": "nhl_latest",
       "tier": 0,
       "seen_at": "2027-01-02T00:00:39.906538Z"
+    },
+    {
+      "key": "d683cf6d0ec00a739020dc10",
+      "url": "https://www.nhl.com/news/new-jersey-devils-anaheim-ducks-game-recap-january-1-2027",
+      "fingerprint": "ca902562ec3d9924",
+      "title_norm": "ducks score 3 in 3rd, hand devils 6th loss in row",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-02T00:15:36.521023Z"
+    },
+    {
+      "key": "ff32e9ee9e4b4841f1bab21f",
+      "url": "https://www.sportsnet.ca/nhl/article/why-gerard-gallant-is-mixing-all-the-maple-leafs-lines",
+      "fingerprint": "91199fb78f1eec54",
+      "title_norm": "why gerard gallant is mixing all the maple leafs lines",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-02T00:15:36.924616Z"
     }
   ],
   "known_sources": [
