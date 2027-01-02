@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T00:15:37.008267Z",
+  "updated_at": "2027-01-02T00:31:31.486487Z",
   "seen": [
-    {
-      "key": "3d4f645f94b89d2045b4fb89",
-      "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
-      "fingerprint": "172846fcdc86e82c",
-      "title_norm": "anthony cirelli (tbl) — cirelli (undisclosed) will not play wednesday in montreal.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T00:30:51.315936Z"
-    },
     {
       "key": "08bc46c926a7d4b0866192ed",
       "url": "https://www.nhl.com/news/kraken-berkly-catton-out-at-least-5-months-with-fractured-patella",
@@ -17752,6 +17742,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-02T00:15:36.924616Z"
+    },
+    {
+      "key": "b64489734d72ae2d7580c983",
+      "url": "https://www.sportsnet.ca/nhl/article/nhlpa-files-grievance-on-behalf-of-nikita-kucherov-for-lightning-suspension",
+      "fingerprint": "18706e4c027ee3e7",
+      "title_norm": "nhlpa files grievance on behalf of nikita kucherov for lightning suspension",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-02T00:31:31.436096Z"
     }
   ],
   "known_sources": [
