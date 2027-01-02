@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T18:30:39.278710Z",
+  "updated_at": "2027-01-02T18:45:32.886994Z",
   "seen": [
     {
       "key": "44ea5413f89e299d5fd13c88",
@@ -17532,6 +17532,26 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-02T18:30:39.194693Z"
+    },
+    {
+      "key": "eaaf4e3ad60a4e608e9cb0d8",
+      "url": "https://www.dailyfaceoff.com/players/news/guillaume-brisebois/3789",
+      "fingerprint": "9915c6ae9652cd3b",
+      "title_norm": "guillaume brisebois (van) — brisebois will play his first game since november 9th on saturday.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T18:45:32.608393Z"
+    },
+    {
+      "key": "714160f4fe7d8dfc18f8fd63",
+      "url": "https://www.sportsnet.ca/nhl/article/stars-oettinger-sidelined-by-flu-desmith-to-start-vs-blackhawks",
+      "fingerprint": "131d068d2c531645",
+      "title_norm": "stars' oettinger sidelined by flu, desmith to start vs. blackhawks",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-02T18:45:32.835889Z"
     }
   ],
   "known_sources": [
