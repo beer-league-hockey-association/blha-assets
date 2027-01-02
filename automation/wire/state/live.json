@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T16:00:48.461176Z",
+  "updated_at": "2027-01-02T16:15:34.740607Z",
   "seen": [
-    {
-      "key": "0e864e039b9e3d4c3d47b700",
-      "url": "https://www.dailyfaceoff.com/players/news/kiefer-sherwood/4675",
-      "fingerprint": "d5bb5b5e2303ba97",
-      "title_norm": "kiefer sherwood (sjs) — sherwood (upper-body) returned to practice in a regular jersey on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T16:00:52.227468Z"
-    },
-    {
-      "key": "a342a06d2f2e4f41fe43bd6b",
-      "url": "https://www.dailyfaceoff.com/players/news/warren-foegele/3911",
-      "fingerprint": "3f7e792fa2b8bbf7",
-      "title_norm": "warren foegele (ott) — foegele (knee) will likely return vs. new jersey on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T16:00:52.457538Z"
-    },
-    {
-      "key": "48f6af2032f6f913e6e956a5",
-      "url": "https://www.dailyfaceoff.com/players/news/rasmus-ristolainen/2140",
-      "fingerprint": "172124669f3b6d99",
-      "title_norm": "rasmus ristolainen (phi) — ristolainen (upper-body) will return vs. the islanders on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T16:00:53.333894Z"
-    },
     {
       "key": "b30d997edc72cb0f9e8df7bb",
       "url": "https://www.dailyfaceoff.com/players/news/danila-yurov/36363",
@@ -17642,6 +17612,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-02T16:00:48.392705Z"
+    },
+    {
+      "key": "a80aace8ab8039d1f24eff1f",
+      "url": "https://www.dailyfaceoff.com/players/news/pavel-dorofeyev/30622",
+      "fingerprint": "ab25155676677ae3",
+      "title_norm": "pavel dorofeyev (nyr) — dorofeyev missed saturday's practice and is being evaluated for a lower-body injury.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T16:15:34.629956Z"
     }
   ],
   "known_sources": [
