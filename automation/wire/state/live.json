@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T18:15:31.695447Z",
+  "updated_at": "2027-01-02T18:30:39.278710Z",
   "seen": [
-    {
-      "key": "0afa8c8b262a8f8e3e157b4d",
-      "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
-      "fingerprint": "220cdbe71eb79ca9",
-      "title_norm": "zach benson (buf) — benson (upper-body) is a game-time decision in calgary on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T18:15:36.415513Z"
-    },
-    {
-      "key": "770fce3466a0e8a18cce88a4",
-      "url": "https://www.dailyfaceoff.com/players/news/ze-ev-buium/33153",
-      "fingerprint": "d0d683ae325da63d",
-      "title_norm": "zeev buium (van) — buium is out week-to-week with a lower-body injury.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T18:30:37.772630Z"
-    },
-    {
-      "key": "4f64e18e05e2988db4579006",
-      "url": "https://www.dailyfaceoff.com/players/news/tyler-bertuzzi/2392",
-      "fingerprint": "8f0f8e4018936093",
-      "title_norm": "tyler bertuzzi (chi) — bertuzzi (illness) is expected to return vs. nashville on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T18:30:37.962453Z"
-    },
-    {
-      "key": "46255296b2c4eed00088a772",
-      "url": "https://www.sportsnet.ca/nhl/article/the-pros-and-cons-of-the-simon-edvinsson-saga",
-      "fingerprint": "8d38a2528ca0e0c2",
-      "title_norm": "the pros and cons of the simon edvinsson saga",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-03T18:30:38.379703Z"
-    },
     {
       "key": "44ea5413f89e299d5fd13c88",
       "url": "https://www.dailyfaceoff.com/players/news/leo-carlsson/37943",
@@ -17562,6 +17522,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-02T18:15:31.649354Z"
+    },
+    {
+      "key": "66e88f9b32bf8af2a8a4f867",
+      "url": "https://www.dailyfaceoff.com/players/news/elias-pettersson-d/36406",
+      "fingerprint": "53acda402480a2f0",
+      "title_norm": "elias nils pettersson (van) — pettersson (hand) will not play saturday in utah.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T18:30:39.194693Z"
     }
   ],
   "known_sources": [
