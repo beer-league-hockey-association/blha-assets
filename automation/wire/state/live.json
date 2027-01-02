@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T15:45:32.361647Z",
+  "updated_at": "2027-01-02T16:00:48.461176Z",
   "seen": [
     {
       "key": "0e864e039b9e3d4c3d47b700",
@@ -17632,6 +17632,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-02T14:30:33.799977Z"
+    },
+    {
+      "key": "711c2620179f586e72a4e11f",
+      "url": "https://www.dailyfaceoff.com/players/news/claude-giroux/1126",
+      "fingerprint": "31d0798239358e9d",
+      "title_norm": "claude giroux (ott) — giroux (maintenance) will not play saturday in washington.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T16:00:48.392705Z"
     }
   ],
   "known_sources": [
