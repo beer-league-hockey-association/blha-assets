@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T10:15:37.001122Z",
+  "updated_at": "2027-01-02T10:30:37.753548Z",
   "seen": [
-    {
-      "key": "cd7e970352c4bac97435a8f5",
-      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Trade-Talks-Week-10--Nylanders-Nightmare--Mackinnons-Worth--Timo-Time--and-More-e3tf26d",
-      "fingerprint": "0dc7abf4b2264212",
-      "title_norm": "trade talks week 10 | nylander's nightmare, mackinnon's worth, timo time, and more",
-      "channel": "media",
-      "source_id": "pod_apples_ginos",
-      "tier": 2,
-      "seen_at": "2026-12-03T10:15:38.244177Z"
-    },
     {
       "key": "692e13a239b237df3d7afb3d",
       "url": "https://www.sportsnet.ca/nhl/article/macklin-celebrini-is-considered-crosby-2-0-heres-one-major-reason-why",
