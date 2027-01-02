@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T01:15:45.752578Z",
+  "updated_at": "2027-01-02T01:45:34.386768Z",
   "seen": [
-    {
-      "key": "08bc46c926a7d4b0866192ed",
-      "url": "https://www.nhl.com/news/kraken-berkly-catton-out-at-least-5-months-with-fractured-patella",
-      "fingerprint": "5741b157b2574eb0",
-      "title_norm": "kraken's leading scorer catton out at least 5 months",
-      "channel": "breaking-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-03T01:30:58.589437Z"
-    },
     {
       "key": "eaa7547e582f2d1bc265e7e7",
       "url": "https://www.sportsnet.ca/nhl/article/penguins-crosby-malkin-and-letang-tie-record-for-most-games-played-by-trio",
