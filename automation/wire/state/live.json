@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T15:00:44.181267Z",
+  "updated_at": "2027-01-02T15:45:32.361647Z",
   "seen": [
-    {
-      "key": "9af9568d92ebce372ccea9cb",
-      "url": "https://www.dailyfaceoff.com/players/news/connor-dewar/25396",
-      "fingerprint": "9e410fa8890b68cd",
-      "title_norm": "connor dewar (pit) — dewar (lower-body) left wednesday's game vs. st. louis and did not return.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T15:30:50.565308Z"
-    },
     {
       "key": "0e864e039b9e3d4c3d47b700",
       "url": "https://www.dailyfaceoff.com/players/news/kiefer-sherwood/4675",
