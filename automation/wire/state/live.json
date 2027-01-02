@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T06:15:45.214357Z",
+  "updated_at": "2027-01-02T10:15:37.001122Z",
   "seen": [
     {
       "key": "cd7e970352c4bac97435a8f5",
@@ -17612,6 +17612,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-02T02:00:35.506905Z"
+    },
+    {
+      "key": "cf731c20d52a182e6f6a8535",
+      "url": "https://podcasters.spotify.com/pod/show/apples-and-ginos/episodes/Week-15-Waiver-Wire-Top-Streamers--Smart-Drops--Long-Term-Adds-e3vjtp8",
+      "fingerprint": "1618f4135341f328",
+      "title_norm": "week 15 waiver wire: top streamers, smart drops & long-term adds",
+      "channel": "media",
+      "source_id": "pod_apples_ginos",
+      "tier": 2,
+      "seen_at": "2027-01-02T10:15:36.929588Z"
     }
   ],
   "known_sources": [
