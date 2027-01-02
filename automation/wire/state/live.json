@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T16:45:28.913367Z",
+  "updated_at": "2027-01-02T17:00:38.794361Z",
   "seen": [
-    {
-      "key": "6c3ed36c209b31d19450ecc8",
-      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-each-teams-top-minute-munchers",
-      "fingerprint": "1628f9bba4a266c9",
-      "title_norm": "nhl power rankings: each team's top minute-munchers",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-03T16:45:42.664158Z"
-    },
-    {
-      "key": "bc06c271d56edb669c5e67f2",
-      "url": "https://audioboom.com/posts/8984387",
-      "fingerprint": "881aa2b843ce3be9",
-      "title_norm": "edvinsson offer sheet; week 10 mailbag",
-      "channel": "media",
-      "source_id": "pod_nhl_fantasy_on_ice",
-      "tier": 2,
-      "seen_at": "2026-12-03T16:45:42.944590Z"
-    },
     {
       "key": "eb49e50953d2e70010d34fa2",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-xhekaj-fined-for-hit-to-lightnings-oreilly",
