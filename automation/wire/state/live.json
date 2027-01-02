@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T17:45:33.942537Z",
+  "updated_at": "2027-01-02T18:00:39.072591Z",
   "seen": [
-    {
-      "key": "3ba67d5651478842588b245e",
-      "url": "https://www.dailyfaceoff.com/players/news/mackenzie-blackwood/3792",
-      "fingerprint": "7d8ec0c149afb7ea",
-      "title_norm": "mackenzie blackwood (col) — blackwood (undisclosed) is \"dealing with something\" ahead of colorado's game vs. detroit on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T17:45:48.065665Z"
-    },
-    {
-      "key": "a3f46247526bdbaaf7d76e0f",
-      "url": "https://www.nhl.com/news/moritz-seider-trusts-detroit-red-wings-gm-horcoff-to-get-simon-edvinsson-decision-right",
-      "fingerprint": "5304cdcf38761efa",
-      "title_norm": "seider trusts wings gm to get edvinsson call right",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-03T17:45:48.399857Z"
-    },
     {
       "key": "0afa8c8b262a8f8e3e157b4d",
       "url": "https://www.dailyfaceoff.com/players/news/zach-benson/33544",
