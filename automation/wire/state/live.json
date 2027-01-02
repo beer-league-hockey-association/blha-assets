@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T13:45:29.264691Z",
+  "updated_at": "2027-01-02T14:30:33.864378Z",
   "seen": [
     {
       "key": "692e13a239b237df3d7afb3d",
@@ -17652,6 +17652,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-02T13:45:29.222909Z"
+    },
+    {
+      "key": "99d157c73a4b63a653e92c5a",
+      "url": "https://www.dailyfaceoff.com/players/news/alex-killorn/1877",
+      "fingerprint": "4b451bbf03107550",
+      "title_norm": "alex killorn (ana) — killorn (lower body) left friday's game and did not return.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T14:30:33.799977Z"
     }
   ],
   "known_sources": [
