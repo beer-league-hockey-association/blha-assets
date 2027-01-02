@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T13:00:41.486359Z",
+  "updated_at": "2027-01-02T13:45:29.264691Z",
   "seen": [
     {
       "key": "692e13a239b237df3d7afb3d",
@@ -17622,6 +17622,36 @@
       "source_id": "dobber_prospects",
       "tier": 2,
       "seen_at": "2027-01-02T13:00:41.431907Z"
+    },
+    {
+      "key": "54e9699d38f98080339c9de8",
+      "url": "https://www.dailyfaceoff.com/players/news/brayden-pachal/25331",
+      "fingerprint": "a335d79f5d79514e",
+      "title_norm": "brayden pachal (cgy) — the flames assigned brayden pachal to calgary (ahl).",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T13:45:28.415209Z"
+    },
+    {
+      "key": "bb3f0b619d741369a2e0bd03",
+      "url": "https://www.dailyfaceoff.com/players/news/adam-klapka/34398",
+      "fingerprint": "82481854901ad31e",
+      "title_norm": "adam klapka (cgy) — the flames placed alex klapka (upper body) on ir.",
+      "channel": "injury-report",
+      "source_id": "daily_faceoff_injuries",
+      "tier": 1,
+      "seen_at": "2027-01-02T13:45:28.628738Z"
+    },
+    {
+      "key": "04426ee44f65917791439b0e",
+      "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-how-will-gerard-gallant-treat-gavin-mckenna",
+      "fingerprint": "21148405451df6f4",
+      "title_norm": "quick shifts: how will gerard gallant treat gavin mckenna?",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-02T13:45:29.222909Z"
     }
   ],
   "known_sources": [
