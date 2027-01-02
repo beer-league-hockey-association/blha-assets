@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T17:00:38.794361Z",
+  "updated_at": "2027-01-02T17:15:31.649056Z",
   "seen": [
-    {
-      "key": "eb49e50953d2e70010d34fa2",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-xhekaj-fined-for-hit-to-lightnings-oreilly",
-      "fingerprint": "cff23374aa25fec6",
-      "title_norm": "canadiens' xhekaj fined for hit to lightning's o'reilly",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-03T17:00:52.561416Z"
-    },
     {
       "key": "20be67f2ae16da955c822a4d",
       "url": "https://www.nhl.com/news/dima-zhilkin-shines-at-chl-usa-prospects-challenge",
@@ -17572,6 +17562,26 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-02T16:30:04.092729Z"
+    },
+    {
+      "key": "c4c04ff1c3c2f054432958cf",
+      "url": "https://www.nhl.com/news/chl-notebook-roobroeck-jovanovski-among-players-to-finish-2026-strong",
+      "fingerprint": "acb32ea118ae7180",
+      "title_norm": "chl notebook: players who finished 2026 strong",
+      "channel": "prospect-wire",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-02T17:15:31.005443Z"
+    },
+    {
+      "key": "9a93da9bca57db325b65fc1f",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-picks-props-daily-fantasy-hockey-projections-for-2026-27-season",
+      "fingerprint": "841687aeed51470a",
+      "title_norm": "nhl picks, props, fantasy projections for today",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-02T17:15:31.563603Z"
     }
   ],
   "known_sources": [
