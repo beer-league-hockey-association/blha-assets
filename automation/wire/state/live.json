@@ -1,48 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T04:00:44.898219Z",
+  "updated_at": "2027-01-02T04:16:06.346129Z",
   "seen": [
-    {
-      "key": "4a7262941e3b1f75ee7554db",
-      "url": "https://www.nhl.com/news/tampa-bay-lightning-montreal-canadiens-game-recap-december-2-2026",
-      "fingerprint": "173e08ec06bb5011",
-      "title_norm": "mercuri scores first nhl goal, lightning edge canadiens",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-03T04:00:46.986381Z"
-    },
-    {
-      "key": "2061dcc87a946ea8fcdf3d35",
-      "url": "https://www.sportsnet.ca/nhl/article/canadiens-fall-to-injury-riddled-lightning-extend-winless-skid-to-six-games",
-      "fingerprint": "bbb11b213fae9681",
-      "title_norm": "canadiens fall to injury-riddled lightning, extend winless skid to six games",
-      "channel": "injury-report",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-03T04:00:47.313820Z"
-    },
-    {
-      "key": "1c9a616e350a593dba83c5b3",
-      "url": "https://www.nhl.com/news/pittsburgh-penguins-st-louis-blues-game-recap-december-2-2026",
-      "fingerprint": "a55195d731027d0b",
-      "title_norm": "kindel breaks tie late, penguins edge blues",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-03T04:15:41.078500Z"
-    },
-    {
-      "key": "721bdbd7486115f897512c91",
-      "url": "https://www.sportsnet.ca/nhl/article/penguins-beat-blues-to-escape-eastern-conference-cellar",
-      "fingerprint": "c19cace6128f9e16",
-      "title_norm": "penguins beat blues to escape eastern conference cellar",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-03T04:15:41.432203Z"
-    },
     {
       "key": "bc987152e44c07a854d864d2",
       "url": "https://www.sportsnet.ca/nhl/article/lightnings-sam-oreilly-exits-after-late-hit-from-canadiens-arber-xhekaj",
