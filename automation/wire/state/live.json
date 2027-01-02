@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T00:31:31.486487Z",
+  "updated_at": "2027-01-02T01:15:45.752578Z",
   "seen": [
     {
       "key": "08bc46c926a7d4b0866192ed",
@@ -17752,6 +17752,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-02T00:31:31.436096Z"
+    },
+    {
+      "key": "fff728075a14ebc95f05e9a4",
+      "url": "https://theahl.com/news/flames-sign-gallant-to-nhl-deal",
+      "fingerprint": "c15be5be2ba869c9",
+      "title_norm": "flames sign gallant to nhl deal",
+      "channel": "prospect-wire",
+      "source_id": "ahl_official",
+      "tier": 1,
+      "seen_at": "2027-01-02T01:15:45.655278Z"
     }
   ],
   "known_sources": [
