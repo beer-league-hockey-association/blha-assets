@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T10:30:37.753548Z",
+  "updated_at": "2027-01-02T13:00:41.486359Z",
   "seen": [
     {
       "key": "692e13a239b237df3d7afb3d",
@@ -17612,6 +17612,16 @@
       "source_id": "pod_apples_ginos",
       "tier": 2,
       "seen_at": "2027-01-02T10:15:36.929588Z"
+    },
+    {
+      "key": "fd8715a27f9369491d0918f2",
+      "url": "https://dobberprospects.com/2027/01/02/world-junior-championship-round-robin-recap-group-b",
+      "fingerprint": "031e565813d7ff7c",
+      "title_norm": "world junior championship round robin recap: group b",
+      "channel": "prospect-wire",
+      "source_id": "dobber_prospects",
+      "tier": 2,
+      "seen_at": "2027-01-02T13:00:41.431907Z"
     }
   ],
   "known_sources": [
