@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T19:00:58.392175Z",
+  "updated_at": "2027-01-02T19:31:06.641216Z",
   "seen": [
-    {
-      "key": "839e545bd72b9cde07c1c6da",
-      "url": "https://www.dailyfaceoff.com/players/news/quinn-hughes/4794",
-      "fingerprint": "54f716e8ca58f9ee",
-      "title_norm": "quinn hughes (min) — hughes (upper-body) will return in los angeles on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T19:15:50.715828Z"
-    },
-    {
-      "key": "8b73eec62bd81808bb9d3f40",
-      "url": "https://www.hamiltonhammers.com/news/detail/feature-from-local-rinks-to-the-hometown-spotlight",
-      "fingerprint": "0c0e50c45ef273a3",
-      "title_norm": "from local rinks to the hometown spotlight",
-      "channel": "prospect-wire",
-      "source_id": "ahl_official",
-      "tier": 1,
-      "seen_at": "2026-12-03T19:30:54.771669Z"
-    },
     {
       "key": "6ee568063c05c014bc018404",
       "url": "https://www.sportsnet.ca/nhl/article/wild-activate-defenceman-quinn-hughes-from-injured-reserve",
@@ -17502,6 +17482,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-02T19:00:58.327362Z"
+    },
+    {
+      "key": "466c2a88758bf7e2c21573ae",
+      "url": "https://www.sportsnet.ca/nhl/article/red-wings-goalie-john-gibson-clears-waivers",
+      "fingerprint": "6c814efcddcb8236",
+      "title_norm": "red wings goalie john gibson clears waivers",
+      "channel": "nhl-transactions",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-02T19:31:06.599410Z"
     }
   ],
   "known_sources": [
