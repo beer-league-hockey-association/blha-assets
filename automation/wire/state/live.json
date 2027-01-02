@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T16:15:34.740607Z",
+  "updated_at": "2027-01-02T16:30:04.161324Z",
   "seen": [
-    {
-      "key": "b30d997edc72cb0f9e8df7bb",
-      "url": "https://www.dailyfaceoff.com/players/news/danila-yurov/36363",
-      "fingerprint": "ec57872425fc804d",
-      "title_norm": "danila yurov (min) — yurov (upper-body) has been placed on ir.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T16:15:36.928093Z"
-    },
     {
       "key": "4b620ae53e63f025ece85af0",
       "url": "https://www.dailyfaceoff.com/players/news/nikolaj-ehlers/2370",
@@ -17622,6 +17612,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-02T16:15:34.629956Z"
+    },
+    {
+      "key": "3f0f3372030a4ed748868478",
+      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-hiring-mike-kelly-as-assistant-coach-under-gerald-gallant",
+      "fingerprint": "e758335e0203f4de",
+      "title_norm": "maple leafs hiring mike kelly as assistant coach under gerald gallant",
+      "channel": "nhl-news",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-02T16:30:04.092729Z"
     }
   ],
   "known_sources": [
