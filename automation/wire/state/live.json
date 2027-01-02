@@ -1,28 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T05:15:52.876136Z",
+  "updated_at": "2027-01-02T06:00:41.479441Z",
   "seen": [
-    {
-      "key": "2cc265d1646adc872c3d28f6",
-      "url": "https://www.nhl.com/news/winnipeg-jets-utah-mammoth-game-recap-december-2-2026",
-      "fingerprint": "7c8ff95f8b2a6e40",
-      "title_norm": "mammoth edge jets in shootout after trocheck ties it late",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-03T05:45:46.594745Z"
-    },
-    {
-      "key": "0179a59c1d80805745e232a7",
-      "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-notebook-bobrovsky-to-face-panthers-cowan-talks-edvinsson-rumours",
-      "fingerprint": "ed86d07d32a23667",
-      "title_norm": "maple leafs notebook: bobrovsky to face panthers, cowan talks edvinsson rumours",
-      "channel": "nhl-news",
-      "source_id": "sportsnet_nhl",
-      "tier": 1,
-      "seen_at": "2026-12-03T05:45:46.832942Z"
-    },
     {
       "key": "3369178fbab82af222e91680",
       "url": "https://www.sportsnet.ca/nhl/article/canadiens-top-guns-buckling-under-weight-of-expectations-as-skid-continues",
