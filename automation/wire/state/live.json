@@ -1,38 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T16:30:04.161324Z",
+  "updated_at": "2027-01-02T16:45:28.913367Z",
   "seen": [
-    {
-      "key": "4b620ae53e63f025ece85af0",
-      "url": "https://www.dailyfaceoff.com/players/news/nikolaj-ehlers/2370",
-      "fingerprint": "5a1e9d8b1dc0916c",
-      "title_norm": "nikolaj ehlers (car) — ehlers (lower-body) will remain out vs. columbus on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T16:30:40.958379Z"
-    },
-    {
-      "key": "f35c270e542a560b97dc81bf",
-      "url": "https://www.dailyfaceoff.com/players/news/andrei-svechnikov/4787",
-      "fingerprint": "4466b95880d8f350",
-      "title_norm": "andrei svechnikov (car) — svechnikov (undisclosed) will be a game-time decision vs. columbus on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T16:30:41.300458Z"
-    },
-    {
-      "key": "42644335ed871613ead7fe52",
-      "url": "https://www.dailyfaceoff.com/players/news/taylor-hall/537",
-      "fingerprint": "45d93cc088d346bf",
-      "title_norm": "taylor hall (car) — hall (undisclosed) will be a game-time decision vs. columbus on thursday.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T16:30:41.978329Z"
-    },
     {
       "key": "6c3ed36c209b31d19450ecc8",
       "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-each-teams-top-minute-munchers",
