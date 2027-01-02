@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T23:45:39.115582Z",
+  "updated_at": "2027-01-02T00:00:40.040000Z",
   "seen": [
-    {
-      "key": "ff2cb12e23049e87fcdb3360",
-      "url": "https://www.nhl.com/news/sergei-bobrovsky-to-face-florida-panthers-for-first-time-since-joining-toronto-maple-leafs",
-      "fingerprint": "013d73fc5b1c29d2",
-      "title_norm": "bobrovsky set to face panthers with maple leafs",
-      "channel": "nhl-news",
-      "source_id": "nhl_latest",
-      "tier": 0,
-      "seen_at": "2026-12-02T23:45:41.182976Z"
-    },
     {
       "key": "3d4f645f94b89d2045b4fb89",
       "url": "https://www.dailyfaceoff.com/players/news/anthony-cirelli/3842",
@@ -17732,6 +17722,16 @@
       "source_id": "sportsnet_nhl",
       "tier": 1,
       "seen_at": "2027-01-01T23:45:39.042717Z"
+    },
+    {
+      "key": "16e073aceeb4bc5153593e53",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-san-jose-sharks-game-recap-january-1-2027",
+      "fingerprint": "6f61eb8f3cfea729",
+      "title_norm": "celebrini point streak ends at 16, sharks fall to flyers",
+      "channel": "nhl-news",
+      "source_id": "nhl_latest",
+      "tier": 0,
+      "seen_at": "2027-01-02T00:00:39.906538Z"
     }
   ],
   "known_sources": [
