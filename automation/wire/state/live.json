@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T18:00:39.072591Z",
+  "updated_at": "2027-01-02T18:15:31.695447Z",
   "seen": [
     {
       "key": "0afa8c8b262a8f8e3e157b4d",
@@ -17552,6 +17552,16 @@
       "source_id": "daily_faceoff_injuries",
       "tier": 1,
       "seen_at": "2027-01-02T17:45:33.883415Z"
+    },
+    {
+      "key": "91ccac009d1fa3726abe3345",
+      "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-11-round-robin-standouts-at-world-juniors",
+      "fingerprint": "9c0a1bf61f45763b",
+      "title_norm": "scout's analysis: 11 round-robin standouts at world juniors",
+      "channel": "prospect-wire",
+      "source_id": "sportsnet_nhl",
+      "tier": 1,
+      "seen_at": "2027-01-02T18:15:31.649354Z"
     }
   ],
   "known_sources": [
