@@ -1,18 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T02:28:18.062069Z",
+  "updated_at": "2027-01-02T02:45:34.428243Z",
   "seen": [
-    {
-      "key": "07a266f75fde6001aa2dc922",
-      "url": "https://www.dailyfaceoff.com/players/news/daniil-but/38459",
-      "fingerprint": "4c9875d96e6f5150",
-      "title_norm": "daniil but (uta) — but (undisclosed) is on the ice for warmups but will not play vs. winnipeg.",
-      "channel": "injury-report",
-      "source_id": "daily_faceoff_injuries",
-      "tier": 1,
-      "seen_at": "2026-12-03T02:30:53.454924Z"
-    },
     {
       "key": "7ada1b54fd4a44adf8786c9e",
       "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-top-nhl-storylines-before-2026-ends",
